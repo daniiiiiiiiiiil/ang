@@ -1,3 +1,4 @@
+
 import express from 'express';
 import session from 'express-session';
 import connectPgSimple from 'connect-pg-simple';
@@ -7,7 +8,10 @@ import morgan from 'morgan';
 import rateLimit from 'express-rate-limit';
 import multer from 'multer';
 import path from 'node:path';
+import fs from 'node:fs';
+import pg from 'pg';
 import { fileURLToPath } from 'node:url';
+
 import { config } from './config/env.js';
 import { loadUser } from './middleware/loadUser.js';
 import { csrfOriginGuard } from './middleware/csrf.js';
@@ -18,19 +22,42 @@ import { HttpError } from './utils/http.js';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const PgSession = connectPgSimple(session);
+const { Pool } = pg;
+
+// SSL-сертификат Aiven
+const caPath = process.env.NODE_ENV === 'production'
+  ? '/etc/secrets/ca.pem'
+  : path.resolve(process.cwd(), 'certs/ca.pem');
+
+const ca = fs.readFileSync(caPath, 'utf8');
+
+// Убираем sslmode из URL, чтобы настройки SSL передавались через Pool
+const databaseUrl = new URL(config.databaseUrl);
+databaseUrl.searchParams.delete('sslmode');
+
+// Пул соединений PostgreSQL
+const pool = new Pool({
+  connectionString: databaseUrl.toString(),
+  ssl: {
+    rejectUnauthorized: true,
+    ca,
+  },
+});
 
 export function createApp() {
   const app = express();
-  app.disable('x-powered-by');
-  if (config.trustProxy) {
-  app.set('trust proxy', 1);
-}
 
-console.log('[PROXY CONFIG]', {
-  env: process.env.TRUST_PROXY,
-  config: config.trustProxy,
-  express: app.get('trust proxy'),
-});
+  app.disable('x-powered-by');
+
+  if (config.trustProxy) {
+    app.set('trust proxy', 1);
+  }
+
+  console.log('[PROXY CONFIG]', {
+    env: process.env.TRUST_PROXY,
+    config: config.trustProxy,
+    express: app.get('trust proxy'),
+  });
 
   app.use(
     helmet({
@@ -47,13 +74,16 @@ console.log('[PROXY CONFIG]', {
           objectSrc: ["'none'"],
           baseUri: ["'self'"],
           formAction: ["'self'"],
-          ...(config.isProduction ? { upgradeInsecureRequests: [] } : { upgradeInsecureRequests: null }),
+          ...(config.isProduction
+            ? { upgradeInsecureRequests: [] }
+            : { upgradeInsecureRequests: null }),
         },
       },
       crossOriginEmbedderPolicy: false,
       crossOriginResourcePolicy: { policy: 'cross-origin' },
     }),
   );
+
   app.use(compression());
   app.use(morgan(config.isProduction ? 'combined' : 'dev'));
   app.use(express.json({ limit: '1mb' }));
@@ -62,7 +92,7 @@ console.log('[PROXY CONFIG]', {
   app.use(
     session({
       store: new PgSession({
-        conString: config.databaseUrl,
+        pool,
         tableName: 'session',
         createTableIfMissing: true,
         pruneSessionInterval: 60 * 15,
@@ -90,37 +120,67 @@ console.log('[PROXY CONFIG]', {
     standardHeaders: 'draft-8',
     legacyHeaders: false,
     skip: () => config.nodeEnv === 'test',
-    message: { error: 'Слишком много запросов. Попробуйте через несколько минут.' },
+    message: {
+      error: 'Слишком много запросов. Попробуйте через несколько минут.',
+    },
   });
+
   app.use('/api', apiLimiter, requireJson);
+
   app.get('/api/health', (_req, res) => {
-    res.json({ ok: true, service: 'english-platform', time: new Date().toISOString() });
+    res.json({
+      ok: true,
+      service: 'english-platform',
+      time: new Date().toISOString(),
+    });
   });
+
   app.use('/api', apiRoutes);
-  app.use('/api', (_req, _res, next) => next(new HttpError(404, 'API-маршрут не найден')));
+  app.use('/api', (_req, _res, next) =>
+    next(new HttpError(404, 'API-маршрут не найден')),
+  );
 
   const staticOptions = {
     extensions: ['html'],
     setHeaders(res, filePath) {
-      if (filePath.endsWith('.html')) res.setHeader('Cache-Control', 'no-cache');
-      else res.setHeader('Cache-Control', 'public, max-age=604800');
+      if (filePath.endsWith('.html')) {
+        res.setHeader('Cache-Control', 'no-cache');
+      } else {
+        res.setHeader('Cache-Control', 'public, max-age=604800');
+      }
     },
   };
+
   app.use(express.static(config.clientDir, staticOptions));
+
   const audioDir = path.join(config.clientDir, 'assets', 'audio');
+
   app.use('/audio', express.static(audioDir, { maxAge: '7d' }));
 
-  app.get('/', (_req, res) => res.sendFile(path.join(config.clientDir, 'index.html')));
+  app.get('/', (_req, res) =>
+    res.sendFile(path.join(config.clientDir, 'index.html')),
+  );
+
   app.use((req, res, next) => {
-    if (req.accepts('html')) return res.status(404).sendFile(path.join(config.clientDir, '404.html'));
+    if (req.accepts('html')) {
+      return res.status(404).sendFile(
+        path.join(config.clientDir, '404.html'),
+      );
+    }
+
     next(new HttpError(404, 'Не найдено'));
   });
 
   app.use((error, req, res, next) => {
     if (error instanceof multer.MulterError) {
-      const message = error.code === 'LIMIT_FILE_SIZE' ? 'Файл слишком большой' : 'Ошибка загрузки файла';
+      const message =
+        error.code === 'LIMIT_FILE_SIZE'
+          ? 'Файл слишком большой'
+          : 'Ошибка загрузки файла';
+
       return res.status(422).json({ error: message });
     }
+
     return errorHandler(error, req, res, next);
   });
 
