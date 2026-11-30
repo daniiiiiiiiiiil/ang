@@ -49,9 +49,7 @@ if (wantsSsl) {
     const isRender = process.env.RENDER === 'true';
 
     const caPath = process.env.PGSSLROOTCERT ||
-        (isRender
-            ? '/etc/secrets/ca.pem'
-            : path.resolve(process.cwd(), 'certs/ca.pem'));
+        path.resolve(process.cwd(), 'certs/ca.pem');
 
     console.log('[SSL] Render:', isRender);
     console.log('[SSL] Certificate path:', caPath);
