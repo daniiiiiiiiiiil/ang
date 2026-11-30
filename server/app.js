@@ -22,7 +22,15 @@ const PgSession = connectPgSimple(session);
 export function createApp() {
   const app = express();
   app.disable('x-powered-by');
-  if (config.trustProxy) app.set('trust proxy', 1);
+  if (config.trustProxy) {
+  app.set('trust proxy', 1);
+}
+
+console.log('[PROXY CONFIG]', {
+  env: process.env.TRUST_PROXY,
+  config: config.trustProxy,
+  express: app.get('trust proxy'),
+});
 
   app.use(
     helmet({
