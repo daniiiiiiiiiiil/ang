@@ -1,0 +1,25 @@
+services:
+  - type: web
+    name: english-path
+    runtime: node
+    plan: free
+    buildCommand: npm ci --no-audit --no-fund && npx prisma generate
+    startCommand: npx prisma migrate deploy && node scripts/ensure-seed.js && node server/index.js
+    healthCheckPath: /api/health
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: DATABASE_URL
+        sync: false
+      - key: SESSION_SECRET
+        generateValue: true
+      - key: ADMIN_EMAIL
+        sync: false
+      - key: ADMIN_PASSWORD
+        sync: false
+      - key: APP_URL
+        sync: false
+      - key: TRUST_PROXY
+        value: "true"
+      - key: UPLOAD_DIR
+        value: storage/recordings

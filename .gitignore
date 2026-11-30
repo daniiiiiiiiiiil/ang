@@ -1,0 +1,28 @@
+# Dependencies
+node_modules/
+.npm-cache/
+npm-debug.log*
+
+# Environment and local database
+.env
+.env.*
+!.env.example
+.pgdata/
+.pglog
+pg.log
+pg.out.log
+pg.err.log
+*.log
+
+# Uploaded user media
+storage/recordings/*
+!storage/recordings/.gitkeep
+
+# Test and OS files
+coverage/
+.vitest/
+backups/
+data-sources/
+tests/screenshots/
+.DS_Store
+Thumbs.db

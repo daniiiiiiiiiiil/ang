@@ -1,0 +1,596 @@
+[
+  {
+    "slug": "about-myself",
+    "title": "About Myself",
+    "titleRu": "О себе",
+    "description": "Рассказ о себе для первого знакомства: имя, возраст, город, учёба и увлечения.",
+    "level": "A1",
+    "category": "personal",
+    "instructions": "Напиши короткий текст о себе (40–70 слов). Представься, расскажи, где ты живёшь и учишься, что любишь делать и о чём мечтаешь.\n\nСтруктура:\n1) Имя и возраст: My name is... I am ... years old.\n2) Город и семья: I live in... with...\n3) Учёба или работа: I am a student at...\n4) Увлечения: I like... / In my free time, I...\n5) Мечта или план: In the future, I want to...\n\nПиши простыми предложениями в Present Simple. Каждое предложение начинай с заглавной буквы и не забывай про точку.",
+    "minWords": 40,
+    "maxWords": 70,
+    "example": "Hello! My name is Alex and I am sixteen years old. I live in a small town near the river with my parents and my younger sister. I am a student at a local school. I like music, football and cooking. I also help my mother in the kitchen. In the future, I want to be a chef.",
+    "usefulPhrases": [
+      "My name is...",
+      "I am ... years old.",
+      "I live in... with...",
+      "I am a student at...",
+      "In my free time, I...",
+      "I like... because...",
+      "In the future, I want to..."
+    ],
+    "checklist": [
+      "Я назвал(а) имя и возраст.",
+      "Я рассказал(а), где живу и с кем.",
+      "Я упомянул(а) учёбу или работу.",
+      "Я написал(а) о двух увлечениях.",
+      "Я использовал(а) Present Simple.",
+      "Я проверил(а) заглавные буквы и точки."
+    ]
+  },
+  {
+    "slug": "my-family",
+    "title": "My Family",
+    "titleRu": "Моя семья",
+    "description": "Короткий рассказ о членах семьи, их работе и традициях.",
+    "level": "A1",
+    "category": "family",
+    "instructions": "Напиши текст о своей семье (40–70 слов). Расскажи, сколько человек в семье, кто они, чем занимаются и что вы любите делать вместе.\n\nСтруктура:\n1) Сколько человек в семье: There are ... people in my family.\n2) Кто они: I have got...\n3) Чем занимаются: My mother is a... / My father works...\n4) Общее занятие: On Sundays, we...\n5) Что семья значит для тебя: I love my family because...\n\nИспользуй глаголы is/are, have got и Present Simple. Не перечисляй всех родственников — выбери 3–4 человек.",
+    "minWords": 40,
+    "maxWords": 70,
+    "example": "I have a small family: my mother, my father, my sister and me. My mother is a teacher. She works at a school. My father is a driver. He is funny and he cooks very well. My sister is eight years old. We play games together. On Sundays, we visit my grandmother. I love my family very much.",
+    "usefulPhrases": [
+      "There are ... people in my family.",
+      "I have got a mother, a father and...",
+      "My mother is a...",
+      "My father works...",
+      "He / She is ... years old.",
+      "On Sundays, we...",
+      "I love my family because..."
+    ],
+    "checklist": [
+      "Я указал(а), сколько человек в семье.",
+      "Я назвал(а) членов семьи и их возраст.",
+      "Я рассказал(а), кем они работают.",
+      "Я написал(а) об общем занятии семьи.",
+      "Я использовал(а) is/are и have got правильно.",
+      "Я проверил(а) порядок слов в предложениях."
+    ]
+  },
+  {
+    "slug": "my-day",
+    "title": "My Day",
+    "titleRu": "Мой день",
+    "description": "Расписание обычного учебного дня: утро, школа, вечер и сон.",
+    "level": "A1",
+    "category": "daily-life",
+    "instructions": "Опиши свой обычный день (40–70 слов). Начни с утра и закончи сном, используй слова времени.\n\nСтруктура:\n1) Утро: I get up at... I have breakfast and...\n2) Школа или учёба: Lessons start at... and finish at...\n3) После школы: After school, I...\n4) Вечер: In the evening, I...\n5) Сон: I go to bed at...\n\nИспользуй Present Simple и слова first, then, after that, in the evening. Пиши не менее пяти предложений.",
+    "minWords": 40,
+    "maxWords": 70,
+    "example": "I get up at seven o'clock every day. I have breakfast and go to school. My school is near my house, so I walk there. Lessons start at eight and finish at two. After school, I have lunch and do my homework. In the evening, I help my mother. I go to bed at ten o'clock.",
+    "usefulPhrases": [
+      "I get up at...",
+      "I have breakfast and...",
+      "Lessons start at...",
+      "After school, I...",
+      "In the evening, I...",
+      "I go to bed at...",
+      "Then I..."
+    ],
+    "checklist": [
+      "Я начал(а) рассказ с утра.",
+      "Я указал(а) время основных действий.",
+      "Я использовал(а) Present Simple.",
+      "Я упомянул(а) школу или учёбу.",
+      "Я закончил(а) рассказ словами о сне.",
+      "Я проверил(а) точки и заглавные буквы."
+    ]
+  },
+  {
+    "slug": "my-home",
+    "title": "My Home",
+    "titleRu": "Мой дом",
+    "description": "Описание квартиры или дома: комнаты, любимое место и предметы вокруг.",
+    "level": "A1",
+    "category": "home",
+    "instructions": "Напиши текст о своём доме или квартире (40–70 слов). Опиши, где ты живёшь, сколько комнат, какая комната любимая и почему.\n\nСтруктура:\n1) Тип жилья: I live in a flat / a house...\n2) Этаж или район: It is on the ... floor / near...\n3) Комнаты: There is / There are...\n4) Любимая комната и предметы: My favourite room is... because...\n5) Отношение: I like my home because...\n\nИспользуй There is / There are, предлоги места (in, on, near, next to) и прилагательные small, big, warm, bright.",
+    "minWords": 40,
+    "maxWords": 70,
+    "example": "I live in a flat in a big city. Our flat is on the fifth floor. It has two bedrooms, a living room, a kitchen and a bathroom. My favourite room is the kitchen because it is warm and bright. I have a small desk near the window in my bedroom. I like my home.",
+    "usefulPhrases": [
+      "I live in a flat / a house...",
+      "Our flat is on the ... floor.",
+      "There is a... / There are...",
+      "My favourite room is...",
+      "It is warm and bright.",
+      "Near the window, there is...",
+      "I like my home because..."
+    ],
+    "checklist": [
+      "Я указал(а), где живу: дом или квартира.",
+      "Я назвал(а) комнаты в доме.",
+      "Я описал(а) любимую комнату.",
+      "Я использовал(а) There is / There are.",
+      "Я употребил(а) предлоги места.",
+      "Я проверил(а) артикли a/an."
+    ]
+  },
+  {
+    "slug": "my-favourite-food",
+    "title": "My Favourite Food",
+    "titleRu": "Моя любимая еда",
+    "description": "Рассказ о любимом блюде, его ингредиентах и семейной традиции.",
+    "level": "A1",
+    "category": "food",
+    "instructions": "Напиши текст о любимом блюде (40–70 слов). Назови блюдо, расскажи, из чего оно состоит и когда ты его ешь.\n\nСтруктура:\n1) Название блюда: My favourite food is...\n2) Ингредиенты: It has...\n3) Кто готовит и когда: My mother makes it...\n4) Процесс или традиция: First, ... Then...\n5) Эмоции: I like it because...\n\nИспользуй Present Simple и слова first, then, after that. Не забывай о неисчисляемых существительных: some cheese, some milk.",
+    "minWords": 40,
+    "maxWords": 70,
+    "example": "My favourite food is pasta. I like it with tomato sauce and cheese. My mother makes it every Friday. First, she cooks the pasta. Then she makes the sauce with tomatoes, garlic and basil. The smell is wonderful. I always help her cut the vegetables. Pasta is simple, but it makes me happy.",
+    "usefulPhrases": [
+      "My favourite food is...",
+      "I like it with...",
+      "It has...",
+      "My mother / father makes it...",
+      "First, ... Then...",
+      "The smell is wonderful.",
+      "I like it because..."
+    ],
+    "checklist": [
+      "Я назвал(а) любимое блюдо.",
+      "Я перечислил(а) ингредиенты.",
+      "Я указал(а), кто и когда его готовит.",
+      "Я использовал(а) First / Then.",
+      "Я использовал(а) some с неисчисляемыми словами.",
+      "Я проверил(а) написание названий продуктов."
+    ]
+  },
+  {
+    "slug": "my-hobby",
+    "title": "My Hobby",
+    "titleRu": "Моё увлечение",
+    "description": "Рассказ о хобби: как оно появилось, что ты делаешь и почему оно нравится.",
+    "level": "A1",
+    "category": "hobbies",
+    "instructions": "Напиши текст о своём хобби (40–70 слов). Объясни, чем ты занимаешься, когда и почему тебе это нравится.\n\nСтруктура:\n1) Название хобби: My favourite hobby is...\n2) Как ты это делаешь: I ... every...\n3) Где и с кем: I usually ... at home / with my friend.\n4) Почему нравится: I like it because...\n5) Чему учит: It helps me...\n\nИспользуй Present Simple и наречия частоты always, usually, sometimes, never.",
+    "minWords": 40,
+    "maxWords": 70,
+    "example": "My favourite hobby is photography. I take photos with my phone. I like taking pictures of trees, animals and old buildings. On Saturdays, I walk around the city and look for interesting places. I also watch short videos about photography to learn new things. Photography helps me notice the beauty around me.",
+    "usefulPhrases": [
+      "My favourite hobby is...",
+      "I usually ... every...",
+      "I like taking pictures of...",
+      "I do it with...",
+      "It is interesting because...",
+      "It helps me...",
+      "I always / sometimes..."
+    ],
+    "checklist": [
+      "Я назвал(а) хобби.",
+      "Я объяснил(а), что именно делаю.",
+      "Я указал(а), когда и с кем занимаюсь.",
+      "Я написал(а), почему мне это нравится.",
+      "Я использовал(а) наречия частоты.",
+      "Я проверил(а), что все предложения закончены."
+    ]
+  },
+  {
+    "slug": "a-message-to-a-friend",
+    "title": "A Message to a Friend",
+    "titleRu": "Сообщение другу",
+    "description": "Короткое неформальное сообщение с приглашением на день рождения.",
+    "level": "A1",
+    "category": "communication",
+    "instructions": "Напиши короткое сообщение другу (40–70 слов) и пригласи его на праздник. Сообщение должно быть простым и дружеским.\n\nСтруктура:\n1) Приветствие: Hi ... / Hello ...\n2) Причина: I want to invite you to...\n3) Дата, время и место: It is on ... at ...\n4) Что будет: We will...\n5) Просьба ответить и прощание: Write me and tell me... See you soon, ...\n\nИспользуй will для планов и неформальные выражения. В конце обязательно подпишись.",
+    "minWords": 40,
+    "maxWords": 70,
+    "example": "Hi Sam, how are you? I want to invite you to my birthday party. It is on Saturday, 12 May, at my house. We will start at six o'clock. We will eat pizza and play games. Please bring your guitar! Write me a message and tell me if you can come. See you soon, Alex.",
+    "usefulPhrases": [
+      "Hi ..., how are you?",
+      "I want to invite you to...",
+      "It is on ... at...",
+      "We will...",
+      "Please bring...",
+      "Write me and tell me...",
+      "See you soon,"
+    ],
+    "checklist": [
+      "Я начал(а) с приветствия.",
+      "Я ясно пригласил(а) друга.",
+      "Я указал(а) дату, время и место.",
+      "Я написал(а), что мы будем делать.",
+      "Я попросил(а) ответить на сообщение.",
+      "Я подписался(ась) в конце."
+    ]
+  },
+  {
+    "slug": "my-last-trip",
+    "title": "My Last Trip",
+    "titleRu": "Моя последняя поездка",
+    "description": "Рассказ о недавнем путешествии: место, дорога, занятия и впечатления.",
+    "level": "A2",
+    "category": "travel",
+    "instructions": "Напиши рассказ о своей последней поездке (80–120 слов). Используй Past Simple и опиши место, дорогу, занятия и общее впечатление.\n\nСтруктура:\n1) Куда и с кем ты ездил(а): Last summer, I travelled to... with...\n2) Где жил(а) и сколько времени: We stayed in... for...\n3) Что вы делали днём: Every day, we...\n4) Один яркий эпизод: One day, we...\n5) Трудность и вывод: The weather was... / We had a problem with... The trip was... and I would like to...\n\nСоединяй предложения словами first, then, one day, in the evening, finally. Следи за формами неправильных глаголов (went, saw, had, bought).",
+    "minWords": 80,
+    "maxWords": 120,
+    "example": "Last summer, I travelled to the seaside with my family. We stayed in a small hotel near the beach for ten days. Every morning, we swam in the sea before breakfast. In the afternoon, we visited old streets and markets. One day, we took a boat trip to a small island. The water was clear, and we saw fish and even a turtle. The weather was sunny, but one evening it rained heavily. We stayed in the hotel and played cards. I bought a few souvenirs for my friends. The holiday was relaxing, and I would like to go back next year.",
+    "usefulPhrases": [
+      "Last summer, I travelled to...",
+      "We stayed in... for...",
+      "Every morning, we...",
+      "One day, we...",
+      "The weather was...",
+      "We had a problem with...",
+      "The trip was...",
+      "I would like to go back."
+    ],
+    "checklist": [
+      "Я указал(а), куда и с кем ездил(а).",
+      "Я использовал(а) Past Simple.",
+      "Я описал(а) жильё и продолжительность поездки.",
+      "Я рассказал(а) об одном ярком эпизоде.",
+      "Я написал(а) вывод о поездке.",
+      "Я проверил(а) формы неправильных глаголов."
+    ]
+  },
+  {
+    "slug": "my-first-job",
+    "title": "My First Job",
+    "titleRu": "Моя первая работа",
+    "description": "История о первой работе: обязанности, трудности, чему она научила.",
+    "level": "A2",
+    "category": "work",
+    "instructions": "Напиши текст о своей первой работе (80–120 слов). Если ты ещё не работал(а), опиши работу, которую хотел(а) бы получить, или работу знакомого.\n\nСтруктура:\n1) Где и когда ты начал(а): Last year, I got my first job in...\n2) Обязанности: My duties were...\n3) Первые трудности: At first, I was nervous because...\n4) Ошибка или смешной случай: I made a mistake when...\n5) Чему научился(ась) и отношение сейчас: I learned how to... The job was..., but I am glad...\n\nИспользуй Past Simple для фактов и was/were для описаний. Добавь слова at first, after a month, now, because.",
+    "minWords": 80,
+    "maxWords": 120,
+    "example": "Last year, I got my first job in a small café near the station. I worked there three evenings a week after school. My duties were simple: I took orders, carried plates and cleaned tables. At first, I was nervous because I had to speak to many customers. I made mistakes, for example I brought the wrong coffee twice. My manager was patient and showed me how to use the coffee machine. After a month, I felt much more confident. I earned some money and learned how to work in a team. The job was tiring, but I am glad I did it.",
+    "usefulPhrases": [
+      "Last year, I got my first job in...",
+      "I worked there ... times a week.",
+      "My duties were...",
+      "At first, I was nervous because...",
+      "I made a mistake when...",
+      "My manager showed me how to...",
+      "After a month, I felt...",
+      "I learned how to..."
+    ],
+    "checklist": [
+      "Я указал(а) место и время работы.",
+      "Я перечислил(а) обязанности.",
+      "Я описал(а) трудность или ошибку.",
+      "Я использовал(а) Past Simple.",
+      "Я написал(а), чему научился(ась).",
+      "Я проверил(а) согласование was/were."
+    ]
+  },
+  {
+    "slug": "a-letter-to-a-friend",
+    "title": "A Letter to a Friend",
+    "titleRu": "Письмо другу",
+    "description": "Неформальное письмо с новостями, приглашением и вопросами к другу.",
+    "level": "A2",
+    "category": "communication",
+    "instructions": "Напиши неформальное письмо другу (80–120 слов). Расскажи новость, пригласи друга и задай ему 1–2 вопроса.\n\nСтруктура:\n1) Обращение и вступление: Dear..., How are you? / Thanks for your letter.\n2) Новость: I have some news. Last month, I...\n3) Подробности: At first, ... Then...\n4) Приглашение: The performance is on... I would love you to come.\n5) Вопрос, заключение и подпись: Can you...? Write back soon. Love, ...\n\nИспользуй Present Perfect для новостей (I have joined...) и Past Simple для деталей. Не забудь про обращение и подпись.",
+    "minWords": 80,
+    "maxWords": 120,
+    "example": "Dear Anna, How are you? I have some news. Last month, I joined the school theatre club. We are preparing a play about a family who move to a new country. I have a small role: I play a neighbour who helps them. We rehearse twice a week, and I am learning my lines slowly. At first, I was afraid of the stage, but now I enjoy it. The performance is on 15 April. I would love you to come. Can you visit us that weekend? Write back soon. Love, Maria",
+    "usefulPhrases": [
+      "Dear ..., How are you?",
+      "Thanks for your letter.",
+      "I have some news.",
+      "Last month, I...",
+      "At first, ... but now...",
+      "I would love you to come.",
+      "Can you...?",
+      "Write back soon.",
+      "Love,"
+    ],
+    "checklist": [
+      "Я использовал(а) обращение и подпись.",
+      "Я сообщил(а) одну ясную новость.",
+      "Я добавил(а) подробности о событии.",
+      "Я пригласил(а) друга и задал(а) вопрос.",
+      "Я использовал(а) Present Perfect и Past Simple.",
+      "Я проверил(а) порядок слов в вопросах."
+    ]
+  },
+  {
+    "slug": "a-film-review",
+    "title": "A Film Review",
+    "titleRu": "Рецензия на фильм",
+    "description": "Короткая рецензия на фильм: сюжет без спойлеров, актёры, плюсы, минусы и оценка.",
+    "level": "A2",
+    "category": "culture",
+    "instructions": "Напиши рецензию на фильм, который ты недавно смотрел(а) (80–120 слов). Не пересказывай весь сюжет — заинтересуй читателя.\n\nСтруктура:\n1) Название и жанр: Last week, I watched a film called... It is a...\n2) О чём фильм в одном-двух предложениях: The story is about...\n3) Что понравилось: I liked... because...\n4) Что не понравилось: The only problem was...\n5) Кому рекомендую и оценка: I would recommend this film to... I give it ... out of ten.\n\nИспользуй прилагательные (funny, moving, boring, excellent) и Present Simple для описания сюжета. Не раскрывай финал.",
+    "minWords": 80,
+    "maxWords": 120,
+    "example": "Last week, I watched a film called The Quiet Bakery. It is a comedy about a young woman who opens a bakery in a small town. The story is simple, but the characters are funny and warm. The main actress is excellent, and the music is lovely. I liked the scenes in the bakery because they made me feel hungry. The only problem was the ending: it felt a little too quick. I would recommend this film to anyone who wants a relaxing evening. It is not a masterpiece, but it is enjoyable. I give it seven out of ten.",
+    "usefulPhrases": [
+      "Last week, I watched a film called...",
+      "It is a comedy / drama about...",
+      "The story is about...",
+      "The main actress / actor is...",
+      "I liked ... because...",
+      "The only problem was...",
+      "I would recommend this film to...",
+      "I give it ... out of ten."
+    ],
+    "checklist": [
+      "Я назвал(а) фильм и жанр.",
+      "Я описал(а) сюжет без спойлеров.",
+      "Я назвал(а) минимум один плюс.",
+      "Я указал(а) один недостаток.",
+      "Я написал(а), кому рекомендую фильм.",
+      "Я поставил(а) оценку."
+    ]
+  },
+  {
+    "slug": "a-problem-at-school",
+    "title": "A Problem at School",
+    "titleRu": "Проблема в школе",
+    "description": "Описание учебной проблемы, попыток её решить и результата.",
+    "level": "A2",
+    "category": "study",
+    "instructions": "Напиши текст о проблеме в учёбе (80–120 слов). Опиши ситуацию, что ты предпринял(а) и что изменилось.\n\nСтруктура:\n1) Проблема и как она проявлялась: Last year, I had a problem with... When..., I...\n2) Что ты чувствовал(а): I felt... because...\n3) Первый шаг: I decided to...\n4) Второй шаг: Then I...\n5) Результат и вывод: After three months, I could... Now I...\n\nИспользуй Past Simple для прошлого и Present Simple для нынешней ситуации. Добавь союзы because, so, but, however.",
+    "minWords": 80,
+    "maxWords": 120,
+    "example": "Last year, I had a problem with my English lessons. I could understand the teacher, but I was afraid to speak. When she asked me a question, I said only one or two words. My classmates spoke much faster than me, and I felt stupid. I decided to change this. First, I started reading English stories aloud at home. Then I found a language app and practised for fifteen minutes every day. I also asked my teacher for extra speaking tasks. After three months, I could speak for a whole minute without stopping. I still make mistakes, but I am no longer afraid.",
+    "usefulPhrases": [
+      "Last year, I had a problem with...",
+      "I could ..., but I was afraid to...",
+      "When ..., I felt...",
+      "I decided to change this.",
+      "First, I started...",
+      "Then I...",
+      "After three months, I could...",
+      "I am no longer afraid."
+    ],
+    "checklist": [
+      "Я ясно описал(а) проблему.",
+      "Я объяснил(а), как она проявлялась.",
+      "Я назвал(а) два конкретных шага.",
+      "Я использовал(а) Past Simple и Present Simple.",
+      "Я написал(а) результат изменений.",
+      "Я проверил(а) союзы because, so, but."
+    ]
+  },
+  {
+    "slug": "healthy-habits",
+    "title": "Healthy Habits",
+    "titleRu": "Полезные привычки",
+    "description": "Рассказ о привычках, которые изменили самочувствие, и о небольших шагах к здоровью.",
+    "level": "A2",
+    "category": "health",
+    "instructions": "Напиши текст о своих полезных привычках (80–120 слов). Расскажи, что ты изменил(а), почему и как это повлияло на самочувствие.\n\nСтруктура:\n1) Ситуация раньше: Two years ago, I had ... habits.\n2) Что было не так: I slept... / I ate...\n3) Что ты решил(а) изменить: Then I decided to...\n4) Первые шаги: I started... and I began...\n5) Результат и честное замечание: Now I feel... I still..., but...\n\nИспользуй used to для прошлых привычек и Present Simple для нынешних. Добавь наречия often, sometimes, every day, before.",
+    "minWords": 80,
+    "maxWords": 120,
+    "example": "Two years ago, I had very unhealthy habits. I slept only five hours a night, ate fast food almost every day and never did any sport. I often felt tired and could not concentrate at school. Then I decided to change a few small things. I started going to bed before eleven o'clock and I began to walk to school instead of taking the bus. I also added vegetables to my lunch and stopped drinking sweet drinks. I did not change everything at once, and that was important. Now I feel stronger and more energetic. I still eat pizza sometimes, but I do not feel guilty about it.",
+    "usefulPhrases": [
+      "Two years ago, I had ... habits.",
+      "I used to...",
+      "I often felt...",
+      "Then I decided to...",
+      "I started ... and I began...",
+      "Instead of ..., I...",
+      "Now I feel...",
+      "I still ..., but..."
+    ],
+    "checklist": [
+      "Я описал(а) ситуацию в прошлом.",
+      "Я использовал(а) used to.",
+      "Я назвал(а) два конкретных изменения.",
+      "Я написал(а) о самочувствии сейчас.",
+      "Я добавил(а) честное замечание.",
+      "Я проверил(а) наречия частоты."
+    ]
+  },
+  {
+    "slug": "my-city",
+    "title": "My City",
+    "titleRu": "Мой город",
+    "description": "Описание родного города: достопримечательности, плюсы, минусы и пожелания.",
+    "level": "A2",
+    "category": "city",
+    "instructions": "Напиши текст о своём городе или районе (80–120 слов). Опиши место, его плюсы и минусы и что бы ты хотел(а) изменить.\n\nСтруктура:\n1) Где находится город: I live in a ... city in the ... of the country.\n2) Что в нём есть: There is / There are...\n3) Лучшее в городе: The best thing about my city is...\n4) Проблема: The worst thing is...\n5) Пожелание и общее отношение: I would like the city to... Overall, I...\n\nИспользуй There is/There are, прилагательные и would like to. Сравни город с другими местами словами more, less, the best, the worst.",
+    "minWords": 80,
+    "maxWords": 120,
+    "example": "I live in a medium-sized city in the south of the country. It is not famous, but it has a lot to offer. The old centre is beautiful, with narrow streets, a large square and a market every Saturday. There are also two parks where people walk, run and play with their children. The best thing about my city is the food: there are many small cafés and bakeries. The worst thing is the traffic in the morning. Buses are often late, and the roads are crowded. I would like the city to have more bicycle paths. Overall, I like living here.",
+    "usefulPhrases": [
+      "I live in a ... city in the ... of the country.",
+      "It has a lot to offer.",
+      "There is / There are...",
+      "The best thing about my city is...",
+      "The worst thing is...",
+      "I would like the city to...",
+      "Overall, I..."
+    ],
+    "checklist": [
+      "Я указал(а), где находится город.",
+      "Я описал(а) два-три места.",
+      "Я назвал(а) плюс и минус.",
+      "Я использовал(а) There is / There are.",
+      "Я написал(а) пожелание городу.",
+      "Я проверил(а) степени сравнения."
+    ]
+  },
+  {
+    "slug": "technology-in-my-life",
+    "title": "Technology in My Life",
+    "titleRu": "Технологии в моей жизни",
+    "description": "Эссе-мнение о роли технологий: польза, проблемы и личные правила использования.",
+    "level": "B1",
+    "category": "technology",
+    "instructions": "Напиши эссе-мнение о роли технологий в твоей жизни (150–220 слов). Вырази свою позицию и подкрепи её примерами.\n\nСтруктура:\n1) Вступление: обозначь тему и свою позицию (Technology is..., In my opinion...).\n2) Аргумент «за»: одна конкретная польза с примером из жизни.\n3) Аргумент «против» или ограничение: что technology отнимает или усложняет.\n4) Твой вывод или правило: как ты используешь технологии осознанно.\n5) Заключение: вернись к тезису, не повторяя его дословно.\n\nИспользуй linking words however, for example, in addition, as a result, on the whole. Чередуй короткие и длинные предложения. Не пиши по-русски и не переходи на другие темы.",
+    "minWords": 150,
+    "maxWords": 220,
+    "example": "Technology is a normal part of my daily life. I use my phone for messages, maps, studying and listening to music. In many ways, it makes life easier. For example, I can check the bus timetable in seconds or practise a language while I am cooking.\n\nHowever, I have noticed that technology can also take time away from more important things. I often pick up my phone without thinking, and ten minutes later I cannot remember why I did it. When I study, notifications break my attention, and it takes me a long time to return to my work.\n\nIn my opinion, the problem is not technology itself but the way we use it. I have started to turn off notifications and leave my phone in another room while I study. These small rules have helped me a lot. I do not want to live without technology, but I want to control it instead of letting it control me.",
+    "usefulPhrases": [
+      "In my opinion,...",
+      "On the one hand,... On the other hand,...",
+      "For example,...",
+      "In addition,...",
+      "As a result,...",
+      "However,...",
+      "On the whole,...",
+      "I would argue that..."
+    ],
+    "checklist": [
+      "Я сформулировал(а) свою позицию во вступлении.",
+      "Я привёл(а) минимум один пример из жизни.",
+      "Я использовал(а) linking words.",
+      "Я показал(а) и плюсы, и ограничения.",
+      "Я сделал(а) вывод, не повторяя вступление.",
+      "Я проверил(а) объём и структуру абзацев."
+    ]
+  },
+  {
+    "slug": "an-environmental-problem",
+    "title": "An Environmental Problem",
+    "titleRu": "Экологическая проблема",
+    "description": "Текст о проблеме отходов: причины, последствия и реалистичные решения на уровне города.",
+    "level": "B1",
+    "category": "environment",
+    "instructions": "Напиши текст об экологической проблеме в твоём городе или стране (150–220 слов). Опиши проблему, её причины и предложи решения.\n\nСтруктура:\n1) Вступление: назови проблему и почему она важна.\n2) Причины: two or three reasons (First, Second, Third).\n3) Последствия: что произойдёт, если ничего не менять.\n4) Решения: 2–3 конкретных шага для людей, школ или властей.\n5) Заключение: реалистичный вывод без обещаний, что всё изменится сразу.\n\nИспользуй Present Simple, Passive Voice (bottles are thrown away) и условные предложения (If we..., we will...). Слова: waste, recycle, pollution, reduce, instead of.",
+    "minWords": 150,
+    "maxWords": 220,
+    "example": "One of the most serious environmental problems in my town is the amount of plastic waste. Every day, people buy drinks in plastic bottles, food in plastic boxes and shopping in plastic bags. Much of this waste ends up in the river or in the fields outside the town.\n\nThe problem has several causes. First, plastic is cheap and convenient. Second, there are not enough public bins, and recycling is complicated. Third, many people do not believe that one person can make a difference.\n\nI think there are practical solutions. The town could install water fountains so that people can refill their bottles. Shops could offer paper bags or encourage customers to bring their own. Schools could teach children how to sort rubbish and explain why it matters. Finally, the local government should make recycling easier and cheaper.\n\nThese changes will not happen overnight. However, if schools and shops work together, the situation can improve. We cannot remove all plastic from our lives, but we can use much less of it.",
+    "usefulPhrases": [
+      "One of the most serious problems is...",
+      "The problem has several causes.",
+      "First, ... Second, ... Third,...",
+      "As a result,...",
+      "I think there are practical solutions.",
+      "For instance,...",
+      "If we..., we will...",
+      "These changes will not happen overnight."
+    ],
+    "checklist": [
+      "Я назвал(а) проблему и её важность.",
+      "Я указал(а) две-три причины.",
+      "Я описал(а) последствия.",
+      "Я предложил(а) конкретные решения.",
+      "Я использовал(а) Passive Voice и условие.",
+      "Я проверил(а) логику абзацев."
+    ]
+  },
+  {
+    "slug": "a-book-review",
+    "title": "A Book Review",
+    "titleRu": "Рецензия на книгу",
+    "description": "Рецензия на прочитанную книгу: сюжет без спойлеров, стиль, кому подойдёт и оценка.",
+    "level": "B1",
+    "category": "culture",
+    "instructions": "Напиши рецензию на книгу, которую ты прочитал(а) (150–220 слов). Не пересказывай сюжет целиком и не раскрывай финал.\n\nСтруктура:\n1) Название, автор и жанр: I recently read... by...\n2) О чём книга в 2–3 предложениях.\n3) Что понравилось: characters, style, atmosphere — с примером.\n4) Что не понравилось или кому не подойдёт.\n5) Кому рекомендую и оценка: I would recommend... I give it ... out of five.\n\nИспользуй Present Simple для описания сюжета, прилагательные (believable, moving, predictable, vivid) и конструкции I would recommend... to... Если книга переводная, упомяни перевод.",
+    "minWords": 150,
+    "maxWords": 220,
+    "example": "I recently read a novel called The Long Winter, written by a Canadian author I had never heard of before. It is a quiet story about a family who move to a remote farm and have to survive a very cold season.\n\nThe book is not full of action. Most of the story takes place inside the farmhouse, and the main events are small: a broken window, a visit from a neighbour, a child learning to read. However, the characters are so carefully described that I felt I knew them. The father, who is proud and stubborn, was especially believable. The descriptions of the snow and the silence are beautiful without being sentimental.\n\nI would recommend this book to readers who enjoy slow, character-driven stories. It is not suitable for someone who wants excitement on every page. The ending is open, and I am still thinking about it. For me, that is a sign of a good novel. I give it four stars out of five.",
+    "usefulPhrases": [
+      "I recently read ... by...",
+      "It is a story about...",
+      "The book is not full of action.",
+      "What I liked most was...",
+      "The characters are...",
+      "It is not suitable for...",
+      "I would recommend this book to...",
+      "I give it ... out of five."
+    ],
+    "checklist": [
+      "Я назвал(а) автора и жанр.",
+      "Я описал(а) сюжет без спойлеров.",
+      "Я подкрепил(а) мнение примером.",
+      "Я указал(а), кому книга не подойдёт.",
+      "Я дал(а) рекомендацию и оценку.",
+      "Я проверил(а) Present Simple в описании сюжета."
+    ]
+  },
+  {
+    "slug": "advice-to-a-friend",
+    "title": "Advice to a Friend",
+    "titleRu": "Совет другу",
+    "description": "Письмо другу с поддержкой и конкретными советами в трудной ситуации.",
+    "level": "B1",
+    "category": "communication",
+    "instructions": "Напиши другу письмо с советом (150–220 слов). Друг хочет бросить курсы английского, потому что не видит прогресса. Поддержи его и предложи конкретные шаги.\n\nСтруктура:\n1) Обращение, сочувствие и понимание: Dear..., I was sorry to hear that... I understand why you feel...\n2) Совет 1 + причина: First, try to... because...\n3) Совет 2 + пример: Second, ... For example,...\n4) Совет 3: Finally, ...\n5) Мягкое условие, поддержка и подпись: If you still feel..., then... But do not give up... Best wishes, ...\n\nИспользуй should, could, why don't you, it might help to. Тон дружеский, но советы конкретные. Не используй формальное «Dear Sir or Madam».",
+    "minWords": 150,
+    "maxWords": 220,
+    "example": "Dear Ben,\n\nI was sorry to hear that you are thinking of leaving your English course. I understand why you feel frustrated: you have been studying for months, and you still find it difficult to speak. But I think you should give it one more chance.\n\nFirst, try to remember why you started. You wanted to travel and to speak to people in other countries, not to pass an exam. Second, do not compare yourself with other students. Everyone learns at a different speed, and the person who speaks confidently may have started years earlier. Third, change your routine. Instead of studying grammar for hours, watch a short video and repeat the sentences aloud. Finally, speak to your teacher. She may not know that you feel stuck, and she can give you extra practice.\n\nIf you still feel the same after a month, then you can decide to stop. But do not give up because of one difficult period.\n\nBest wishes,\nAlex",
+    "usefulPhrases": [
+      "I was sorry to hear that...",
+      "I understand why you feel...",
+      "I think you should...",
+      "Why don't you...?",
+      "It might help to...",
+      "Instead of ..., try...",
+      "For example,...",
+      "Do not give up because..."
+    ],
+    "checklist": [
+      "Я выразил(а) сочувствие в начале.",
+      "Я показал(а), что понимаю проблему.",
+      "Я дал(а) три конкретных совета.",
+      "Я использовал(а) should / could / why don't you.",
+      "Я сохранил(а) дружеский тон.",
+      "Я проверил(а) обращение и подпись."
+    ]
+  },
+  {
+    "slug": "my-plans-for-the-future",
+    "title": "My Plans for the Future",
+    "titleRu": "Мои планы на будущее",
+    "description": "Текст о планах на пять лет: учёба, работа, путешествия и личные цели.",
+    "level": "B1",
+    "category": "future",
+    "instructions": "Напиши текст о своих планах на будущее (150–220 слов). Расскажи о ближайших и более далёких целях, а также о возможных трудностях.\n\nСтруктура:\n1) Вступление: какие цели для тебя важны и почему.\n2) Ближайшие 1–2 года: учёба, работа, навыки (I am going to...).\n3) Более далёкие планы: жизнь в другой стране, дом, семья, путешествия (I would like to...).\n4) Трудности и реалистичность: I know that... / It will not be easy because...\n5) Заключение: что ты делаешь уже сейчас для этих планов.\n\nИспользуй going to, will, would like to, hope to. Не обещай невозможного и не пиши общие фразы без деталей.",
+    "minWords": 150,
+    "maxWords": 220,
+    "example": "In five years, I would like to have finished my studies and found a job that I enjoy. At the moment, I am studying business, but I am not sure that I want to work in an office. I am more interested in small companies where people do different tasks and where I can see the results of my work.\n\nI also hope to live in another country for a year. I want to improve my English and learn how people live in a different culture. I do not expect this to be easy. I will probably feel lonely at first, and I will make mistakes. However, I think that leaving my comfort zone is the best way to grow.\n\nIn the longer future, I would like to have a small house near the sea, a dog and enough time to travel. I know that plans change, and I am ready for that. For now, my goal is simpler: to finish this year well, save some money and keep learning.",
+    "usefulPhrases": [
+      "In five years, I would like to...",
+      "At the moment, I am...",
+      "I am going to...",
+      "I hope to...",
+      "I do not expect this to be easy.",
+      "It will not be easy because...",
+      "However,...",
+      "For now, my goal is..."
+    ],
+    "checklist": [
+      "Я указал(а) ближайшие и далёкие цели.",
+      "Я использовал(а) going to / will / would like to.",
+      "Я назвал(а) возможную трудность.",
+      "Я написал(а), что делаю уже сейчас.",
+      "Я избегал(а) общих фраз без примеров.",
+      "Я проверил(а) логику абзацев."
+    ]
+  },
+  {
+    "slug": "a-letter-of-complaint",
+    "title": "A Letter of Complaint",
+    "titleRu": "Письмо-жалоба",
+    "description": "Официальная жалоба на плохой сервис в ресторане с просьбой о компенсации.",
+    "level": "B1",
+    "category": "problem",
+    "instructions": "Напиши официальное письмо-жалобу в ресторан (150–220 слов). Опиши проблему, последствия и попроси компенсацию. Тон вежливый, но твёрдый.\n\nСтруктура:\n1) Обращение и причина: Dear Sir or Madam, I am writing to complain about...\n2) Факты: дата, время, что именно произошло.\n3) Последствия: как это испортило вечер.\n4) Требование: I would like a refund / a voucher...\n5) Ожидание ответа и подпись: I look forward to hearing from you. Yours faithfully, ...\n\nИспользуй формальный стиль, Passive Voice и вежливые конструкции (I would appreciate..., I understand that..., however). Не переходи на грубости и не выдумывай угрозы.",
+    "minWords": 150,
+    "maxWords": 220,
+    "example": "Dear Sir or Madam,\n\nI am writing to complain about a meal I had at your restaurant on Saturday, 12 March. I booked a table for four people to celebrate my mother's birthday, and I was very disappointed with the experience.\n\nFirst, we waited almost forty minutes before anyone took our order. When the food finally arrived, two dishes were cold and one was not what we had ordered. We told the waiter, who apologised, but he did not offer to replace the meals. In addition, the music was so loud that we could not have a conversation.\n\nI understand that restaurants can be busy, but the service was far below the standard I expected. I would like a refund for the two cold dishes, or a voucher for a future visit. I would also appreciate an explanation of what went wrong.\n\nI look forward to hearing from you.\n\nYours faithfully,\nMaria Ivanova",
+    "usefulPhrases": [
+      "Dear Sir or Madam,",
+      "I am writing to complain about...",
+      "I was very disappointed with...",
+      "First, ... In addition,...",
+      "I understand that..., but...",
+      "I would like a refund / a voucher.",
+      "I would appreciate an explanation.",
+      "I look forward to hearing from you.",
+      "Yours faithfully,"
+    ],
+    "checklist": [
+      "Я использовал(а) официальное обращение и подпись.",
+      "Я указал(а) дату и суть проблемы.",
+      "Я описал(а) последствия.",
+      "Я сформулировал(а) конкретное требование.",
+      "Я сохранил(а) вежливый тон.",
+      "Я проверил(а) формальные фразы и Passive Voice."
+    ]
+  }
+]

@@ -1,0 +1,1577 @@
+[
+  {
+    "word": "contract",
+    "example": "We signed a contract with a German company last month.",
+    "exampleRu": "В прошлом месяце мы подписали контракт с немецкой компанией."
+  },
+  {
+    "word": "deal",
+    "example": "She spent a great deal of time on this project.",
+    "exampleRu": "Она потратила очень много времени на этот проект."
+  },
+  {
+    "word": "negotiation",
+    "example": "The negotiation between the two companies took three days.",
+    "exampleRu": "Переговоры между двумя компаниями длились три дня."
+  },
+  {
+    "word": "agreement",
+    "example": "After a long talk, they finally reached an agreement.",
+    "exampleRu": "После долгого разговора они наконец пришли к соглашению."
+  },
+  {
+    "word": "partnership",
+    "example": "Our partnership with this school started five years ago.",
+    "exampleRu": "Наше партнёрство с этой школой началось пять лет назад."
+  },
+  {
+    "word": "conference",
+    "example": "Anna met her old teacher at a business conference.",
+    "exampleRu": "Анна встретила своего старого учителя на деловой конференции."
+  },
+  {
+    "word": "presentation",
+    "example": "He gave a short presentation about our new product.",
+    "exampleRu": "Он сделал короткую презентацию о нашем новом продукте."
+  },
+  {
+    "word": "strategy",
+    "example": "Our new strategy is simple, cheap and quite fast.",
+    "exampleRu": "Наша новая стратегия простая, дешёвая и довольно быстрая."
+  },
+  {
+    "word": "plan",
+    "example": "We have a plan for the weekend.",
+    "exampleRu": "У нас есть план на выходные."
+  },
+  {
+    "word": "target",
+    "example": "This year we target new customers in small towns.",
+    "exampleRu": "В этом году мы ориентируемся на новых клиентов в небольших городах."
+  },
+  {
+    "word": "growth",
+    "example": "The growth of online sales was very fast last year.",
+    "exampleRu": "Рост онлайн-продаж в прошлом году был очень быстрым."
+  },
+  {
+    "word": "sales",
+    "example": "The sales team is small but very friendly.",
+    "exampleRu": "Отдел продаж небольшой, но очень дружный."
+  },
+  {
+    "word": "marketing",
+    "example": "The company is marketing its new app to young people.",
+    "exampleRu": "Компания продвигает своё новое приложение среди молодых людей."
+  },
+  {
+    "word": "brand",
+    "example": "My favourite brand of shoes is quite cheap.",
+    "exampleRu": "Моя любимая марка обуви довольно дешёвая."
+  },
+  {
+    "word": "e-commerce",
+    "example": "E-commerce is growing very fast these days.",
+    "exampleRu": "Электронная коммерция в наши дни растёт очень быстро."
+  },
+  {
+    "word": "look after",
+    "example": "My sister looks after our little dog.",
+    "exampleRu": "Моя сестра присматривает за нашей маленькой собакой."
+  },
+  {
+    "word": "look for",
+    "example": "I am looking for my black umbrella.",
+    "exampleRu": "Я ищу свой чёрный зонт."
+  },
+  {
+    "word": "look up",
+    "example": "You can look up this word in the dictionary.",
+    "exampleRu": "Ты можешь посмотреть это слово в словаре."
+  },
+  {
+    "word": "look forward to",
+    "example": "I look forward to seeing you next week.",
+    "exampleRu": "С нетерпением жду встречи с тобой на следующей неделе."
+  },
+  {
+    "word": "get up",
+    "example": "I get up at seven every morning.",
+    "exampleRu": "Я встаю в семь каждое утро."
+  },
+  {
+    "word": "get on",
+    "example": "We got on the bus near the park.",
+    "exampleRu": "Мы сели на автобус возле парка."
+  },
+  {
+    "word": "get off",
+    "example": "Please get off the train at the next stop.",
+    "exampleRu": "Пожалуйста, выйдите из поезда на следующей остановке."
+  },
+  {
+    "word": "get along",
+    "example": "Alex and Maria get along very well.",
+    "exampleRu": "Алекс и Мария очень хорошо ладят."
+  },
+  {
+    "word": "get over",
+    "example": "It took him a week to get over the flu.",
+    "exampleRu": "Ему понадобилась неделя, чтобы оправиться от гриппа."
+  },
+  {
+    "word": "get back",
+    "example": "I got back home late last night.",
+    "exampleRu": "Вчера поздно вечером я вернулся домой."
+  },
+  {
+    "word": "turn on",
+    "example": "Please turn on the light in the kitchen.",
+    "exampleRu": "Пожалуйста, включи свет на кухне."
+  },
+  {
+    "word": "turn off",
+    "example": "Turn off the TV and go to bed.",
+    "exampleRu": "Выключи телевизор и иди спать."
+  },
+  {
+    "word": "turn up",
+    "example": "He turned up late for the meeting.",
+    "exampleRu": "Он появился на встрече поздно."
+  },
+  {
+    "word": "turn down",
+    "example": "She turned down the music and opened the door.",
+    "exampleRu": "Она убавила музыку и открыла дверь."
+  },
+  {
+    "word": "turn into",
+    "example": "The rain turned into snow in the evening.",
+    "exampleRu": "Вечером дождь превратился в снег."
+  },
+  {
+    "word": "put on",
+    "example": "Put on your warm coat before you go out.",
+    "exampleRu": "Надень тёплое пальто, прежде чем выходить."
+  },
+  {
+    "word": "put off",
+    "example": "We put off the meeting until Friday.",
+    "exampleRu": "Мы отложили встречу до пятницы."
+  },
+  {
+    "word": "put away",
+    "example": "Please put away your toys after playing.",
+    "exampleRu": "Пожалуйста, убери свои игрушки после игры."
+  },
+  {
+    "word": "put up with",
+    "example": "I cannot put up with this noise any more.",
+    "exampleRu": "Я больше не могу мириться с этим шумом."
+  },
+  {
+    "word": "take off",
+    "example": "The plane took off ten minutes late.",
+    "exampleRu": "Самолёт взлетел на десять минут позже."
+  },
+  {
+    "word": "take up",
+    "example": "Maria took up swimming last summer and loves it.",
+    "exampleRu": "Мария занялась плаванием прошлым летом и очень это любит."
+  },
+  {
+    "word": "take after",
+    "example": "Anna takes after her mother in many ways.",
+    "exampleRu": "Анна во многом похожа на свою маму."
+  },
+  {
+    "word": "take care of",
+    "example": "My grandmother takes care of the garden.",
+    "exampleRu": "Моя бабушка заботится о саде."
+  },
+  {
+    "word": "give up",
+    "example": "He gave up smoking two years ago.",
+    "exampleRu": "Он бросил курить два года назад."
+  },
+  {
+    "word": "give back",
+    "example": "Please give back my book when you finish it.",
+    "exampleRu": "Пожалуйста, верни мою книгу, когда закончишь её."
+  },
+  {
+    "word": "give away",
+    "example": "They gave away all their old clothes.",
+    "exampleRu": "Они раздали всю свою старую одежду."
+  },
+  {
+    "word": "come back",
+    "example": "Please come back before it gets dark.",
+    "exampleRu": "Пожалуйста, возвращайся до темноты."
+  },
+  {
+    "word": "come in",
+    "example": "Come in and sit down, please.",
+    "exampleRu": "Входите и садитесь, пожалуйста."
+  },
+  {
+    "word": "come over",
+    "example": "Come over for dinner on Saturday evening.",
+    "exampleRu": "Приходи на ужин в субботу вечером."
+  },
+  {
+    "word": "come across",
+    "example": "I came across an old photo in the box.",
+    "exampleRu": "Я случайно нашёл в коробке старую фотографию."
+  },
+  {
+    "word": "go on",
+    "example": "Please go on with your story.",
+    "exampleRu": "Пожалуйста, продолжай свой рассказ."
+  },
+  {
+    "word": "go out",
+    "example": "We usually go out on Friday evenings.",
+    "exampleRu": "Обычно мы гуляем по пятницам вечером."
+  },
+  {
+    "word": "go back",
+    "example": "I must go back to the office now.",
+    "exampleRu": "Мне нужно сейчас вернуться в офис."
+  },
+  {
+    "word": "go up",
+    "example": "Prices go up every year in this shop.",
+    "exampleRu": "В этом магазине цены растут каждый год."
+  },
+  {
+    "word": "go down",
+    "example": "The temperature goes down at night.",
+    "exampleRu": "Ночью температура снижается."
+  },
+  {
+    "word": "find out",
+    "example": "I want to find out more about this course.",
+    "exampleRu": "Я хочу узнать больше об этом курсе."
+  },
+  {
+    "word": "figure out",
+    "example": "We need to figure out this problem together.",
+    "exampleRu": "Нам нужно разобраться с этой задачей вместе."
+  },
+  {
+    "word": "point out",
+    "example": "She pointed out a small mistake in my letter.",
+    "exampleRu": "Она указала на небольшую ошибку в моём письме."
+  },
+  {
+    "word": "work out",
+    "example": "He works out at the gym three times a week.",
+    "exampleRu": "Он тренируется в спортзале три раза в неделю."
+  },
+  {
+    "word": "check out",
+    "example": "We checked out of the hotel at ten.",
+    "exampleRu": "Мы выехали из отеля в десять."
+  },
+  {
+    "word": "check in",
+    "example": "Please check in two hours before your flight.",
+    "exampleRu": "Пожалуйста, зарегистрируйтесь за два часа до полёта."
+  },
+  {
+    "word": "fill in",
+    "example": "Fill in this form and give it to me.",
+    "exampleRu": "Заполните этот бланк и отдайте его мне."
+  },
+  {
+    "word": "fill out",
+    "example": "Please fill out the form with your name.",
+    "exampleRu": "Пожалуйста, заполните анкету своим именем."
+  },
+  {
+    "word": "set up",
+    "example": "They set up a small shop last year.",
+    "exampleRu": "В прошлом году они открыли небольшой магазин."
+  },
+  {
+    "word": "set off",
+    "example": "We set off for the mountains early in the morning.",
+    "exampleRu": "Мы отправились в горы рано утром."
+  },
+  {
+    "word": "break down",
+    "example": "Our car broke down on the way home.",
+    "exampleRu": "Наша машина сломалась по дороге домой."
+  },
+  {
+    "word": "break up",
+    "example": "Maria and Alex broke up last month.",
+    "exampleRu": "Мария и Алекс расстались в прошлом месяце."
+  },
+  {
+    "word": "bring up",
+    "example": "Her parents brought up three children in a small town.",
+    "exampleRu": "Её родители вырастили троих детей в маленьком городке."
+  },
+  {
+    "word": "carry on",
+    "example": "Please carry on with your work.",
+    "exampleRu": "Пожалуйста, продолжайте свою работу."
+  },
+  {
+    "word": "run out of",
+    "example": "We ran out of milk this morning.",
+    "exampleRu": "Сегодня утром у нас закончилось молоко."
+  },
+  {
+    "word": "make a decision",
+    "example": "I need to make a decision about my job.",
+    "exampleRu": "Мне нужно принять решение насчёт своей работы."
+  },
+  {
+    "word": "make a mistake",
+    "example": "Don't worry, everybody makes a mistake sometimes.",
+    "exampleRu": "Не волнуйся, каждый иногда делает ошибку."
+  },
+  {
+    "word": "make a phone call",
+    "example": "I must make a phone call to my mother.",
+    "exampleRu": "Мне нужно позвонить маме."
+  },
+  {
+    "word": "make an effort",
+    "example": "Please make an effort to speak English in class.",
+    "exampleRu": "Пожалуйста, постарайся говорить на английском на уроке."
+  },
+  {
+    "word": "make progress",
+    "example": "You are making good progress in English.",
+    "exampleRu": "Ты делаешь хорошие успехи в английском."
+  },
+  {
+    "word": "make friends",
+    "example": "She made friends quickly at her new school.",
+    "exampleRu": "Она быстро завела друзей в своей новой школе."
+  },
+  {
+    "word": "make money",
+    "example": "He wants to make money from his hobby.",
+    "exampleRu": "Он хочет зарабатывать деньги на своём увлечении."
+  },
+  {
+    "word": "make sure",
+    "example": "Please make sure the door is locked.",
+    "exampleRu": "Пожалуйста, убедись, что дверь заперта."
+  },
+  {
+    "word": "make breakfast",
+    "example": "My father makes breakfast for us on Sundays.",
+    "exampleRu": "По воскресеньям папа готовит нам завтрак."
+  },
+  {
+    "word": "take a break",
+    "example": "Let's take a break after this exercise.",
+    "exampleRu": "Давай сделаем перерыв после этого упражнения."
+  },
+  {
+    "word": "take a shower",
+    "example": "I take a shower before breakfast every day.",
+    "exampleRu": "Я принимаю душ перед завтраком каждый день."
+  },
+  {
+    "word": "take a photo",
+    "example": "Can you take a photo of us, please?",
+    "exampleRu": "Ты можешь сфотографировать нас, пожалуйста?"
+  },
+  {
+    "word": "take a risk",
+    "example": "He took a risk and opened his own cafe.",
+    "exampleRu": "Он рискнул и открыл своё кафе."
+  },
+  {
+    "word": "take notes",
+    "example": "Please take notes during the lesson.",
+    "exampleRu": "Пожалуйста, записывай во время урока."
+  },
+  {
+    "word": "take part",
+    "example": "Ten students took part in the competition.",
+    "exampleRu": "Десять учеников приняли участие в соревновании."
+  },
+  {
+    "word": "take turns",
+    "example": "We take turns to cook dinner at home.",
+    "exampleRu": "Дома мы готовим ужин по очереди."
+  },
+  {
+    "word": "take place",
+    "example": "The concert will take place in the park.",
+    "exampleRu": "Концерт состоится в парке."
+  },
+  {
+    "word": "take time",
+    "example": "Learning a language takes time and practice.",
+    "exampleRu": "Изучение языка требует времени и практики."
+  },
+  {
+    "word": "do homework",
+    "example": "I do my homework after dinner every day.",
+    "exampleRu": "Я делаю домашнее задание после ужина каждый день."
+  },
+  {
+    "word": "do the shopping",
+    "example": "My mother does the shopping on Saturdays.",
+    "exampleRu": "Мама ходит за покупками по субботам."
+  },
+  {
+    "word": "do the dishes",
+    "example": "I do the dishes after every meal.",
+    "exampleRu": "Я мою посуду после каждой еды."
+  },
+  {
+    "word": "do exercise",
+    "example": "You should do exercise three times a week.",
+    "exampleRu": "Тебе следует заниматься физическими упражнениями три раза в неделю."
+  },
+  {
+    "word": "do business",
+    "example": "Our company does business with many countries.",
+    "exampleRu": "Наша компания ведёт бизнес со многими странами."
+  },
+  {
+    "word": "do a favour",
+    "example": "Could you do me a favour, please?",
+    "exampleRu": "Ты не мог бы оказать мне услугу, пожалуйста?"
+  },
+  {
+    "word": "have breakfast",
+    "example": "We have breakfast at eight every morning.",
+    "exampleRu": "Мы завтракаем в восемь каждое утро."
+  },
+  {
+    "word": "have a look",
+    "example": "Have a look at this photo, please.",
+    "exampleRu": "Взгляни на эту фотографию, пожалуйста."
+  },
+  {
+    "word": "have fun",
+    "example": "We had a lot of fun at the beach.",
+    "exampleRu": "Нам было очень весело на пляже."
+  },
+  {
+    "word": "have a rest",
+    "example": "Let's have a rest under this tree.",
+    "exampleRu": "Давай отдохнём под этим деревом."
+  },
+  {
+    "word": "have a shower",
+    "example": "He has a shower after his morning run.",
+    "exampleRu": "Он принимает душ после утренней пробежки."
+  },
+  {
+    "word": "have a conversation",
+    "example": "I had a long conversation with my teacher.",
+    "exampleRu": "У меня был долгий разговор с моим учителем."
+  },
+  {
+    "word": "get ready",
+    "example": "The children get ready for school quickly.",
+    "exampleRu": "Дети быстро собираются в школу."
+  },
+  {
+    "word": "get married",
+    "example": "They got married in a small church.",
+    "exampleRu": "Они поженились в маленькой церкви."
+  },
+  {
+    "word": "get lost",
+    "example": "We got lost in the old town.",
+    "exampleRu": "Мы заблудились в старом городе."
+  },
+  {
+    "word": "get better",
+    "example": "My sister is getting better after her illness.",
+    "exampleRu": "Моя сестра поправляется после болезни."
+  },
+  {
+    "word": "get permission",
+    "example": "You must get permission before you leave.",
+    "exampleRu": "Ты должен получить разрешение, прежде чем уйти."
+  },
+  {
+    "word": "keep a promise",
+    "example": "It is important to keep a promise.",
+    "exampleRu": "Важно сдерживать обещание."
+  },
+  {
+    "word": "keep in touch",
+    "example": "We keep in touch by phone every week.",
+    "exampleRu": "Мы поддерживаем связь по телефону каждую неделю."
+  },
+  {
+    "word": "keep calm",
+    "example": "Please keep calm and wait for help.",
+    "exampleRu": "Пожалуйста, сохраняй спокойствие и жди помощи."
+  },
+  {
+    "word": "pay attention",
+    "example": "Please pay attention to the teacher.",
+    "exampleRu": "Пожалуйста, обращай внимание на учителя."
+  },
+  {
+    "word": "pay a visit",
+    "example": "We paid a visit to our old friends.",
+    "exampleRu": "Мы навестили наших старых друзей."
+  },
+  {
+    "word": "pay the bill",
+    "example": "My father paid the bill at the cafe.",
+    "exampleRu": "Мой отец оплатил счёт в кафе."
+  },
+  {
+    "word": "catch a bus",
+    "example": "I catch a bus to school every morning.",
+    "exampleRu": "Каждое утро я сажусь на автобус до школы."
+  },
+  {
+    "word": "catch a cold",
+    "example": "She caught a cold after the long walk.",
+    "exampleRu": "Она простудилась после долгой прогулки."
+  },
+  {
+    "word": "break the rules",
+    "example": "You must not break the rules of the game.",
+    "exampleRu": "Ты не должен нарушать правила игры."
+  },
+  {
+    "word": "save time",
+    "example": "Taking the metro can save time.",
+    "exampleRu": "Поездка на метро может сэкономить время."
+  },
+  {
+    "word": "spend money",
+    "example": "She spends too much money on clothes.",
+    "exampleRu": "Она тратит слишком много денег на одежду."
+  },
+  {
+    "word": "miss a chance",
+    "example": "Don't miss a chance to see this film.",
+    "exampleRu": "Не упусти возможность посмотреть этот фильм."
+  },
+  {
+    "word": "give advice",
+    "example": "My teacher gave me good advice about books.",
+    "exampleRu": "Мой учитель дал мне хороший совет насчёт книг."
+  },
+  {
+    "word": "ask a question",
+    "example": "Please ask a question after the talk.",
+    "exampleRu": "Пожалуйста, задай вопрос после выступления."
+  },
+  {
+    "word": "tell the truth",
+    "example": "You should always tell the truth.",
+    "exampleRu": "Тебе всегда следует говорить правду."
+  },
+  {
+    "word": "how are you",
+    "example": "Hello, Anna! How are you today?",
+    "exampleRu": "Привет, Анна! Как ты сегодня?"
+  },
+  {
+    "word": "nice to meet you",
+    "example": "It was nice to meet you, Alex.",
+    "exampleRu": "Было приятно познакомиться с тобой, Алекс."
+  },
+  {
+    "word": "good morning",
+    "example": "Good morning, Anna! Did you sleep well?",
+    "exampleRu": "Доброе утро, Анна! Ты хорошо спала?"
+  },
+  {
+    "word": "good afternoon",
+    "example": "Good afternoon! Your table is ready.",
+    "exampleRu": "Добрый день! Ваш столик готов."
+  },
+  {
+    "word": "good evening",
+    "example": "Good evening, Anna. How was your day?",
+    "exampleRu": "Добрый вечер, Анна. Как прошёл твой день?"
+  },
+  {
+    "word": "good night",
+    "example": "Good night, Alex! See you tomorrow.",
+    "exampleRu": "Спокойной ночи, Алекс! До завтра."
+  },
+  {
+    "word": "thank you",
+    "example": "Thank you for the tea and cake.",
+    "exampleRu": "Спасибо за чай и торт."
+  },
+  {
+    "word": "you're welcome",
+    "example": "You're welcome, Anna. I am glad to help.",
+    "exampleRu": "Не за что, Анна. Я рад помочь."
+  },
+  {
+    "word": "excuse me",
+    "example": "Excuse me, where is the bus stop?",
+    "exampleRu": "Извините, где автобусная остановка?"
+  },
+  {
+    "word": "I'm sorry",
+    "example": "I'm sorry, I am late again.",
+    "exampleRu": "Извини, я снова опоздал."
+  },
+  {
+    "word": "no problem",
+    "example": "No problem, I can help you tomorrow.",
+    "exampleRu": "Без проблем, я могу помочь тебе завтра."
+  },
+  {
+    "word": "see you later",
+    "example": "See you later, I must go now.",
+    "exampleRu": "Увидимся позже, мне нужно идти."
+  },
+  {
+    "word": "see you soon",
+    "example": "See you soon, Anna! Have a nice week.",
+    "exampleRu": "До скорой встречи, Анна! Хорошей недели."
+  },
+  {
+    "word": "take care",
+    "example": "Take care on the icy road today.",
+    "exampleRu": "Будь осторожен сегодня на обледенелой дороге."
+  },
+  {
+    "word": "have a nice day",
+    "example": "Have a nice day at work, Alex.",
+    "exampleRu": "Хорошего дня на работе, Алекс."
+  },
+  {
+    "word": "how much is it",
+    "example": "How much is it for this red bag?",
+    "exampleRu": "Сколько стоит эта красная сумка?"
+  },
+  {
+    "word": "what's up",
+    "example": "What's up, Alex? You look tired.",
+    "exampleRu": "Как дела, Алекс? Ты выглядишь усталым."
+  },
+  {
+    "word": "long time no see",
+    "example": "Long time no see, Maria! How are you?",
+    "exampleRu": "Давно не виделись, Мария! Как ты?"
+  },
+  {
+    "word": "by the way",
+    "example": "By the way, Anna called you yesterday.",
+    "exampleRu": "Кстати, Анна звонила тебе вчера."
+  },
+  {
+    "word": "of course",
+    "example": "Of course you can use my phone.",
+    "exampleRu": "Конечно, ты можешь воспользоваться моим телефоном."
+  },
+  {
+    "word": "I don't know",
+    "example": "I don't know his new address yet.",
+    "exampleRu": "Я пока не знаю его новый адрес."
+  },
+  {
+    "word": "I think so",
+    "example": "I think so, but I am not sure.",
+    "exampleRu": "Я так думаю, но я не уверен."
+  },
+  {
+    "word": "I agree",
+    "example": "I agree with you about this film.",
+    "exampleRu": "Я согласен с тобой насчёт этого фильма."
+  },
+  {
+    "word": "I disagree",
+    "example": "I disagree with your plan for the trip.",
+    "exampleRu": "Я не согласен с твоим планом поездки."
+  },
+  {
+    "word": "never mind",
+    "example": "Never mind, we can try again tomorrow.",
+    "exampleRu": "Ничего страшного, мы можем попробовать снова завтра."
+  },
+  {
+    "word": "it doesn't matter",
+    "example": "It doesn't matter if you are late.",
+    "exampleRu": "Это не важно, если ты опоздаешь."
+  },
+  {
+    "word": "that's great",
+    "example": "That's great news about your new job!",
+    "exampleRu": "Это отличная новость о твоей новой работе!"
+  },
+  {
+    "word": "sounds good",
+    "example": "Sounds good, let's meet at six.",
+    "exampleRu": "Звучит неплохо, давай встретимся в шесть."
+  },
+  {
+    "word": "good luck",
+    "example": "Good luck with your exam tomorrow!",
+    "exampleRu": "Удачи тебе на экзамене завтра!"
+  },
+  {
+    "word": "well done",
+    "example": "Well done! Your project is really good.",
+    "exampleRu": "Молодец! Твой проект действительно хорош."
+  },
+  {
+    "word": "congratulations",
+    "example": "Congratulations on your new job, Alex!",
+    "exampleRu": "Поздравляю с новой работой, Алекс!"
+  },
+  {
+    "word": "happy birthday",
+    "example": "Happy birthday, Maria! This cake is for you.",
+    "exampleRu": "С днём рождения, Мария! Этот торт для тебя."
+  },
+  {
+    "word": "have a good trip",
+    "example": "Have a good trip to the sea!",
+    "exampleRu": "Хорошей поездки к морю!"
+  },
+  {
+    "word": "welcome back",
+    "example": "Welcome back! We missed you at school.",
+    "exampleRu": "С возвращением! Мы скучали по тебе в школе."
+  },
+  {
+    "word": "cheers",
+    "example": "Cheers, everyone! Let's drink to our friendship.",
+    "exampleRu": "За всех! Давайте выпьем за нашу дружбу."
+  },
+  {
+    "word": "bless you",
+    "example": "Bless you! Here is a tissue.",
+    "exampleRu": "Будь здоров! Вот салфетка."
+  },
+  {
+    "word": "please",
+    "example": "Please close the window for me, Anna.",
+    "exampleRu": "Пожалуйста, закрой окно, Анна."
+  },
+  {
+    "word": "thank you very much",
+    "example": "Thank you very much for your help.",
+    "exampleRu": "Большое спасибо за твою помощь."
+  },
+  {
+    "word": "here you are",
+    "example": "Here you are, your tea is hot.",
+    "exampleRu": "Вот, пожалуйста, твой чай горячий."
+  },
+  {
+    "word": "can I help you",
+    "example": "Can I help you with your heavy bags?",
+    "exampleRu": "Могу я помочь вам с тяжёлыми сумками?"
+  },
+  {
+    "word": "how old are you",
+    "example": "How old are you, my little friend?",
+    "exampleRu": "Сколько тебе лет, мой маленький друг?"
+  },
+  {
+    "word": "where are you from",
+    "example": "Where are you from? Your accent is nice.",
+    "exampleRu": "Откуда вы? У вас приятный акцент."
+  },
+  {
+    "word": "what do you do",
+    "example": "What do you do for a living?",
+    "exampleRu": "Чем вы занимаетесь для заработка?"
+  },
+  {
+    "word": "I'd like",
+    "example": "I'd like a cup of hot tea.",
+    "exampleRu": "Я бы хотел чашку горячего чая."
+  },
+  {
+    "word": "let's go",
+    "example": "Let's go to the park after lunch.",
+    "exampleRu": "Пойдём в парк после обеда."
+  },
+  {
+    "word": "hurry up",
+    "example": "Hurry up, the bus is coming!",
+    "exampleRu": "Поторопись, автобус идёт!"
+  },
+  {
+    "word": "calm down",
+    "example": "Calm down and tell me the story.",
+    "exampleRu": "Успокойся и расскажи мне эту историю."
+  },
+  {
+    "word": "look out",
+    "example": "Look out! The car is very close.",
+    "exampleRu": "Осторожно! Машина очень близко."
+  },
+  {
+    "word": "help yourself",
+    "example": "Help yourself to some fruit and juice.",
+    "exampleRu": "Угощайтесь фруктами и соком."
+  },
+  {
+    "word": "enjoy your meal",
+    "example": "Enjoy your meal, and call me later.",
+    "exampleRu": "Приятного аппетита, и позвони мне позже."
+  },
+  {
+    "word": "could you help me",
+    "example": "Could you help me with this exercise?",
+    "exampleRu": "Вы не могли бы помочь мне с этим упражнением?"
+  },
+  {
+    "word": "can you repeat that",
+    "example": "Can you repeat that a little slower?",
+    "exampleRu": "Можете повторить это немного медленнее?"
+  },
+  {
+    "word": "I don't understand",
+    "example": "I don't understand this question in English.",
+    "exampleRu": "Я не понимаю этот вопрос по-английски."
+  },
+  {
+    "word": "how do you say",
+    "example": "How do you say this word in English?",
+    "exampleRu": "Как сказать это слово по-английски?"
+  },
+  {
+    "word": "what does it mean",
+    "example": "What does it mean? I don't know this word.",
+    "exampleRu": "Что это значит? Я не знаю этого слова."
+  },
+  {
+    "word": "how do you spell",
+    "example": "How do you spell your surname, please?",
+    "exampleRu": "Как пишется ваша фамилия по буквам, пожалуйста?"
+  },
+  {
+    "word": "speak more slowly",
+    "example": "Please speak more slowly, I am learning English.",
+    "exampleRu": "Пожалуйста, говорите медленнее, я учу английский."
+  },
+  {
+    "word": "I'm not sure",
+    "example": "I'm not sure about the answer.",
+    "exampleRu": "Я не уверен насчёт ответа."
+  },
+  {
+    "word": "in my opinion",
+    "example": "In my opinion, this film is boring.",
+    "exampleRu": "По моему мнению, этот фильм скучный."
+  },
+  {
+    "word": "it depends",
+    "example": "It depends on the weather tomorrow.",
+    "exampleRu": "Это зависит от погоды завтра."
+  },
+  {
+    "word": "that's a good idea",
+    "example": "That's a good idea for the weekend!",
+    "exampleRu": "Это хорошая идея на выходные!"
+  },
+  {
+    "word": "I'm afraid so",
+    "example": "I'm afraid so, the shop is closed.",
+    "exampleRu": "Боюсь, что так, магазин закрыт."
+  },
+  {
+    "word": "I hope so",
+    "example": "I hope so, I really want to go.",
+    "exampleRu": "Надеюсь, что так, я очень хочу поехать."
+  },
+  {
+    "word": "as far as I know",
+    "example": "As far as I know, she lives in Moscow.",
+    "exampleRu": "Насколько я знаю, она живёт в Москве."
+  },
+  {
+    "word": "let me see",
+    "example": "Let me see, I think it is Tuesday.",
+    "exampleRu": "Дай подумать, я думаю, это вторник."
+  },
+  {
+    "word": "for example",
+    "example": "For example, Anna gets up at six.",
+    "exampleRu": "Например, Анна встаёт в шесть."
+  },
+  {
+    "word": "in fact",
+    "example": "In fact, I have never visited London.",
+    "exampleRu": "На самом деле я никогда не был в Лондоне."
+  },
+  {
+    "word": "to be honest",
+    "example": "To be honest, I don't like this song.",
+    "exampleRu": "Честно говоря, мне не нравится эта песня."
+  },
+  {
+    "word": "I'd rather",
+    "example": "I'd rather stay at home tonight.",
+    "exampleRu": "Я предпочёл бы остаться сегодня вечером дома."
+  },
+  {
+    "word": "it's up to you",
+    "example": "It's up to you, choose the film yourself.",
+    "exampleRu": "Решать тебе, выбери фильм сам."
+  },
+  {
+    "word": "what about you",
+    "example": "What about you, do you like tea?",
+    "exampleRu": "А ты? Ты любишь чай?"
+  },
+  {
+    "word": "the thing is",
+    "example": "The thing is, we have very little time.",
+    "exampleRu": "Дело в том, что у нас очень мало времени."
+  },
+  {
+    "word": "on the one hand",
+    "example": "On the one hand, the flat is cheap.",
+    "exampleRu": "С одной стороны, квартира дешёвая."
+  },
+  {
+    "word": "as a result",
+    "example": "As a result, we missed the last train.",
+    "exampleRu": "В результате мы опоздали на последний поезд."
+  },
+  {
+    "word": "in other words",
+    "example": "In other words, we must work faster.",
+    "exampleRu": "Иными словами, мы должны работать быстрее."
+  },
+  {
+    "word": "what do you mean",
+    "example": "What do you mean by this strange question?",
+    "exampleRu": "Что ты имеешь в виду этим странным вопросом?"
+  },
+  {
+    "word": "could you say that again",
+    "example": "Could you say that again, please?",
+    "exampleRu": "Вы не могли бы повторить это, пожалуйста?"
+  },
+  {
+    "word": "I have no idea",
+    "example": "I have no idea about his new plan.",
+    "exampleRu": "Я понятия не имею о его новом плане."
+  },
+  {
+    "word": "that sounds interesting",
+    "example": "That sounds interesting, tell me more!",
+    "exampleRu": "Звучит интересно, расскажи мне больше!"
+  },
+  {
+    "word": "it's worth it",
+    "example": "It's worth it, this place is beautiful.",
+    "exampleRu": "Это того стоит, это место прекрасное."
+  },
+  {
+    "word": "there is no time",
+    "example": "There is no time for another game.",
+    "exampleRu": "На ещё одну игру нет времени."
+  },
+  {
+    "word": "I'm looking for",
+    "example": "I'm looking for a small black umbrella.",
+    "exampleRu": "Я ищу небольшой чёрный зонт."
+  },
+  {
+    "word": "how far is it",
+    "example": "How far is it to the airport?",
+    "exampleRu": "Как далеко до аэропорта?"
+  },
+  {
+    "word": "how long does it take",
+    "example": "How long does it take to get there?",
+    "exampleRu": "Сколько времени занимает добраться туда?"
+  },
+  {
+    "word": "where is the toilet",
+    "example": "Excuse me, where is the toilet?",
+    "exampleRu": "Извините, где туалет?"
+  },
+  {
+    "word": "can I pay by card",
+    "example": "Can I pay by card in this shop?",
+    "exampleRu": "Можно оплатить картой в этом магазине?"
+  },
+  {
+    "word": "is this seat free",
+    "example": "Is this seat free next to you?",
+    "exampleRu": "Это место рядом с вами свободно?"
+  },
+  {
+    "word": "could I have the bill",
+    "example": "Could I have the bill, please?",
+    "exampleRu": "Принесите счёт, пожалуйста."
+  },
+  {
+    "word": "I'd like to book",
+    "example": "I'd like to book a room for Friday.",
+    "exampleRu": "Я хотел бы забронировать номер на пятницу."
+  },
+  {
+    "word": "do you have a room",
+    "example": "Do you have a room for two nights?",
+    "exampleRu": "У вас есть номер на две ночи?"
+  },
+  {
+    "word": "what time does it open",
+    "example": "What time does it open on Sunday?",
+    "exampleRu": "Во сколько это открывается в воскресенье?"
+  },
+  {
+    "word": "it doesn't work",
+    "example": "It doesn't work, so we must use the stairs.",
+    "exampleRu": "Это не работает, так что нам придётся идти по лестнице."
+  },
+  {
+    "word": "I need help",
+    "example": "I need help with this heavy box.",
+    "exampleRu": "Мне нужна помощь с этой тяжёлой коробкой."
+  },
+  {
+    "word": "call a doctor",
+    "example": "Please call a doctor, my friend feels ill.",
+    "exampleRu": "Пожалуйста, вызовите врача, моему другу плохо."
+  },
+  {
+    "word": "I feel sick",
+    "example": "I feel sick and want to go home.",
+    "exampleRu": "Мне плохо, и я хочу домой."
+  },
+  {
+    "word": "I lost my bag",
+    "example": "I lost my bag on the bus.",
+    "exampleRu": "Я потерял сумку в автобусе."
+  },
+  {
+    "word": "keep the change",
+    "example": "Keep the change, the tea was lovely.",
+    "exampleRu": "Оставьте сдачу, чай был прекрасный."
+  },
+  {
+    "word": "have a safe journey",
+    "example": "Have a safe journey, and call me later.",
+    "exampleRu": "Доброй дороги, и позвони мне позже."
+  },
+  {
+    "word": "thanks for your help",
+    "example": "Thanks for your help with my homework.",
+    "exampleRu": "Спасибо за помощь с моим домашним заданием."
+  },
+  {
+    "word": "please wait a moment",
+    "example": "Please wait a moment, I am busy.",
+    "exampleRu": "Подождите минутку, пожалуйста, я занят."
+  },
+  {
+    "word": "and",
+    "example": "Anna bought bread and milk for breakfast.",
+    "exampleRu": "Анна купила хлеб и молоко на завтрак."
+  },
+  {
+    "word": "but",
+    "example": "I like coffee, but my sister likes tea.",
+    "exampleRu": "Я люблю кофе, но моя сестра любит чай."
+  },
+  {
+    "word": "or",
+    "example": "Do you want tea or coffee, Anna?",
+    "exampleRu": "Ты хочешь чай или кофе, Анна?"
+  },
+  {
+    "word": "so",
+    "example": "It was raining, so we stayed at home.",
+    "exampleRu": "Шёл дождь, поэтому мы остались дома."
+  },
+  {
+    "word": "because",
+    "example": "We stayed at home because it was raining.",
+    "exampleRu": "Мы остались дома, потому что шёл дождь."
+  },
+  {
+    "word": "although",
+    "example": "Although the film was long, we enjoyed it.",
+    "exampleRu": "Хотя фильм был длинный, нам он понравился."
+  },
+  {
+    "word": "though",
+    "example": "It was cold, though the sun was shining.",
+    "exampleRu": "Было холодно, хотя солнце светило."
+  },
+  {
+    "word": "however",
+    "example": "The flat is small. However, it is very warm.",
+    "exampleRu": "Квартира маленькая. Однако в ней очень тепло."
+  },
+  {
+    "word": "therefore",
+    "example": "He was late. Therefore, we started without him.",
+    "exampleRu": "Он опоздал. Поэтому мы начали без него."
+  },
+  {
+    "word": "thus",
+    "example": "The shop was closed; thus we went home.",
+    "exampleRu": "Магазин был закрыт; таким образом, мы пошли домой."
+  },
+  {
+    "word": "moreover",
+    "example": "The room is clean. Moreover, it is quite cheap.",
+    "exampleRu": "Комната чистая. Кроме того, она довольно дешёвая."
+  },
+  {
+    "word": "furthermore",
+    "example": "The car is old. Furthermore, it is very slow.",
+    "exampleRu": "Машина старая. Кроме того, она очень медленная."
+  },
+  {
+    "word": "besides",
+    "example": "I don't want to go out. Besides, I have work.",
+    "exampleRu": "Я не хочу выходить. Кроме того, у меня есть работа."
+  },
+  {
+    "word": "also",
+    "example": "Maria also speaks French and Spanish.",
+    "exampleRu": "Мария также говорит по-французски и по-испански."
+  },
+  {
+    "word": "in addition",
+    "example": "In addition, the hotel has a small pool.",
+    "exampleRu": "Кроме того, в отеле есть небольшой бассейн."
+  },
+  {
+    "word": "as well as",
+    "example": "Alex plays tennis as well as football.",
+    "exampleRu": "Алекс играет в теннис, а также в футбол."
+  },
+  {
+    "word": "not only",
+    "example": "He is not only tired but hungry too.",
+    "exampleRu": "Он не только устал, но и голоден."
+  },
+  {
+    "word": "but also",
+    "example": "The flat is cheap but also very quiet.",
+    "exampleRu": "Квартира дешёвая, но и очень тихая."
+  },
+  {
+    "word": "first",
+    "example": "Anna was first in the school race.",
+    "exampleRu": "Анна была первой в школьном забеге."
+  },
+  {
+    "word": "firstly",
+    "example": "Firstly, wash your hands before cooking.",
+    "exampleRu": "Во-первых, помой руки перед готовкой."
+  },
+  {
+    "word": "second",
+    "example": "Our flat is on the second floor.",
+    "exampleRu": "Наша квартира на втором этаже."
+  },
+  {
+    "word": "secondly",
+    "example": "Secondly, we need a map of the city.",
+    "exampleRu": "Во-вторых, нам нужна карта города."
+  },
+  {
+    "word": "finally",
+    "example": "Finally, we found the key under the chair.",
+    "exampleRu": "В конце концов мы нашли ключ под стулом."
+  },
+  {
+    "word": "then",
+    "example": "We had dinner, then we watched a film.",
+    "exampleRu": "Мы поужинали, потом посмотрели фильм."
+  },
+  {
+    "word": "next",
+    "example": "The next train leaves at six o'clock.",
+    "exampleRu": "Следующий поезд отправляется в шесть часов."
+  },
+  {
+    "word": "after that",
+    "example": "After that, we walked home in the rain.",
+    "exampleRu": "После этого мы пошли домой под дождём."
+  },
+  {
+    "word": "before",
+    "example": "Wash your hands before you eat dinner.",
+    "exampleRu": "Помой руки перед тем, как есть ужин."
+  },
+  {
+    "word": "while",
+    "example": "I listened to music while I cooked dinner.",
+    "exampleRu": "Я слушал музыку, пока готовил ужин."
+  },
+  {
+    "word": "when",
+    "example": "When I came home, my sister was cooking.",
+    "exampleRu": "Когда я пришёл домой, моя сестра готовила."
+  },
+  {
+    "word": "as soon as",
+    "example": "Call me as soon as you arrive home.",
+    "exampleRu": "Позвони мне, как только придёшь домой."
+  },
+  {
+    "word": "until",
+    "example": "We waited until the rain stopped.",
+    "exampleRu": "Мы ждали, пока дождь не закончился."
+  },
+  {
+    "word": "since",
+    "example": "I have lived in this city since 2019.",
+    "exampleRu": "Я живу в этом городе с 2019 года."
+  },
+  {
+    "word": "as",
+    "example": "She works as a nurse in a hospital.",
+    "exampleRu": "Она работает медсестрой в больнице."
+  },
+  {
+    "word": "if",
+    "example": "If it rains, we will stay at home.",
+    "exampleRu": "Если пойдёт дождь, мы останемся дома."
+  },
+  {
+    "word": "unless",
+    "example": "We will go out unless it starts raining.",
+    "exampleRu": "Мы пойдём гулять, если не начнётся дождь."
+  },
+  {
+    "word": "otherwise",
+    "example": "Write it down, otherwise you will forget it.",
+    "exampleRu": "Запиши это, иначе ты это забудешь."
+  },
+  {
+    "word": "in case",
+    "example": "Take an umbrella in case it rains.",
+    "exampleRu": "Возьми зонт на случай, если пойдёт дождь."
+  },
+  {
+    "word": "so that",
+    "example": "I spoke slowly so that she understood me.",
+    "exampleRu": "Я говорил медленно, чтобы она меня поняла."
+  },
+  {
+    "word": "in order to",
+    "example": "I got up early in order to catch the bus.",
+    "exampleRu": "Я встал рано, чтобы успеть на автобус."
+  },
+  {
+    "word": "despite",
+    "example": "Despite the rain, we went for a walk.",
+    "exampleRu": "Несмотря на дождь, мы пошли гулять."
+  },
+  {
+    "word": "in spite of",
+    "example": "In spite of the cold, the children played outside.",
+    "exampleRu": "Несмотря на холод, дети играли на улице."
+  },
+  {
+    "word": "whereas",
+    "example": "Alex likes tea, whereas Maria prefers coffee.",
+    "exampleRu": "Алекс любит чай, тогда как Мария предпочитает кофе."
+  },
+  {
+    "word": "on the other hand",
+    "example": "On the other hand, this plan is quite cheap.",
+    "exampleRu": "С другой стороны, этот план довольно дешёвый."
+  },
+  {
+    "word": "in contrast",
+    "example": "In contrast, her sister is very quiet.",
+    "exampleRu": "В отличие от неё, её сестра очень тихая."
+  },
+  {
+    "word": "similarly",
+    "example": "Similarly, my brother works in a hospital.",
+    "exampleRu": "Также и мой брат работает в больнице."
+  },
+  {
+    "word": "such as",
+    "example": "I like fruit such as apples and pears.",
+    "exampleRu": "Я люблю фрукты, такие как яблоки и груши."
+  },
+  {
+    "word": "instead",
+    "example": "We had no tea, so we drank coffee instead.",
+    "exampleRu": "У нас не было чая, поэтому мы выпили кофе вместо него."
+  },
+  {
+    "word": "anyway",
+    "example": "Anyway, I must go home now.",
+    "exampleRu": "Во всяком случае, мне нужно сейчас домой."
+  },
+  {
+    "word": "actually",
+    "example": "Actually, I have never met his brother.",
+    "exampleRu": "Фактически я никогда не встречал его брата."
+  },
+  {
+    "word": "in conclusion",
+    "example": "In conclusion, the trip was a great success.",
+    "exampleRu": "В заключение, поездка была большим успехом."
+  },
+  {
+    "word": "borrow / lend",
+    "example": "Can I borrow your pen? I will lend you my book.",
+    "exampleRu": "Можно взять твою ручку? Я дам тебе свою книгу."
+  },
+  {
+    "word": "make / do",
+    "example": "Let's make a cake and do the dishes together.",
+    "exampleRu": "Давай испечём торт и вместе помоем посуду."
+  },
+  {
+    "word": "say / tell",
+    "example": "Please say your name and tell me your story.",
+    "exampleRu": "Скажи своё имя и расскажи мне свою историю."
+  },
+  {
+    "word": "speak / talk",
+    "example": "She can speak French, and she likes to talk.",
+    "exampleRu": "Она умеет говорить по-французски и любит поболтать."
+  },
+  {
+    "word": "bring / take",
+    "example": "Please bring me water and take this cup away.",
+    "exampleRu": "Пожалуйста, принеси мне воды и убери эту чашку."
+  },
+  {
+    "word": "come / go",
+    "example": "Come to my house at five, then we will go out.",
+    "exampleRu": "Приходи ко мне в пять, потом мы пойдём гулять."
+  },
+  {
+    "word": "hear / listen",
+    "example": "I can hear the rain. Let's listen to music.",
+    "exampleRu": "Я слышу дождь. Давай послушаем музыку."
+  },
+  {
+    "word": "see / look",
+    "example": "I can see the sea. Look at those birds!",
+    "exampleRu": "Я вижу море. Посмотри на тех птиц!"
+  },
+  {
+    "word": "watch / see",
+    "example": "Let's watch a film. I want to see Anna too.",
+    "exampleRu": "Давай посмотрим фильм. Я тоже хочу увидеть Анну."
+  },
+  {
+    "word": "learn / teach",
+    "example": "I learn English, and my mother teaches it too.",
+    "exampleRu": "Я учу английский, и моя мама тоже его преподаёт."
+  },
+  {
+    "word": "meet / know",
+    "example": "I want to meet Anna. Do you know her?",
+    "exampleRu": "Я хочу познакомиться с Анной. Ты её знаешь?"
+  },
+  {
+    "word": "lose / loose",
+    "example": "Don't lose your keys. This handle is loose.",
+    "exampleRu": "Не потеряй ключи. Эта ручка шатается."
+  },
+  {
+    "word": "affect / effect",
+    "example": "Rain can affect your mood. It has a big effect on plans.",
+    "exampleRu": "Дождь может влиять на твоё настроение. Он сильно влияет на планы."
+  },
+  {
+    "word": "advice / advise",
+    "example": "My father gave me advice. He advised me to rest.",
+    "exampleRu": "Отец дал мне совет. Он посоветовал мне отдохнуть."
+  },
+  {
+    "word": "practice / practise",
+    "example": "I need more practice. I practise English every day.",
+    "exampleRu": "Мне нужно больше практики. Я практикую английский каждый день."
+  },
+  {
+    "word": "rise / raise",
+    "example": "The sun rises early. Please raise your hand.",
+    "exampleRu": "Солнце встаёт рано. Пожалуйста, подними руку."
+  },
+  {
+    "word": "lay / lie",
+    "example": "Lay the book here. I want to lie on the sofa.",
+    "exampleRu": "Положи книгу сюда. Я хочу полежать на диване."
+  },
+  {
+    "word": "sit / set",
+    "example": "Please sit down. I will set the table.",
+    "exampleRu": "Пожалуйста, садись. Я накрою на стол."
+  },
+  {
+    "word": "few / little",
+    "example": "Few people came. We have little time.",
+    "exampleRu": "Пришло мало людей. У нас мало времени."
+  },
+  {
+    "word": "much / many",
+    "example": "I don't have much money. How many books do you have?",
+    "exampleRu": "У меня немного денег. Сколько у тебя книг?"
+  },
+  {
+    "word": "some / any",
+    "example": "I have some apples. Do you have any water?",
+    "exampleRu": "У меня есть несколько яблок. У тебя есть вода?"
+  },
+  {
+    "word": "other / another",
+    "example": "The other shop is closed. Let's find another one.",
+    "exampleRu": "Другой магазин закрыт. Давай найдём другой."
+  },
+  {
+    "word": "every / each",
+    "example": "Every student has a book. Each lesson is short.",
+    "exampleRu": "У каждого ученика есть книга. Каждый урок короткий."
+  },
+  {
+    "word": "all / whole",
+    "example": "All the students were happy. She ate the whole cake.",
+    "exampleRu": "Все ученики были рады. Она съела весь торт."
+  },
+  {
+    "word": "fun / funny",
+    "example": "We had a lot of fun. Alex told a funny joke.",
+    "exampleRu": "Нам было очень весело. Алекс рассказал смешную шутку."
+  },
+  {
+    "word": "interesting / interested",
+    "example": "This book is interesting. I am interested in history.",
+    "exampleRu": "Эта книга интересная. Я интересуюсь историей."
+  },
+  {
+    "word": "boring / bored",
+    "example": "The film was boring. We were bored after ten minutes.",
+    "exampleRu": "Фильм был скучным. Нам стало скучно через десять минут."
+  },
+  {
+    "word": "exciting / excited",
+    "example": "The match was exciting. The children were excited.",
+    "exampleRu": "Матч был захватывающим. Дети были в восторге."
+  },
+  {
+    "word": "tired / tiring",
+    "example": "I am tired today. The long trip was tiring.",
+    "exampleRu": "Я сегодня устал. Долгая поездка была утомительной."
+  },
+  {
+    "word": "alive / living",
+    "example": "The old fish is alive. All living things need water.",
+    "exampleRu": "Старая рыба жива. Всем живым существам нужна вода."
+  },
+  {
+    "word": "alone / lonely",
+    "example": "She lives alone. Sometimes she feels lonely.",
+    "exampleRu": "Она живёт одна. Иногда она чувствует себя одинокой."
+  },
+  {
+    "word": "beside / besides",
+    "example": "Sit beside me. Besides, we have no time.",
+    "exampleRu": "Сядь рядом со мной. Кроме того, у нас нет времени."
+  },
+  {
+    "word": "between / among",
+    "example": "The shop is between the bank and cafe. She was among friends.",
+    "exampleRu": "Магазин находится между банком и кафе. Она была среди друзей."
+  },
+  {
+    "word": "during / while",
+    "example": "I slept during the film. I cooked while we talked.",
+    "exampleRu": "Я спал во время фильма. Я готовил, пока мы разговаривали."
+  },
+  {
+    "word": "for / since",
+    "example": "We waited for an hour. The shop has been open since May.",
+    "exampleRu": "Мы ждали час. Магазин открыт с мая."
+  },
+  {
+    "word": "still / yet",
+    "example": "He is still asleep. She has not arrived yet.",
+    "exampleRu": "Он всё ещё спит. Она ещё не пришла."
+  },
+  {
+    "word": "already / just",
+    "example": "I have already eaten. He has just left.",
+    "exampleRu": "Я уже поел. Он только что ушёл."
+  },
+  {
+    "word": "so / such",
+    "example": "It was so cold. It was such a cold day.",
+    "exampleRu": "Было так холодно. Это был такой холодный день."
+  },
+  {
+    "word": "too / enough",
+    "example": "The coffee is too hot. It is not warm enough.",
+    "exampleRu": "Кофе слишком горячий. Он недостаточно тёплый."
+  },
+  {
+    "word": "very / too",
+    "example": "The book is very good. This box is too heavy.",
+    "exampleRu": "Книга очень хорошая. Эта коробка слишком тяжёлая."
+  },
+  {
+    "word": "high / tall",
+    "example": "The wall is very high. My brother is tall.",
+    "exampleRu": "Стена очень высокая. Мой брат высокий."
+  },
+  {
+    "word": "big / large",
+    "example": "They live in a big house. A large car is outside.",
+    "exampleRu": "Они живут в большом доме. Снаружи большая машина."
+  },
+  {
+    "word": "small / little",
+    "example": "I have a small bag. A little girl was singing.",
+    "exampleRu": "У меня маленькая сумка. Маленькая девочка пела."
+  },
+  {
+    "word": "house / home",
+    "example": "Their house is near the park. I go home at six.",
+    "exampleRu": "Их дом рядом с парком. Я иду домой в шесть."
+  },
+  {
+    "word": "job / work",
+    "example": "She has a new job. I go to work by bus.",
+    "exampleRu": "У неё новая работа. Я езжу на работу на автобусе."
+  },
+  {
+    "word": "trip / journey",
+    "example": "We took a short trip. The journey took three hours.",
+    "exampleRu": "Мы совершили короткую поездку. Путь занял три часа."
+  },
+  {
+    "word": "on time / in time",
+    "example": "The train arrived on time. We got there in time.",
+    "exampleRu": "Поезд пришёл вовремя. Мы успели туда вовремя."
+  },
+  {
+    "word": "price / cost",
+    "example": "The price is very high. The trip will cost a lot.",
+    "exampleRu": "Цена очень высокая. Поездка будет стоить дорого."
+  },
+  {
+    "word": "check / control",
+    "example": "Please check your answers. He controls the machine.",
+    "exampleRu": "Пожалуйста, проверь ответы. Он управляет машиной."
+  },
+  {
+    "word": "remember / remind",
+    "example": "I remember your birthday. Please remind me to call Anna.",
+    "exampleRu": "Я помню твой день рождения. Пожалуйста, напомни мне позвонить Анне."
+  }
+]

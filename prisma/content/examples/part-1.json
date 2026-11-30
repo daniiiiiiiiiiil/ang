@@ -1,0 +1,1587 @@
+[
+  {
+    "word": "name",
+    "example": "My name is Anna.",
+    "exampleRu": "Меня зовут Анна."
+  },
+  {
+    "word": "first name",
+    "example": "Please write your first name here.",
+    "exampleRu": "Пожалуйста, напишите здесь своё имя."
+  },
+  {
+    "word": "last name",
+    "example": "Please write your last name on the form.",
+    "exampleRu": "Пожалуйста, напишите свою фамилию в бланке."
+  },
+  {
+    "word": "surname",
+    "example": "Can you spell your surname for me?",
+    "exampleRu": "Можете продиктовать свою фамилию по буквам?"
+  },
+  {
+    "word": "middle name",
+    "example": "Her middle name is Olga, like her mother.",
+    "exampleRu": "Её второе имя — Ольга, как у её мамы."
+  },
+  {
+    "word": "full name",
+    "example": "Please write your full name at the top.",
+    "exampleRu": "Пожалуйста, напишите полное имя вверху."
+  },
+  {
+    "word": "nickname",
+    "example": "His nickname at school was Alex, and even his teachers used it.",
+    "exampleRu": "Его прозвищем в школе было «Алекс», и даже учителя его так называли."
+  },
+  {
+    "word": "age",
+    "example": "At the age of six, she started school.",
+    "exampleRu": "В возрасте шести лет она пошла в школу."
+  },
+  {
+    "word": "date of birth",
+    "example": "Please write your date of birth here.",
+    "exampleRu": "Пожалуйста, напишите здесь дату рождения."
+  },
+  {
+    "word": "place of birth",
+    "example": "My place of birth is a small town.",
+    "exampleRu": "Место моего рождения — маленький город."
+  },
+  {
+    "word": "initials",
+    "example": "The teacher asked us to write our initials on the test.",
+    "exampleRu": "Учитель попросил нас написать инициалы на контрольной."
+  },
+  {
+    "word": "country",
+    "example": "Russia is a very large country.",
+    "exampleRu": "Россия — очень большая страна."
+  },
+  {
+    "word": "nationality",
+    "example": "My nationality is Russian.",
+    "exampleRu": "Моя национальность — русская."
+  },
+  {
+    "word": "region",
+    "example": "This region is famous for its forests and lakes.",
+    "exampleRu": "Этот регион славится своими лесами и озёрами."
+  },
+  {
+    "word": "hometown",
+    "example": "My hometown is small and quiet.",
+    "exampleRu": "Мой родной город маленький и тихий."
+  },
+  {
+    "word": "address",
+    "example": "Please write your address here.",
+    "exampleRu": "Пожалуйста, напишите здесь свой адрес."
+  },
+  {
+    "word": "apartment number",
+    "example": "Write your apartment number on this line.",
+    "exampleRu": "Напишите номер квартиры на этой строке."
+  },
+  {
+    "word": "postcode",
+    "example": "I always check the postcode before I send a letter.",
+    "exampleRu": "Я всегда проверяю почтовый индекс, прежде чем отправить письмо."
+  },
+  {
+    "word": "phone number",
+    "example": "Can I have your phone number, please?",
+    "exampleRu": "Можно мне ваш номер телефона, пожалуйста?"
+  },
+  {
+    "word": "email address",
+    "example": "Please send the letter to my email address.",
+    "exampleRu": "Пожалуйста, отправьте письмо на мой адрес электронной почты."
+  },
+  {
+    "word": "job",
+    "example": "My mother has a new job.",
+    "exampleRu": "У моей мамы новая работа."
+  },
+  {
+    "word": "qualification",
+    "example": "She has the right qualification for this teaching job.",
+    "exampleRu": "У неё есть нужная квалификация для этой работы учителем."
+  },
+  {
+    "word": "occupation",
+    "example": "Write your name and occupation on the form.",
+    "exampleRu": "Напишите своё имя и занятие в бланке."
+  },
+  {
+    "word": "gender",
+    "example": "Please tick your gender on the form.",
+    "exampleRu": "Пожалуйста, отметьте свой пол в бланке."
+  },
+  {
+    "word": "male",
+    "example": "There are two male teachers in our school.",
+    "exampleRu": "В нашей школе два учителя-мужчины."
+  },
+  {
+    "word": "female",
+    "example": "The female doctor was very kind to us.",
+    "exampleRu": "Женщина-врач была с нами очень добра."
+  },
+  {
+    "word": "married",
+    "example": "My aunt is married to a farmer.",
+    "exampleRu": "Моя тётя замужем за фермером."
+  },
+  {
+    "word": "single",
+    "example": "My brother is still single and lives alone.",
+    "exampleRu": "Мой брат всё ещё не женат и живёт один."
+  },
+  {
+    "word": "divorced",
+    "example": "My parents got divorced when I was still a child.",
+    "exampleRu": "Мои родители развелись, когда я был ещё ребёнком."
+  },
+  {
+    "word": "marital status",
+    "example": "Please write your marital status in this box.",
+    "exampleRu": "Пожалуйста, напишите своё семейное положение в этом поле."
+  },
+  {
+    "word": "native language",
+    "example": "Russian is my native language, and English is my second.",
+    "exampleRu": "Русский — мой родной язык, а английский — второй."
+  },
+  {
+    "word": "signature",
+    "example": "The bank needs your signature at the bottom of the page.",
+    "exampleRu": "Банку нужна ваша подпись внизу страницы."
+  },
+  {
+    "word": "passport",
+    "example": "Don't forget your passport before you leave for the airport.",
+    "exampleRu": "Не забудьте паспорт, прежде чем уехать в аэропорт."
+  },
+  {
+    "word": "identity card",
+    "example": "You must show your identity card at the door.",
+    "exampleRu": "Вы должны показать удостоверение личности у входа."
+  },
+  {
+    "word": "appearance",
+    "example": "He cares a lot about his appearance.",
+    "exampleRu": "Он очень заботится о своей внешности."
+  },
+  {
+    "word": "height",
+    "example": "The height of the wall is about three metres.",
+    "exampleRu": "Высота стены — около трёх метров."
+  },
+  {
+    "word": "weight",
+    "example": "The baby's weight is five kilos.",
+    "exampleRu": "Вес малыша — пять килограммов."
+  },
+  {
+    "word": "eye color",
+    "example": "Her eye color is dark brown.",
+    "exampleRu": "Цвет её глаз — тёмно-коричневый."
+  },
+  {
+    "word": "hair color",
+    "example": "My hair color is light brown.",
+    "exampleRu": "Цвет моих волос — светло-коричневый."
+  },
+  {
+    "word": "adult",
+    "example": "Every adult must bring an identity card.",
+    "exampleRu": "Каждый взрослый должен принести удостоверение личности."
+  },
+  {
+    "word": "child",
+    "example": "The child is playing in the yard.",
+    "exampleRu": "Ребёнок играет во дворе."
+  },
+  {
+    "word": "teenager",
+    "example": "My cousin is a quiet teenager.",
+    "exampleRu": "Мой двоюродный брат — тихий подросток."
+  },
+  {
+    "word": "residence",
+    "example": "Their residence is a small house near the river.",
+    "exampleRu": "Их резиденция — небольшой дом у реки."
+  },
+  {
+    "word": "form",
+    "example": "Please fill in this form.",
+    "exampleRu": "Пожалуйста, заполните этот бланк."
+  },
+  {
+    "word": "birth certificate",
+    "example": "We needed a birth certificate for the passport.",
+    "exampleRu": "Нам нужно было свидетельство о рождении для паспорта."
+  },
+  {
+    "word": "emergency contact",
+    "example": "Write an emergency contact at the bottom of the form.",
+    "exampleRu": "Напишите контакт для экстренных случаев внизу бланка."
+  },
+  {
+    "word": "complete",
+    "example": "Please give me the complete list of names.",
+    "exampleRu": "Дайте мне, пожалуйста, полный список имён."
+  },
+  {
+    "word": "spell",
+    "example": "How do you spell your name?",
+    "exampleRu": "Как произносится ваше имя по буквам?"
+  },
+  {
+    "word": "personal",
+    "example": "This is my personal notebook.",
+    "exampleRu": "Это мой личный блокнот."
+  },
+  {
+    "word": "contact details",
+    "example": "Please leave your contact details with the secretary.",
+    "exampleRu": "Пожалуйста, оставьте свои контактные данные секретарю."
+  },
+  {
+    "word": "mother",
+    "example": "My mother cooks very well.",
+    "exampleRu": "Моя мама очень хорошо готовит."
+  },
+  {
+    "word": "father",
+    "example": "My father works in a bank.",
+    "exampleRu": "Мой папа работает в банке."
+  },
+  {
+    "word": "parent",
+    "example": "Every parent wants the best for their child.",
+    "exampleRu": "Каждый родитель хочет для своего ребёнка лучшего."
+  },
+  {
+    "word": "parents",
+    "example": "My parents live in the country.",
+    "exampleRu": "Мои родители живут за городом."
+  },
+  {
+    "word": "son",
+    "example": "Their son is only six.",
+    "exampleRu": "Их сыну всего шесть лет."
+  },
+  {
+    "word": "daughter",
+    "example": "My daughter loves to draw.",
+    "exampleRu": "Моя дочь любит рисовать."
+  },
+  {
+    "word": "child",
+    "example": "Every child needs love and care.",
+    "exampleRu": "Каждому ребёнку нужны любовь и забота."
+  },
+  {
+    "word": "children",
+    "example": "The children are playing outside.",
+    "exampleRu": "Дети играют на улице."
+  },
+  {
+    "word": "brother",
+    "example": "My brother is at school.",
+    "exampleRu": "Мой брат в школе."
+  },
+  {
+    "word": "sister",
+    "example": "My sister has a red bike.",
+    "exampleRu": "У моей сестры красный велосипед."
+  },
+  {
+    "word": "sibling",
+    "example": "I have one sibling, an older brother called Alex.",
+    "exampleRu": "У меня есть единственный брат — старший брат по имени Алекс."
+  },
+  {
+    "word": "baby",
+    "example": "The baby is sleeping now.",
+    "exampleRu": "Малыш сейчас спит."
+  },
+  {
+    "word": "grandmother",
+    "example": "My grandmother makes wonderful cakes.",
+    "exampleRu": "Моя бабушка печёт чудесные торты."
+  },
+  {
+    "word": "grandfather",
+    "example": "My grandfather tells funny stories.",
+    "exampleRu": "Мой дедушка рассказывает смешные истории."
+  },
+  {
+    "word": "grandparents",
+    "example": "We visit our grandparents every summer.",
+    "exampleRu": "Мы навещаем бабушку с дедушкой каждое лето."
+  },
+  {
+    "word": "grandson",
+    "example": "Their grandson is a good student.",
+    "exampleRu": "Их внук — хороший ученик."
+  },
+  {
+    "word": "granddaughter",
+    "example": "Her granddaughter is learning to swim.",
+    "exampleRu": "Её внучка учится плавать."
+  },
+  {
+    "word": "uncle",
+    "example": "My uncle lives in the city.",
+    "exampleRu": "Мой дядя живёт в городе."
+  },
+  {
+    "word": "aunt",
+    "example": "My aunt came for lunch.",
+    "exampleRu": "Моя тётя пришла на обед."
+  },
+  {
+    "word": "cousin",
+    "example": "My cousin is my best friend.",
+    "exampleRu": "Мой двоюродный брат — мой лучший друг."
+  },
+  {
+    "word": "nephew",
+    "example": "My nephew is only five, but he already reads well.",
+    "exampleRu": "Моему племяннику всего пять, но он уже хорошо читает."
+  },
+  {
+    "word": "niece",
+    "example": "My niece loves to play with my old dolls.",
+    "exampleRu": "Моя племянница любит играть с моими старыми куклами."
+  },
+  {
+    "word": "husband",
+    "example": "Her husband is a doctor.",
+    "exampleRu": "Её муж — врач."
+  },
+  {
+    "word": "wife",
+    "example": "My wife likes green tea.",
+    "exampleRu": "Моя жена любит зелёный чай."
+  },
+  {
+    "word": "spouse",
+    "example": "You can bring your spouse to the party.",
+    "exampleRu": "Вы можете привести супруга на праздник."
+  },
+  {
+    "word": "stepmother",
+    "example": "His stepmother is kind and always helps him with homework.",
+    "exampleRu": "Его мачеха добрая и всегда помогает ему с домашним заданием."
+  },
+  {
+    "word": "stepfather",
+    "example": "After the wedding, her stepfather moved into their flat.",
+    "exampleRu": "После свадьбы её отчим переехал в их квартиру."
+  },
+  {
+    "word": "half-brother",
+    "example": "My half-brother lives with his mother in another city.",
+    "exampleRu": "Мой сводный брат живёт со своей мамой в другом городе."
+  },
+  {
+    "word": "half-sister",
+    "example": "Her half-sister visits them every winter.",
+    "exampleRu": "Её сводная сестра навещает их каждую зиму."
+  },
+  {
+    "word": "mother-in-law",
+    "example": "My mother-in-law makes the best soup.",
+    "exampleRu": "Моя тёща варит самый вкусный суп."
+  },
+  {
+    "word": "father-in-law",
+    "example": "His father-in-law taught him to fish.",
+    "exampleRu": "Его тесть научил его рыбачить."
+  },
+  {
+    "word": "son-in-law",
+    "example": "Their son-in-law works in a small shop.",
+    "exampleRu": "Их зять работает в маленьком магазине."
+  },
+  {
+    "word": "daughter-in-law",
+    "example": "My daughter-in-law is a very good cook.",
+    "exampleRu": "Моя невестка — очень хорошая повариха."
+  },
+  {
+    "word": "relative",
+    "example": "A distant relative of ours lives in that village.",
+    "exampleRu": "Один наш дальний родственник живёт в той деревне."
+  },
+  {
+    "word": "family",
+    "example": "We are a happy family.",
+    "exampleRu": "Мы — счастливая семья."
+  },
+  {
+    "word": "family tree",
+    "example": "She drew her family tree for a school project.",
+    "exampleRu": "Она нарисовала своё родословное древо для школьного проекта."
+  },
+  {
+    "word": "only child",
+    "example": "I was an only child, so I often felt lonely.",
+    "exampleRu": "Я был единственным ребёнком в семье, поэтому часто чувствовал себя одиноким."
+  },
+  {
+    "word": "twin",
+    "example": "My twin sister and I look exactly the same.",
+    "exampleRu": "Мы с моей сестрой-близнецом выглядим совершенно одинаково."
+  },
+  {
+    "word": "elder brother",
+    "example": "My elder brother drives me to school.",
+    "exampleRu": "Мой старший брат отвозит меня в школу."
+  },
+  {
+    "word": "younger sister",
+    "example": "My younger sister is afraid of dogs.",
+    "exampleRu": "Моя младшая сестра боится собак."
+  },
+  {
+    "word": "married couple",
+    "example": "The married couple moved into a new flat.",
+    "exampleRu": "Супружеская пара переехала в новую квартиру."
+  },
+  {
+    "word": "single parent",
+    "example": "Being a single parent is not easy.",
+    "exampleRu": "Быть родителем-одиночкой непросто."
+  },
+  {
+    "word": "generation",
+    "example": "My generation grew up without smartphones.",
+    "exampleRu": "Моё поколение выросло без смартфонов."
+  },
+  {
+    "word": "adoption",
+    "example": "The adoption process took them almost two years.",
+    "exampleRu": "Процесс усыновления занял у них почти два года."
+  },
+  {
+    "word": "adopted child",
+    "example": "The adopted child soon felt at home.",
+    "exampleRu": "Приёмный ребёнок скоро почувствовал себя как дома."
+  },
+  {
+    "word": "guardian",
+    "example": "After the accident, her aunt became her legal guardian.",
+    "exampleRu": "После аварии её тётя стала её опекуном."
+  },
+  {
+    "word": "godparent",
+    "example": "My godparent gave me a small silver cross.",
+    "exampleRu": "Мой крёстный подарил мне маленький серебряный крестик."
+  },
+  {
+    "word": "anniversary",
+    "example": "My parents celebrate their anniversary in May.",
+    "exampleRu": "Мои родители отмечают годовщину в мае."
+  },
+  {
+    "word": "family member",
+    "example": "Every family member helps with the housework.",
+    "exampleRu": "Каждый член семьи помогает по дому."
+  },
+  {
+    "word": "family reunion",
+    "example": "The family reunion happens every summer at our house.",
+    "exampleRu": "Встреча родственников проходит каждое лето в нашем доме."
+  },
+  {
+    "word": "friend",
+    "example": "Anna is my best friend.",
+    "exampleRu": "Анна — моя лучшая подруга."
+  },
+  {
+    "word": "best friend",
+    "example": "Maria has been my best friend since school.",
+    "exampleRu": "Мария — моя лучшая подруга со школы."
+  },
+  {
+    "word": "close friend",
+    "example": "Alex is a close friend of our family.",
+    "exampleRu": "Алекс — близкий друг нашей семьи."
+  },
+  {
+    "word": "pen friend",
+    "example": "I write to my pen friend in Germany.",
+    "exampleRu": "Я пишу своему другу по переписке в Германию."
+  },
+  {
+    "word": "flatmate",
+    "example": "My flatmate always washes the dishes after dinner.",
+    "exampleRu": "Мой сосед по квартире всегда моет посуду после ужина."
+  },
+  {
+    "word": "roommate",
+    "example": "My roommate at university was from a small village.",
+    "exampleRu": "Мой сосед по комнате в университете был из маленькой деревни."
+  },
+  {
+    "word": "acquaintance",
+    "example": "He is only an acquaintance, not a close friend.",
+    "exampleRu": "Он всего лишь знакомый, а не близкий друг."
+  },
+  {
+    "word": "boyfriend",
+    "example": "Her boyfriend plays the guitar.",
+    "exampleRu": "Её парень играет на гитаре."
+  },
+  {
+    "word": "girlfriend",
+    "example": "My girlfriend likes red flowers.",
+    "exampleRu": "Моя девушка любит красные цветы."
+  },
+  {
+    "word": "soulmate",
+    "example": "Many people believe they will meet their soulmate one day.",
+    "exampleRu": "Многие верят, что однажды встретят свою родственную душу."
+  },
+  {
+    "word": "couple",
+    "example": "A young couple moved in next door.",
+    "exampleRu": "Молодая пара переехала в соседнюю квартиру."
+  },
+  {
+    "word": "relationship",
+    "example": "They have a close relationship with their grandparents.",
+    "exampleRu": "У них близкие отношения с бабушкой и дедушкой."
+  },
+  {
+    "word": "love",
+    "example": "I love my family very much.",
+    "exampleRu": "Я очень люблю свою семью."
+  },
+  {
+    "word": "fall in love",
+    "example": "Young people often fall in love in summer.",
+    "exampleRu": "Молодые люди часто влюбляются летом."
+  },
+  {
+    "word": "be in love",
+    "example": "He seems to be in love with Maria.",
+    "exampleRu": "Кажется, он влюблён в Марию."
+  },
+  {
+    "word": "blind date",
+    "example": "Her first blind date went surprisingly well.",
+    "exampleRu": "Её первое свидание вслепую прошло на удивление хорошо."
+  },
+  {
+    "word": "first date",
+    "example": "On their first date they walked in the park.",
+    "exampleRu": "На первом свидании они гуляли в парке."
+  },
+  {
+    "word": "propose",
+    "example": "He proposed to her on the beach at sunset.",
+    "exampleRu": "Он сделал ей предложение на пляже на закате."
+  },
+  {
+    "word": "get divorced",
+    "example": "They want to get divorced after ten years.",
+    "exampleRu": "Они хотят развестись через десять лет."
+  },
+  {
+    "word": "split up",
+    "example": "Anna and Alex split up last winter.",
+    "exampleRu": "Анна и Алекс расстались прошлой зимой."
+  },
+  {
+    "word": "make up",
+    "example": "They always make up after a small argument.",
+    "exampleRu": "Они всегда мирятся после небольшой ссоры."
+  },
+  {
+    "word": "argue",
+    "example": "We sometimes argue about small things.",
+    "exampleRu": "Мы иногда спорим из-за мелочей."
+  },
+  {
+    "word": "argument",
+    "example": "Their argument lasted only a few minutes.",
+    "exampleRu": "Их спор длился всего несколько минут."
+  },
+  {
+    "word": "trust",
+    "example": "I trust my sister with everything.",
+    "exampleRu": "Я доверяю сестре во всём."
+  },
+  {
+    "word": "respect",
+    "example": "We should respect people who think differently from us.",
+    "exampleRu": "Мы должны уважать людей, которые думают иначе."
+  },
+  {
+    "word": "support",
+    "example": "Thank you for your support during the exam.",
+    "exampleRu": "Спасибо за твою поддержку во время экзамена."
+  },
+  {
+    "word": "care about",
+    "example": "We care about our old neighbours.",
+    "exampleRu": "Мы заботимся о своих пожилых соседях."
+  },
+  {
+    "word": "spend time together",
+    "example": "We spend time together every Sunday afternoon.",
+    "exampleRu": "Мы проводим время вместе каждое воскресенье после полудня."
+  },
+  {
+    "word": "be close to",
+    "example": "I want to be close to my younger sister.",
+    "exampleRu": "Я хочу быть ближе к своей младшей сестре."
+  },
+  {
+    "word": "get on well",
+    "example": "My brother and I get on well.",
+    "exampleRu": "Мы с братом хорошо ладим."
+  },
+  {
+    "word": "fall out",
+    "example": "Friends sometimes fall out over small things.",
+    "exampleRu": "Друзья иногда ссорятся из-за мелочей."
+  },
+  {
+    "word": "reunite",
+    "example": "The two sisters reunited after many years.",
+    "exampleRu": "Две сестры воссоединились спустя много лет."
+  },
+  {
+    "word": "get to know",
+    "example": "I want to get to know Maria better.",
+    "exampleRu": "Я хочу узнать Марию получше."
+  },
+  {
+    "word": "accept",
+    "example": "Please accept this small gift from us.",
+    "exampleRu": "Пожалуйста, примите этот небольшой подарок от нас."
+  },
+  {
+    "word": "visit",
+    "example": "We visit our grandmother every week.",
+    "exampleRu": "Мы навещаем бабушку каждую неделю."
+  },
+  {
+    "word": "stay in contact",
+    "example": "We stay in contact through short messages.",
+    "exampleRu": "Мы поддерживаем связь короткими сообщениями."
+  },
+  {
+    "word": "miss someone",
+    "example": "Sometimes I miss someone I love.",
+    "exampleRu": "Иногда я скучаю по тому, кого люблю."
+  },
+  {
+    "word": "hug",
+    "example": "She hugs her mother at the station.",
+    "exampleRu": "Она обнимает маму на вокзале."
+  },
+  {
+    "word": "kiss",
+    "example": "A mother gives her baby a kiss.",
+    "exampleRu": "Мама целует своего малыша."
+  },
+  {
+    "word": "hold hands",
+    "example": "The children hold hands in the street.",
+    "exampleRu": "Дети держатся за руки на улице."
+  },
+  {
+    "word": "promise",
+    "example": "He kept his promise and came back.",
+    "exampleRu": "Он сдержал обещание и вернулся."
+  },
+  {
+    "word": "apology",
+    "example": "She wrote a short apology and sent it to him.",
+    "exampleRu": "Она написала короткое извинение и отправила ему."
+  },
+  {
+    "word": "forgive",
+    "example": "It is hard to forgive someone who hurt you.",
+    "exampleRu": "Трудно простить того, кто тебя обидел."
+  },
+  {
+    "word": "caring",
+    "example": "My grandmother is a warm and caring person.",
+    "exampleRu": "Моя бабушка — тёплый и заботливый человек."
+  },
+  {
+    "word": "trustworthy",
+    "example": "He is honest and trustworthy, so people tell him secrets.",
+    "exampleRu": "Он честный и надёжный, поэтому люди доверяют ему секреты."
+  },
+  {
+    "word": "faithful",
+    "example": "A faithful friend stays with you in hard times.",
+    "exampleRu": "Верный друг остаётся с тобой в трудные времена."
+  },
+  {
+    "word": "warm",
+    "example": "The room is warm and bright.",
+    "exampleRu": "В комнате тепло и светло."
+  },
+  {
+    "word": "romantic",
+    "example": "He wrote her a romantic letter.",
+    "exampleRu": "Он написал ей романтичное письмо."
+  },
+  {
+    "word": "bond",
+    "example": "There is a strong bond between the two sisters.",
+    "exampleRu": "Между двумя сёстрами сильная связь."
+  },
+  {
+    "word": "engagement",
+    "example": "They announced their engagement at a family dinner.",
+    "exampleRu": "Они объявили о помолвке на семейном ужине."
+  },
+  {
+    "word": "wake up",
+    "example": "I wake up at seven every morning.",
+    "exampleRu": "Я просыпаюсь в семь каждое утро."
+  },
+  {
+    "word": "stay up late",
+    "example": "My brother stays up late on Fridays.",
+    "exampleRu": "Мой брат не спит допоздна по пятницам."
+  },
+  {
+    "word": "brush teeth",
+    "example": "I brush my teeth twice a day.",
+    "exampleRu": "Я чищу зубы два раза в день."
+  },
+  {
+    "word": "have a bath",
+    "example": "The children have a bath before bed.",
+    "exampleRu": "Дети принимают ванну перед сном."
+  },
+  {
+    "word": "wash face",
+    "example": "She washes her face with cold water.",
+    "exampleRu": "Она умывается холодной водой."
+  },
+  {
+    "word": "get dressed",
+    "example": "He gets dressed quickly and runs downstairs.",
+    "exampleRu": "Он быстро одевается и бежит вниз."
+  },
+  {
+    "word": "skip breakfast",
+    "example": "I never skip breakfast before school.",
+    "exampleRu": "Я никогда не пропускаю завтрак перед школой."
+  },
+  {
+    "word": "have lunch",
+    "example": "We have lunch at one o'clock.",
+    "exampleRu": "Мы обедаем в час дня."
+  },
+  {
+    "word": "have dinner",
+    "example": "We have dinner together at seven.",
+    "exampleRu": "Мы ужинаем вместе в семь."
+  },
+  {
+    "word": "have a snack",
+    "example": "The boys have a snack after football.",
+    "exampleRu": "Мальчики перекусывают после футбола."
+  },
+  {
+    "word": "drink coffee",
+    "example": "I drink coffee each morning before work.",
+    "exampleRu": "Я пью кофе каждое утро перед работой."
+  },
+  {
+    "word": "go to work",
+    "example": "I go to work by bus.",
+    "exampleRu": "Я езжу на работу на автобусе."
+  },
+  {
+    "word": "go to school",
+    "example": "The children go to school at eight.",
+    "exampleRu": "Дети идут в школу в восемь."
+  },
+  {
+    "word": "start work",
+    "example": "I start work at nine every day.",
+    "exampleRu": "Я начинаю работу в девять каждый день."
+  },
+  {
+    "word": "finish work",
+    "example": "I finish work at six every day.",
+    "exampleRu": "Я заканчиваю работу в шесть каждый день."
+  },
+  {
+    "word": "come home",
+    "example": "We come home before it gets dark.",
+    "exampleRu": "Мы приходим домой до темноты."
+  },
+  {
+    "word": "cook dinner",
+    "example": "I cook dinner for my family.",
+    "exampleRu": "Я готовлю ужин для своей семьи."
+  },
+  {
+    "word": "make the bed",
+    "example": "Please make the bed before you leave.",
+    "exampleRu": "Пожалуйста, заправь кровать перед уходом."
+  },
+  {
+    "word": "do housework",
+    "example": "We do housework together on Saturdays.",
+    "exampleRu": "Мы делаем работу по дому вместе по субботам."
+  },
+  {
+    "word": "clean the room",
+    "example": "I clean the room every Friday evening.",
+    "exampleRu": "Я убираю комнату каждый вечер пятницы."
+  },
+  {
+    "word": "wash the dishes",
+    "example": "I wash the dishes after dinner.",
+    "exampleRu": "Я мою посуду после ужина."
+  },
+  {
+    "word": "walk the dog",
+    "example": "I walk the dog in the park.",
+    "exampleRu": "Я выгуливаю собаку в парке."
+  },
+  {
+    "word": "feed the pet",
+    "example": "Don't forget to feed the pet.",
+    "exampleRu": "Не забудь покормить питомца."
+  },
+  {
+    "word": "take a nap",
+    "example": "I take a nap after lunch.",
+    "exampleRu": "Я дремлю после обеда."
+  },
+  {
+    "word": "rest",
+    "example": "You need to rest after such a long walk.",
+    "exampleRu": "Тебе нужно отдохнуть после такой долгой прогулки."
+  },
+  {
+    "word": "unwind",
+    "example": "After work I unwind by playing the piano.",
+    "exampleRu": "После работы я расслабляюсь, играя на пианино."
+  },
+  {
+    "word": "watch TV",
+    "example": "We watch TV in the evening.",
+    "exampleRu": "Мы смотрим телевизор вечером."
+  },
+  {
+    "word": "listen to music",
+    "example": "I listen to music every evening.",
+    "exampleRu": "Я слушаю музыку каждый вечер."
+  },
+  {
+    "word": "read a book",
+    "example": "I read a book before I sleep.",
+    "exampleRu": "Я читаю книгу перед сном."
+  },
+  {
+    "word": "check email",
+    "example": "I check email twice a day.",
+    "exampleRu": "Я проверяю почту два раза в день."
+  },
+  {
+    "word": "go to bed",
+    "example": "The children go to bed at nine.",
+    "exampleRu": "Дети ложатся спать в девять."
+  },
+  {
+    "word": "go to sleep",
+    "example": "It takes me an hour to go to sleep.",
+    "exampleRu": "Мне нужно около часа, чтобы заснуть."
+  },
+  {
+    "word": "fall asleep",
+    "example": "I fall asleep quickly after a long day.",
+    "exampleRu": "Я быстро засыпаю после долгого дня."
+  },
+  {
+    "word": "set an alarm",
+    "example": "I set an alarm for six o'clock.",
+    "exampleRu": "Я ставлю будильник на шесть."
+  },
+  {
+    "word": "alarm clock",
+    "example": "My alarm clock rings at half past six.",
+    "exampleRu": "Мой будильник звонит в полседьмого."
+  },
+  {
+    "word": "morning",
+    "example": "I drink tea in the morning.",
+    "exampleRu": "Утром я пью чай."
+  },
+  {
+    "word": "afternoon",
+    "example": "We play outside in the afternoon.",
+    "exampleRu": "Мы играем на улице после полудня."
+  },
+  {
+    "word": "evening",
+    "example": "The evening is quiet and warm.",
+    "exampleRu": "Вечер тихий и тёплый."
+  },
+  {
+    "word": "night",
+    "example": "The night was cold and clear.",
+    "exampleRu": "Ночь была холодная и ясная."
+  },
+  {
+    "word": "early",
+    "example": "I get up early every day.",
+    "exampleRu": "Я встаю рано каждый день."
+  },
+  {
+    "word": "late",
+    "example": "Don't come home too late.",
+    "exampleRu": "Не приходи домой слишком поздно."
+  },
+  {
+    "word": "on time",
+    "example": "The train arrived exactly on time.",
+    "exampleRu": "Поезд прибыл точно вовремя."
+  },
+  {
+    "word": "daily",
+    "example": "I do daily exercises before breakfast.",
+    "exampleRu": "Я делаю ежедневные упражнения перед завтраком."
+  },
+  {
+    "word": "routine",
+    "example": "My morning routine starts with a glass of water.",
+    "exampleRu": "Мой утренний распорядок начинается со стакана воды."
+  },
+  {
+    "word": "plan the day",
+    "example": "I plan the day with a small notebook.",
+    "exampleRu": "Я планирую день с помощью маленького блокнота."
+  },
+  {
+    "word": "busy",
+    "example": "My mother is very busy today.",
+    "exampleRu": "Моя мама сегодня очень занята."
+  },
+  {
+    "word": "leisure time",
+    "example": "I read and draw in my leisure time.",
+    "exampleRu": "В свободное время я читаю и рисую."
+  },
+  {
+    "word": "weekday",
+    "example": "I get up at six on a weekday.",
+    "exampleRu": "В будний день я встаю в шесть."
+  },
+  {
+    "word": "weekend",
+    "example": "We rest at the weekend.",
+    "exampleRu": "В выходные мы отдыхаем."
+  },
+  {
+    "word": "at noon",
+    "example": "We have a short break at noon.",
+    "exampleRu": "В полдень у нас короткий перерыв."
+  },
+  {
+    "word": "house",
+    "example": "Their house is old but warm.",
+    "exampleRu": "Их дом старый, но тёплый."
+  },
+  {
+    "word": "flat",
+    "example": "We live in a small flat.",
+    "exampleRu": "Мы живём в маленькой квартире."
+  },
+  {
+    "word": "apartment",
+    "example": "They rent a sunny apartment near the park.",
+    "exampleRu": "Они снимают солнечную квартиру у парка."
+  },
+  {
+    "word": "room",
+    "example": "My room is clean and bright.",
+    "exampleRu": "Моя комната чистая и светлая."
+  },
+  {
+    "word": "bedroom",
+    "example": "My bedroom has one small window.",
+    "exampleRu": "В моей спальне одно маленькое окно."
+  },
+  {
+    "word": "living room",
+    "example": "The family watches films in the living room.",
+    "exampleRu": "Семья смотрит фильмы в гостиной."
+  },
+  {
+    "word": "kitchen",
+    "example": "The kitchen smells of fresh bread.",
+    "exampleRu": "На кухне пахнет свежим хлебом."
+  },
+  {
+    "word": "bathroom",
+    "example": "The bathroom is next to my bedroom.",
+    "exampleRu": "Ванная комната рядом с моей спальней."
+  },
+  {
+    "word": "toilet",
+    "example": "The toilet is near the kitchen.",
+    "exampleRu": "Туалет рядом с кухней."
+  },
+  {
+    "word": "hallway",
+    "example": "Our coats hang in the hallway near the door.",
+    "exampleRu": "Наши пальто висят в прихожей у двери."
+  },
+  {
+    "word": "balcony",
+    "example": "We drink tea on the balcony.",
+    "exampleRu": "Мы пьём чай на балконе."
+  },
+  {
+    "word": "yard",
+    "example": "The children play in the yard.",
+    "exampleRu": "Дети играют во дворе."
+  },
+  {
+    "word": "garage",
+    "example": "The car is in the garage.",
+    "exampleRu": "Машина в гараже."
+  },
+  {
+    "word": "floor",
+    "example": "The cat sleeps on the floor.",
+    "exampleRu": "Кошка спит на полу."
+  },
+  {
+    "word": "wall",
+    "example": "A big picture hangs on the wall.",
+    "exampleRu": "На стене висит большая картина."
+  },
+  {
+    "word": "ceiling",
+    "example": "The ceiling in the old house is very high.",
+    "exampleRu": "Потолок в старом доме очень высокий."
+  },
+  {
+    "word": "roof",
+    "example": "Snow covers the roof in winter.",
+    "exampleRu": "Зимой снег покрывает крышу."
+  },
+  {
+    "word": "door",
+    "example": "Please close the door quietly.",
+    "exampleRu": "Пожалуйста, закрой дверь тихо."
+  },
+  {
+    "word": "window",
+    "example": "Open the window, please.",
+    "exampleRu": "Открой окно, пожалуйста."
+  },
+  {
+    "word": "stairs",
+    "example": "She ran up the stairs quickly.",
+    "exampleRu": "Она быстро поднялась по лестнице."
+  },
+  {
+    "word": "furniture",
+    "example": "The furniture in our flat is old.",
+    "exampleRu": "Мебель в нашей квартире старая."
+  },
+  {
+    "word": "table",
+    "example": "The plates are on the table.",
+    "exampleRu": "Тарелки на столе."
+  },
+  {
+    "word": "chair",
+    "example": "Please sit on this chair.",
+    "exampleRu": "Пожалуйста, сядь на этот стул."
+  },
+  {
+    "word": "sofa",
+    "example": "The cat sleeps on the sofa.",
+    "exampleRu": "Кошка спит на диване."
+  },
+  {
+    "word": "armchair",
+    "example": "My grandfather reads in his old armchair.",
+    "exampleRu": "Мой дедушка читает в своём старом кресле."
+  },
+  {
+    "word": "bed",
+    "example": "My bed is near the window.",
+    "exampleRu": "Моя кровать стоит у окна."
+  },
+  {
+    "word": "wardrobe",
+    "example": "My clothes are in the wardrobe next to the door.",
+    "exampleRu": "Моя одежда в шкафу рядом с дверью."
+  },
+  {
+    "word": "cupboard",
+    "example": "The cups are in the cupboard.",
+    "exampleRu": "Чашки в шкафу."
+  },
+  {
+    "word": "shelf",
+    "example": "Books fill every shelf in my room.",
+    "exampleRu": "Книги заполняют каждую полку в моей комнате."
+  },
+  {
+    "word": "mirror",
+    "example": "She looks in the mirror before work.",
+    "exampleRu": "Она смотрит в зеркало перед работой."
+  },
+  {
+    "word": "lamp",
+    "example": "A small lamp stands near my bed.",
+    "exampleRu": "Небольшая лампа стоит у моей кровати."
+  },
+  {
+    "word": "carpet",
+    "example": "The carpet in the living room is soft and grey.",
+    "exampleRu": "Ковёр в гостиной мягкий и серый."
+  },
+  {
+    "word": "curtain",
+    "example": "She closed the curtain to keep the room cool.",
+    "exampleRu": "Она задёрнула занавеску, чтобы в комнате было прохладно."
+  },
+  {
+    "word": "pillow",
+    "example": "My pillow is soft, so I sleep well.",
+    "exampleRu": "Моя подушка мягкая, поэтому я хорошо сплю."
+  },
+  {
+    "word": "blanket",
+    "example": "She covered the baby with a warm blanket.",
+    "exampleRu": "Она укрыла малыша тёплым одеялом."
+  },
+  {
+    "word": "sheet",
+    "example": "I change the sheet on my bed every week.",
+    "exampleRu": "Я меняю простыню на своей кровати каждую неделю."
+  },
+  {
+    "word": "towel",
+    "example": "My towel is on the chair.",
+    "exampleRu": "Моё полотенце на стуле."
+  },
+  {
+    "word": "fridge",
+    "example": "There is milk in the fridge.",
+    "exampleRu": "В холодильнике есть молоко."
+  },
+  {
+    "word": "oven",
+    "example": "The bread is baking in the oven.",
+    "exampleRu": "Хлеб печётся в духовке."
+  },
+  {
+    "word": "stove",
+    "example": "A pot stands on the stove.",
+    "exampleRu": "На плите стоит кастрюля."
+  },
+  {
+    "word": "sink",
+    "example": "The plates are in the sink.",
+    "exampleRu": "Тарелки в раковине."
+  },
+  {
+    "word": "tap",
+    "example": "Please turn off the tap after washing.",
+    "exampleRu": "Пожалуйста, выключи кран после мытья."
+  },
+  {
+    "word": "bath",
+    "example": "The bath is full of warm water.",
+    "exampleRu": "Ванна полна тёплой воды."
+  },
+  {
+    "word": "washing machine",
+    "example": "Our washing machine is very old.",
+    "exampleRu": "Наша стиральная машина очень старая."
+  },
+  {
+    "word": "heating",
+    "example": "The heating does not work in my room.",
+    "exampleRu": "В моей комнате не работает отопление."
+  },
+  {
+    "word": "key",
+    "example": "I lost my house key.",
+    "exampleRu": "Я потерял ключ от дома."
+  },
+  {
+    "word": "lock",
+    "example": "The lock on the front door is broken.",
+    "exampleRu": "Замок на входной двери сломан."
+  },
+  {
+    "word": "rent",
+    "example": "The rent for this flat is high.",
+    "exampleRu": "Арендная плата за эту квартиру высокая."
+  },
+  {
+    "word": "move house",
+    "example": "We move house at the end of May.",
+    "exampleRu": "Мы переезжаем в конце мая."
+  },
+  {
+    "word": "landlord",
+    "example": "Our landlord fixed the heating the same day.",
+    "exampleRu": "Наш домовладелец починил отопление в тот же день."
+  },
+  {
+    "word": "food",
+    "example": "The food is hot and tasty.",
+    "exampleRu": "Еда горячая и вкусная."
+  },
+  {
+    "word": "meal",
+    "example": "We share a meal every evening.",
+    "exampleRu": "Мы каждый вечер едим вместе."
+  },
+  {
+    "word": "breakfast",
+    "example": "I eat eggs for breakfast.",
+    "exampleRu": "Я ем яйца на завтрак."
+  },
+  {
+    "word": "lunch",
+    "example": "We have lunch at school.",
+    "exampleRu": "Мы обедаем в школе."
+  },
+  {
+    "word": "dinner",
+    "example": "Dinner is ready at seven.",
+    "exampleRu": "Ужин готов в семь."
+  },
+  {
+    "word": "snack",
+    "example": "I take an apple as a snack.",
+    "exampleRu": "Я беру яблоко в качестве перекуса."
+  },
+  {
+    "word": "bread",
+    "example": "She buys fresh bread every morning.",
+    "exampleRu": "Она покупает свежий хлеб каждое утро."
+  },
+  {
+    "word": "butter",
+    "example": "I put butter on my bread.",
+    "exampleRu": "Я намазываю масло на хлеб."
+  },
+  {
+    "word": "cheese",
+    "example": "This cheese smells very strong.",
+    "exampleRu": "Этот сыр очень сильно пахнет."
+  },
+  {
+    "word": "milk",
+    "example": "The children drink milk every day.",
+    "exampleRu": "Дети пьют молоко каждый день."
+  },
+  {
+    "word": "egg",
+    "example": "I eat one egg for breakfast.",
+    "exampleRu": "Я съедаю одно яйцо на завтрак."
+  },
+  {
+    "word": "meat",
+    "example": "My father does not eat meat.",
+    "exampleRu": "Мой папа не ест мясо."
+  },
+  {
+    "word": "beef",
+    "example": "The beef is soft and tasty.",
+    "exampleRu": "Говядина мягкая и вкусная."
+  },
+  {
+    "word": "chicken",
+    "example": "We eat chicken and rice.",
+    "exampleRu": "Мы едим курицу с рисом."
+  },
+  {
+    "word": "rice",
+    "example": "She cooks rice with vegetables.",
+    "exampleRu": "Она готовит рис с овощами."
+  },
+  {
+    "word": "pasta",
+    "example": "The children love pasta with cheese.",
+    "exampleRu": "Дети любят макароны с сыром."
+  },
+  {
+    "word": "soup",
+    "example": "The soup is hot and tasty.",
+    "exampleRu": "Суп горячий и вкусный."
+  },
+  {
+    "word": "salad",
+    "example": "I make a green salad.",
+    "exampleRu": "Я готовлю зелёный салат."
+  },
+  {
+    "word": "sandwich",
+    "example": "He eats a cheese sandwich.",
+    "exampleRu": "Он ест бутерброд с сыром."
+  },
+  {
+    "word": "pizza",
+    "example": "We order pizza on Fridays.",
+    "exampleRu": "По пятницам мы заказываем пиццу."
+  },
+  {
+    "word": "potato",
+    "example": "She peels one potato slowly.",
+    "exampleRu": "Она медленно чистит одну картофелину."
+  },
+  {
+    "word": "tomato",
+    "example": "The tomato is red and soft.",
+    "exampleRu": "Помидор красный и мягкий."
+  },
+  {
+    "word": "onion",
+    "example": "Cutting the onion made me cry.",
+    "exampleRu": "От резки лука я заплакала."
+  },
+  {
+    "word": "carrot",
+    "example": "The rabbit eats a big carrot.",
+    "exampleRu": "Кролик ест большую морковь."
+  },
+  {
+    "word": "apple",
+    "example": "I eat an apple every day.",
+    "exampleRu": "Я ем яблоко каждый день."
+  },
+  {
+    "word": "banana",
+    "example": "The banana is yellow and sweet.",
+    "exampleRu": "Банан жёлтый и сладкий."
+  },
+  {
+    "word": "orange",
+    "example": "This orange is sweet and juicy.",
+    "exampleRu": "Этот апельсин сладкий и сочный."
+  },
+  {
+    "word": "lemon",
+    "example": "She puts lemon in her tea.",
+    "exampleRu": "Она кладёт лимон в чай."
+  },
+  {
+    "word": "strawberry",
+    "example": "We picked a strawberry in the garden and ate it.",
+    "exampleRu": "Мы сорвали землянику в саду и съели её."
+  },
+  {
+    "word": "grape",
+    "example": "He eats a grape slowly.",
+    "exampleRu": "Он медленно ест виноградину."
+  },
+  {
+    "word": "sugar",
+    "example": "I take sugar in my tea.",
+    "exampleRu": "Я кладу сахар в чай."
+  },
+  {
+    "word": "salt",
+    "example": "Please add a little salt to the soup.",
+    "exampleRu": "Пожалуйста, добавь немного соли в суп."
+  },
+  {
+    "word": "pepper",
+    "example": "The pepper makes the soup a little hot.",
+    "exampleRu": "Перец делает суп немного острым."
+  },
+  {
+    "word": "vinegar",
+    "example": "A few drops of vinegar give the salad a fresh taste.",
+    "exampleRu": "Несколько капель уксуса придают салату свежий вкус."
+  },
+  {
+    "word": "sauce",
+    "example": "The sauce is too hot for me.",
+    "exampleRu": "Соус слишком острый для меня."
+  },
+  {
+    "word": "cake",
+    "example": "My mother made a cake.",
+    "exampleRu": "Мама испекла торт."
+  },
+  {
+    "word": "chocolate",
+    "example": "The children love chocolate.",
+    "exampleRu": "Дети любят шоколад."
+  },
+  {
+    "word": "ice cream",
+    "example": "We eat ice cream in summer.",
+    "exampleRu": "Летом мы едим мороженое."
+  },
+  {
+    "word": "biscuit",
+    "example": "He eats one biscuit with tea.",
+    "exampleRu": "Он ест одно печенье с чаем."
+  },
+  {
+    "word": "juice",
+    "example": "I drink apple juice.",
+    "exampleRu": "Я пью яблочный сок."
+  },
+  {
+    "word": "sparkling water",
+    "example": "She prefers sparkling water to sweet drinks.",
+    "exampleRu": "Она предпочитает газированную воду сладким напиткам."
+  },
+  {
+    "word": "tea",
+    "example": "My grandmother drinks tea.",
+    "exampleRu": "Моя бабушка пьёт чай."
+  },
+  {
+    "word": "milkshake",
+    "example": "He ordered a strawberry milkshake after the football match.",
+    "exampleRu": "Он заказал молочный коктейль с земляникой после футбольного матча."
+  },
+  {
+    "word": "hungry",
+    "example": "The children are hungry after school.",
+    "exampleRu": "Дети голодны после школы."
+  },
+  {
+    "word": "thirsty",
+    "example": "After running, I am always thirsty.",
+    "exampleRu": "После бега я всегда хочу пить."
+  },
+  {
+    "word": "delicious",
+    "example": "The soup is really delicious.",
+    "exampleRu": "Суп действительно очень вкусный."
+  },
+  {
+    "word": "sweet",
+    "example": "This tea is too sweet.",
+    "exampleRu": "Этот чай слишком сладкий."
+  },
+  {
+    "word": "salty",
+    "example": "The soup tastes too salty, so I will add some water.",
+    "exampleRu": "Суп сегодня слишком солёный, поэтому я добавлю немного воды."
+  },
+  {
+    "word": "fresh",
+    "example": "We buy fresh vegetables at the market.",
+    "exampleRu": "Мы покупаем свежие овощи на рынке."
+  },
+  {
+    "word": "cook",
+    "example": "My father can cook well.",
+    "exampleRu": "Мой папа умеет хорошо готовить."
+  },
+  {
+    "word": "shop",
+    "example": "The shop opens at nine.",
+    "exampleRu": "Магазин открывается в девять."
+  },
+  {
+    "word": "store",
+    "example": "That store sells cheap shoes.",
+    "exampleRu": "В том магазине продают дешёвую обувь."
+  },
+  {
+    "word": "supermarket",
+    "example": "The supermarket is near my house.",
+    "exampleRu": "Супермаркет рядом с моим домом."
+  },
+  {
+    "word": "market",
+    "example": "We buy fruit at the market.",
+    "exampleRu": "Мы покупаем фрукты на рынке."
+  },
+  {
+    "word": "mall",
+    "example": "We meet our friends at the mall.",
+    "exampleRu": "Мы встречаемся с друзьями в торговом центре."
+  },
+  {
+    "word": "shopping centre",
+    "example": "A new shopping centre opens near us.",
+    "exampleRu": "Рядом с нами открывается новый торговый центр."
+  },
+  {
+    "word": "buyer",
+    "example": "The first buyer paid cash for the old sofa.",
+    "exampleRu": "Первый покупатель заплатил наличными за старый диван."
+  },
+  {
+    "word": "shop assistant",
+    "example": "The shop assistant helped me choose a gift.",
+    "exampleRu": "Продавец помог мне выбрать подарок."
+  },
+  {
+    "word": "cashier",
+    "example": "The cashier gave me the wrong change and smiled.",
+    "exampleRu": "Кассир дал мне неправильную сдачу и улыбнулся."
+  },
+  {
+    "word": "basket",
+    "example": "My basket is full of apples.",
+    "exampleRu": "Моя корзина полна яблок."
+  },
+  {
+    "word": "trolley",
+    "example": "He pushed a heavy trolley full of food around the supermarket.",
+    "exampleRu": "Он катил тяжёлую тележку с едой по супермаркету."
+  },
+  {
+    "word": "price",
+    "example": "The price is too high.",
+    "exampleRu": "Цена слишком высокая."
+  },
+  {
+    "word": "total",
+    "example": "The total price was lower than we expected.",
+    "exampleRu": "Общая стоимость оказалась ниже, чем мы ожидали."
+  },
+  {
+    "word": "cheap",
+    "example": "These shoes are cheap but good.",
+    "exampleRu": "Эта обувь дешёвая, но хорошая."
+  },
+  {
+    "word": "expensive",
+    "example": "This car is very expensive.",
+    "exampleRu": "Эта машина очень дорогая."
+  },
+  {
+    "word": "discount",
+    "example": "Students get a ten percent discount at this shop.",
+    "exampleRu": "В этом магазине студентам дают скидку десять процентов."
+  },
+  {
+    "word": "sale",
+    "example": "The shop has a big sale.",
+    "exampleRu": "В магазине большая распродажа."
+  }
+]

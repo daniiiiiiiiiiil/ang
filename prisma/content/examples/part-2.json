@@ -1,0 +1,1587 @@
+[
+  {
+    "word": "bargain",
+    "example": "This jacket was a real bargain at that price.",
+    "exampleRu": "Эта куртка была настоящей находкой за такую цену."
+  },
+  {
+    "word": "coupon",
+    "example": "Maria cut the coupon from the magazine and saved ten euros on her shopping.",
+    "exampleRu": "Мария вырезала купон из журнала и сэкономила десять евро на покупках."
+  },
+  {
+    "word": "receipt",
+    "example": "Please keep the receipt in case you want to return the shoes.",
+    "exampleRu": "Пожалуйста, сохраните квитанцию на случай, если захотите вернуть туфли."
+  },
+  {
+    "word": "purchase",
+    "example": "I decided to purchase a new laptop after my old computer stopped working.",
+    "exampleRu": "Я решил купить новый ноутбук после того, как мой старый компьютер перестал работать."
+  },
+  {
+    "word": "cash",
+    "example": "Sorry, we don't take cash in this small café.",
+    "exampleRu": "Извините, в этом маленьком кафе мы не принимаем наличные."
+  },
+  {
+    "word": "voucher",
+    "example": "Anna received a gift voucher for the bookshop and bought three novels.",
+    "exampleRu": "Анна получила подарочный сертификат в книжный магазин и купила три романа."
+  },
+  {
+    "word": "pay",
+    "example": "I pay for my coffee with a card.",
+    "exampleRu": "Я плачу за кофе картой."
+  },
+  {
+    "word": "buy",
+    "example": "We buy fresh bread every morning.",
+    "exampleRu": "Мы покупаем свежий хлеб каждое утро."
+  },
+  {
+    "word": "sell",
+    "example": "They sell fruit and vegetables at the market.",
+    "exampleRu": "Они продают фрукты и овощи на рынке."
+  },
+  {
+    "word": "instalment",
+    "example": "They agreed to pay the rest in one final instalment next month.",
+    "exampleRu": "Они согласились заплатить остаток одним последним платежом в следующем месяце."
+  },
+  {
+    "word": "save",
+    "example": "I save money for a new bike.",
+    "exampleRu": "Я коплю деньги на новый велосипед."
+  },
+  {
+    "word": "worth",
+    "example": "This old painting is worth much more than people think.",
+    "exampleRu": "Эта старая картина стоит гораздо больше, чем люди думают."
+  },
+  {
+    "word": "order",
+    "example": "I would like to order a cheese pizza.",
+    "exampleRu": "Я хотел бы заказать пиццу с сыром."
+  },
+  {
+    "word": "delivery",
+    "example": "The delivery of our new furniture arrived on Friday morning.",
+    "exampleRu": "Доставка нашей новой мебели приехала в пятницу утром."
+  },
+  {
+    "word": "return",
+    "example": "You can return these trousers if they are too small.",
+    "exampleRu": "Вы можете вернуть эти брюки, если они слишком малы."
+  },
+  {
+    "word": "refund",
+    "example": "The manager promised to refund my money after I showed the broken phone.",
+    "exampleRu": "Менеджер обещал вернуть мне деньги после того, как я показал сломанный телефон."
+  },
+  {
+    "word": "shop window",
+    "example": "Maria stopped to look at the shoes in the shop window.",
+    "exampleRu": "Мария остановилась, чтобы посмотреть на туфли в витрине."
+  },
+  {
+    "word": "try on",
+    "example": "Can I try on this blue jacket, please?",
+    "exampleRu": "Можно мне примерить эту синюю куртку?"
+  },
+  {
+    "word": "fitting room",
+    "example": "The fitting room is at the back of the shop.",
+    "exampleRu": "Примерочная находится в глубине магазина."
+  },
+  {
+    "word": "measure",
+    "example": "Please measure the window carefully before you order the curtains.",
+    "exampleRu": "Пожалуйста, тщательно измерьте окно, прежде чем заказывать шторы."
+  },
+  {
+    "word": "pattern",
+    "example": "She chose a dress with a small flower pattern for the wedding.",
+    "exampleRu": "Она выбрала платье с мелким цветочным узором для свадьбы."
+  },
+  {
+    "word": "label",
+    "example": "The shop assistant helped me label all the boxes for the sale.",
+    "exampleRu": "Продавец помог мне подписать все коробки для распродажи."
+  },
+  {
+    "word": "quality",
+    "example": "This shop sells clothes of very good quality.",
+    "exampleRu": "Этот магазин продаёт одежду очень хорошего качества."
+  },
+  {
+    "word": "goods",
+    "example": "The goods were delivered to our shop early in the morning.",
+    "exampleRu": "Товары привезли в наш магазин рано утром."
+  },
+  {
+    "word": "item",
+    "example": "This item is on sale today.",
+    "exampleRu": "Этот товар сегодня продаётся со скидкой."
+  },
+  {
+    "word": "list",
+    "example": "I wrote a list of things to buy.",
+    "exampleRu": "Я написал список того, что нужно купить."
+  },
+  {
+    "word": "shopping list",
+    "example": "Maria forgot her shopping list at home again this morning.",
+    "exampleRu": "Мария снова забыла список покупок дома сегодня утром."
+  },
+  {
+    "word": "queue",
+    "example": "There was a long queue at the checkout, so we waited outside.",
+    "exampleRu": "У кассы была длинная очередь, поэтому мы ждали на улице."
+  },
+  {
+    "word": "checkout",
+    "example": "Please pay for your things at the checkout near the door.",
+    "exampleRu": "Пожалуйста, оплатите покупки на кассе у двери."
+  },
+  {
+    "word": "open",
+    "example": "The shop is open until eight.",
+    "exampleRu": "Магазин открыт до восьми."
+  },
+  {
+    "word": "closed",
+    "example": "The shop is closed on Sunday.",
+    "exampleRu": "Магазин закрыт по воскресеньям."
+  },
+  {
+    "word": "in stock",
+    "example": "The white shirt is in stock in your size.",
+    "exampleRu": "Белая рубашка есть в наличии вашего размера."
+  },
+  {
+    "word": "out of stock",
+    "example": "I am sorry, but these boots are out of stock.",
+    "exampleRu": "Извините, но этих ботинок нет в наличии."
+  },
+  {
+    "word": "clothes",
+    "example": "I wash my clothes on Saturday.",
+    "exampleRu": "Я стираю свою одежду в субботу."
+  },
+  {
+    "word": "clothing",
+    "example": "The shop sells warm clothing for people who work outside.",
+    "exampleRu": "Магазин продаёт тёплую одежду для людей, которые работают на улице."
+  },
+  {
+    "word": "shirt",
+    "example": "My brother wears a white shirt to work.",
+    "exampleRu": "Мой брат носит белую рубашку на работу."
+  },
+  {
+    "word": "t-shirt",
+    "example": "Alex bought a black t-shirt at the concert.",
+    "exampleRu": "Алекс купил чёрную футболку на концерте."
+  },
+  {
+    "word": "blouse",
+    "example": "Maria wore a silk blouse to her first job interview.",
+    "exampleRu": "Мария надела шёлковую блузку на своё первое собеседование."
+  },
+  {
+    "word": "sweater",
+    "example": "Take a warm sweater with you to the mountains.",
+    "exampleRu": "Возьми с собой в горы тёплый свитер."
+  },
+  {
+    "word": "jumper",
+    "example": "My grandmother made this wool jumper for me last winter.",
+    "exampleRu": "Прошлой зимой бабушка связала мне этот шерстяной джемпер."
+  },
+  {
+    "word": "hoodie",
+    "example": "He wears his grey hoodie when he goes running in the park.",
+    "exampleRu": "Он надевает свою серую толстовку с капюшоном, когда идёт бегать в парк."
+  },
+  {
+    "word": "denim",
+    "example": "This jacket is made of soft blue denim from Italy.",
+    "exampleRu": "Эта куртка сшита из мягкого синего денима из Италии."
+  },
+  {
+    "word": "cardigan",
+    "example": "She put a light cardigan over her dress because the room was cold.",
+    "exampleRu": "Она накинула лёгкий кардиган на платье, потому что в комнате было холодно."
+  },
+  {
+    "word": "vest",
+    "example": "He wore a dark vest under his jacket to the wedding.",
+    "exampleRu": "На свадьбу он надел тёмный жилет под пиджак."
+  },
+  {
+    "word": "blazer",
+    "example": "Alex put on a blue blazer for the meeting with his boss.",
+    "exampleRu": "Алекс надел синий пиджак на встречу с начальником."
+  },
+  {
+    "word": "dress",
+    "example": "She wears a red dress today.",
+    "exampleRu": "Сегодня она в красном платье."
+  },
+  {
+    "word": "skirt",
+    "example": "The skirt is too long for me.",
+    "exampleRu": "Юбка слишком длинная для меня."
+  },
+  {
+    "word": "trousers",
+    "example": "These trousers are too big for me.",
+    "exampleRu": "Эти брюки слишком велики мне."
+  },
+  {
+    "word": "jeans",
+    "example": "I wear blue jeans every day.",
+    "exampleRu": "Я ношу синие джинсы каждый день."
+  },
+  {
+    "word": "shorts",
+    "example": "The boys wear shorts when they play football in summer.",
+    "exampleRu": "Летом мальчики носят шорты, когда играют в футбол."
+  },
+  {
+    "word": "leggings",
+    "example": "She wears black leggings to the gym.",
+    "exampleRu": "Она носит чёрные леггинсы в спортзал."
+  },
+  {
+    "word": "socks",
+    "example": "I cannot find my clean socks this morning.",
+    "exampleRu": "Сегодня утром я не могу найти свои чистые носки."
+  },
+  {
+    "word": "shoes",
+    "example": "My new shoes are very comfortable.",
+    "exampleRu": "Мои новые туфли очень удобные."
+  },
+  {
+    "word": "trainers",
+    "example": "I need new trainers because my old ones are too small.",
+    "exampleRu": "Мне нужны новые кроссовки, потому что старые слишком малы."
+  },
+  {
+    "word": "boots",
+    "example": "She put on her warm boots before walking through the snow.",
+    "exampleRu": "Она надела тёплые сапоги, прежде чем идти по снегу."
+  },
+  {
+    "word": "sandals",
+    "example": "In summer I wear sandals instead of heavy shoes.",
+    "exampleRu": "Летом я ношу сандалии вместо тяжёлой обуви."
+  },
+  {
+    "word": "slippers",
+    "example": "When I get home, I change into soft slippers.",
+    "exampleRu": "Когда я прихожу домой, я переобуваюсь в мягкие тапочки."
+  },
+  {
+    "word": "flip-flops",
+    "example": "We wear flip-flops on the beach in summer.",
+    "exampleRu": "Летом мы носим шлёпанцы на пляже."
+  },
+  {
+    "word": "hat",
+    "example": "Put on your hat because it is cold.",
+    "exampleRu": "Надень шляпу, потому что холодно."
+  },
+  {
+    "word": "cap",
+    "example": "He wears a blue cap at school.",
+    "exampleRu": "Он носит синюю кепку в школе."
+  },
+  {
+    "word": "scarf",
+    "example": "Maria bought a warm scarf for the winter.",
+    "exampleRu": "Мария купила тёплый шарф на зиму."
+  },
+  {
+    "word": "gloves",
+    "example": "I wear gloves when I ride my bike.",
+    "exampleRu": "Я надеваю перчатки, когда езжу на велосипеде."
+  },
+  {
+    "word": "belt",
+    "example": "This brown belt goes well with your trousers.",
+    "exampleRu": "Этот коричневый ремень хорошо подходит к твоим брюкам."
+  },
+  {
+    "word": "tie",
+    "example": "My father wears a tie to work.",
+    "exampleRu": "Мой отец носит галстук на работу."
+  },
+  {
+    "word": "watch",
+    "example": "I watch films with my sister.",
+    "exampleRu": "Я смотрю фильмы с сестрой."
+  },
+  {
+    "word": "ring",
+    "example": "I hear the phone ring.",
+    "exampleRu": "Я слышу, как звонит телефон."
+  },
+  {
+    "word": "earrings",
+    "example": "She wears small gold earrings to work every day.",
+    "exampleRu": "Она каждый день носит на работу маленькие золотые серьги."
+  },
+  {
+    "word": "necklace",
+    "example": "Maria wore a silver necklace that her mother gave her.",
+    "exampleRu": "Мария надела серебряное ожерелье, которое подарила ей мама."
+  },
+  {
+    "word": "bracelet",
+    "example": "He bought a thin gold bracelet for his sister's birthday.",
+    "exampleRu": "Он купил тонкий золотой браслет на день рождения сестры."
+  },
+  {
+    "word": "handbag",
+    "example": "My handbag is on the chair near the door.",
+    "exampleRu": "Моя сумочка на стуле у двери."
+  },
+  {
+    "word": "backpack",
+    "example": "Alex put his laptop and books into a black backpack.",
+    "exampleRu": "Алекс положил ноутбук и книги в чёрный рюкзак."
+  },
+  {
+    "word": "wallet",
+    "example": "I left my wallet at home this morning.",
+    "exampleRu": "Сегодня утром я оставил бумажник дома."
+  },
+  {
+    "word": "sunglasses",
+    "example": "You need sunglasses on the beach in summer.",
+    "exampleRu": "Летом на пляже тебе нужны солнцезащитные очки."
+  },
+  {
+    "word": "pyjamas",
+    "example": "The children were still in their pyjamas when I arrived.",
+    "exampleRu": "Когда я пришёл, дети всё ещё были в пижамах."
+  },
+  {
+    "word": "swimsuit",
+    "example": "Maria bought a new swimsuit for the holiday.",
+    "exampleRu": "Мария купила новый купальник для отпуска."
+  },
+  {
+    "word": "uniform",
+    "example": "Students must wear a school uniform every day.",
+    "exampleRu": "Ученики должны каждый день носить школьную форму."
+  },
+  {
+    "word": "pocket",
+    "example": "My keys are in my pocket.",
+    "exampleRu": "Мои ключи в кармане."
+  },
+  {
+    "word": "collar",
+    "example": "The collar of his shirt was too tight.",
+    "exampleRu": "Воротник его рубашки был слишком тесным."
+  },
+  {
+    "word": "zip",
+    "example": "The zip on my jacket broke last week.",
+    "exampleRu": "На прошлой неделе на моей куртке сломалась молния."
+  },
+  {
+    "word": "waistcoat",
+    "example": "He wore a grey waistcoat under his black jacket.",
+    "exampleRu": "Он носил серый жилет под чёрным пиджаком."
+  },
+  {
+    "word": "wear",
+    "example": "I wear a coat in winter.",
+    "exampleRu": "Зимой я ношу пальто."
+  },
+  {
+    "word": "dress up",
+    "example": "We dress up for dinner at that restaurant.",
+    "exampleRu": "Мы наряжаемся к ужину в том ресторане."
+  },
+  {
+    "word": "undress",
+    "example": "The little boy was too tired to undress himself.",
+    "exampleRu": "Маленький мальчик слишком устал, чтобы раздеться самому."
+  },
+  {
+    "word": "work",
+    "example": "I work in a small office.",
+    "exampleRu": "Я работаю в маленьком офисе."
+  },
+  {
+    "word": "job",
+    "example": "She has a new job in a shop.",
+    "exampleRu": "У неё новая работа в магазине."
+  },
+  {
+    "word": "career",
+    "example": "Maria wants a career in medicine after she finishes university.",
+    "exampleRu": "Мария хочет сделать карьеру в медицине после окончания университета."
+  },
+  {
+    "word": "profession",
+    "example": "Nursing is a profession that demands patience and strength.",
+    "exampleRu": "Медсестринское дело — профессия, которая требует терпения и силы."
+  },
+  {
+    "word": "office",
+    "example": "I go to the office by train.",
+    "exampleRu": "Я езжу в офис на поезде."
+  },
+  {
+    "word": "company",
+    "example": "My father works for a small company in Berlin.",
+    "exampleRu": "Мой отец работает в небольшой компании в Берлине."
+  },
+  {
+    "word": "boss",
+    "example": "My boss asked me to stay late today.",
+    "exampleRu": "Сегодня начальник попросил меня остаться допоздна."
+  },
+  {
+    "word": "manager",
+    "example": "The manager will speak to the workers tomorrow morning.",
+    "exampleRu": "Завтра утром управляющий поговорит с рабочими."
+  },
+  {
+    "word": "employee",
+    "example": "Every employee receives a payslip at the end of the month.",
+    "exampleRu": "Каждый работник получает расчётный лист в конце месяца."
+  },
+  {
+    "word": "employer",
+    "example": "My employer pays for my training courses every year.",
+    "exampleRu": "Мой работодатель каждый год оплачивает мои обучающие курсы."
+  },
+  {
+    "word": "worker",
+    "example": "The worker repairs the road every morning.",
+    "exampleRu": "Рабочий ремонтирует дорогу каждое утро."
+  },
+  {
+    "word": "staff",
+    "example": "The staff at this hotel are very friendly.",
+    "exampleRu": "Персонал в этом отеле очень дружелюбный."
+  },
+  {
+    "word": "team",
+    "example": "Our team works well together.",
+    "exampleRu": "Наша команда хорошо работает вместе."
+  },
+  {
+    "word": "supervisor",
+    "example": "My supervisor checks all the reports before they leave the office.",
+    "exampleRu": "Мой руководитель проверяет все отчёты, прежде чем они уходят из офиса."
+  },
+  {
+    "word": "internship",
+    "example": "She found an internship at a design company for the summer.",
+    "exampleRu": "На лето она нашла стажировку в дизайнерской компании."
+  },
+  {
+    "word": "freelancer",
+    "example": "As a freelancer, he chooses his own working hours every week.",
+    "exampleRu": "Как фрилансер, он сам выбирает себе рабочие часы каждую неделю."
+  },
+  {
+    "word": "payslip",
+    "example": "I check my payslip at the end of the month.",
+    "exampleRu": "Я проверяю свой расчётный лист в конце месяца."
+  },
+  {
+    "word": "wage",
+    "example": "The workers asked for a higher wage and shorter hours.",
+    "exampleRu": "Рабочие попросили более высокую зарплату и более короткий рабочий день."
+  },
+  {
+    "word": "bonus",
+    "example": "My company gave me a bonus for good work.",
+    "exampleRu": "Моя компания дала мне премию за хорошую работу."
+  },
+  {
+    "word": "notice period",
+    "example": "Her notice period at the bank is one month.",
+    "exampleRu": "Срок предупреждения об увольнении в банке у неё — один месяц."
+  },
+  {
+    "word": "workload",
+    "example": "My workload is heavy this week because two colleagues are ill.",
+    "exampleRu": "На этой неделе у меня большая рабочая нагрузка, потому что двое коллег болеют."
+  },
+  {
+    "word": "apply",
+    "example": "I want to apply for a job in that shop.",
+    "exampleRu": "Я хочу подать заявку на работу в том магазине."
+  },
+  {
+    "word": "reference",
+    "example": "My old teacher wrote a good reference for me.",
+    "exampleRu": "Мой бывший учитель написал мне хорошую рекомендацию."
+  },
+  {
+    "word": "CV",
+    "example": "Please send your CV and a short letter to this company.",
+    "exampleRu": "Пожалуйста, отправьте своё резюме и короткое письмо в эту компанию."
+  },
+  {
+    "word": "experience",
+    "example": "She has five years of experience in a hotel.",
+    "exampleRu": "У неё пять лет опыта работы в отеле."
+  },
+  {
+    "word": "skill",
+    "example": "Cooking is an important skill for students.",
+    "exampleRu": "Готовка — важный навык для студентов."
+  },
+  {
+    "word": "training",
+    "example": "New workers get two weeks of training.",
+    "exampleRu": "Новые работники проходят двухнедельное обучение."
+  },
+  {
+    "word": "meeting",
+    "example": "We have a meeting at nine.",
+    "exampleRu": "В девять у нас встреча."
+  },
+  {
+    "word": "project",
+    "example": "Our team finished the project two days before the deadline.",
+    "exampleRu": "Наша команда закончила проект за два дня до срока."
+  },
+  {
+    "word": "task",
+    "example": "This task will take about twenty minutes.",
+    "exampleRu": "Эта задача займёт около двадцати минут."
+  },
+  {
+    "word": "deadline",
+    "example": "The deadline for the report is next Friday afternoon.",
+    "exampleRu": "Крайний срок сдачи отчёта — в следующую пятницу днём."
+  },
+  {
+    "word": "report",
+    "example": "I must write a short report about the meeting.",
+    "exampleRu": "Я должен написать короткий отчёт о встрече."
+  },
+  {
+    "word": "inbox",
+    "example": "I have twenty new messages in my inbox.",
+    "exampleRu": "У меня в папке входящих двадцать новых сообщений."
+  },
+  {
+    "word": "work from home",
+    "example": "I work from home on Mondays and Fridays.",
+    "exampleRu": "По понедельникам и пятницам я работаю из дома."
+  },
+  {
+    "word": "shift",
+    "example": "Anna works the night shift at the hospital twice a week.",
+    "exampleRu": "Анна дважды в неделю работает в ночную смену в больнице."
+  },
+  {
+    "word": "overtime",
+    "example": "He worked overtime last week to finish the report on time.",
+    "exampleRu": "На прошлой неделе он работал сверхурочно, чтобы сдать отчёт вовремя."
+  },
+  {
+    "word": "part-time",
+    "example": "She has a part-time job in a bookshop.",
+    "exampleRu": "У неё работа на неполный день в книжном магазине."
+  },
+  {
+    "word": "full-time",
+    "example": "He started a full-time job at the bank.",
+    "exampleRu": "Он устроился на полную ставку в банк."
+  },
+  {
+    "word": "unemployed",
+    "example": "After the factory closed, many people in the town became unemployed.",
+    "exampleRu": "После закрытия фабрики многие люди в городе остались без работы."
+  },
+  {
+    "word": "retire",
+    "example": "My grandfather will retire next year after forty years of work.",
+    "exampleRu": "В следующем году мой дедушка выйдет на пенсию после сорока лет работы."
+  },
+  {
+    "word": "promotion",
+    "example": "She got a promotion after she managed the biggest project.",
+    "exampleRu": "Она получила повышение после того, как руководила самым большим проектом."
+  },
+  {
+    "word": "resign",
+    "example": "He decided to resign from his job at the end of March.",
+    "exampleRu": "Он решил уволиться с работы в конце марта."
+  },
+  {
+    "word": "quit",
+    "example": "She wants to quit her job and travel.",
+    "exampleRu": "Она хочет бросить работу и путешествовать."
+  },
+  {
+    "word": "hire",
+    "example": "The company will hire three new drivers in June.",
+    "exampleRu": "В июне компания наймёт трёх новых водителей."
+  },
+  {
+    "word": "dismiss",
+    "example": "The manager had to dismiss two workers for stealing goods.",
+    "exampleRu": "Менеджеру пришлось уволить двух рабочих за кражу товаров."
+  },
+  {
+    "word": "start a business",
+    "example": "My uncle wants to start a business in his village.",
+    "exampleRu": "Мой дядя хочет открыть бизнес в своей деревне."
+  },
+  {
+    "word": "workplace",
+    "example": "Our workplace has a small kitchen and a quiet room.",
+    "exampleRu": "На нашем рабочем месте есть маленькая кухня и тихая комната."
+  },
+  {
+    "word": "working hours",
+    "example": "My working hours are from nine to five.",
+    "exampleRu": "Мои рабочие часы — с девяти до пяти."
+  },
+  {
+    "word": "day off",
+    "example": "I have a day off on Thursday.",
+    "exampleRu": "У меня выходной в четверг."
+  },
+  {
+    "word": "business trip",
+    "example": "My father is on a business trip to Poland.",
+    "exampleRu": "Мой отец в командировке в Польше."
+  },
+  {
+    "word": "education",
+    "example": "She got a good education at a local school.",
+    "exampleRu": "Она получила хорошее образование в местной школе."
+  },
+  {
+    "word": "school",
+    "example": "The children walk to school every day.",
+    "exampleRu": "Дети ходят в школу каждый день."
+  },
+  {
+    "word": "university",
+    "example": "My sister studies history at a small university.",
+    "exampleRu": "Моя сестра изучает историю в небольшом университете."
+  },
+  {
+    "word": "college",
+    "example": "I study English at college.",
+    "exampleRu": "Я изучаю английский в колледже."
+  },
+  {
+    "word": "student",
+    "example": "He is a student at my school.",
+    "exampleRu": "Он ученик в моей школе."
+  },
+  {
+    "word": "pupil",
+    "example": "Every pupil in the class received a new book.",
+    "exampleRu": "Каждый ученик в классе получил новую книгу."
+  },
+  {
+    "word": "teacher",
+    "example": "Our teacher speaks English very well.",
+    "exampleRu": "Наш учитель очень хорошо говорит по-английски."
+  },
+  {
+    "word": "professor",
+    "example": "The professor explained the difficult question to the students.",
+    "exampleRu": "Профессор объяснил студентам сложный вопрос."
+  },
+  {
+    "word": "lesson",
+    "example": "The lesson starts at nine o'clock.",
+    "exampleRu": "Урок начинается в девять часов."
+  },
+  {
+    "word": "class",
+    "example": "Our class has twenty students.",
+    "exampleRu": "В нашем классе двадцать учеников."
+  },
+  {
+    "word": "classroom",
+    "example": "The classroom is big and light.",
+    "exampleRu": "Класс большой и светлый."
+  },
+  {
+    "word": "subject",
+    "example": "Maths is my favourite subject at school.",
+    "exampleRu": "Математика — мой любимый предмет в школе."
+  },
+  {
+    "word": "course",
+    "example": "I take an English course in summer.",
+    "exampleRu": "Летом я хожу на курсы английского."
+  },
+  {
+    "word": "homework",
+    "example": "I do my homework after dinner.",
+    "exampleRu": "Я делаю домашнее задание после ужина."
+  },
+  {
+    "word": "exam",
+    "example": "I have a difficult exam on Monday morning.",
+    "exampleRu": "В понедельник утром у меня трудный экзамен."
+  },
+  {
+    "word": "test",
+    "example": "We have a test in class today.",
+    "exampleRu": "Сегодня у нас в классе проверочная работа."
+  },
+  {
+    "word": "grade",
+    "example": "She got a good grade in maths.",
+    "exampleRu": "Она получила хорошую оценку по математике."
+  },
+  {
+    "word": "mark",
+    "example": "The teacher put a high mark in my notebook.",
+    "exampleRu": "Учитель поставил высокую отметку в мою тетрадь."
+  },
+  {
+    "word": "degree",
+    "example": "She has a degree in history from a big university.",
+    "exampleRu": "У неё диплом по истории крупного университета."
+  },
+  {
+    "word": "diploma",
+    "example": "He received his diploma after four years of study.",
+    "exampleRu": "Он получил диплом после четырёх лет учёбы."
+  },
+  {
+    "word": "certificate",
+    "example": "I got a certificate after I finished the language course.",
+    "exampleRu": "Я получил сертификат после окончания языковых курсов."
+  },
+  {
+    "word": "library",
+    "example": "I read books in the library.",
+    "exampleRu": "Я читаю книги в библиотеке."
+  },
+  {
+    "word": "book",
+    "example": "This book is very interesting.",
+    "exampleRu": "Эта книга очень интересная."
+  },
+  {
+    "word": "notebook",
+    "example": "My notebook is in my bag.",
+    "exampleRu": "Моя тетрадь в сумке."
+  },
+  {
+    "word": "pen",
+    "example": "Can I use your pen, please?",
+    "exampleRu": "Можно мне воспользоваться твоей ручкой?"
+  },
+  {
+    "word": "pencil",
+    "example": "I draw with a pencil.",
+    "exampleRu": "Я рисую карандашом."
+  },
+  {
+    "word": "dictionary",
+    "example": "I use a dictionary in class.",
+    "exampleRu": "Я пользуюсь словарём на уроке."
+  },
+  {
+    "word": "grammar",
+    "example": "English grammar is not very difficult.",
+    "exampleRu": "Английская грамматика не очень сложная."
+  },
+  {
+    "word": "vocabulary",
+    "example": "Reading books helps me build a bigger vocabulary.",
+    "exampleRu": "Чтение книг помогает мне расширять словарный запас."
+  },
+  {
+    "word": "worksheet",
+    "example": "The teacher gave us a worksheet about the past tense.",
+    "exampleRu": "Учитель дал нам рабочий лист по прошедшему времени."
+  },
+  {
+    "word": "essay",
+    "example": "I wrote a short essay about my family.",
+    "exampleRu": "Я написал короткое сочинение о своей семье."
+  },
+  {
+    "word": "quiz",
+    "example": "We had a fun quiz at the end of the lesson.",
+    "exampleRu": "В конце урока у нас была весёлая викторина."
+  },
+  {
+    "word": "learn",
+    "example": "I learn new words every day.",
+    "exampleRu": "Я учу новые слова каждый день."
+  },
+  {
+    "word": "study",
+    "example": "I study English at home.",
+    "exampleRu": "Я занимаюсь английским дома."
+  },
+  {
+    "word": "teach",
+    "example": "I teach my little brother to read.",
+    "exampleRu": "Я учу младшего брата читать."
+  },
+  {
+    "word": "read",
+    "example": "I read a book every night.",
+    "exampleRu": "Я читаю книгу каждый вечер."
+  },
+  {
+    "word": "write",
+    "example": "I write letters to my friend.",
+    "exampleRu": "Я пишу письма своему другу."
+  },
+  {
+    "word": "listen",
+    "example": "I listen to music in the morning.",
+    "exampleRu": "Утром я слушаю музыку."
+  },
+  {
+    "word": "pronounce",
+    "example": "Can you pronounce this word for me?",
+    "exampleRu": "Ты можешь произнести это слово для меня?"
+  },
+  {
+    "word": "repeat",
+    "example": "Please repeat the question after me.",
+    "exampleRu": "Пожалуйста, повтори вопрос за мной."
+  },
+  {
+    "word": "describe",
+    "example": "Please describe your house to me.",
+    "exampleRu": "Пожалуйста, опиши мне свой дом."
+  },
+  {
+    "word": "memorize",
+    "example": "Students often memorize new words before a big exam.",
+    "exampleRu": "Студенты часто заучивают новые слова перед большим экзаменом."
+  },
+  {
+    "word": "remember",
+    "example": "I remember your name now.",
+    "exampleRu": "Теперь я помню твоё имя."
+  },
+  {
+    "word": "forget",
+    "example": "Do not forget your keys.",
+    "exampleRu": "Не забудь свои ключи."
+  },
+  {
+    "word": "pass",
+    "example": "She hopes to pass her driving test tomorrow.",
+    "exampleRu": "Она надеется сдать экзамен по вождению завтра."
+  },
+  {
+    "word": "fail",
+    "example": "He was afraid to fail the exam again.",
+    "exampleRu": "Он боялся снова провалить экзамен."
+  },
+  {
+    "word": "revise",
+    "example": "I revise my notes every evening before the exam.",
+    "exampleRu": "Я повторяю свои записи каждый вечер перед экзаменом."
+  },
+  {
+    "word": "knowledge",
+    "example": "Her knowledge of French history is really impressive.",
+    "exampleRu": "Её знания истории Франции действительно впечатляют."
+  },
+  {
+    "word": "semester",
+    "example": "The new semester starts in the middle of September.",
+    "exampleRu": "Новый семестр начинается в середине сентября."
+  },
+  {
+    "word": "term",
+    "example": "The school term ends on the last Friday of June.",
+    "exampleRu": "Учебный семестр заканчивается в последнюю пятницу июня."
+  },
+  {
+    "word": "technology",
+    "example": "Technology changes our lives very quickly.",
+    "exampleRu": "Технологии меняют нашу жизнь очень быстро."
+  },
+  {
+    "word": "device",
+    "example": "This small device measures the temperature of the water.",
+    "exampleRu": "Это небольшое устройство измеряет температуру воды."
+  },
+  {
+    "word": "gadget",
+    "example": "Alex buys a new gadget almost every month.",
+    "exampleRu": "Алекс покупает новый гаджет почти каждый месяц."
+  },
+  {
+    "word": "machine",
+    "example": "The coffee machine is not working.",
+    "exampleRu": "Кофемашина не работает."
+  },
+  {
+    "word": "robot",
+    "example": "A small robot cleans the floor in our office.",
+    "exampleRu": "Небольшой робот моет пол в нашем офисе."
+  },
+  {
+    "word": "computer",
+    "example": "My computer is on the desk.",
+    "exampleRu": "Мой компьютер на столе."
+  },
+  {
+    "word": "laptop",
+    "example": "I take my laptop to the café to work.",
+    "exampleRu": "Я беру ноутбук в кафе, чтобы там работать."
+  },
+  {
+    "word": "smartphone",
+    "example": "I use my smartphone to check the weather.",
+    "exampleRu": "Я пользуюсь смартфоном, чтобы узнать погоду."
+  },
+  {
+    "word": "drone",
+    "example": "A small drone flies over the field and takes photos.",
+    "exampleRu": "Небольшой дрон летает над полем и делает фотографии."
+  },
+  {
+    "word": "display",
+    "example": "There is a display of new phones near the door.",
+    "exampleRu": "У двери находится витрина с новыми телефонами."
+  },
+  {
+    "word": "keyboard",
+    "example": "My keyboard has a broken key near the space bar.",
+    "exampleRu": "На моей клавиатуре сломалась клавиша рядом с пробелом."
+  },
+  {
+    "word": "mouse",
+    "example": "The mouse is next to my computer.",
+    "exampleRu": "Мышь рядом с моим компьютером."
+  },
+  {
+    "word": "smartwatch",
+    "example": "My smartwatch counts my steps every day.",
+    "exampleRu": "Мои смарт-часы каждый день считают мои шаги."
+  },
+  {
+    "word": "camera",
+    "example": "I take photos with my camera.",
+    "exampleRu": "Я фотографирую своей камерой."
+  },
+  {
+    "word": "speaker",
+    "example": "The speaker at the meeting spoke about healthy food.",
+    "exampleRu": "Выступающий на встрече говорил о здоровой еде."
+  },
+  {
+    "word": "headphones",
+    "example": "I listen to music with my new headphones.",
+    "exampleRu": "Я слушаю музыку в новых наушниках."
+  },
+  {
+    "word": "charger",
+    "example": "I forgot my charger, so my phone is dead.",
+    "exampleRu": "Я забыл зарядное устройство, поэтому телефон разрядился."
+  },
+  {
+    "word": "power bank",
+    "example": "Take a power bank with you on the trip.",
+    "exampleRu": "Возьми с собой в поездку повербанк."
+  },
+  {
+    "word": "adapter",
+    "example": "You need an adapter to use this plug in Britain.",
+    "exampleRu": "Вам нужен переходник, чтобы использовать эту вилку в Британии."
+  },
+  {
+    "word": "software",
+    "example": "This software helps students write better essays.",
+    "exampleRu": "Это программное обеспечение помогает студентам писать лучше сочинения."
+  },
+  {
+    "word": "hardware",
+    "example": "The shop sells computer hardware and repairs old laptops.",
+    "exampleRu": "Магазин продаёт компьютерное оборудование и ремонтирует старые ноутбуки."
+  },
+  {
+    "word": "app",
+    "example": "This app shows you the cheapest tickets for the train.",
+    "exampleRu": "Это приложение показывает самые дешёвые билеты на поезд."
+  },
+  {
+    "word": "notification",
+    "example": "My phone shows a notification about the meeting.",
+    "exampleRu": "Телефон показывает уведомление о встрече."
+  },
+  {
+    "word": "system",
+    "example": "The new system is much faster than the old one.",
+    "exampleRu": "Новая система намного быстрее старой."
+  },
+  {
+    "word": "storage",
+    "example": "My phone has enough storage for all my photos.",
+    "exampleRu": "В моём телефоне достаточно памяти для всех фотографий."
+  },
+  {
+    "word": "file",
+    "example": "I saved the file on my computer.",
+    "exampleRu": "Я сохранил файл на компьютере."
+  },
+  {
+    "word": "attachment",
+    "example": "I sent the report as an attachment in my email.",
+    "exampleRu": "Я отправил отчёт вложением в письме."
+  },
+  {
+    "word": "download",
+    "example": "I want to download this song before the trip.",
+    "exampleRu": "Я хочу скачать эту песню перед поездкой."
+  },
+  {
+    "word": "back up",
+    "example": "Please back up your photos before you clean the phone.",
+    "exampleRu": "Пожалуйста, сделай резервную копию фотографий, прежде чем чистить телефон."
+  },
+  {
+    "word": "compatible",
+    "example": "This charger is not compatible with my old phone.",
+    "exampleRu": "Это зарядное устройство не совместимо с моим старым телефоном."
+  },
+  {
+    "word": "update",
+    "example": "You should update the app to get the new features.",
+    "exampleRu": "Вам стоит обновить приложение, чтобы получить новые функции."
+  },
+  {
+    "word": "sync",
+    "example": "My phone can sync photos with my laptop automatically.",
+    "exampleRu": "Мой телефон может автоматически синхронизировать фотографии с ноутбуком."
+  },
+  {
+    "word": "delete",
+    "example": "Please delete these old files from my computer today.",
+    "exampleRu": "Пожалуйста, удалите эти старые файлы с моего компьютера сегодня."
+  },
+  {
+    "word": "touchscreen",
+    "example": "The touchscreen on my new phone works very well.",
+    "exampleRu": "Сенсорный экран моего нового телефона работает очень хорошо."
+  },
+  {
+    "word": "type",
+    "example": "This type of tea is my favourite.",
+    "exampleRu": "Этот сорт чая — мой любимый."
+  },
+  {
+    "word": "scan",
+    "example": "Please scan the document and send it to me.",
+    "exampleRu": "Пожалуйста, отсканируйте документ и отправьте мне его."
+  },
+  {
+    "word": "high-tech",
+    "example": "This high-tech watch can count your heart rate.",
+    "exampleRu": "Эти высокотехнологичные часы умеют считать пульс."
+  },
+  {
+    "word": "connect",
+    "example": "Please connect the printer to the computer near the window.",
+    "exampleRu": "Пожалуйста, подключите принтер к компьютеру у окна."
+  },
+  {
+    "word": "charge",
+    "example": "I need to charge my phone before we leave.",
+    "exampleRu": "Мне нужно зарядить телефон перед уходом."
+  },
+  {
+    "word": "switch on",
+    "example": "Please switch on the light, it is dark here.",
+    "exampleRu": "Пожалуйста, включи свет, здесь темно."
+  },
+  {
+    "word": "switch off",
+    "example": "Switch off your phone during the lesson, please.",
+    "exampleRu": "Пожалуйста, выключи телефон во время урока."
+  },
+  {
+    "word": "digital",
+    "example": "Most students prefer digital books to paper ones today.",
+    "exampleRu": "Сегодня большинство студентов предпочитают цифровые книги бумажным."
+  },
+  {
+    "word": "smart",
+    "example": "My new phone is very smart.",
+    "exampleRu": "Мой новый телефон очень умный."
+  },
+  {
+    "word": "automatic",
+    "example": "This door is automatic and opens when you walk near.",
+    "exampleRu": "Эта дверь автоматическая и открывается, когда подходишь."
+  },
+  {
+    "word": "wireless",
+    "example": "The wireless internet in this café is fast and free.",
+    "exampleRu": "Беспроводной интернет в этом кафе быстрый и бесплатный."
+  },
+  {
+    "word": "portable",
+    "example": "A portable speaker is perfect for a trip to the beach.",
+    "exampleRu": "Портативная колонка идеально подходит для поездки на пляж."
+  },
+  {
+    "word": "invention",
+    "example": "The telephone was a great invention of the nineteenth century.",
+    "exampleRu": "Телефон был великим изобретением девятнадцатого века."
+  },
+  {
+    "word": "artificial intelligence",
+    "example": "Artificial intelligence helps doctors find some diseases early.",
+    "exampleRu": "Искусственный интеллект помогает врачам рано находить некоторые болезни."
+  },
+  {
+    "word": "virtual reality",
+    "example": "Virtual reality lets you visit a museum at home.",
+    "exampleRu": "Виртуальная реальность позволяет посещать музей дома."
+  },
+  {
+    "word": "screen time",
+    "example": "Too much screen time is bad for children's eyes.",
+    "exampleRu": "Слишком много времени у экрана вредно для глаз детей."
+  },
+  {
+    "word": "internet",
+    "example": "The internet is slow at my house.",
+    "exampleRu": "Интернет в моём доме медленный."
+  },
+  {
+    "word": "website",
+    "example": "This website has photos of our school.",
+    "exampleRu": "На этом сайте есть фотографии нашей школы."
+  },
+  {
+    "word": "web page",
+    "example": "Open the web page and read the first text.",
+    "exampleRu": "Открой веб-страницу и прочитай первый текст."
+  },
+  {
+    "word": "browser",
+    "example": "My browser shows ten open tabs at the moment.",
+    "exampleRu": "Сейчас в моём браузере открыто десять вкладок."
+  },
+  {
+    "word": "search engine",
+    "example": "I use a search engine to find new recipes.",
+    "exampleRu": "Я пользуюсь поисковой системой, чтобы находить новые рецепты."
+  },
+  {
+    "word": "link",
+    "example": "Please send me the link to the video on your website.",
+    "exampleRu": "Пожалуйста, пришлите мне ссылку на видео с вашего сайта."
+  },
+  {
+    "word": "click",
+    "example": "Click the blue button to start the video.",
+    "exampleRu": "Нажми на синюю кнопку, чтобы запустить видео."
+  },
+  {
+    "word": "download",
+    "example": "The download of the film took twenty minutes.",
+    "exampleRu": "Загрузка фильма заняла двадцать минут."
+  },
+  {
+    "word": "upload",
+    "example": "She will upload the photos to the website this evening.",
+    "exampleRu": "Сегодня вечером она загрузит фотографии на сайт."
+  },
+  {
+    "word": "online",
+    "example": "I bought these boots online at a small shop.",
+    "exampleRu": "Я купил эти ботинки онлайн в небольшом магазине."
+  },
+  {
+    "word": "offline",
+    "example": "You can read these books offline when you have no internet.",
+    "exampleRu": "Вы можете читать эти книги офлайн, когда нет интернета."
+  },
+  {
+    "word": "connection",
+    "example": "The internet connection in the village is very slow.",
+    "exampleRu": "Интернет-соединение в деревне очень медленное."
+  },
+  {
+    "word": "network",
+    "example": "Our office network stops working when the weather is bad.",
+    "exampleRu": "Наша офисная сеть перестаёт работать в плохую погоду."
+  },
+  {
+    "word": "wifi",
+    "example": "The wifi password is on the wall near the door.",
+    "exampleRu": "Пароль от Wi-Fi написан на стене у двери."
+  },
+  {
+    "word": "password",
+    "example": "Please choose a new password with numbers and letters.",
+    "exampleRu": "Пожалуйста, выберите новый пароль из цифр и букв."
+  },
+  {
+    "word": "username",
+    "example": "My username is my first name and two numbers.",
+    "exampleRu": "Моё имя пользователя — это моё имя и две цифры."
+  },
+  {
+    "word": "profile",
+    "example": "She put a new photo on her profile this morning.",
+    "exampleRu": "Сегодня утром она поставила новое фото в свой профиль."
+  },
+  {
+    "word": "login",
+    "example": "I cannot remember my login for the school website.",
+    "exampleRu": "Я не могу вспомнить свой логин для школьного сайта."
+  },
+  {
+    "word": "logout",
+    "example": "Please press logout before you close the website.",
+    "exampleRu": "Пожалуйста, нажмите «выход», прежде чем закрыть сайт."
+  },
+  {
+    "word": "sign up",
+    "example": "You can sign up for the course online.",
+    "exampleRu": "Вы можете зарегистрироваться на курс онлайн."
+  },
+  {
+    "word": "sign in",
+    "example": "Please sign in with your email and password.",
+    "exampleRu": "Пожалуйста, войдите, используя свою почту и пароль."
+  },
+  {
+    "word": "email",
+    "example": "I send an email to my teacher.",
+    "exampleRu": "Я отправляю имейл своему учителю."
+  },
+  {
+    "word": "message",
+    "example": "I got a message from Anna.",
+    "exampleRu": "Я получил сообщение от Анны."
+  },
+  {
+    "word": "direct message",
+    "example": "Maria sent me a direct message about the party.",
+    "exampleRu": "Мария отправила мне личное сообщение о вечеринке."
+  },
+  {
+    "word": "post",
+    "example": "I read your post this morning.",
+    "exampleRu": "Сегодня утром я прочитал твой пост."
+  },
+  {
+    "word": "comment",
+    "example": "She left a kind comment under his new photo.",
+    "exampleRu": "Она оставила добрый комментарий под его новой фотографией."
+  },
+  {
+    "word": "share",
+    "example": "I share my lunch with my friend.",
+    "exampleRu": "Я делюсь обедом с другом."
+  },
+  {
+    "word": "like",
+    "example": "I like apples and bananas.",
+    "exampleRu": "Я люблю яблоки и бананы."
+  },
+  {
+    "word": "follow",
+    "example": "Many people follow her cooking videos every week.",
+    "exampleRu": "Многие люди каждую неделю следят за её кулинарными видео."
+  },
+  {
+    "word": "subscribe",
+    "example": "You can subscribe to the magazine for a year.",
+    "exampleRu": "Вы можете подписаться на журнал на год."
+  },
+  {
+    "word": "block",
+    "example": "My house is one block from the park.",
+    "exampleRu": "Мой дом в одном квартале от парка."
+  },
+  {
+    "word": "report",
+    "example": "Her report about the trip was very interesting.",
+    "exampleRu": "Её доклад о поездке был очень интересным."
+  },
+  {
+    "word": "spam",
+    "example": "I get too much spam in my work email every day.",
+    "exampleRu": "Каждый день я получаю слишком много спама на рабочую почту."
+  },
+  {
+    "word": "virus",
+    "example": "A virus on his laptop deleted many important files.",
+    "exampleRu": "Вирус на его ноутбуке удалил много важных файлов."
+  },
+  {
+    "word": "security",
+    "example": "The airport security checked every bag before the flight.",
+    "exampleRu": "Служба безопасности аэропорта проверила каждую сумку перед полётом."
+  },
+  {
+    "word": "privacy",
+    "example": "Many people worry about their privacy on social media.",
+    "exampleRu": "Многие люди беспокоятся о своей приватности в социальных сетях."
+  },
+  {
+    "word": "data",
+    "example": "The company keeps all customer data on a safe server.",
+    "exampleRu": "Компания хранит все данные клиентов на защищённом сервере."
+  },
+  {
+    "word": "database",
+    "example": "We keep all the students' names in a database.",
+    "exampleRu": "Мы храним имена всех студентов в базе данных."
+  },
+  {
+    "word": "server",
+    "example": "The server stopped working, so nobody could open the website.",
+    "exampleRu": "Сервер перестал работать, поэтому никто не мог открыть сайт."
+  },
+  {
+    "word": "domain",
+    "example": "They bought a short domain for the new shop.",
+    "exampleRu": "Они купили короткий домен для нового магазина."
+  },
+  {
+    "word": "forum",
+    "example": "I asked my question on a travel forum and got answers.",
+    "exampleRu": "Я задал свой вопрос на туристическом форуме и получил ответы."
+  },
+  {
+    "word": "vlog",
+    "example": "She makes a short vlog about her village.",
+    "exampleRu": "Она снимает короткий влог о своей деревне."
+  },
+  {
+    "word": "podcast",
+    "example": "I listen to a podcast about history in the car.",
+    "exampleRu": "В машине я слушаю подкаст об истории."
+  },
+  {
+    "word": "social media",
+    "example": "My sister spends too much time on social media.",
+    "exampleRu": "Моя сестра проводит слишком много времени в социальных сетях."
+  },
+  {
+    "word": "stream",
+    "example": "We watched the stream of the concert on Sunday.",
+    "exampleRu": "В воскресенье мы смотрели трансляцию концерта."
+  },
+  {
+    "word": "video call",
+    "example": "We have a video call with grandma every Sunday.",
+    "exampleRu": "Каждое воскресенье у нас видеозвонок с бабушкой."
+  },
+  {
+    "word": "search",
+    "example": "My search for a cheap ticket took two hours.",
+    "exampleRu": "Мой поиск дешёвого билета занял два часа."
+  },
+  {
+    "word": "browse",
+    "example": "I like to browse the shops on my way home.",
+    "exampleRu": "Мне нравится разглядывать магазины по дороге домой."
+  },
+  {
+    "word": "website address",
+    "example": "Write the website address at the top of the page.",
+    "exampleRu": "Напишите адрес сайта в верхней части страницы."
+  },
+  {
+    "word": "hashtag",
+    "example": "Add a hashtag to your photo so people can find it.",
+    "exampleRu": "Добавь к своему фото хештег, чтобы люди могли его найти."
+  },
+  {
+    "word": "computer",
+    "example": "I play computer games after school.",
+    "exampleRu": "Я играю в компьютерные игры после школы."
+  },
+  {
+    "word": "desktop",
+    "example": "I put all my photos on the desktop of my computer.",
+    "exampleRu": "Я положил все свои фотографии на рабочий стол компьютера."
+  },
+  {
+    "word": "touchpad",
+    "example": "The touchpad on this laptop is small but useful.",
+    "exampleRu": "Тачпад на этом ноутбуке маленький, но удобный."
+  },
+  {
+    "word": "monitor",
+    "example": "My monitor is bigger than my old laptop screen.",
+    "exampleRu": "Мой монитор больше, чем экран моего старого ноутбука."
+  },
+  {
+    "word": "screen",
+    "example": "The screen of my phone is cracked.",
+    "exampleRu": "Экран моего телефона треснул."
+  },
+  {
+    "word": "keyboard",
+    "example": "He types very fast on his black keyboard.",
+    "exampleRu": "Он очень быстро печатает на своей чёрной клавиатуре."
+  },
+  {
+    "word": "mouse",
+    "example": "The mouse does not work with this computer.",
+    "exampleRu": "Мышь не работает с этим компьютером."
+  },
+  {
+    "word": "mouse pad",
+    "example": "My mouse pad has a picture of a cat.",
+    "exampleRu": "На моём коврике для мыши изображение кота."
+  },
+  {
+    "word": "webcam",
+    "example": "The webcam on my laptop shows a clear picture.",
+    "exampleRu": "Веб-камера моего ноутбука даёт чёткую картинку."
+  },
+  {
+    "word": "power supply",
+    "example": "The power supply of my computer made a strange noise.",
+    "exampleRu": "Блок питания моего компьютера издавал странный шум."
+  },
+  {
+    "word": "cable",
+    "example": "I need a longer cable for my new monitor.",
+    "exampleRu": "Мне нужен более длинный кабель для моего нового монитора."
+  },
+  {
+    "word": "headphone jack",
+    "example": "There is a headphone jack on the left side of the laptop.",
+    "exampleRu": "С левой стороны ноутбука есть разъём для наушников."
+  },
+  {
+    "word": "USB",
+    "example": "Please save the document on a USB so I can print it.",
+    "exampleRu": "Пожалуйста, сохрани документ на USB-носитель, чтобы я мог его распечатать."
+  },
+  {
+    "word": "hard drive",
+    "example": "My hard drive is full of old photos and films.",
+    "exampleRu": "Мой жёсткий диск заполнен старыми фотографиями и фильмами."
+  },
+  {
+    "word": "motherboard",
+    "example": "He changed the motherboard after the computer stopped working.",
+    "exampleRu": "Он заменил материнскую плату после того, как компьютер перестал работать."
+  },
+  {
+    "word": "processor",
+    "example": "This laptop has a fast processor and a large screen.",
+    "exampleRu": "У этого ноутбука быстрый процессор и большой экран."
+  },
+  {
+    "word": "graphics card",
+    "example": "A good graphics card makes computer games look real.",
+    "exampleRu": "Хорошая видеокарта делает компьютерные игры реалистичными."
+  },
+  {
+    "word": "software",
+    "example": "The new software is easy to use.",
+    "exampleRu": "Новое программное обеспечение простое в использовании."
+  },
+  {
+    "word": "program",
+    "example": "I use a program to edit photos.",
+    "exampleRu": "Я использую программу для обработки фотографий."
+  },
+  {
+    "word": "spreadsheet",
+    "example": "She keeps the shop's monthly sales in a spreadsheet.",
+    "exampleRu": "Она ведёт месячные продажи магазина в электронной таблице."
+  },
+  {
+    "word": "operating system",
+    "example": "The operating system on my laptop is very old.",
+    "exampleRu": "Операционная система на моём ноутбуке очень старая."
+  },
+  {
+    "word": "file",
+    "example": "The file is on my desktop.",
+    "exampleRu": "Файл на моём рабочем столе."
+  },
+  {
+    "word": "folder",
+    "example": "Put all the photos in one folder.",
+    "exampleRu": "Положи все фотографии в одну папку."
+  },
+  {
+    "word": "document",
+    "example": "Please print this document before the meeting starts.",
+    "exampleRu": "Пожалуйста, распечатайте этот документ до начала встречи."
+  },
+  {
+    "word": "tab",
+    "example": "Open a new tab if you want to read that page later.",
+    "exampleRu": "Открой новую вкладку, если хочешь прочитать ту страницу позже."
+  },
+  {
+    "word": "wallpaper",
+    "example": "The wallpaper in my bedroom has small blue flowers.",
+    "exampleRu": "На обоях в моей спальне мелкие синие цветы."
+  },
+  {
+    "word": "menu",
+    "example": "Click the menu to see all the options.",
+    "exampleRu": "Нажми на меню, чтобы увидеть все опции."
+  },
+  {
+    "word": "toolbar",
+    "example": "The toolbar is at the top of the screen.",
+    "exampleRu": "Панель инструментов находится в верхней части экрана."
+  },
+  {
+    "word": "cursor",
+    "example": "Move the cursor to the left and click once.",
+    "exampleRu": "Переместите курсор влево и щёлкните один раз."
+  },
+  {
+    "word": "shortcut",
+    "example": "This shortcut saves me a lot of time every day.",
+    "exampleRu": "Это сочетание клавиш экономит мне много времени каждый день."
+  },
+  {
+    "word": "copy",
+    "example": "Please copy this page for me.",
+    "exampleRu": "Пожалуйста, скопируй эту страницу для меня."
+  },
+  {
+    "word": "paste",
+    "example": "Copy the text and paste it into the document.",
+    "exampleRu": "Скопируй текст и вставь его в документ."
+  },
+  {
+    "word": "cut",
+    "example": "Please cut the cake into small pieces.",
+    "exampleRu": "Пожалуйста, разрежь торт на маленькие кусочки."
+  },
+  {
+    "word": "undo",
+    "example": "Press undo if you delete the wrong text.",
+    "exampleRu": "Нажми «отменить», если удалишь не тот текст."
+  }
+]

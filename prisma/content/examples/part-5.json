@@ -1,0 +1,1587 @@
+[
+  {
+    "word": "question",
+    "example": "Can I ask you a question?",
+    "exampleRu": "Можно задать тебе вопрос?"
+  },
+  {
+    "word": "memo",
+    "example": "Maria left a short memo on my desk this morning.",
+    "exampleRu": "Мария оставила короткую служебную записку на моём столе сегодня утром."
+  },
+  {
+    "word": "voicemail",
+    "example": "I left a voicemail on his phone yesterday.",
+    "exampleRu": "Вчера я оставил голосовое сообщение на его телефоне."
+  },
+  {
+    "word": "letter",
+    "example": "Anna wrote a long letter to her friend.",
+    "exampleRu": "Анна написала длинное письмо своей подруге."
+  },
+  {
+    "word": "phone call",
+    "example": "I got a phone call from Alex this morning.",
+    "exampleRu": "Сегодня утром мне позвонил Алекс."
+  },
+  {
+    "word": "call",
+    "example": "I got a call from Maria this morning.",
+    "exampleRu": "Сегодня утром мне позвонила Мария."
+  },
+  {
+    "word": "text",
+    "example": "He sent me a short text about the meeting.",
+    "exampleRu": "Он прислал мне короткое сообщение о встрече."
+  },
+  {
+    "word": "dialogue",
+    "example": "The dialogue in that film sounded very natural.",
+    "exampleRu": "Диалог в том фильме звучал очень естественно."
+  },
+  {
+    "word": "discuss",
+    "example": "We discuss our plans every evening.",
+    "exampleRu": "Мы обсуждаем наши планы каждый вечер."
+  },
+  {
+    "word": "discussion",
+    "example": "We had a long discussion about the new plan.",
+    "exampleRu": "У нас была долгая беседа о новом плане."
+  },
+  {
+    "word": "view",
+    "example": "The view from our hotel window was beautiful.",
+    "exampleRu": "Вид из окна нашего отеля был прекрасный."
+  },
+  {
+    "word": "idea",
+    "example": "That is a very good idea.",
+    "exampleRu": "Это очень хорошая идея."
+  },
+  {
+    "word": "information",
+    "example": "I need more information about this course.",
+    "exampleRu": "Мне нужно больше информации об этом курсе."
+  },
+  {
+    "word": "signal",
+    "example": "The phone signal was weak in the village.",
+    "exampleRu": "В деревне сигнал телефона был слабым."
+  },
+  {
+    "word": "advice",
+    "example": "My teacher gave me some useful advice.",
+    "exampleRu": "Учитель дал мне несколько полезных советов."
+  },
+  {
+    "word": "suggestion",
+    "example": "Your suggestion sounds good to me.",
+    "exampleRu": "Мне нравится твоё предложение."
+  },
+  {
+    "word": "request",
+    "example": "She sent a polite request for more time.",
+    "exampleRu": "Она отправила вежливую просьбу дать больше времени."
+  },
+  {
+    "word": "offer",
+    "example": "They offered me a cup of tea.",
+    "exampleRu": "Они предложили мне чашку чая."
+  },
+  {
+    "word": "agree",
+    "example": "I agree with you about the film.",
+    "exampleRu": "Я согласен с тобой насчёт фильма."
+  },
+  {
+    "word": "disagree",
+    "example": "I disagree with your plan for Saturday.",
+    "exampleRu": "Я не согласен с твоим планом на субботу."
+  },
+  {
+    "word": "interrupt",
+    "example": "Please do not interrupt me while I am speaking.",
+    "exampleRu": "Пожалуйста, не прерывай меня, пока я говорю."
+  },
+  {
+    "word": "whisper",
+    "example": "She spoke in a whisper so nobody heard.",
+    "exampleRu": "Она говорила шёпотом, чтобы никто не услышал."
+  },
+  {
+    "word": "shout",
+    "example": "I heard a loud shout from the street.",
+    "exampleRu": "Я услышал громкий крик с улицы."
+  },
+  {
+    "word": "silence",
+    "example": "There was a long silence after his question.",
+    "exampleRu": "После его вопроса наступило долгое молчание."
+  },
+  {
+    "word": "voice",
+    "example": "Maria has a soft and pleasant voice.",
+    "exampleRu": "У Марии мягкий и приятный голос."
+  },
+  {
+    "word": "gesture",
+    "example": "He made a small gesture with his hand.",
+    "exampleRu": "Он сделал небольшой жест рукой."
+  },
+  {
+    "word": "body language",
+    "example": "Her body language showed that she was nervous.",
+    "exampleRu": "Её язык тела показывал, что она нервничает."
+  },
+  {
+    "word": "clear",
+    "example": "The teacher gave us clear instructions.",
+    "exampleRu": "Учитель дал нам ясные указания."
+  },
+  {
+    "word": "frank",
+    "example": "To be frank, I do not like this music.",
+    "exampleRu": "Честно говоря, мне не нравится эта музыка."
+  },
+  {
+    "word": "rude",
+    "example": "It is rude to shout at people.",
+    "exampleRu": "Грубо кричать на людей."
+  },
+  {
+    "word": "misunderstand",
+    "example": "Please do not misunderstand what I said yesterday.",
+    "exampleRu": "Пожалуйста, не пойми неправильно то, что я сказал вчера."
+  },
+  {
+    "word": "meaning",
+    "example": "What is the meaning of this word?",
+    "exampleRu": "Какое значение у этого слова?"
+  },
+  {
+    "word": "social life",
+    "example": "My social life got much busier this year.",
+    "exampleRu": "В этом году у меня стало гораздо больше общения."
+  },
+  {
+    "word": "companion",
+    "example": "My dog has been a loyal companion for years.",
+    "exampleRu": "Моя собака была верным товарищем много лет."
+  },
+  {
+    "word": "friendship",
+    "example": "Their friendship started at school many years ago.",
+    "exampleRu": "Их дружба началась в школе много лет назад."
+  },
+  {
+    "word": "costume party",
+    "example": "We are going to a costume party on Friday.",
+    "exampleRu": "В пятницу мы идём на костюмированную вечеринку."
+  },
+  {
+    "word": "gathering",
+    "example": "It was a small family gathering at home.",
+    "exampleRu": "Это было небольшое семейное собрание дома."
+  },
+  {
+    "word": "invitation",
+    "example": "I received an invitation to their wedding last week.",
+    "exampleRu": "На прошлой неделе я получил приглашение на их свадьбу."
+  },
+  {
+    "word": "invite",
+    "example": "We invited all our neighbours to dinner.",
+    "exampleRu": "Мы пригласили всех наших соседей на ужин."
+  },
+  {
+    "word": "guest",
+    "example": "Our first guest arrived at seven.",
+    "exampleRu": "Наш первый гость пришёл в семь."
+  },
+  {
+    "word": "host",
+    "example": "Alex was a kind and generous host.",
+    "exampleRu": "Алекс был добрым и щедрым хозяином."
+  },
+  {
+    "word": "meet",
+    "example": "Let us meet near the station.",
+    "exampleRu": "Давай встретимся возле вокзала."
+  },
+  {
+    "word": "reunion",
+    "example": "Our school reunion happens every five years.",
+    "exampleRu": "Наша встреча выпускников бывает каждые пять лет."
+  },
+  {
+    "word": "date",
+    "example": "What is the date today?",
+    "exampleRu": "Какое сегодня число?"
+  },
+  {
+    "word": "club",
+    "example": "She joined a reading club last month.",
+    "exampleRu": "В прошлом месяце она записалась в книжный клуб."
+  },
+  {
+    "word": "circle of friends",
+    "example": "He has a small circle of friends.",
+    "exampleRu": "У него небольшой круг друзей."
+  },
+  {
+    "word": "crowd",
+    "example": "A large crowd waited outside the stadium.",
+    "exampleRu": "Большая толпа ждала снаружи стадиона."
+  },
+  {
+    "word": "neighbour",
+    "example": "Our neighbour grows beautiful flowers in summer.",
+    "exampleRu": "Наш сосед выращивает красивые цветы летом."
+  },
+  {
+    "word": "colleague",
+    "example": "My colleague helped me finish the report on time.",
+    "exampleRu": "Мой коллега помог мне закончить отчёт вовремя."
+  },
+  {
+    "word": "classmate",
+    "example": "My classmate sits next to me.",
+    "exampleRu": "Мой одноклассник сидит рядом со мной."
+  },
+  {
+    "word": "group",
+    "example": "We walked in a small group.",
+    "exampleRu": "Мы шли небольшой группой."
+  },
+  {
+    "word": "crew",
+    "example": "The whole crew worked hard during the storm.",
+    "exampleRu": "Вся команда усердно работала во время шторма."
+  },
+  {
+    "word": "member",
+    "example": "She became a member of our club.",
+    "exampleRu": "Она стала членом нашего клуба."
+  },
+  {
+    "word": "join",
+    "example": "Would you like to join us?",
+    "exampleRu": "Хочешь присоединиться к нам?"
+  },
+  {
+    "word": "belong",
+    "example": "These keys belong to my brother.",
+    "exampleRu": "Эти ключи принадлежат моему брату."
+  },
+  {
+    "word": "occasion",
+    "example": "This dress is perfect for a special occasion.",
+    "exampleRu": "Это платье идеально подходит для особого случая."
+  },
+  {
+    "word": "celebration",
+    "example": "The celebration lasted until late at night.",
+    "exampleRu": "Празднование продолжалось до поздней ночи."
+  },
+  {
+    "word": "farewell",
+    "example": "We had a warm farewell at the airport.",
+    "exampleRu": "У нас было тёплое прощание в аэропорту."
+  },
+  {
+    "word": "housewarming",
+    "example": "Maria invited us to her housewarming next Saturday.",
+    "exampleRu": "Мария пригласила нас на своё новоселье в следующую субботу."
+  },
+  {
+    "word": "engagement party",
+    "example": "They held an engagement party in the garden.",
+    "exampleRu": "Они устроили вечеринку по случаю помолвки в саду."
+  },
+  {
+    "word": "barbecue",
+    "example": "We had a barbecue in the garden yesterday.",
+    "exampleRu": "Вчера мы устроили барбекю в саду."
+  },
+  {
+    "word": "picnic",
+    "example": "Let us have a picnic by the river.",
+    "exampleRu": "Давай устроим пикник у реки."
+  },
+  {
+    "word": "dinner party",
+    "example": "They organised a dinner party for ten people.",
+    "exampleRu": "Они организовали званый ужин на десять человек."
+  },
+  {
+    "word": "coffee",
+    "example": "I drink coffee every morning before work.",
+    "exampleRu": "Я пью кофе каждое утро перед работой."
+  },
+  {
+    "word": "drink",
+    "example": "Would you like to drink some tea?",
+    "exampleRu": "Хочешь выпить немного чая?"
+  },
+  {
+    "word": "evening out",
+    "example": "We planned a quiet evening out together.",
+    "exampleRu": "Мы планировали вместе провести тихий вечер вне дома."
+  },
+  {
+    "word": "night out",
+    "example": "Every Friday we have a night out with friends.",
+    "exampleRu": "Каждую пятницу мы проводим вечер в городе с друзьями."
+  },
+  {
+    "word": "chat",
+    "example": "We chatted for an hour about everything.",
+    "exampleRu": "Мы болтали целый час обо всём."
+  },
+  {
+    "word": "gossip",
+    "example": "I do not like gossip about other people.",
+    "exampleRu": "Я не люблю сплетни о других людях."
+  },
+  {
+    "word": "hang out",
+    "example": "We often hang out near the park.",
+    "exampleRu": "Мы часто тусуемся возле парка."
+  },
+  {
+    "word": "catch up",
+    "example": "Let us meet tomorrow and catch up properly.",
+    "exampleRu": "Давай встретимся завтра и как следует наверстаем."
+  },
+  {
+    "word": "stay in touch",
+    "example": "My old friends and I stay in touch.",
+    "exampleRu": "Мы с моими старыми друзьями поддерживаем связь."
+  },
+  {
+    "word": "get together",
+    "example": "Let us get together on Sunday afternoon.",
+    "exampleRu": "Наша семья собирается вместе каждое лето."
+  },
+  {
+    "word": "mingle",
+    "example": "Maria loves to mingle with guests at parties.",
+    "exampleRu": "Мария любит общаться с гостями на вечеринках."
+  },
+  {
+    "word": "celebrate",
+    "example": "We will celebrate Anna's birthday at home.",
+    "exampleRu": "Мы будем праздновать день рождения Анны дома."
+  },
+  {
+    "word": "shake hands",
+    "example": "They shake hands when they meet.",
+    "exampleRu": "Они пожимают руки, когда встречаются."
+  },
+  {
+    "word": "welcome",
+    "example": "We welcome all our guests warmly.",
+    "exampleRu": "Мы тепло приветствуем всех наших гостей."
+  },
+  {
+    "word": "thank",
+    "example": "I want to thank you for your help.",
+    "exampleRu": "Я хочу поблагодарить тебя за помощь."
+  },
+  {
+    "word": "greet",
+    "example": "She greets her neighbours every morning.",
+    "exampleRu": "Она приветствует своих соседей каждое утро."
+  },
+  {
+    "word": "manners",
+    "example": "Good manners are important at the table.",
+    "exampleRu": "Хорошие манеры важны за столом."
+  },
+  {
+    "word": "respectful",
+    "example": "Please be respectful when you speak to older people.",
+    "exampleRu": "Пожалуйста, будь почтителен, когда говоришь с пожилыми людьми."
+  },
+  {
+    "word": "welcoming",
+    "example": "Our hosts were warm and welcoming from the start.",
+    "exampleRu": "Наши хозяева были тёплыми и гостеприимными с самого начала."
+  },
+  {
+    "word": "environment",
+    "example": "We must take better care of the environment.",
+    "exampleRu": "Мы должны лучше заботиться об окружающей среде."
+  },
+  {
+    "word": "planet",
+    "example": "Our planet needs clean air and water.",
+    "exampleRu": "Нашей планете нужны чистый воздух и вода."
+  },
+  {
+    "word": "pollution",
+    "example": "Pollution is a big problem in cities.",
+    "exampleRu": "Загрязнение — большая проблема в городах."
+  },
+  {
+    "word": "air pollution",
+    "example": "Air pollution is terrible in big cities.",
+    "exampleRu": "Загрязнение воздуха в больших городах ужасное."
+  },
+  {
+    "word": "water pollution",
+    "example": "Water pollution kills many fish in the river.",
+    "exampleRu": "Загрязнение воды убивает многих рыб в реке."
+  },
+  {
+    "word": "waste",
+    "example": "Do not waste water while you brush your teeth.",
+    "exampleRu": "Не трать воду, пока чистишь зубы."
+  },
+  {
+    "word": "rubbish",
+    "example": "There was a lot of rubbish on the beach.",
+    "exampleRu": "На пляже было много мусора."
+  },
+  {
+    "word": "garbage",
+    "example": "Please take the garbage out tonight.",
+    "exampleRu": "Пожалуйста, вынеси мусор сегодня вечером."
+  },
+  {
+    "word": "litter",
+    "example": "People should not drop litter in the park.",
+    "exampleRu": "Люди не должны бросать мусор в парке."
+  },
+  {
+    "word": "recycle",
+    "example": "We recycle paper, glass and plastic bottles.",
+    "exampleRu": "Мы перерабатываем бумагу, стекло и пластиковые бутылки."
+  },
+  {
+    "word": "recycling",
+    "example": "Recycling helps keep our city clean and green.",
+    "exampleRu": "Переработка помогает держать наш город чистым и зелёным."
+  },
+  {
+    "word": "bin",
+    "example": "The bin near the shop is always full.",
+    "exampleRu": "Бак возле магазина всегда полный."
+  },
+  {
+    "word": "plastic",
+    "example": "I try to use less plastic at home.",
+    "exampleRu": "Я стараюсь использовать дома меньше пластика."
+  },
+  {
+    "word": "paper",
+    "example": "I need some paper for my notes.",
+    "exampleRu": "Мне нужна бумага для моих записей."
+  },
+  {
+    "word": "glass",
+    "example": "Can I have a glass of water?",
+    "exampleRu": "Можно мне стакан воды?"
+  },
+  {
+    "word": "metal",
+    "example": "This old box is made of metal.",
+    "exampleRu": "Эта старая коробка сделана из металла."
+  },
+  {
+    "word": "power",
+    "example": "The storm cut the power in our street.",
+    "exampleRu": "Шторм отключил электричество на нашей улице."
+  },
+  {
+    "word": "renewable",
+    "example": "Solar power is renewable energy.",
+    "exampleRu": "Солнечная энергия — это возобновляемая энергия."
+  },
+  {
+    "word": "solar",
+    "example": "They put solar panels on the roof last year.",
+    "exampleRu": "В прошлом году они поставили солнечные панели на крышу."
+  },
+  {
+    "word": "wind power",
+    "example": "Wind power is cheap and clean.",
+    "exampleRu": "Энергия ветра дешёвая и чистая."
+  },
+  {
+    "word": "electricity",
+    "example": "Our electricity bill was very high last month.",
+    "exampleRu": "Наш счёт за электричество был очень высоким в прошлом месяце."
+  },
+  {
+    "word": "fuel",
+    "example": "The car needs fuel before the long trip.",
+    "exampleRu": "Машине нужно топливо перед долгой поездкой."
+  },
+  {
+    "word": "coal",
+    "example": "This old factory still burns coal in winter.",
+    "exampleRu": "Эта старая фабрика всё ещё сжигает уголь зимой."
+  },
+  {
+    "word": "oil",
+    "example": "Please add some oil to the salad.",
+    "exampleRu": "Пожалуйста, добавь немного масла в салат."
+  },
+  {
+    "word": "gas",
+    "example": "Our flat uses gas for cooking.",
+    "exampleRu": "В нашей квартире газ используется для готовки."
+  },
+  {
+    "word": "climate change",
+    "example": "Climate change is affecting weather around the world.",
+    "exampleRu": "Изменение климата влияет на погоду во всём мире."
+  },
+  {
+    "word": "global warming",
+    "example": "Global warming makes summers hotter every year.",
+    "exampleRu": "Глобальное потепление делает лето жарче каждый год."
+  },
+  {
+    "word": "greenhouse",
+    "example": "My grandmother grows tomatoes in a small greenhouse.",
+    "exampleRu": "Моя бабушка выращивает помидоры в маленькой оранжерее."
+  },
+  {
+    "word": "emission",
+    "example": "The emission of gases from cars is a problem.",
+    "exampleRu": "Выброс газов из машин — это проблема."
+  },
+  {
+    "word": "carbon",
+    "example": "Trees and plants take carbon out of the air.",
+    "exampleRu": "Деревья и растения забирают углерод из воздуха."
+  },
+  {
+    "word": "footprint",
+    "example": "I saw a small footprint in the wet sand.",
+    "exampleRu": "Я увидел маленький след на мокром песке."
+  },
+  {
+    "word": "rainforest",
+    "example": "Many rare animals live in this warm rainforest.",
+    "exampleRu": "Многие редкие животные живут в этом тёплом дождевом лесу."
+  },
+  {
+    "word": "deforestation",
+    "example": "Deforestation destroys the homes of many wild animals.",
+    "exampleRu": "Вырубка лесов уничтожает дома многих диких животных."
+  },
+  {
+    "word": "endangered",
+    "example": "These beautiful birds are endangered now.",
+    "exampleRu": "Эти красивые птицы сейчас под угрозой исчезновения."
+  },
+  {
+    "word": "extinct",
+    "example": "These huge animals became extinct millions of years ago.",
+    "exampleRu": "Эти огромные животные вымерли миллионы лет назад."
+  },
+  {
+    "word": "species",
+    "example": "This species of bird lives only in Africa.",
+    "exampleRu": "Этот вид птиц живёт только в Африке."
+  },
+  {
+    "word": "biodiversity",
+    "example": "The forest is rich in biodiversity.",
+    "exampleRu": "Лес богат биоразнообразием."
+  },
+  {
+    "word": "habitat",
+    "example": "The forest is a natural habitat for bears.",
+    "exampleRu": "Лес — естественная среда обитания для медведей."
+  },
+  {
+    "word": "ecosystem",
+    "example": "Pollution can damage the whole ecosystem of a river.",
+    "exampleRu": "Загрязнение может повредить всю экосистему реки."
+  },
+  {
+    "word": "protect",
+    "example": "We must protect wild animals and their homes.",
+    "exampleRu": "Мы должны защищать диких животных и их дома."
+  },
+  {
+    "word": "protection",
+    "example": "The old forest needs protection from new roads.",
+    "exampleRu": "Старый лес нуждается в защите от новых дорог."
+  },
+  {
+    "word": "preserve",
+    "example": "We must preserve this old forest for children.",
+    "exampleRu": "Мы должны сохранить этот старый лес для детей."
+  },
+  {
+    "word": "save water",
+    "example": "We should save water in the kitchen.",
+    "exampleRu": "Нам следует экономить воду на кухне."
+  },
+  {
+    "word": "plant trees",
+    "example": "Children plant trees near the school every spring.",
+    "exampleRu": "Дети сажают деревья возле школы каждую весну."
+  },
+  {
+    "word": "clean up",
+    "example": "Let us clean up the park after the picnic.",
+    "exampleRu": "Давай уберём парк после пикника."
+  },
+  {
+    "word": "green",
+    "example": "My favourite colour is dark green.",
+    "exampleRu": "Мой любимый цвет — тёмно-зелёный."
+  },
+  {
+    "word": "eco-friendly",
+    "example": "This bag is cheap and eco-friendly.",
+    "exampleRu": "Эта сумка дешёвая и экологичная."
+  },
+  {
+    "word": "sustainable",
+    "example": "We need sustainable ways to grow our food.",
+    "exampleRu": "Нам нужны устойчивые способы выращивать еду."
+  },
+  {
+    "word": "harm",
+    "example": "Too much noise can harm your ears.",
+    "exampleRu": "Слишком сильный шум может навредить твоим ушам."
+  },
+  {
+    "word": "natural resource",
+    "example": "Clean water is our most important natural resource.",
+    "exampleRu": "Чистая вода — наш самый важный природный ресурс."
+  },
+  {
+    "word": "society",
+    "example": "Older people play an important role in society.",
+    "exampleRu": "Пожилые люди играют важную роль в обществе."
+  },
+  {
+    "word": "people",
+    "example": "Many people walk in the park.",
+    "exampleRu": "Много людей гуляет в парке."
+  },
+  {
+    "word": "person",
+    "example": "She is a very kind person.",
+    "exampleRu": "Она очень добрый человек."
+  },
+  {
+    "word": "community",
+    "example": "The whole community helped build the new school.",
+    "exampleRu": "Вся община помогла построить новую школу."
+  },
+  {
+    "word": "population",
+    "example": "The population of our town is growing.",
+    "exampleRu": "Население нашего города растёт."
+  },
+  {
+    "word": "culture",
+    "example": "Food is an important part of culture.",
+    "exampleRu": "Еда — важная часть культуры."
+  },
+  {
+    "word": "tradition",
+    "example": "This old tradition is still alive today.",
+    "exampleRu": "Эта старая традиция жива до сих пор."
+  },
+  {
+    "word": "custom",
+    "example": "It is a local custom to eat late.",
+    "exampleRu": "Здесь местный обычай — есть поздно."
+  },
+  {
+    "word": "religion",
+    "example": "Religion plays an important role in her life.",
+    "exampleRu": "Религия играет важную роль в её жизни."
+  },
+  {
+    "word": "government",
+    "example": "The government plans to build new hospitals.",
+    "exampleRu": "Правительство планирует построить новые больницы."
+  },
+  {
+    "word": "law",
+    "example": "Everyone must follow the law in this country.",
+    "exampleRu": "В этой стране все должны соблюдать закон."
+  },
+  {
+    "word": "rule",
+    "example": "Our school has one simple rule.",
+    "exampleRu": "В нашей школе есть одно простое правило."
+  },
+  {
+    "word": "right",
+    "example": "You are right about the time.",
+    "exampleRu": "Ты прав насчёт времени."
+  },
+  {
+    "word": "duty",
+    "example": "It is our duty to help each other.",
+    "exampleRu": "Наш долг — помогать друг другу."
+  },
+  {
+    "word": "freedom",
+    "example": "Artists need freedom to create new things.",
+    "exampleRu": "Художникам нужна свобода, чтобы создавать новое."
+  },
+  {
+    "word": "equality",
+    "example": "Everyone in our team believes in equality at work.",
+    "exampleRu": "Каждый в нашей команде верит в равенство на работе."
+  },
+  {
+    "word": "justice",
+    "example": "The young lawyer spoke about justice and fairness.",
+    "exampleRu": "Молодой адвокат говорил о справедливости и честности."
+  },
+  {
+    "word": "democracy",
+    "example": "In a democracy people can share their opinions.",
+    "exampleRu": "В демократии люди могут высказывать своё мнение."
+  },
+  {
+    "word": "election",
+    "example": "Our town holds a local election every four years.",
+    "exampleRu": "Наш город проводит местные выборы каждые четыре года."
+  },
+  {
+    "word": "vote",
+    "example": "Every vote counts in our club.",
+    "exampleRu": "Каждый голос важен в нашем клубе."
+  },
+  {
+    "word": "president",
+    "example": "The president of our club spoke first at dinner.",
+    "exampleRu": "Президент нашего клуба выступил первым на ужине."
+  },
+  {
+    "word": "prime minister",
+    "example": "The prime minister visited our town last week.",
+    "exampleRu": "Премьер-министр посетил наш город на прошлой неделе."
+  },
+  {
+    "word": "parliament",
+    "example": "The parliament building stands in the city centre.",
+    "exampleRu": "Здание парламента стоит в центре города."
+  },
+  {
+    "word": "politician",
+    "example": "A young politician answered our questions for an hour.",
+    "exampleRu": "Молодой политик отвечал на наши вопросы целый час."
+  },
+  {
+    "word": "policy",
+    "example": "The company changed its holiday policy last month.",
+    "exampleRu": "В прошлом месяце компания изменила политику отпусков."
+  },
+  {
+    "word": "resident",
+    "example": "Every resident here knows this old park well.",
+    "exampleRu": "Каждый житель здесь хорошо знает этот старый парк."
+  },
+  {
+    "word": "immigration",
+    "example": "Immigration has changed this city in many ways.",
+    "exampleRu": "Иммиграция изменила этот город во многих отношениях."
+  },
+  {
+    "word": "immigrant",
+    "example": "My new neighbour is an immigrant from Italy.",
+    "exampleRu": "Мой новый сосед — иммигрант из Италии."
+  },
+  {
+    "word": "refugee",
+    "example": "The refugee family now lives in our street.",
+    "exampleRu": "Семья беженцев теперь живёт на нашей улице."
+  },
+  {
+    "word": "poverty",
+    "example": "Poverty is a serious problem in many countries.",
+    "exampleRu": "Бедность — серьёзная проблема во многих странах."
+  },
+  {
+    "word": "wealth",
+    "example": "His wealth did not make him happy.",
+    "exampleRu": "Его богатство не сделало его счастливым."
+  },
+  {
+    "word": "schooling",
+    "example": "Her schooling started when she was six.",
+    "exampleRu": "Её обучение в школе началось, когда ей было шесть."
+  },
+  {
+    "word": "healthcare",
+    "example": "Every child in our country has free healthcare.",
+    "exampleRu": "Каждый ребёнок в нашей стране имеет бесплатное медицинское обслуживание."
+  },
+  {
+    "word": "offence",
+    "example": "She took no offence at his honest joke.",
+    "exampleRu": "Она не обиделась на его честную шутку."
+  },
+  {
+    "word": "criminal",
+    "example": "The police caught the criminal near the station.",
+    "exampleRu": "Полиция поймала преступника возле вокзала."
+  },
+  {
+    "word": "police",
+    "example": "The police arrived ten minutes after the call.",
+    "exampleRu": "Полиция приехала через десять минут после звонка."
+  },
+  {
+    "word": "prison",
+    "example": "The thief spent almost two years in prison.",
+    "exampleRu": "Вор провёл в тюрьме почти два года."
+  },
+  {
+    "word": "court",
+    "example": "They played tennis on the court.",
+    "exampleRu": "Они играли в теннис на корте."
+  },
+  {
+    "word": "judge",
+    "example": "Please do not judge people by clothes.",
+    "exampleRu": "Пожалуйста, не суди людей по одежде."
+  },
+  {
+    "word": "lawyer",
+    "example": "The lawyer read the papers very carefully.",
+    "exampleRu": "Адвокат очень внимательно прочитал бумаги."
+  },
+  {
+    "word": "punishment",
+    "example": "The punishment for littering is a small fine.",
+    "exampleRu": "Наказание за мусор — небольшой штраф."
+  },
+  {
+    "word": "fine",
+    "example": "I feel fine after a good sleep.",
+    "exampleRu": "Я чувствую себя прекрасно после хорошего сна."
+  },
+  {
+    "word": "welfare",
+    "example": "The team looks after the welfare of children.",
+    "exampleRu": "Команда заботится о благополучии детей."
+  },
+  {
+    "word": "civic",
+    "example": "She joined a civic group in her town.",
+    "exampleRu": "Она присоединилась к общественной группе в своём городе."
+  },
+  {
+    "word": "individual",
+    "example": "Each individual student gets a personal study plan.",
+    "exampleRu": "Каждый отдельный студент получает личный учебный план."
+  },
+  {
+    "word": "volunteer",
+    "example": "I volunteer at the animal shelter on Sundays.",
+    "exampleRu": "По воскресеньям я работаю волонтёром в приюте для животных."
+  },
+  {
+    "word": "charity",
+    "example": "They gave old clothes to a local charity.",
+    "exampleRu": "Они отдали старую одежду местной благотворительной организации."
+  },
+  {
+    "word": "human rights",
+    "example": "The school teaches children about human rights.",
+    "exampleRu": "В школе детей учат правам человека."
+  },
+  {
+    "word": "standard of living",
+    "example": "The standard of living has improved since then.",
+    "exampleRu": "Уровень жизни с тех пор улучшился."
+  },
+  {
+    "word": "social problem",
+    "example": "Homelessness is a growing social problem in big cities.",
+    "exampleRu": "Бездомность — растущая социальная проблема в больших городах."
+  },
+  {
+    "word": "news",
+    "example": "I watch the news every evening.",
+    "exampleRu": "Я смотрю новости каждый вечер."
+  },
+  {
+    "word": "tabloid",
+    "example": "This tabloid writes about famous people every day.",
+    "exampleRu": "Эта бульварная газета пишет о знаменитостях каждый день."
+  },
+  {
+    "word": "article",
+    "example": "I read an interesting article about dogs.",
+    "exampleRu": "Я прочитал интересную статью о собаках."
+  },
+  {
+    "word": "headline",
+    "example": "The headline on the front page surprised me.",
+    "exampleRu": "Заголовок на первой полосе удивил меня."
+  },
+  {
+    "word": "report",
+    "example": "The report about the accident was short.",
+    "exampleRu": "Отчёт о происшествии был коротким."
+  },
+  {
+    "word": "reporter",
+    "example": "A young reporter asked us three questions.",
+    "exampleRu": "Молодой репортёр задал нам три вопроса."
+  },
+  {
+    "word": "journalist",
+    "example": "The journalist interviewed Maria about her new book.",
+    "exampleRu": "Журналист взял у Марии интервью о её новой книге."
+  },
+  {
+    "word": "editor",
+    "example": "The editor read my article before lunch.",
+    "exampleRu": "Редактор прочитал мою статью до обеда."
+  },
+  {
+    "word": "story",
+    "example": "Grandma tells us a story every night.",
+    "exampleRu": "Бабушка рассказывает нам историю каждый вечер."
+  },
+  {
+    "word": "interview",
+    "example": "I have an interview with Alex today.",
+    "exampleRu": "Сегодня у меня беседа с Алексом."
+  },
+  {
+    "word": "witness",
+    "example": "Two neighbours witnessed the small accident on Friday.",
+    "exampleRu": "Два соседа были свидетелями небольшой аварии в пятницу."
+  },
+  {
+    "word": "press",
+    "example": "Please do not press the red button on the machine.",
+    "exampleRu": "Пожалуйста, не нажимай красную кнопку на машине."
+  },
+  {
+    "word": "journalism",
+    "example": "My cousin studies journalism at a big university.",
+    "exampleRu": "Моя двоюродная сестра изучает журналистику в большом университете."
+  },
+  {
+    "word": "news agency",
+    "example": "The news agency sent a short report.",
+    "exampleRu": "Информационное агентство прислало короткий отчёт."
+  },
+  {
+    "word": "correspondent",
+    "example": "Our correspondent works in the north of the country.",
+    "exampleRu": "Наш корреспондент работает на севере страны."
+  },
+  {
+    "word": "newsreader",
+    "example": "The newsreader on channel one spoke slowly and clearly.",
+    "exampleRu": "Ведущий новостей на первом канале говорил медленно и чётко."
+  },
+  {
+    "word": "bulletin",
+    "example": "We heard a short news bulletin at nine.",
+    "exampleRu": "В девять мы услышали короткую сводку новостей."
+  },
+  {
+    "word": "exclusive",
+    "example": "The newspaper published an exclusive story about the film.",
+    "exampleRu": "Газета опубликовала эксклюзивный материал о фильме."
+  },
+  {
+    "word": "breaking news",
+    "example": "Breaking news appeared on the screen at noon.",
+    "exampleRu": "В полдень на экране появились срочные новости."
+  },
+  {
+    "word": "front page",
+    "example": "Her photo was on the front page.",
+    "exampleRu": "Её фотография была на первой полосе."
+  },
+  {
+    "word": "column",
+    "example": "The letters are in the left column.",
+    "exampleRu": "Буквы находятся в левой графе."
+  },
+  {
+    "word": "issue",
+    "example": "The new issue of the magazine arrived.",
+    "exampleRu": "Пришёл новый выпуск журнала."
+  },
+  {
+    "word": "edition",
+    "example": "The evening edition of the paper sells quickly.",
+    "exampleRu": "Вечернее издание газеты быстро раскупают."
+  },
+  {
+    "word": "publish",
+    "example": "They publish a new magazine every month.",
+    "exampleRu": "Они публикуют новый журнал каждый месяц."
+  },
+  {
+    "word": "print",
+    "example": "We print two hundred copies every week.",
+    "exampleRu": "Мы печатаем двести экземпляров каждую неделю."
+  },
+  {
+    "word": "cover",
+    "example": "The cover of the book is red.",
+    "exampleRu": "Обложка книги красная."
+  },
+  {
+    "word": "editorial",
+    "example": "The editorial on the last page was interesting.",
+    "exampleRu": "Передовая статья на последней странице была интересной."
+  },
+  {
+    "word": "opinion",
+    "example": "In my opinion, this film is boring.",
+    "exampleRu": "По моему мнению, этот фильм скучный."
+  },
+  {
+    "word": "fact",
+    "example": "It is a fact that water boils.",
+    "exampleRu": "Это факт, что вода кипит."
+  },
+  {
+    "word": "truth",
+    "example": "Please tell me the truth about yesterday.",
+    "exampleRu": "Пожалуйста, расскажи мне правду о вчерашнем дне."
+  },
+  {
+    "word": "rumour",
+    "example": "A strange rumour spread through the office quickly.",
+    "exampleRu": "Странный слух быстро распространился по офису."
+  },
+  {
+    "word": "scandal",
+    "example": "The small scandal surprised everyone in the office.",
+    "exampleRu": "Небольшой скандал удивил всех в офисе."
+  },
+  {
+    "word": "event",
+    "example": "The big event starts at nine.",
+    "exampleRu": "Большое событие начинается в девять."
+  },
+  {
+    "word": "incident",
+    "example": "The police reported a small incident near school.",
+    "exampleRu": "Полиция сообщила о небольшом инциденте возле школы."
+  },
+  {
+    "word": "accident",
+    "example": "There was a small accident on the road.",
+    "exampleRu": "На дороге произошла небольшая авария."
+  },
+  {
+    "word": "crime",
+    "example": "The crime rate in our town is low.",
+    "exampleRu": "Уровень преступности в нашем городе низкий."
+  },
+  {
+    "word": "politics",
+    "example": "My older brother studies politics at a big university.",
+    "exampleRu": "Мой старший брат изучает политику в большом университете."
+  },
+  {
+    "word": "economy",
+    "example": "The economy of our region is growing slowly.",
+    "exampleRu": "Экономика нашего региона растёт медленно."
+  },
+  {
+    "word": "sport news",
+    "example": "I watch sport news after dinner.",
+    "exampleRu": "Я смотрю спортивные новости после ужина."
+  },
+  {
+    "word": "crossword",
+    "example": "Grandpa solves the crossword in the newspaper daily.",
+    "exampleRu": "Дедушка каждый день решает кроссворд в газете."
+  },
+  {
+    "word": "local news",
+    "example": "Local news is on page five.",
+    "exampleRu": "Местные новости на пятой странице."
+  },
+  {
+    "word": "world news",
+    "example": "World news fills the first three pages.",
+    "exampleRu": "Мировые новости занимают первые три страницы."
+  },
+  {
+    "word": "monthly",
+    "example": "We have a monthly meeting at the office.",
+    "exampleRu": "У нас ежемесячное собрание в офисе."
+  },
+  {
+    "word": "weekly",
+    "example": "She writes a weekly letter to her grandmother.",
+    "exampleRu": "Она пишет еженедельное письмо своей бабушке."
+  },
+  {
+    "word": "newsletter",
+    "example": "The school newsletter comes out every Friday morning.",
+    "exampleRu": "Школьная новостная рассылка выходит каждое утро в пятницу."
+  },
+  {
+    "word": "subscription",
+    "example": "My subscription to the magazine ends in May.",
+    "exampleRu": "Моя подписка на журнал заканчивается в мае."
+  },
+  {
+    "word": "announcement",
+    "example": "The head teacher made an announcement this morning.",
+    "exampleRu": "Директор сделал объявление сегодня утром."
+  },
+  {
+    "word": "press conference",
+    "example": "The team held a press conference after the match.",
+    "exampleRu": "После матча команда провела пресс-конференцию."
+  },
+  {
+    "word": "objective",
+    "example": "Our main objective is to finish the project.",
+    "exampleRu": "Наша главная цель — закончить проект."
+  },
+  {
+    "word": "reliable",
+    "example": "We need a reliable car for long trips.",
+    "exampleRu": "Нам нужна надёжная машина для долгих поездок."
+  },
+  {
+    "word": "media",
+    "example": "The local media reported the story very quickly.",
+    "exampleRu": "Местные СМИ очень быстро сообщили эту историю."
+  },
+  {
+    "word": "press release",
+    "example": "The company sent a short press release.",
+    "exampleRu": "Компания прислала короткий пресс-релиз."
+  },
+  {
+    "word": "radio",
+    "example": "We listen to the radio in the car.",
+    "exampleRu": "Мы слушаем радио в машине."
+  },
+  {
+    "word": "newspaper",
+    "example": "My father reads a newspaper every morning.",
+    "exampleRu": "Мой отец читает газету каждое утро."
+  },
+  {
+    "word": "magazine",
+    "example": "She bought a magazine about animals.",
+    "exampleRu": "Она купила журнал о животных."
+  },
+  {
+    "word": "internet",
+    "example": "I found this recipe on the internet.",
+    "exampleRu": "Я нашёл этот рецепт в интернете."
+  },
+  {
+    "word": "portal",
+    "example": "The city portal has useful information for residents.",
+    "exampleRu": "На городском портале есть полезная информация для жителей."
+  },
+  {
+    "word": "social media",
+    "example": "She shares her photos on social media.",
+    "exampleRu": "Она делится своими фотографиями в социальных сетях."
+  },
+  {
+    "word": "blog",
+    "example": "He writes a travel blog about small towns.",
+    "exampleRu": "Он ведёт блог о путешествиях по маленьким городкам."
+  },
+  {
+    "word": "documentary",
+    "example": "We watched a documentary about wild animals yesterday.",
+    "exampleRu": "Вчера мы посмотрели документальный фильм о диких животных."
+  },
+  {
+    "word": "video",
+    "example": "This video is about my cat.",
+    "exampleRu": "Это видео о моём коте."
+  },
+  {
+    "word": "channel",
+    "example": "This TV channel shows old films every evening.",
+    "exampleRu": "Этот телеканал показывает старые фильмы каждый вечер."
+  },
+  {
+    "word": "sitcom",
+    "example": "We watched a funny sitcom together after dinner.",
+    "exampleRu": "После ужина мы вместе посмотрели смешной ситком."
+  },
+  {
+    "word": "prime time",
+    "example": "The show starts at prime time tonight.",
+    "exampleRu": "Шоу начинается в прайм-тайм сегодня вечером."
+  },
+  {
+    "word": "advertisement",
+    "example": "I saw a funny advertisement for coffee.",
+    "exampleRu": "Я увидел смешную рекламу кофе."
+  },
+  {
+    "word": "advertising",
+    "example": "Good advertising helps small shops sell more.",
+    "exampleRu": "Хорошая реклама помогает маленьким магазинам продавать больше."
+  },
+  {
+    "word": "commercial",
+    "example": "The commercial part of the film was short.",
+    "exampleRu": "Коммерческая часть фильма была короткой."
+  },
+  {
+    "word": "poster",
+    "example": "There is a poster on the wall.",
+    "exampleRu": "На стене есть плакат."
+  },
+  {
+    "word": "billboard",
+    "example": "A huge billboard stands beside the main road.",
+    "exampleRu": "Огромный рекламный щит стоит у главной дороги."
+  },
+  {
+    "word": "campaign",
+    "example": "They started a campaign to save the park.",
+    "exampleRu": "Они начали кампанию по спасению парка."
+  },
+  {
+    "word": "logo",
+    "example": "The new logo of our shop looks simple.",
+    "exampleRu": "Новый логотип нашего магазина выглядит просто."
+  },
+  {
+    "word": "audience",
+    "example": "The audience clapped loudly at the end.",
+    "exampleRu": "Публика громко хлопала в конце."
+  },
+  {
+    "word": "viewer",
+    "example": "Every viewer can send a question to the studio.",
+    "exampleRu": "Каждый зритель может отправить вопрос в студию."
+  },
+  {
+    "word": "listener",
+    "example": "The radio listener called and asked for a song.",
+    "exampleRu": "Слушатель радио позвонил и попросил песню."
+  },
+  {
+    "word": "reader",
+    "example": "The reader sent a letter to the editor.",
+    "exampleRu": "Читатель отправил письмо редактору."
+  },
+  {
+    "word": "subscriber",
+    "example": "Every new subscriber receives the magazine by post.",
+    "exampleRu": "Каждый новый подписчик получает журнал по почте."
+  },
+  {
+    "word": "follower",
+    "example": "She has a thousand followers on her blog.",
+    "exampleRu": "У неё тысяча подписчиков в её блоге."
+  },
+  {
+    "word": "influencer",
+    "example": "A popular influencer recommended this simple skin cream.",
+    "exampleRu": "Популярный блогер порекомендовал этот простой крем для кожи."
+  },
+  {
+    "word": "public figure",
+    "example": "A public figure must be careful with words.",
+    "exampleRu": "Публичный человек должен быть осторожен со словами."
+  },
+  {
+    "word": "content",
+    "example": "The content of the article was very useful.",
+    "exampleRu": "Содержание статьи было очень полезным."
+  },
+  {
+    "word": "binge-watch",
+    "example": "We binge-watch films on rainy weekends.",
+    "exampleRu": "Мы смотрим фильмы запоем в дождливые выходные."
+  },
+  {
+    "word": "broadcast",
+    "example": "The broadcast of the match starts at eight.",
+    "exampleRu": "Трансляция матча начинается в восемь."
+  },
+  {
+    "word": "live",
+    "example": "My grandparents live in a village.",
+    "exampleRu": "Мои бабушка и дедушка живут в деревне."
+  },
+  {
+    "word": "record",
+    "example": "I record my lessons on my phone.",
+    "exampleRu": "Я записываю свои уроки на телефон."
+  },
+  {
+    "word": "edit",
+    "example": "I need an hour to edit this video.",
+    "exampleRu": "Мне нужен час, чтобы отредактировать это видео."
+  },
+  {
+    "word": "repost",
+    "example": "I reposted her photo this morning.",
+    "exampleRu": "Я сделал репост её фотографии сегодня утром."
+  },
+  {
+    "word": "newsfeed",
+    "example": "My newsfeed is full of funny videos.",
+    "exampleRu": "Моя лента новостей полна смешных видео."
+  },
+  {
+    "word": "spread",
+    "example": "Good news can spread very fast.",
+    "exampleRu": "Хорошие новости могут распространяться очень быстро."
+  },
+  {
+    "word": "reaction",
+    "example": "Her reaction to the surprise was very funny.",
+    "exampleRu": "Её реакция на сюрприз была очень смешной."
+  },
+  {
+    "word": "caption",
+    "example": "The short caption under the photo explained everything.",
+    "exampleRu": "Короткая подпись под фотографией всё объясняла."
+  },
+  {
+    "word": "review",
+    "example": "I read a review of that film.",
+    "exampleRu": "Я прочитал обзор того фильма."
+  },
+  {
+    "word": "rating",
+    "example": "The film has a high rating online.",
+    "exampleRu": "У фильма высокий рейтинг в интернете."
+  },
+  {
+    "word": "trending",
+    "example": "That video is trending on social media today.",
+    "exampleRu": "Это видео сегодня в тренде в социальных сетях."
+  },
+  {
+    "word": "viral",
+    "example": "The funny video went viral in one night.",
+    "exampleRu": "Смешное видео стало вирусным за одну ночь."
+  },
+  {
+    "word": "clickbait",
+    "example": "This headline looks like clickbait to me.",
+    "exampleRu": "Этот заголовок кажется мне кликбейтом."
+  },
+  {
+    "word": "source",
+    "example": "My source told me about the concert.",
+    "exampleRu": "Мой источник рассказал мне о концерте."
+  },
+  {
+    "word": "target",
+    "example": "The company wants to target young families.",
+    "exampleRu": "Компания хочет ориентироваться на молодые семьи."
+  },
+  {
+    "word": "coverage",
+    "example": "The match got wide media coverage in our town.",
+    "exampleRu": "Матч получил широкое освещение в СМИ в нашем городе."
+  },
+  {
+    "word": "media outlet",
+    "example": "Each media outlet reported the story differently.",
+    "exampleRu": "Каждое СМИ рассказало эту историю по-своему."
+  },
+  {
+    "word": "feedback",
+    "example": "Please send me your feedback about the lesson.",
+    "exampleRu": "Пожалуйста, пришли мне свой отзыв о занятии."
+  },
+  {
+    "word": "business",
+    "example": "My uncle runs a small business.",
+    "exampleRu": "Мой дядя ведёт небольшой бизнес."
+  },
+  {
+    "word": "enterprise",
+    "example": "Their small enterprise makes wooden toys for children.",
+    "exampleRu": "Их небольшое предприятие делает деревянные игрушки для детей."
+  },
+  {
+    "word": "firm",
+    "example": "She works for a large firm in the centre.",
+    "exampleRu": "Она работает в крупной фирме в центре."
+  },
+  {
+    "word": "corporation",
+    "example": "A big corporation bought our small factory last year.",
+    "exampleRu": "В прошлом году большая корпорация купила нашу маленькую фабрику."
+  },
+  {
+    "word": "start-up",
+    "example": "Two students started a small start-up last year.",
+    "exampleRu": "Два студента основали небольшой стартап в прошлом году."
+  },
+  {
+    "word": "entrepreneur",
+    "example": "Our neighbour is a young and successful entrepreneur.",
+    "exampleRu": "Наш сосед — молодой и успешный предприниматель."
+  },
+  {
+    "word": "owner",
+    "example": "The owner of the shop is friendly.",
+    "exampleRu": "Владелец магазина дружелюбный."
+  },
+  {
+    "word": "founder",
+    "example": "The founder of the company spoke to us.",
+    "exampleRu": "Основатель компании поговорил с нами."
+  },
+  {
+    "word": "associate",
+    "example": "She is an associate editor at the magazine.",
+    "exampleRu": "Она помощник редактора в этом журнале."
+  },
+  {
+    "word": "shareholder",
+    "example": "Every shareholder received a short report this morning.",
+    "exampleRu": "Каждый акционер получил короткий отчёт сегодня утром."
+  },
+  {
+    "word": "executive",
+    "example": "A senior executive answered our questions very honestly.",
+    "exampleRu": "Старший руководитель ответил на наши вопросы очень честно."
+  },
+  {
+    "word": "chairman",
+    "example": "The chairman opened the meeting at ten.",
+    "exampleRu": "Председатель открыл собрание в десять."
+  },
+  {
+    "word": "workforce",
+    "example": "Half of our workforce works from home now.",
+    "exampleRu": "Половина нашего персонала теперь работает из дома."
+  },
+  {
+    "word": "personnel",
+    "example": "The personnel department hired two new workers today.",
+    "exampleRu": "Отдел кадров сегодня нанял двух новых работников."
+  },
+  {
+    "word": "department",
+    "example": "She works in the sales department of our company.",
+    "exampleRu": "Она работает в отделе продаж нашей компании."
+  },
+  {
+    "word": "headquarters",
+    "example": "Our headquarters is in a quiet old building.",
+    "exampleRu": "Наш главный офис находится в тихом старом здании."
+  },
+  {
+    "word": "branch",
+    "example": "The bank opened a new branch here.",
+    "exampleRu": "Банк открыл здесь новый филиал."
+  },
+  {
+    "word": "factory",
+    "example": "My father works in a car factory.",
+    "exampleRu": "Мой отец работает на автомобильном заводе."
+  },
+  {
+    "word": "product",
+    "example": "This new product sells very well.",
+    "exampleRu": "Этот новый продукт очень хорошо продаётся."
+  },
+  {
+    "word": "service",
+    "example": "The service in that small cafe was excellent.",
+    "exampleRu": "Обслуживание в том маленьком кафе было отличным."
+  },
+  {
+    "word": "consumer",
+    "example": "Every consumer wants clear and honest information about prices.",
+    "exampleRu": "Каждый потребитель хочет ясную и честную информацию о ценах."
+  },
+  {
+    "word": "client",
+    "example": "Our client asked for a shorter report again.",
+    "exampleRu": "Наш клиент снова попросил более короткий отчёт."
+  },
+  {
+    "word": "supplier",
+    "example": "Our supplier delivers fresh bread every single morning.",
+    "exampleRu": "Наш поставщик привозит свежий хлеб каждое утро."
+  },
+  {
+    "word": "demand",
+    "example": "Some customers demand a lower price for delivery.",
+    "exampleRu": "Некоторые покупатели требуют более низкую цену за доставку."
+  },
+  {
+    "word": "rivalry",
+    "example": "The old rivalry between the two teams continues.",
+    "exampleRu": "Старое соперничество между двумя командами продолжается."
+  },
+  {
+    "word": "competitor",
+    "example": "Our main competitor lowered its prices last month.",
+    "exampleRu": "В прошлом месяце наш главный конкурент снизил цены."
+  },
+  {
+    "word": "profit",
+    "example": "The small shop made a good profit this year.",
+    "exampleRu": "В этом году маленький магазин получил хорошую прибыль."
+  },
+  {
+    "word": "loss",
+    "example": "The company reported a small loss last year.",
+    "exampleRu": "В прошлом году компания сообщила о небольшом убытке."
+  },
+  {
+    "word": "revenue",
+    "example": "Our revenue grew slowly during the last year.",
+    "exampleRu": "В течение прошлого года наш доход медленно рос."
+  },
+  {
+    "word": "cost",
+    "example": "The tickets cost twenty pounds each.",
+    "exampleRu": "Билеты стоят двадцать фунтов каждый."
+  },
+  {
+    "word": "margin",
+    "example": "The company works on a very small margin.",
+    "exampleRu": "Компания работает с очень маленькой маржой."
+  },
+  {
+    "word": "budget",
+    "example": "Our budget for the party is small.",
+    "exampleRu": "Наш бюджет на вечеринку небольшой."
+  },
+  {
+    "word": "investment",
+    "example": "This old house was a good investment for them.",
+    "exampleRu": "Этот старый дом был для них хорошим вложением."
+  },
+  {
+    "word": "investor",
+    "example": "The investor asked many questions about the plan.",
+    "exampleRu": "Инвестор задал много вопросов о плане."
+  },
+  {
+    "word": "funding",
+    "example": "The school needs more funding for new books.",
+    "exampleRu": "Школе нужно больше финансирования на новые книги."
+  }
+]

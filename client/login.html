@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="English Path — личная платформа изучения английского A1 → B1.">
+  <title>Вход — English Path</title>
+  <link rel="stylesheet" href="/css/variables.css">
+  <link rel="stylesheet" href="/css/reset.css">
+  <link rel="stylesheet" href="/css/global.css">
+  <link rel="stylesheet" href="/css/components.css">
+  <link rel="stylesheet" href="/css/pages/auth.css">
+  <script src="/js/theme-init.js"></script>
+</head>
+<body class="auth-page">
+  <aside class="auth-aside">
+    <a class="auth-brand" href="/">
+      <span class="brand-mark">E</span>
+      <span class="brand-text"><strong>English Path</strong><span>A1 → B1</span></span>
+    </a>
+    <div class="auth-quote">
+      <span class="eyebrow" style="color:#b9e6d2">Личная школа английского</span>
+      <h1>Каждый день — маленький шаг к B1.</h1>
+      <p>Грамматика, слова, видео, аудирование и разговорная практика в одном месте. Без случайных материалов и потерянного прогресса.</p>
+      <div class="auth-points">
+        <span>34 недели</span><span>1900 слов</span><span>видео</span><span>тренажёр слов</span><span>статистика</span>
+      </div>
+    </div>
+    <div class="auth-stats">
+      <div><strong>65</strong><span>тем грамматики</span></div>
+      <div><strong>300+</strong><span>упражнений</span></div>
+      <div><strong>1</strong><span>понятный маршрут</span></div>
+    </div>
+  </aside>
+
+  <main class="auth-main">
+    <div class="auth-card">
+      <a class="back-link" href="/"><i data-lucide="arrow-left" style="width:15px;height:15px"></i> На главную</a>
+      <h2>С возвращением</h2>
+      <p>Продолжите с того места, где остановились.</p>
+
+      <form class="auth-form" id="login-form" novalidate>
+        <div class="alert alert-danger form-alert" role="alert"></div>
+        <div class="field">
+          <label for="email">Email</label>
+          <div class="input-group">
+            <i data-lucide="mail"></i>
+            <input class="input" id="email" name="email" type="email" autocomplete="email" placeholder="you@example.com" required>
+          </div>
+        </div>
+        <div class="field">
+          <label for="password">Пароль</label>
+          <div class="password-wrap">
+            <input class="input" id="password" name="password" type="password" autocomplete="current-password" placeholder="Ваш пароль" required minlength="8">
+            <button class="password-toggle" type="button" aria-label="Показать пароль"><i data-lucide="eye" style="width:17px;height:17px"></i></button>
+          </div>
+        </div>
+        <button class="btn btn-primary btn-lg btn-block" type="submit">Войти</button>
+      </form>
+
+      <div class="auth-separator">или</div>
+      <p class="auth-foot">Ещё нет аккаунта? <a href="/register.html">Создать бесплатно</a></p>
+      <p class="auth-disclaimer">Это персональная учебная платформа. Ваши результаты и прогресс видны только вам.</p>
+    </div>
+  </main>
+
+  <script src="/assets/vendor/lucide.min.js"></script>
+  <script type="module" src="/js/auth.js"></script>
+</body>
+</html>

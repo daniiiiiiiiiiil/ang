@@ -1,0 +1,1904 @@
+[
+  {
+    "word": "question",
+    "translation": "вопрос",
+    "pos": "noun",
+    "level": "A1"
+  },
+  {
+    "word": "memo",
+    "translation": "служебная записка; памятка",
+    "pos": "noun",
+    "level": "B1"
+  },
+  {
+    "word": "voicemail",
+    "translation": "голосовая почта; автоответчик",
+    "pos": "word",
+    "level": "A2"
+  },
+  {
+    "word": "letter",
+    "translation": "письмо",
+    "pos": "adjective",
+    "level": "A1"
+  },
+  {
+    "word": "phone call",
+    "translation": "телефонный звонок",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "call",
+    "translation": "звонить, называть (call)",
+    "pos": "noun",
+    "level": "A1"
+  },
+  {
+    "word": "text",
+    "translation": "текст",
+    "pos": "noun",
+    "level": "A2"
+  },
+  {
+    "word": "dialogue",
+    "translation": "диалог",
+    "pos": "noun",
+    "level": "B1"
+  },
+  {
+    "word": "discuss",
+    "translation": "обсуждать",
+    "pos": "verb",
+    "level": "A1"
+  },
+  {
+    "word": "discussion",
+    "translation": "беседа",
+    "pos": "noun",
+    "level": "A2"
+  },
+  {
+    "word": "view",
+    "translation": "взгляд, мнение, осматривать",
+    "pos": "noun",
+    "level": "A2"
+  },
+  {
+    "word": "idea",
+    "translation": "идея, мысль",
+    "pos": "noun",
+    "level": "A1"
+  },
+  {
+    "word": "information",
+    "translation": "информация",
+    "pos": "noun",
+    "level": "A1"
+  },
+  {
+    "word": "signal",
+    "translation": "сигнал, сигнализировать",
+    "pos": "noun",
+    "level": "B1"
+  },
+  {
+    "word": "advice",
+    "translation": "cовет",
+    "pos": "noun",
+    "level": "A2"
+  },
+  {
+    "word": "suggestion",
+    "translation": "предложение",
+    "pos": "noun",
+    "level": "A1"
+  },
+  {
+    "word": "request",
+    "translation": "просьба",
+    "pos": "noun",
+    "level": "A2"
+  },
+  {
+    "word": "offer",
+    "translation": "предлагать",
+    "pos": "verb",
+    "level": "A2"
+  },
+  {
+    "word": "agree",
+    "translation": "соглашаться",
+    "pos": "verb",
+    "level": "A1"
+  },
+  {
+    "word": "disagree",
+    "translation": "не соглашаться",
+    "pos": "verb",
+    "level": "A2"
+  },
+  {
+    "word": "interrupt",
+    "translation": "прерывать, мешать",
+    "pos": "noun",
+    "level": "B1"
+  },
+  {
+    "word": "whisper",
+    "translation": "шепот, шептать",
+    "pos": "noun",
+    "level": "B1"
+  },
+  {
+    "word": "shout",
+    "translation": "кричать, крик",
+    "pos": "noun",
+    "level": "A2"
+  },
+  {
+    "word": "silence",
+    "translation": "молчание, тишина",
+    "pos": "noun",
+    "level": "A2"
+  },
+  {
+    "word": "voice",
+    "translation": "голос",
+    "pos": "noun",
+    "level": "A2"
+  },
+  {
+    "word": "gesture",
+    "translation": "жест",
+    "pos": "noun",
+    "level": "B1"
+  },
+  {
+    "word": "body language",
+    "translation": "язык тела; жесты",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "clear",
+    "translation": "ясный, светлый, очищать, расплатиться",
+    "pos": "adjective",
+    "level": "A2"
+  },
+  {
+    "word": "frank",
+    "translation": "искренний, откровенный, открытый",
+    "pos": "noun",
+    "level": "A2"
+  },
+  {
+    "word": "rude",
+    "translation": "грубый, резкий, невоспитанный",
+    "pos": "adjective",
+    "level": "A1"
+  },
+  {
+    "word": "misunderstand",
+    "translation": "неправильно понимать",
+    "pos": "verb",
+    "level": "B1"
+  },
+  {
+    "word": "meaning",
+    "translation": "значение",
+    "pos": "verb",
+    "level": "A2"
+  },
+  {
+    "word": "social life",
+    "translation": "общественная жизнь; общение",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "companion",
+    "translation": "товарищ",
+    "pos": "noun",
+    "level": "B1"
+  },
+  {
+    "word": "friendship",
+    "translation": "дружба",
+    "pos": "noun",
+    "level": "A2"
+  },
+  {
+    "word": "costume party",
+    "translation": "костюмированная вечеринка",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "gathering",
+    "translation": "собрание, сборище",
+    "pos": "verb",
+    "level": "A2"
+  },
+  {
+    "word": "invitation",
+    "translation": "приглашение",
+    "pos": "noun",
+    "level": "B1"
+  },
+  {
+    "word": "invite",
+    "translation": "приглашать",
+    "pos": "verb",
+    "level": "A2"
+  },
+  {
+    "word": "guest",
+    "translation": "гость",
+    "pos": "noun",
+    "level": "A1"
+  },
+  {
+    "word": "host",
+    "translation": "хозяин",
+    "pos": "noun",
+    "level": "A2"
+  },
+  {
+    "word": "meet",
+    "translation": "встречать(ся), знакомиться",
+    "pos": "noun",
+    "level": "A1"
+  },
+  {
+    "word": "reunion",
+    "translation": "встреча выпускников; воссоединение",
+    "pos": "noun",
+    "level": "A2"
+  },
+  {
+    "word": "date",
+    "translation": "дата",
+    "pos": "noun",
+    "level": "A1"
+  },
+  {
+    "word": "club",
+    "translation": "клуб",
+    "pos": "noun",
+    "level": "A1"
+  },
+  {
+    "word": "circle of friends",
+    "translation": "круг друзей",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "crowd",
+    "translation": "толпа, толпиться",
+    "pos": "noun",
+    "level": "A2"
+  },
+  {
+    "word": "neighbour",
+    "translation": "сосед",
+    "pos": "noun",
+    "level": "A1"
+  },
+  {
+    "word": "colleague",
+    "translation": "коллега",
+    "pos": "noun",
+    "level": "B1"
+  },
+  {
+    "word": "classmate",
+    "translation": "одноклассник; однокурсник",
+    "pos": "noun",
+    "level": "A1"
+  },
+  {
+    "word": "group",
+    "translation": "группа",
+    "pos": "noun",
+    "level": "A1"
+  },
+  {
+    "word": "crew",
+    "translation": "судовая команда, экипаж",
+    "pos": "noun",
+    "level": "B1"
+  },
+  {
+    "word": "member",
+    "translation": "член",
+    "pos": "noun",
+    "level": "A2"
+  },
+  {
+    "word": "join",
+    "translation": "соединяться",
+    "pos": "verb",
+    "level": "A1"
+  },
+  {
+    "word": "belong",
+    "translation": "принадлежать",
+    "pos": "verb",
+    "level": "A2"
+  },
+  {
+    "word": "occasion",
+    "translation": "случай, обстоятельство",
+    "pos": "noun",
+    "level": "B1"
+  },
+  {
+    "word": "celebration",
+    "translation": "празднование",
+    "pos": "noun",
+    "level": "A1"
+  },
+  {
+    "word": "farewell",
+    "translation": "прощание; прощайте! до свидания!",
+    "pos": "noun",
+    "level": "B1"
+  },
+  {
+    "word": "housewarming",
+    "translation": "новоселье",
+    "pos": "noun",
+    "level": "B1"
+  },
+  {
+    "word": "engagement party",
+    "translation": "вечеринка по случаю помолвки",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "barbecue",
+    "translation": "барбекю; шашлык",
+    "pos": "noun",
+    "level": "A2"
+  },
+  {
+    "word": "picnic",
+    "translation": "пикник",
+    "pos": "noun",
+    "level": "A1"
+  },
+  {
+    "word": "dinner party",
+    "translation": "званый ужин",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "coffee",
+    "translation": "кофе",
+    "pos": "noun",
+    "level": "A1"
+  },
+  {
+    "word": "drink",
+    "translation": "напиток, пить",
+    "pos": "verb",
+    "level": "A1"
+  },
+  {
+    "word": "evening out",
+    "translation": "вечер вне дома",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "night out",
+    "translation": "вечер в городе; ночная прогулка",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "chat",
+    "translation": "беседа, болтовня (не blab)",
+    "pos": "verb",
+    "level": "A2"
+  },
+  {
+    "word": "gossip",
+    "translation": "сплетня",
+    "pos": "noun",
+    "level": "B1"
+  },
+  {
+    "word": "hang out",
+    "translation": "тусоваться; проводить время вместе",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "catch up",
+    "translation": "догонять; наверстать (после перерыва)",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "stay in touch",
+    "translation": "поддерживать связь",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "get together",
+    "translation": "собираться вместе",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "mingle",
+    "translation": "общаться; смешиваться с гостями",
+    "pos": "noun",
+    "level": "B1"
+  },
+  {
+    "word": "celebrate",
+    "translation": "праздновать",
+    "pos": "verb",
+    "level": "A1"
+  },
+  {
+    "word": "shake hands",
+    "translation": "пожимать руки; здороваться за руку",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "welcome",
+    "translation": "желанный, гостеприимство",
+    "pos": "verb",
+    "level": "A1"
+  },
+  {
+    "word": "thank",
+    "translation": "благодарить",
+    "pos": "verb",
+    "level": "A1"
+  },
+  {
+    "word": "greet",
+    "translation": "приветствовать",
+    "pos": "noun",
+    "level": "A1"
+  },
+  {
+    "word": "manners",
+    "translation": "способы (не methods) (!NEW!)",
+    "pos": "noun",
+    "level": "A2"
+  },
+  {
+    "word": "respectful",
+    "translation": "почтительный",
+    "pos": "adjective",
+    "level": "B1"
+  },
+  {
+    "word": "welcoming",
+    "translation": "гостеприимный; радушный",
+    "pos": "verb",
+    "level": "B1"
+  },
+  {
+    "word": "environment",
+    "translation": "окружающая среда",
+    "pos": "noun",
+    "level": "B1"
+  },
+  {
+    "word": "planet",
+    "translation": "планета",
+    "pos": "noun",
+    "level": "A2"
+  },
+  {
+    "word": "pollution",
+    "translation": "загрязнение",
+    "pos": "noun",
+    "level": "A1"
+  },
+  {
+    "word": "air pollution",
+    "translation": "загрязнение воздуха",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "water pollution",
+    "translation": "загрязнение воды",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "waste",
+    "translation": "тратить, использованный, негодный",
+    "pos": "verb",
+    "level": "B1"
+  },
+  {
+    "word": "rubbish",
+    "translation": "ерунда, мусор (не garbage)",
+    "pos": "noun",
+    "level": "B1"
+  },
+  {
+    "word": "garbage",
+    "translation": "мусор",
+    "pos": "noun",
+    "level": "A1"
+  },
+  {
+    "word": "litter",
+    "translation": "мусор, сорить",
+    "pos": "noun",
+    "level": "B1"
+  },
+  {
+    "word": "recycle",
+    "translation": "перерабатывать; сдавать на переработку",
+    "pos": "verb",
+    "level": "A2"
+  },
+  {
+    "word": "recycling",
+    "translation": "переработка отходов",
+    "pos": "noun",
+    "level": "B1"
+  },
+  {
+    "word": "bin",
+    "translation": "бункер (!NEW!)",
+    "pos": "noun",
+    "level": "B1"
+  },
+  {
+    "word": "plastic",
+    "translation": "пластмасса, пластичный",
+    "pos": "adjective",
+    "level": "A2"
+  },
+  {
+    "word": "paper",
+    "translation": "бумага, газета",
+    "pos": "noun",
+    "level": "A1"
+  },
+  {
+    "word": "glass",
+    "translation": "стакан, бокал",
+    "pos": "noun",
+    "level": "A1"
+  },
+  {
+    "word": "metal",
+    "translation": "металл, металлический",
+    "pos": "noun",
+    "level": "A2"
+  },
+  {
+    "word": "power",
+    "translation": "держава, энергия, сила, мощность (не force)",
+    "pos": "noun",
+    "level": "A2"
+  },
+  {
+    "word": "renewable",
+    "translation": "возобновляемый",
+    "pos": "noun",
+    "level": "A1"
+  },
+  {
+    "word": "solar",
+    "translation": "солнечный",
+    "pos": "adjective",
+    "level": "B1"
+  },
+  {
+    "word": "wind power",
+    "translation": "энергия ветра; ветроэнергетика",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "electricity",
+    "translation": "электричество",
+    "pos": "noun",
+    "level": "B1"
+  },
+  {
+    "word": "fuel",
+    "translation": "топливо, горючее",
+    "pos": "noun",
+    "level": "B1"
+  },
+  {
+    "word": "coal",
+    "translation": "уголь",
+    "pos": "noun",
+    "level": "B1"
+  },
+  {
+    "word": "oil",
+    "translation": "масло",
+    "pos": "adjective",
+    "level": "A2"
+  },
+  {
+    "word": "gas",
+    "translation": "газ",
+    "pos": "noun",
+    "level": "A2"
+  },
+  {
+    "word": "climate change",
+    "translation": "изменение климата",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "global warming",
+    "translation": "глобальное потепление",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "greenhouse",
+    "translation": "оранжерея (TR!)",
+    "pos": "adjective",
+    "level": "B1"
+  },
+  {
+    "word": "emission",
+    "translation": "выброс; выбросы",
+    "pos": "noun",
+    "level": "B1"
+  },
+  {
+    "word": "carbon",
+    "translation": "углерод",
+    "pos": "noun",
+    "level": "B1"
+  },
+  {
+    "word": "footprint",
+    "translation": "след (TR!)",
+    "pos": "noun",
+    "level": "B1"
+  },
+  {
+    "word": "rainforest",
+    "translation": "тропический лес; дождевой лес",
+    "pos": "adjective",
+    "level": "B1"
+  },
+  {
+    "word": "deforestation",
+    "translation": "вырубка лесов; обезлесение",
+    "pos": "noun",
+    "level": "B1"
+  },
+  {
+    "word": "endangered",
+    "translation": "находящийся под угрозой исчезновения",
+    "pos": "verb",
+    "level": "A2"
+  },
+  {
+    "word": "extinct",
+    "translation": "потухший (о вулкане), вымерший",
+    "pos": "adjective",
+    "level": "B1"
+  },
+  {
+    "word": "species",
+    "translation": "порода",
+    "pos": "noun",
+    "level": "B1"
+  },
+  {
+    "word": "biodiversity",
+    "translation": "биоразнообразие",
+    "pos": "word",
+    "level": "A2"
+  },
+  {
+    "word": "habitat",
+    "translation": "среда обитания",
+    "pos": "noun",
+    "level": "B1"
+  },
+  {
+    "word": "ecosystem",
+    "translation": "экосистема",
+    "pos": "noun",
+    "level": "B1"
+  },
+  {
+    "word": "protect",
+    "translation": "защищать, предохранять",
+    "pos": "verb",
+    "level": "B1"
+  },
+  {
+    "word": "protection",
+    "translation": "защита",
+    "pos": "noun",
+    "level": "B1"
+  },
+  {
+    "word": "preserve",
+    "translation": "сохранять",
+    "pos": "noun",
+    "level": "B1"
+  },
+  {
+    "word": "save water",
+    "translation": "экономить воду",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "plant trees",
+    "translation": "сажать деревья",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "clean up",
+    "translation": "убирать; очищать",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "green",
+    "translation": "зеленый",
+    "pos": "adjective",
+    "level": "A1"
+  },
+  {
+    "word": "eco-friendly",
+    "translation": "экологичный; экологически чистый",
+    "pos": "word",
+    "level": "A2"
+  },
+  {
+    "word": "sustainable",
+    "translation": "устойчивый; рациональный",
+    "pos": "adjective",
+    "level": "B1"
+  },
+  {
+    "word": "harm",
+    "translation": "беда, неприятность",
+    "pos": "verb",
+    "level": "A2"
+  },
+  {
+    "word": "natural resource",
+    "translation": "природный ресурс",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "society",
+    "translation": "общество",
+    "pos": "noun",
+    "level": "A2"
+  },
+  {
+    "word": "people",
+    "translation": "люди",
+    "pos": "noun",
+    "level": "A1"
+  },
+  {
+    "word": "person",
+    "translation": "человек, особа, лицо, личность",
+    "pos": "adjective",
+    "level": "A1"
+  },
+  {
+    "word": "community",
+    "translation": "община",
+    "pos": "noun",
+    "level": "B1"
+  },
+  {
+    "word": "population",
+    "translation": "население, жители",
+    "pos": "adjective",
+    "level": "A2"
+  },
+  {
+    "word": "culture",
+    "translation": "культура",
+    "pos": "noun",
+    "level": "A1"
+  },
+  {
+    "word": "tradition",
+    "translation": "традиция",
+    "pos": "noun",
+    "level": "A2"
+  },
+  {
+    "word": "custom",
+    "translation": "обычай",
+    "pos": "noun",
+    "level": "A2"
+  },
+  {
+    "word": "religion",
+    "translation": "религия",
+    "pos": "noun",
+    "level": "B1"
+  },
+  {
+    "word": "government",
+    "translation": "правительство",
+    "pos": "noun",
+    "level": "A2"
+  },
+  {
+    "word": "law",
+    "translation": "закон, право",
+    "pos": "noun",
+    "level": "A2"
+  },
+  {
+    "word": "rule",
+    "translation": "правило, принцип, норма, управлять, решать",
+    "pos": "noun",
+    "level": "A1"
+  },
+  {
+    "word": "right",
+    "translation": "правильный, правый",
+    "pos": "adverb",
+    "level": "A1"
+  },
+  {
+    "word": "duty",
+    "translation": "долг, обязанность, пошлина",
+    "pos": "adjective",
+    "level": "B1"
+  },
+  {
+    "word": "freedom",
+    "translation": "свобода",
+    "pos": "noun",
+    "level": "A2"
+  },
+  {
+    "word": "equality",
+    "translation": "равенство, равноправие",
+    "pos": "noun",
+    "level": "B1"
+  },
+  {
+    "word": "justice",
+    "translation": "справедливость",
+    "pos": "noun",
+    "level": "B1"
+  },
+  {
+    "word": "democracy",
+    "translation": "демократия",
+    "pos": "noun",
+    "level": "B1"
+  },
+  {
+    "word": "election",
+    "translation": "избрание, выборы",
+    "pos": "noun",
+    "level": "B1"
+  },
+  {
+    "word": "vote",
+    "translation": "голос (на выборах), голосование, голосовать",
+    "pos": "noun",
+    "level": "A1"
+  },
+  {
+    "word": "president",
+    "translation": "президент",
+    "pos": "noun",
+    "level": "B1"
+  },
+  {
+    "word": "prime minister",
+    "translation": "премьер-министр",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "parliament",
+    "translation": "парламент",
+    "pos": "noun",
+    "level": "B1"
+  },
+  {
+    "word": "politician",
+    "translation": "политик",
+    "pos": "noun",
+    "level": "B1"
+  },
+  {
+    "word": "policy",
+    "translation": "политика",
+    "pos": "noun",
+    "level": "B1"
+  },
+  {
+    "word": "resident",
+    "translation": "постоянный житель",
+    "pos": "adjective",
+    "level": "B1"
+  },
+  {
+    "word": "immigration",
+    "translation": "иммиграция",
+    "pos": "noun",
+    "level": "B1"
+  },
+  {
+    "word": "immigrant",
+    "translation": "иммигрант; переселенец",
+    "pos": "noun",
+    "level": "B1"
+  },
+  {
+    "word": "refugee",
+    "translation": "беженец",
+    "pos": "noun",
+    "level": "B1"
+  },
+  {
+    "word": "poverty",
+    "translation": "бедность",
+    "pos": "noun",
+    "level": "B1"
+  },
+  {
+    "word": "wealth",
+    "translation": "богатство",
+    "pos": "noun",
+    "level": "A2"
+  },
+  {
+    "word": "schooling",
+    "translation": "школьное образование; обучение в школе",
+    "pos": "noun",
+    "level": "A1"
+  },
+  {
+    "word": "healthcare",
+    "translation": "здравоохранение; медицинское обслуживание",
+    "pos": "noun",
+    "level": "B1"
+  },
+  {
+    "word": "offence",
+    "translation": "обида",
+    "pos": "noun",
+    "level": "B1"
+  },
+  {
+    "word": "criminal",
+    "translation": "преступник, уголовный",
+    "pos": "noun",
+    "level": "B1"
+  },
+  {
+    "word": "police",
+    "translation": "полиция",
+    "pos": "noun",
+    "level": "A2"
+  },
+  {
+    "word": "prison",
+    "translation": "тюрьма",
+    "pos": "noun",
+    "level": "B1"
+  },
+  {
+    "word": "court",
+    "translation": "корт, двор",
+    "pos": "adjective",
+    "level": "A2"
+  },
+  {
+    "word": "judge",
+    "translation": "судья",
+    "pos": "verb",
+    "level": "A1"
+  },
+  {
+    "word": "lawyer",
+    "translation": "адвокат, юрист",
+    "pos": "noun",
+    "level": "A2"
+  },
+  {
+    "word": "punishment",
+    "translation": "наказание",
+    "pos": "noun",
+    "level": "B1"
+  },
+  {
+    "word": "fine",
+    "translation": "прекрасно, прекрасный",
+    "pos": "adjective",
+    "level": "A1"
+  },
+  {
+    "word": "welfare",
+    "translation": "благосостояние",
+    "pos": "adjective",
+    "level": "B1"
+  },
+  {
+    "word": "civic",
+    "translation": "гражданский; общественный",
+    "pos": "adjective",
+    "level": "B1"
+  },
+  {
+    "word": "individual",
+    "translation": "личность, индивидуальный",
+    "pos": "adjective",
+    "level": "B1"
+  },
+  {
+    "word": "volunteer",
+    "translation": "волонтёр; доброволец",
+    "pos": "verb",
+    "level": "B1"
+  },
+  {
+    "word": "charity",
+    "translation": "милосердие",
+    "pos": "noun",
+    "level": "B1"
+  },
+  {
+    "word": "human rights",
+    "translation": "права человека",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "standard of living",
+    "translation": "уровень жизни",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "social problem",
+    "translation": "социальная проблема",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "news",
+    "translation": "новости, известия",
+    "pos": "noun",
+    "level": "A1"
+  },
+  {
+    "word": "tabloid",
+    "translation": "бульварная газета; таблоид",
+    "pos": "noun",
+    "level": "B1"
+  },
+  {
+    "word": "article",
+    "translation": "статья, предмет, изделие",
+    "pos": "noun",
+    "level": "A1"
+  },
+  {
+    "word": "headline",
+    "translation": "заголовок",
+    "pos": "noun",
+    "level": "B1"
+  },
+  {
+    "word": "report",
+    "translation": "доклад, сообщать, рассказывать",
+    "pos": "noun",
+    "level": "A2"
+  },
+  {
+    "word": "reporter",
+    "translation": "репортер",
+    "pos": "noun",
+    "level": "A1"
+  },
+  {
+    "word": "journalist",
+    "translation": "журналист",
+    "pos": "noun",
+    "level": "B1"
+  },
+  {
+    "word": "editor",
+    "translation": "редактор",
+    "pos": "noun",
+    "level": "A2"
+  },
+  {
+    "word": "story",
+    "translation": "рассказ, история",
+    "pos": "noun",
+    "level": "A1"
+  },
+  {
+    "word": "interview",
+    "translation": "встреча, беседа",
+    "pos": "noun",
+    "level": "A1"
+  },
+  {
+    "word": "witness",
+    "translation": "свидетель",
+    "pos": "verb",
+    "level": "B1"
+  },
+  {
+    "word": "press",
+    "translation": "(по)гладить, сжимать, нажимать, печать, пресса",
+    "pos": "verb",
+    "level": "B1"
+  },
+  {
+    "word": "journalism",
+    "translation": "журналистика",
+    "pos": "noun",
+    "level": "B1"
+  },
+  {
+    "word": "news agency",
+    "translation": "информационное агентство",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "correspondent",
+    "translation": "корреспондент",
+    "pos": "noun",
+    "level": "B1"
+  },
+  {
+    "word": "newsreader",
+    "translation": "ведущий новостей; диктор",
+    "pos": "noun",
+    "level": "B1"
+  },
+  {
+    "word": "bulletin",
+    "translation": "сводка новостей; бюллетень",
+    "pos": "noun",
+    "level": "B1"
+  },
+  {
+    "word": "exclusive",
+    "translation": "исключительный, недоступный",
+    "pos": "adjective",
+    "level": "B1"
+  },
+  {
+    "word": "breaking news",
+    "translation": "срочные новости; экстренные новости",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "front page",
+    "translation": "первая полоса; главная страница",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "column",
+    "translation": "графа, отдел",
+    "pos": "adjective",
+    "level": "A2"
+  },
+  {
+    "word": "issue",
+    "translation": "выпуск, издание, выпускать",
+    "pos": "noun",
+    "level": "A2"
+  },
+  {
+    "word": "edition",
+    "translation": "издание",
+    "pos": "adjective",
+    "level": "B1"
+  },
+  {
+    "word": "publish",
+    "translation": "публиковать",
+    "pos": "verb",
+    "level": "A2"
+  },
+  {
+    "word": "print",
+    "translation": "печатать, напечатать",
+    "pos": "verb",
+    "level": "A2"
+  },
+  {
+    "word": "cover",
+    "translation": "покрывало, крышка",
+    "pos": "noun",
+    "level": "A1"
+  },
+  {
+    "word": "editorial",
+    "translation": "редакционный, передовая статья (амер.)",
+    "pos": "adjective",
+    "level": "B1"
+  },
+  {
+    "word": "opinion",
+    "translation": "мнение",
+    "pos": "noun",
+    "level": "A2"
+  },
+  {
+    "word": "fact",
+    "translation": "сущность, факт",
+    "pos": "adjective",
+    "level": "A2"
+  },
+  {
+    "word": "truth",
+    "translation": "правда, истина",
+    "pos": "noun",
+    "level": "A2"
+  },
+  {
+    "word": "rumour",
+    "translation": "слух, молва",
+    "pos": "noun",
+    "level": "A2"
+  },
+  {
+    "word": "scandal",
+    "translation": "скандал",
+    "pos": "noun",
+    "level": "B1"
+  },
+  {
+    "word": "event",
+    "translation": "событие",
+    "pos": "noun",
+    "level": "A1"
+  },
+  {
+    "word": "incident",
+    "translation": "инцидент",
+    "pos": "noun",
+    "level": "B1"
+  },
+  {
+    "word": "accident",
+    "translation": "несчастный случай",
+    "pos": "noun",
+    "level": "A2"
+  },
+  {
+    "word": "crime",
+    "translation": "преступление, преступность",
+    "pos": "noun",
+    "level": "A2"
+  },
+  {
+    "word": "politics",
+    "translation": "политика",
+    "pos": "noun",
+    "level": "B1"
+  },
+  {
+    "word": "economy",
+    "translation": "экономика",
+    "pos": "noun",
+    "level": "B1"
+  },
+  {
+    "word": "sport news",
+    "translation": "спортивные новости",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "crossword",
+    "translation": "кроссворд",
+    "pos": "noun",
+    "level": "B1"
+  },
+  {
+    "word": "local news",
+    "translation": "местные новости",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "world news",
+    "translation": "мировые новости",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "monthly",
+    "translation": "(еже)месячный, ежемесячно",
+    "pos": "noun",
+    "level": "B1"
+  },
+  {
+    "word": "weekly",
+    "translation": "еженедельный, еженедельно",
+    "pos": "noun",
+    "level": "A2"
+  },
+  {
+    "word": "newsletter",
+    "translation": "новости",
+    "pos": "noun",
+    "level": "B1"
+  },
+  {
+    "word": "subscription",
+    "translation": "подписка",
+    "pos": "noun",
+    "level": "B1"
+  },
+  {
+    "word": "announcement",
+    "translation": "объявление, сообщение",
+    "pos": "noun",
+    "level": "B1"
+  },
+  {
+    "word": "press conference",
+    "translation": "пресс-конференция",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "objective",
+    "translation": "цель, стремление (",
+    "pos": "noun",
+    "level": "B1"
+  },
+  {
+    "word": "reliable",
+    "translation": "надежный",
+    "pos": "adjective",
+    "level": "B1"
+  },
+  {
+    "word": "media",
+    "translation": "СМИ; средства массовой информации",
+    "pos": "noun",
+    "level": "B1"
+  },
+  {
+    "word": "press release",
+    "translation": "пресс-релиз",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "radio",
+    "translation": "радио",
+    "pos": "noun",
+    "level": "A1"
+  },
+  {
+    "word": "newspaper",
+    "translation": "газета",
+    "pos": "noun",
+    "level": "A1"
+  },
+  {
+    "word": "magazine",
+    "translation": "журнал",
+    "pos": "noun",
+    "level": "A1"
+  },
+  {
+    "word": "internet",
+    "translation": "интернет",
+    "pos": "noun",
+    "level": "A1"
+  },
+  {
+    "word": "portal",
+    "translation": "портал",
+    "pos": "noun",
+    "level": "B1"
+  },
+  {
+    "word": "social media",
+    "translation": "социальные сети",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "blog",
+    "translation": "блог",
+    "pos": "word",
+    "level": "A2"
+  },
+  {
+    "word": "documentary",
+    "translation": "документальный фильм",
+    "pos": "adjective",
+    "level": "B1"
+  },
+  {
+    "word": "video",
+    "translation": "видео; видеозапись",
+    "pos": "adjective",
+    "level": "A1"
+  },
+  {
+    "word": "channel",
+    "translation": "канал",
+    "pos": "noun",
+    "level": "B1"
+  },
+  {
+    "word": "sitcom",
+    "translation": "ситком; комедийный сериал",
+    "pos": "noun",
+    "level": "B1"
+  },
+  {
+    "word": "prime time",
+    "translation": "прайм-тайм; лучшее эфирное время",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "advertisement",
+    "translation": "объявление, реклама",
+    "pos": "noun",
+    "level": "A2"
+  },
+  {
+    "word": "advertising",
+    "translation": "реклама",
+    "pos": "noun",
+    "level": "A2"
+  },
+  {
+    "word": "commercial",
+    "translation": "торговый",
+    "pos": "adjective",
+    "level": "B1"
+  },
+  {
+    "word": "poster",
+    "translation": "плакат",
+    "pos": "noun",
+    "level": "A1"
+  },
+  {
+    "word": "billboard",
+    "translation": "рекламный щит; билборд",
+    "pos": "noun",
+    "level": "B1"
+  },
+  {
+    "word": "campaign",
+    "translation": "компания, проводить кампанию",
+    "pos": "noun",
+    "level": "B1"
+  },
+  {
+    "word": "logo",
+    "translation": "логотип",
+    "pos": "noun",
+    "level": "B1"
+  },
+  {
+    "word": "audience",
+    "translation": "публика",
+    "pos": "noun",
+    "level": "A2"
+  },
+  {
+    "word": "viewer",
+    "translation": "зритель",
+    "pos": "noun",
+    "level": "B1"
+  },
+  {
+    "word": "listener",
+    "translation": "слушатель",
+    "pos": "preposition",
+    "level": "B1"
+  },
+  {
+    "word": "reader",
+    "translation": "читатель",
+    "pos": "noun",
+    "level": "A1"
+  },
+  {
+    "word": "subscriber",
+    "translation": "подписчик",
+    "pos": "noun",
+    "level": "B1"
+  },
+  {
+    "word": "follower",
+    "translation": "подписчик; последователь",
+    "pos": "noun",
+    "level": "B1"
+  },
+  {
+    "word": "influencer",
+    "translation": "инфлюенсер; популярный блогер",
+    "pos": "noun",
+    "level": "B1"
+  },
+  {
+    "word": "public figure",
+    "translation": "публичный человек; публичная личность",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "content",
+    "translation": "содержание",
+    "pos": "noun",
+    "level": "B1"
+  },
+  {
+    "word": "binge-watch",
+    "translation": "смотреть сериал запоем",
+    "pos": "word",
+    "level": "A2"
+  },
+  {
+    "word": "broadcast",
+    "translation": "передача по радио",
+    "pos": "noun",
+    "level": "B1"
+  },
+  {
+    "word": "live",
+    "translation": "жить",
+    "pos": "verb",
+    "level": "A1"
+  },
+  {
+    "word": "record",
+    "translation": "запись, пластинка, отчет, рекорд",
+    "pos": "verb",
+    "level": "A2"
+  },
+  {
+    "word": "edit",
+    "translation": "редактировать",
+    "pos": "noun",
+    "level": "B1"
+  },
+  {
+    "word": "repost",
+    "translation": "репостить; репост",
+    "pos": "word",
+    "level": "A2"
+  },
+  {
+    "word": "newsfeed",
+    "translation": "лента новостей",
+    "pos": "word",
+    "level": "A2"
+  },
+  {
+    "word": "spread",
+    "translation": "распространяться",
+    "pos": "noun",
+    "level": "A2"
+  },
+  {
+    "word": "reaction",
+    "translation": "реакция",
+    "pos": "noun",
+    "level": "B1"
+  },
+  {
+    "word": "caption",
+    "translation": "подпись к фото; заголовок",
+    "pos": "noun",
+    "level": "B1"
+  },
+  {
+    "word": "review",
+    "translation": "обзор, смотр (не survey)",
+    "pos": "noun",
+    "level": "A1"
+  },
+  {
+    "word": "rating",
+    "translation": "рейтинг; оценка",
+    "pos": "noun",
+    "level": "A2"
+  },
+  {
+    "word": "trending",
+    "translation": "популярный; в тренде",
+    "pos": "noun",
+    "level": "B1"
+  },
+  {
+    "word": "viral",
+    "translation": "вирусный; ставший популярным в сети",
+    "pos": "adjective",
+    "level": "B1"
+  },
+  {
+    "word": "clickbait",
+    "translation": "кликбейт; заголовок-приманка",
+    "pos": "word",
+    "level": "A2"
+  },
+  {
+    "word": "source",
+    "translation": "источник",
+    "pos": "noun",
+    "level": "A2"
+  },
+  {
+    "word": "target",
+    "translation": "задание",
+    "pos": "verb",
+    "level": "A2"
+  },
+  {
+    "word": "coverage",
+    "translation": "освещение в СМИ; охват",
+    "pos": "noun",
+    "level": "B1"
+  },
+  {
+    "word": "media outlet",
+    "translation": "средство массовой информации; медиаканал",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "feedback",
+    "translation": "обратная связь; отзыв",
+    "pos": "noun",
+    "level": "B1"
+  },
+  {
+    "word": "business",
+    "translation": "дело, бизнес, деловой",
+    "pos": "noun",
+    "level": "A1"
+  },
+  {
+    "word": "enterprise",
+    "translation": "предприятие, предприимчивость",
+    "pos": "noun",
+    "level": "B1"
+  },
+  {
+    "word": "firm",
+    "translation": "фирма, твердый, твердо, крепко",
+    "pos": "noun",
+    "level": "B1"
+  },
+  {
+    "word": "corporation",
+    "translation": "корпорация",
+    "pos": "noun",
+    "level": "B1"
+  },
+  {
+    "word": "start-up",
+    "translation": "стартап; начинающая компания",
+    "pos": "word",
+    "level": "A2"
+  },
+  {
+    "word": "entrepreneur",
+    "translation": "предприниматель",
+    "pos": "noun",
+    "level": "B1"
+  },
+  {
+    "word": "owner",
+    "translation": "владелец",
+    "pos": "noun",
+    "level": "A1"
+  },
+  {
+    "word": "founder",
+    "translation": "основатель",
+    "pos": "noun",
+    "level": "B1"
+  },
+  {
+    "word": "associate",
+    "translation": "соединять, присоединять",
+    "pos": "adjective",
+    "level": "B1"
+  },
+  {
+    "word": "shareholder",
+    "translation": "акционер",
+    "pos": "noun",
+    "level": "B1"
+  },
+  {
+    "word": "executive",
+    "translation": "руководитель; топ-менеджер",
+    "pos": "noun",
+    "level": "B1"
+  },
+  {
+    "word": "chairman",
+    "translation": "председатель",
+    "pos": "noun",
+    "level": "A2"
+  },
+  {
+    "word": "workforce",
+    "translation": "рабочая сила; персонал",
+    "pos": "noun",
+    "level": "B1"
+  },
+  {
+    "word": "personnel",
+    "translation": "персонал; кадры",
+    "pos": "noun",
+    "level": "B1"
+  },
+  {
+    "word": "department",
+    "translation": "отдел",
+    "pos": "noun",
+    "level": "B1"
+  },
+  {
+    "word": "headquarters",
+    "translation": "штаб",
+    "pos": "noun",
+    "level": "B1"
+  },
+  {
+    "word": "branch",
+    "translation": "ветвь, отрасль",
+    "pos": "noun",
+    "level": "A2"
+  },
+  {
+    "word": "factory",
+    "translation": "фабрика; завод",
+    "pos": "noun",
+    "level": "A1"
+  },
+  {
+    "word": "product",
+    "translation": "продукция",
+    "pos": "noun",
+    "level": "A2"
+  },
+  {
+    "word": "service",
+    "translation": "сервис, обслуживание",
+    "pos": "noun",
+    "level": "B1"
+  },
+  {
+    "word": "consumer",
+    "translation": "потребитель",
+    "pos": "noun",
+    "level": "B1"
+  },
+  {
+    "word": "client",
+    "translation": "клиент",
+    "pos": "noun",
+    "level": "B1"
+  },
+  {
+    "word": "supplier",
+    "translation": "поставщик",
+    "pos": "noun",
+    "level": "B1"
+  },
+  {
+    "word": "demand",
+    "translation": "требовать",
+    "pos": "adjective",
+    "level": "B1"
+  },
+  {
+    "word": "rivalry",
+    "translation": "соперничество",
+    "pos": "noun",
+    "level": "B1"
+  },
+  {
+    "word": "competitor",
+    "translation": "конкурент; соперник",
+    "pos": "noun",
+    "level": "B1"
+  },
+  {
+    "word": "profit",
+    "translation": "прибыль",
+    "pos": "verb",
+    "level": "B1"
+  },
+  {
+    "word": "loss",
+    "translation": "потеря, утрата",
+    "pos": "noun",
+    "level": "B1"
+  },
+  {
+    "word": "revenue",
+    "translation": "доход",
+    "pos": "noun",
+    "level": "B1"
+  },
+  {
+    "word": "cost",
+    "translation": "стоить, стоил",
+    "pos": "adjective",
+    "level": "A2"
+  },
+  {
+    "word": "margin",
+    "translation": "минимум, нижняя грань, предел",
+    "pos": "adjective",
+    "level": "B1"
+  },
+  {
+    "word": "budget",
+    "translation": "бюджет",
+    "pos": "noun",
+    "level": "A2"
+  },
+  {
+    "word": "investment",
+    "translation": "инвестиция; вложение",
+    "pos": "noun",
+    "level": "B1"
+  },
+  {
+    "word": "investor",
+    "translation": "инвестор; вкладчик",
+    "pos": "noun",
+    "level": "B1"
+  },
+  {
+    "word": "funding",
+    "translation": "финансирование",
+    "pos": "adjective",
+    "level": "B1"
+  }
+]

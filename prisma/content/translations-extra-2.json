@@ -1,0 +1,1062 @@
+[
+  {
+    "word": "guidebook",
+    "translation": "путеводитель"
+  },
+  {
+    "word": "customs",
+    "translation": "таможня; таможенная служба"
+  },
+  {
+    "word": "sightseeing",
+    "translation": "осмотр достопримечательностей"
+  },
+  {
+    "word": "departure lounge",
+    "translation": "зал ожидания вылета"
+  },
+  {
+    "word": "take off",
+    "translation": "взлетать; снимать (одежду)"
+  },
+  {
+    "word": "travel agency",
+    "translation": "туристическое агентство"
+  },
+  {
+    "word": "travel insurance",
+    "translation": "туристическая страховка; страхование путешествий"
+  },
+  {
+    "word": "one-way ticket",
+    "translation": "билет в одну сторону"
+  },
+  {
+    "word": "return ticket",
+    "translation": "билет туда и обратно"
+  },
+  {
+    "word": "metro",
+    "translation": "метро"
+  },
+  {
+    "word": "motorbike",
+    "translation": "мотоцикл"
+  },
+  {
+    "word": "fare",
+    "translation": "плата за проезд; стоимость билета"
+  },
+  {
+    "word": "motorway",
+    "translation": "автомагистраль; шоссе"
+  },
+  {
+    "word": "traffic light",
+    "translation": "светофор"
+  },
+  {
+    "word": "roundabout",
+    "translation": "круговое движение; кольцевая развязка"
+  },
+  {
+    "word": "petrol station",
+    "translation": "автозаправочная станция; заправка"
+  },
+  {
+    "word": "seat belt",
+    "translation": "ремень безопасности"
+  },
+  {
+    "word": "commute",
+    "translation": "ездить на работу и обратно; поездки на работу"
+  },
+  {
+    "word": "shuttle",
+    "translation": "маршрутка; шаттл"
+  },
+  {
+    "word": "forecast",
+    "translation": "прогноз"
+  },
+  {
+    "word": "thermometer",
+    "translation": "термометр; градусник"
+  },
+  {
+    "word": "snowy",
+    "translation": "снежный; со снегом"
+  },
+  {
+    "word": "cloudy",
+    "translation": "облачный; пасмурный"
+  },
+  {
+    "word": "humid",
+    "translation": "влажный; сырой"
+  },
+  {
+    "word": "snowstorm",
+    "translation": "снежная буря; метель"
+  },
+  {
+    "word": "drizzle",
+    "translation": "мелкий дождь; моросить"
+  },
+  {
+    "word": "heatwave",
+    "translation": "волна жары; период сильной жары"
+  },
+  {
+    "word": "downpour",
+    "translation": "ливень"
+  },
+  {
+    "word": "weather report",
+    "translation": "прогноз погоды"
+  },
+  {
+    "word": "dune",
+    "translation": "дюна"
+  },
+  {
+    "word": "wildlife",
+    "translation": "дикая природа; животный мир"
+  },
+  {
+    "word": "stomachache",
+    "translation": "боль в животе"
+  },
+  {
+    "word": "sore throat",
+    "translation": "боль в горле"
+  },
+  {
+    "word": "pill",
+    "translation": "таблетка; пилюля"
+  },
+  {
+    "word": "tablet",
+    "translation": "таблетка; планшет"
+  },
+  {
+    "word": "clinic",
+    "translation": "клиника; поликлиника"
+  },
+  {
+    "word": "pharmacy",
+    "translation": "аптека"
+  },
+  {
+    "word": "check-up",
+    "translation": "медицинский осмотр; медосмотр"
+  },
+  {
+    "word": "unhealthy",
+    "translation": "нездоровый; вредный для здоровья"
+  },
+  {
+    "word": "stressed",
+    "translation": "в стрессе; напряжённый"
+  },
+  {
+    "word": "vitamin",
+    "translation": "витамин"
+  },
+  {
+    "word": "broken arm",
+    "translation": "сломанная рука"
+  },
+  {
+    "word": "allergy",
+    "translation": "аллергия"
+  },
+  {
+    "word": "injection",
+    "translation": "инъекция; укол"
+  },
+  {
+    "word": "vaccine",
+    "translation": "вакцина; прививка"
+  },
+  {
+    "word": "first aid",
+    "translation": "первая помощь"
+  },
+  {
+    "word": "symptom",
+    "translation": "симптом; признак"
+  },
+  {
+    "word": "referee",
+    "translation": "судья (в спорте)"
+  },
+  {
+    "word": "ice rink",
+    "translation": "каток; ледовый каток"
+  },
+  {
+    "word": "gym",
+    "translation": "спортзал; тренажёрный зал"
+  },
+  {
+    "word": "warm up",
+    "translation": "разминка; разогреваться"
+  },
+  {
+    "word": "jog",
+    "translation": "бегать трусцой"
+  },
+  {
+    "word": "dribble",
+    "translation": "вести мяч; дриблинг"
+  },
+  {
+    "word": "skate",
+    "translation": "кататься на коньках; кататься на роликах"
+  },
+  {
+    "word": "workout",
+    "translation": "тренировка"
+  },
+  {
+    "word": "free time",
+    "translation": "свободное время"
+  },
+  {
+    "word": "scrapbook",
+    "translation": "альбом для вырезок; скрапбук"
+  },
+  {
+    "word": "board game",
+    "translation": "настольная игра"
+  },
+  {
+    "word": "card game",
+    "translation": "карточная игра"
+  },
+  {
+    "word": "cooking",
+    "translation": "готовка; кулинария"
+  },
+  {
+    "word": "baking",
+    "translation": "выпечка"
+  },
+  {
+    "word": "knitting",
+    "translation": "вязание"
+  },
+  {
+    "word": "sewing",
+    "translation": "шитьё"
+  },
+  {
+    "word": "woodwork",
+    "translation": "столярное дело; работа по дереву"
+  },
+  {
+    "word": "camping",
+    "translation": "поход с палатками; кемпинг"
+  },
+  {
+    "word": "climbing",
+    "translation": "скалолазание; восхождение"
+  },
+  {
+    "word": "playing guitar",
+    "translation": "игра на гитаре"
+  },
+  {
+    "word": "blogging",
+    "translation": "ведение блога"
+  },
+  {
+    "word": "gaming",
+    "translation": "компьютерные игры; гейминг"
+  },
+  {
+    "word": "video game",
+    "translation": "видеоигра"
+  },
+  {
+    "word": "origami",
+    "translation": "оригами"
+  },
+  {
+    "word": "pottery",
+    "translation": "гончарное дело; керамика"
+  },
+  {
+    "word": "birdwatching",
+    "translation": "наблюдение за птицами"
+  },
+  {
+    "word": "DIY",
+    "translation": "сделай сам; поделки и ремонт своими руками"
+  },
+  {
+    "word": "handmade",
+    "translation": "ручной работы"
+  },
+  {
+    "word": "spare time",
+    "translation": "свободное время"
+  },
+  {
+    "word": "pastime",
+    "translation": "занятие; времяпрепровождение"
+  },
+  {
+    "word": "subtitle",
+    "translation": "субтитр; подзаголовок"
+  },
+  {
+    "word": "singer",
+    "translation": "певец; певица"
+  },
+  {
+    "word": "karaoke",
+    "translation": "караоке"
+  },
+  {
+    "word": "venue",
+    "translation": "место проведения (мероприятия)"
+  },
+  {
+    "word": "popcorn",
+    "translation": "попкорн"
+  },
+  {
+    "word": "ticket office",
+    "translation": "билетная касса"
+  },
+  {
+    "word": "drama",
+    "translation": "драма"
+  },
+  {
+    "word": "thriller",
+    "translation": "триллер"
+  },
+  {
+    "word": "animation",
+    "translation": "анимация; мультфильм"
+  },
+  {
+    "word": "award",
+    "translation": "награда; премия"
+  },
+  {
+    "word": "enjoyable",
+    "translation": "приятный; доставляющий удовольствие"
+  },
+  {
+    "word": "worried",
+    "translation": "обеспокоенный; встревоженный"
+  },
+  {
+    "word": "relaxed",
+    "translation": "расслабленный; спокойный"
+  },
+  {
+    "word": "surprised",
+    "translation": "удивлённый"
+  },
+  {
+    "word": "bored",
+    "translation": "скучающий; заскучавший"
+  },
+  {
+    "word": "boredom",
+    "translation": "скука"
+  },
+  {
+    "word": "embarrassed",
+    "translation": "смущённый; испытывающий неловкость"
+  },
+  {
+    "word": "annoyed",
+    "translation": "раздражённый; недовольный"
+  },
+  {
+    "word": "stress",
+    "translation": "стресс; напряжение"
+  },
+  {
+    "word": "personality",
+    "translation": "личность; характер"
+  },
+  {
+    "word": "trait",
+    "translation": "черта характера"
+  },
+  {
+    "word": "talkative",
+    "translation": "разговорчивый; болтливый"
+  },
+  {
+    "word": "moody",
+    "translation": "с переменчивым настроением; угрюмый"
+  },
+  {
+    "word": "optimistic",
+    "translation": "оптимистичный"
+  },
+  {
+    "word": "pessimistic",
+    "translation": "пессимистичный"
+  },
+  {
+    "word": "creative",
+    "translation": "творческий; креативный"
+  },
+  {
+    "word": "outgoing",
+    "translation": "общительный; открытый"
+  },
+  {
+    "word": "easy-going",
+    "translation": "покладистый; лёгкий в общении"
+  },
+  {
+    "word": "aggressive",
+    "translation": "агрессивный"
+  },
+  {
+    "word": "sense of humour",
+    "translation": "чувство юмора"
+  },
+  {
+    "word": "skyscraper",
+    "translation": "небоскрёб"
+  },
+  {
+    "word": "block of flats",
+    "translation": "многоквартирный дом"
+  },
+  {
+    "word": "town hall",
+    "translation": "мэрия; ратуша"
+  },
+  {
+    "word": "post office",
+    "translation": "почта; почтовое отделение"
+  },
+  {
+    "word": "police station",
+    "translation": "полицейский участок"
+  },
+  {
+    "word": "fire station",
+    "translation": "пожарная часть"
+  },
+  {
+    "word": "concert hall",
+    "translation": "концертный зал"
+  },
+  {
+    "word": "art gallery",
+    "translation": "художественная галерея"
+  },
+  {
+    "word": "bus station",
+    "translation": "автовокзал"
+  },
+  {
+    "word": "pharmacy",
+    "translation": "аптека"
+  },
+  {
+    "word": "high street",
+    "translation": "главная улица (с магазинами)"
+  },
+  {
+    "word": "crossroads",
+    "translation": "перекрёсток"
+  },
+  {
+    "word": "bus stop",
+    "translation": "автобусная остановка"
+  },
+  {
+    "word": "underground station",
+    "translation": "станция метро"
+  },
+  {
+    "word": "car park",
+    "translation": "автостоянка; парковка"
+  },
+  {
+    "word": "public transport",
+    "translation": "общественный транспорт"
+  },
+  {
+    "word": "banknote",
+    "translation": "банкнота; купюра"
+  },
+  {
+    "word": "credit card",
+    "translation": "кредитная карта"
+  },
+  {
+    "word": "earnings",
+    "translation": "заработок; доходы"
+  },
+  {
+    "word": "savings",
+    "translation": "сбережения; накопления"
+  },
+  {
+    "word": "costly",
+    "translation": "дорогостоящий; дорогой"
+  },
+  {
+    "word": "turnover",
+    "translation": "оборот; выручка"
+  },
+  {
+    "word": "bankrupt",
+    "translation": "банкрот; обанкротившийся"
+  },
+  {
+    "word": "pension",
+    "translation": "пенсия"
+  },
+  {
+    "word": "invoice",
+    "translation": "счёт; счёт-фактура"
+  },
+  {
+    "word": "currency",
+    "translation": "валюта"
+  },
+  {
+    "word": "pocket money",
+    "translation": "карманные деньги"
+  },
+  {
+    "word": "cash machine",
+    "translation": "банкомат"
+  },
+  {
+    "word": "online banking",
+    "translation": "онлайн-банкинг; интернет-банк"
+  },
+  {
+    "word": "clarify",
+    "translation": "уточнять; разъяснять"
+  },
+  {
+    "word": "memo",
+    "translation": "служебная записка; памятка"
+  },
+  {
+    "word": "voicemail",
+    "translation": "голосовая почта; автоответчик"
+  },
+  {
+    "word": "phone call",
+    "translation": "телефонный звонок"
+  },
+  {
+    "word": "disagree",
+    "translation": "не соглашаться"
+  },
+  {
+    "word": "body language",
+    "translation": "язык тела; жесты"
+  },
+  {
+    "word": "misunderstand",
+    "translation": "неправильно понимать"
+  },
+  {
+    "word": "social life",
+    "translation": "общественная жизнь; общение"
+  },
+  {
+    "word": "costume party",
+    "translation": "костюмированная вечеринка"
+  },
+  {
+    "word": "reunion",
+    "translation": "встреча выпускников; воссоединение"
+  },
+  {
+    "word": "circle of friends",
+    "translation": "круг друзей"
+  },
+  {
+    "word": "classmate",
+    "translation": "одноклассник; однокурсник"
+  },
+  {
+    "word": "housewarming",
+    "translation": "новоселье"
+  },
+  {
+    "word": "engagement party",
+    "translation": "вечеринка по случаю помолвки"
+  },
+  {
+    "word": "barbecue",
+    "translation": "барбекю; шашлык"
+  },
+  {
+    "word": "dinner party",
+    "translation": "званый ужин"
+  },
+  {
+    "word": "evening out",
+    "translation": "вечер вне дома"
+  },
+  {
+    "word": "night out",
+    "translation": "вечер в городе; ночная прогулка"
+  },
+  {
+    "word": "hang out",
+    "translation": "тусоваться; проводить время вместе"
+  },
+  {
+    "word": "catch up",
+    "translation": "догонять; наверстать (после перерыва)"
+  },
+  {
+    "word": "stay in touch",
+    "translation": "поддерживать связь"
+  },
+  {
+    "word": "get together",
+    "translation": "собираться вместе"
+  },
+  {
+    "word": "mingle",
+    "translation": "общаться; смешиваться с гостями"
+  },
+  {
+    "word": "shake hands",
+    "translation": "пожимать руки; здороваться за руку"
+  },
+  {
+    "word": "welcoming",
+    "translation": "гостеприимный; радушный"
+  },
+  {
+    "word": "pollution",
+    "translation": "загрязнение"
+  },
+  {
+    "word": "air pollution",
+    "translation": "загрязнение воздуха"
+  },
+  {
+    "word": "water pollution",
+    "translation": "загрязнение воды"
+  },
+  {
+    "word": "recycle",
+    "translation": "перерабатывать; сдавать на переработку"
+  },
+  {
+    "word": "recycling",
+    "translation": "переработка отходов"
+  },
+  {
+    "word": "renewable",
+    "translation": "возобновляемый"
+  },
+  {
+    "word": "solar",
+    "translation": "солнечный"
+  },
+  {
+    "word": "wind power",
+    "translation": "энергия ветра; ветроэнергетика"
+  },
+  {
+    "word": "climate change",
+    "translation": "изменение климата"
+  },
+  {
+    "word": "global warming",
+    "translation": "глобальное потепление"
+  },
+  {
+    "word": "emission",
+    "translation": "выброс; выбросы"
+  },
+  {
+    "word": "rainforest",
+    "translation": "тропический лес; дождевой лес"
+  },
+  {
+    "word": "deforestation",
+    "translation": "вырубка лесов; обезлесение"
+  },
+  {
+    "word": "endangered",
+    "translation": "находящийся под угрозой исчезновения"
+  },
+  {
+    "word": "biodiversity",
+    "translation": "биоразнообразие"
+  },
+  {
+    "word": "habitat",
+    "translation": "среда обитания"
+  },
+  {
+    "word": "ecosystem",
+    "translation": "экосистема"
+  },
+  {
+    "word": "save water",
+    "translation": "экономить воду"
+  },
+  {
+    "word": "plant trees",
+    "translation": "сажать деревья"
+  },
+  {
+    "word": "clean up",
+    "translation": "убирать; очищать"
+  },
+  {
+    "word": "eco-friendly",
+    "translation": "экологичный; экологически чистый"
+  },
+  {
+    "word": "sustainable",
+    "translation": "устойчивый; рациональный"
+  },
+  {
+    "word": "natural resource",
+    "translation": "природный ресурс"
+  },
+  {
+    "word": "culture",
+    "translation": "культура"
+  },
+  {
+    "word": "tradition",
+    "translation": "традиция"
+  },
+  {
+    "word": "democracy",
+    "translation": "демократия"
+  },
+  {
+    "word": "prime minister",
+    "translation": "премьер-министр"
+  },
+  {
+    "word": "politician",
+    "translation": "политик"
+  },
+  {
+    "word": "immigration",
+    "translation": "иммиграция"
+  },
+  {
+    "word": "immigrant",
+    "translation": "иммигрант; переселенец"
+  },
+  {
+    "word": "refugee",
+    "translation": "беженец"
+  },
+  {
+    "word": "schooling",
+    "translation": "школьное образование; обучение в школе"
+  },
+  {
+    "word": "healthcare",
+    "translation": "здравоохранение; медицинское обслуживание"
+  },
+  {
+    "word": "civic",
+    "translation": "гражданский; общественный"
+  },
+  {
+    "word": "volunteer",
+    "translation": "волонтёр; доброволец"
+  },
+  {
+    "word": "human rights",
+    "translation": "права человека"
+  },
+  {
+    "word": "standard of living",
+    "translation": "уровень жизни"
+  },
+  {
+    "word": "social problem",
+    "translation": "социальная проблема"
+  },
+  {
+    "word": "tabloid",
+    "translation": "бульварная газета; таблоид"
+  },
+  {
+    "word": "journalist",
+    "translation": "журналист"
+  },
+  {
+    "word": "journalism",
+    "translation": "журналистика"
+  },
+  {
+    "word": "news agency",
+    "translation": "информационное агентство"
+  },
+  {
+    "word": "correspondent",
+    "translation": "корреспондент"
+  },
+  {
+    "word": "newsreader",
+    "translation": "ведущий новостей; диктор"
+  },
+  {
+    "word": "bulletin",
+    "translation": "сводка новостей; бюллетень"
+  },
+  {
+    "word": "breaking news",
+    "translation": "срочные новости; экстренные новости"
+  },
+  {
+    "word": "front page",
+    "translation": "первая полоса; главная страница"
+  },
+  {
+    "word": "scandal",
+    "translation": "скандал"
+  },
+  {
+    "word": "economy",
+    "translation": "экономика"
+  },
+  {
+    "word": "sport news",
+    "translation": "спортивные новости"
+  },
+  {
+    "word": "crossword",
+    "translation": "кроссворд"
+  },
+  {
+    "word": "local news",
+    "translation": "местные новости"
+  },
+  {
+    "word": "world news",
+    "translation": "мировые новости"
+  },
+  {
+    "word": "press conference",
+    "translation": "пресс-конференция"
+  },
+  {
+    "word": "media",
+    "translation": "СМИ; средства массовой информации"
+  },
+  {
+    "word": "press release",
+    "translation": "пресс-релиз"
+  },
+  {
+    "word": "internet",
+    "translation": "интернет"
+  },
+  {
+    "word": "portal",
+    "translation": "портал"
+  },
+  {
+    "word": "social media",
+    "translation": "социальные сети"
+  },
+  {
+    "word": "blog",
+    "translation": "блог"
+  },
+  {
+    "word": "documentary",
+    "translation": "документальный фильм"
+  },
+  {
+    "word": "video",
+    "translation": "видео; видеозапись"
+  },
+  {
+    "word": "sitcom",
+    "translation": "ситком; комедийный сериал"
+  },
+  {
+    "word": "prime time",
+    "translation": "прайм-тайм; лучшее эфирное время"
+  },
+  {
+    "word": "advertising",
+    "translation": "реклама"
+  },
+  {
+    "word": "billboard",
+    "translation": "рекламный щит; билборд"
+  },
+  {
+    "word": "logo",
+    "translation": "логотип"
+  },
+  {
+    "word": "viewer",
+    "translation": "зритель"
+  },
+  {
+    "word": "follower",
+    "translation": "подписчик; последователь"
+  },
+  {
+    "word": "influencer",
+    "translation": "инфлюенсер; популярный блогер"
+  },
+  {
+    "word": "public figure",
+    "translation": "публичный человек; публичная личность"
+  },
+  {
+    "word": "binge-watch",
+    "translation": "смотреть сериал запоем"
+  },
+  {
+    "word": "repost",
+    "translation": "репостить; репост"
+  },
+  {
+    "word": "newsfeed",
+    "translation": "лента новостей"
+  },
+  {
+    "word": "caption",
+    "translation": "подпись к фото; заголовок"
+  },
+  {
+    "word": "rating",
+    "translation": "рейтинг; оценка"
+  },
+  {
+    "word": "trending",
+    "translation": "популярный; в тренде"
+  },
+  {
+    "word": "viral",
+    "translation": "вирусный; ставший популярным в сети"
+  },
+  {
+    "word": "clickbait",
+    "translation": "кликбейт; заголовок-приманка"
+  },
+  {
+    "word": "coverage",
+    "translation": "освещение в СМИ; охват"
+  },
+  {
+    "word": "media outlet",
+    "translation": "средство массовой информации; медиаканал"
+  },
+  {
+    "word": "feedback",
+    "translation": "обратная связь; отзыв"
+  },
+  {
+    "word": "corporation",
+    "translation": "корпорация"
+  },
+  {
+    "word": "start-up",
+    "translation": "стартап; начинающая компания"
+  },
+  {
+    "word": "entrepreneur",
+    "translation": "предприниматель"
+  },
+  {
+    "word": "founder",
+    "translation": "основатель"
+  },
+  {
+    "word": "shareholder",
+    "translation": "акционер"
+  },
+  {
+    "word": "executive",
+    "translation": "руководитель; топ-менеджер"
+  },
+  {
+    "word": "workforce",
+    "translation": "рабочая сила; персонал"
+  },
+  {
+    "word": "personnel",
+    "translation": "персонал; кадры"
+  },
+  {
+    "word": "factory",
+    "translation": "фабрика; завод"
+  },
+  {
+    "word": "consumer",
+    "translation": "потребитель"
+  },
+  {
+    "word": "supplier",
+    "translation": "поставщик"
+  },
+  {
+    "word": "rivalry",
+    "translation": "соперничество"
+  },
+  {
+    "word": "competitor",
+    "translation": "конкурент; соперник"
+  },
+  {
+    "word": "budget",
+    "translation": "бюджет"
+  },
+  {
+    "word": "investment",
+    "translation": "инвестиция; вложение"
+  },
+  {
+    "word": "investor",
+    "translation": "инвестор; вкладчик"
+  },
+  {
+    "word": "funding",
+    "translation": "финансирование"
+  },
+  {
+    "word": "negotiation",
+    "translation": "переговоры"
+  },
+  {
+    "word": "partnership",
+    "translation": "партнёрство"
+  },
+  {
+    "word": "presentation",
+    "translation": "презентация; представление"
+  },
+  {
+    "word": "sales",
+    "translation": "продажи; сбыт"
+  },
+  {
+    "word": "marketing",
+    "translation": "маркетинг"
+  }
+]

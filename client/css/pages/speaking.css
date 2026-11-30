@@ -1,0 +1,25 @@
+.speaking-list { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+.speaking-card { padding: 18px; display: flex; flex-direction: column; gap: 8px; }
+.speaking-card h3 { font-size: 0.95rem; }
+.speaking-card p { font-size: 0.8rem; color: var(--muted); flex: 1; }
+.speaking-card .row-between { margin-top: 6px; }
+.speak-questions { display: grid; gap: 8px; }
+.speak-question { display: flex; gap: 10px; padding: 11px 13px; background: var(--surface-2); border-radius: 10px; font-size: 0.88rem; }
+.speak-question .num { color: var(--primary); font-weight: 700; flex: none; }
+.answer-reveal { font-size: 0.82rem; color: var(--muted); margin-top: 5px; font-style: italic; }
+.phrase-cloud { display: flex; flex-wrap: wrap; gap: 7px; }
+.phrase-chip { padding: 6px 10px; border-radius: 8px; background: var(--primary-soft); color: var(--primary-strong); font-size: 0.76rem; font-weight: 550; }
+.dialogue-list { display: grid; gap: 9px; }
+.dialogue-line { display: flex; gap: 9px; font-size: 0.84rem; }
+.dialogue-line .speaker { font-weight: 700; color: var(--primary); min-width: 62px; }
+.recorder-box { border: 1px solid var(--border); border-radius: 16px; padding: 22px; text-align: center; background: var(--surface); }
+.recorder-timer { font-family: var(--font-serif); font-size: 2.5rem; font-variant-numeric: tabular-nums; letter-spacing: 0.03em; margin: 8px 0; }
+.recorder-status { font-size: 0.8rem; color: var(--muted); min-height: 22px; }
+.recorder-dot { width: 10px; height: 10px; border-radius: 50%; background: var(--danger); display: inline-block; margin-right: 6px; animation: pulse 1s infinite; }
+@keyframes pulse { 50% { opacity: 0.35; } }
+.recording-list { display: grid; gap: 8px; }
+.recording-item { display: flex; align-items: center; gap: 10px; padding: 10px 12px; background: var(--surface-2); border-radius: 10px; }
+.recording-item audio { height: 34px; flex: 1; min-width: 0; }
+.recording-item .text-xs { white-space: nowrap; }
+
+@media (max-width: 900px) { .speaking-list { grid-template-columns: 1fr; } }

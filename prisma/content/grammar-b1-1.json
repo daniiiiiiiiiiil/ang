@@ -1,0 +1,926 @@
+[
+  {
+    "slug": "present-perfect-continuous",
+    "title": "Present Perfect Continuous",
+    "titleRu": "Настоящее совершённое длительное",
+    "level": "B1",
+    "order": 1,
+    "summary": "Время, которое связывает прошлое с настоящим: действие началось раньше и либо продолжается до сих пор, либо только что закончилось и оставило видимый результат.",
+    "theoryMd": "## Форма\n\nСхема предельно простая: **have / has been + глагол с окончанием -ing**. I have been working, she has been waiting, they have been studying. В отрицании частица not встаёт после have/has: I have not been working. В вопросе have/has выходит на первое место: Have you been working?\n\nВыбор have или has зависит только от подлежащего: I, you, we, they — have; he, she, it — has.\n\n## Главный смысл: действие тянется до настоящего момента\n\nМы говорим о процессе, который начался в прошлом и всё ещё идёт. Начало обычно указано словом since (с какого момента) или for (сколько времени): I have been learning English for three years. — Я учу английский уже три года. She has been living in Berlin since 2019. — Она живёт в Берлине с 2019 года.\n\nВажно почувствовать разницу с русским: по-русски мы спокойно говорим «учу» в настоящем времени, а по-английски Present Continuous здесь не подходит, потому что действие началось до момента речи. Сравните: I am learning English. — Я учу английский (вообще, сейчас, без указания, что это длится годами) и I have been learning English for three years. — Я учу английский уже три года.\n\n## Второй смысл: только что закончилось, но виден результат\n\nPresent Perfect Continuous уместен, когда процесс недавно завершился и объясняет то, что мы видим или чувствуем сейчас: Her eyes are red because she has been crying. — У неё красные глаза, потому что она плакала. The ground is wet. It has been raining. — Земля мокрая. Прошёл дождь.\n\nЗдесь важен именно процесс, а не количество сделанного. Если мы хотим сказать, что действие завершено и важен результат-объект, лучше подходит Present Perfect: I have painted the fence. — Я покрасил забор (он готов). I have been painting the fence. — Я красил забор (занимался этим, может быть, ещё не закончил).\n\n## Маркеры\n\nСлова-подсказки: for, since, all day, all morning, how long, lately, recently, this week. С since указывается точка отсчёта, с for — отрезок времени. С lately и recently форма звучит естественно, когда процесс продолжается или только-только прекратился.\n\n## Сравнение с соседними временами\n\nPresent Continuous показывает процесс здесь и сейчас, без связи с прошлым: I am reading a book. Present Perfect показывает завершённый результат: I have read the book. Present Perfect Continuous показывает длительность процесса, ведущего к настоящему: I have been reading this book for two weeks.\n\n## Глаголы состояния\n\nГлаголы состояния не употребляются в длительной форме: know, believe, belong, own, contain, seem, need, prefer, love, hate, want, understand, mean, depend. С ними используем Present Perfect: I have known her for ten years. — Я знаю её десять лет. This book has belonged to my family since 1950.\n\n## Алгоритм выбора\n\n1. Есть ли связь с прошлым и настоящим одновременно? Если нет, Present Perfect Continuous не нужен.\n2. Важен процесс и его длительность? Берите have/has been + ing.\n3. Важен завершённый результат или количество? Берите Present Perfect.\n4. Глагол относится к группе состояния? Используйте Present Perfect.\n5. Проверьте маркеры for и since: after for — отрезок, after since — точка старта.\n\n## Типичные ошибки\n\nРусскоязычные ученики часто говорят I am knowing her for ten years, переносят русское настоящее время в английское Continuous и путают for и since. Ещё одна частая ошибка — использовать это время с глаголами состояния и забывать been: I have working вместо I have been working.",
+    "tables": [
+      {
+        "title": "Образование Present Perfect Continuous",
+        "headers": [
+          "Тип предложения",
+          "Формула",
+          "Пример"
+        ],
+        "rows": [
+          [
+            "Утверждение",
+            "have / has + been + V-ing",
+            "We have been waiting for an hour."
+          ],
+          [
+            "Отрицание",
+            "have / has + not + been + V-ing",
+            "He has not been sleeping well."
+          ],
+          [
+            "Вопрос",
+            "Have / Has + подлежащее + been + V-ing?",
+            "Have you been studying all day?"
+          ],
+          [
+            "Короткий ответ",
+            "Yes, I have. / No, I have not.",
+            "Yes, she has."
+          ]
+        ]
+      },
+      {
+        "title": "Три времени в сравнении",
+        "headers": [
+          "Время",
+          "На что указывает",
+          "Пример"
+        ],
+        "rows": [
+          [
+            "Present Continuous",
+            "Процесс сейчас, без связи с прошлым",
+            "I am writing an email."
+          ],
+          [
+            "Present Perfect",
+            "Завершённый результат к настоящему",
+            "I have written three emails."
+          ],
+          [
+            "Present Perfect Continuous",
+            "Длительность процесса до настоящего",
+            "I have been writing emails all morning."
+          ]
+        ]
+      }
+    ],
+    "commonMistakes": [
+      {
+        "wrong": "I am knowing her for ten years.",
+        "correct": "I have known her for ten years.",
+        "ru": "Глаголы состояния не ставятся в Continuous, поэтому вместо Present Perfect Continuous нужен Present Perfect."
+      },
+      {
+        "wrong": "She has been working here since three years.",
+        "correct": "She has been working here for three years.",
+        "ru": "since указывает на точку отсчёта, for — на длительность. Три года — это отрезок, значит for."
+      },
+      {
+        "wrong": "How long are you waiting?",
+        "correct": "How long have you been waiting?",
+        "ru": "Вопрос о длительности, которая тянется до настоящего момента, требует Perfect Continuous."
+      },
+      {
+        "wrong": "I have working since morning.",
+        "correct": "I have been working since morning.",
+        "ru": "В конструкции обязательно есть been: have/has + been + V-ing."
+      },
+      {
+        "wrong": "It has been rained all night.",
+        "correct": "It has been raining all night.",
+        "ru": "После been используется причастие с -ing, а не третья форма глагола."
+      }
+    ],
+    "examples": [
+      {
+        "en": "I have been learning English for three years, and I finally enjoy reading books in the original.",
+        "ru": "Я учу английский уже три года и наконец получаю удовольствие от чтения книг в оригинале.",
+        "note": "Процесс начался в прошлом и продолжается сейчас, длительность указана через for."
+      },
+      {
+        "en": "She has been living in Berlin since 2019.",
+        "ru": "Она живёт в Берлине с 2019 года.",
+        "note": "since + конкретный момент начала."
+      },
+      {
+        "en": "The ground is wet because it has been raining.",
+        "ru": "Земля мокрая, потому что прошёл дождь.",
+        "note": "Недавний процесс объясняет видимый результат в настоящем."
+      },
+      {
+        "en": "How long have you been waiting for the bus?",
+        "ru": "Как долго ты ждёшь автобус?",
+        "note": "Вопрос о длительности действия, которое ещё не закончилось."
+      },
+      {
+        "en": "He has not been sleeping well recently, so he looks tired.",
+        "ru": "В последнее время он плохо спит, поэтому выглядит уставшим.",
+        "note": "Отрицание ставится после has: has not been + V-ing."
+      },
+      {
+        "en": "They have been renovating the flat all summer, but it is still not ready.",
+        "ru": "Они ремонтируют квартиру всё лето, но она всё ещё не готова.",
+        "note": "Процесс идёт, результата пока нет — это типичный случай для Perfect Continuous."
+      },
+      {
+        "en": "I have been reading this novel for two weeks and I am only on page fifty.",
+        "ru": "Я читаю этот роман уже две недели, а всё ещё на пятидесятой странице.",
+        "note": "Акцент на процессе и его продолжительности, а не на завершении."
+      }
+    ]
+  },
+  {
+    "slug": "past-perfect",
+    "title": "Past Perfect",
+    "titleRu": "Прошедшее совершённое",
+    "level": "B1",
+    "order": 2,
+    "summary": "Время для действия, которое завершилось раньше другого прошедшего действия: прошлое в прошлом, с чёткой точкой отсчёта.",
+    "theoryMd": "## Форма\n\nPast Perfect строится по схеме **had + третья форма глагола (V3)**: I had finished, she had left, they had seen. Форма had одинакова для всех лиц и чисел, поэтому запоминается быстро. Отрицание — had not (hadn't), вопрос — Had you finished?\n\nТретья форма правильных глаголов совпадает с прошедшим временем (worked, played), неправильных — берётся из таблицы (gone, seen, written, done, taken).\n\n## Смысл: прошлое перед прошлым\n\nPast Perfect нужен, когда в рассказе есть два прошедших события и важно показать, что одно произошло раньше другого. Точкой отсчёта служит более позднее событие, обычно в Past Simple: When I arrived at the station, the train had already left. — Когда я пришёл на вокзал, поезд уже ушёл.\n\nБез Past Perfect смысл поплывёт: When I arrived, the train left звучит так, будто поезд уехал после моего прихода. Именно порядок событий и передаёт это время.\n\n## Когда Past Perfect обязателен\n\nПервое: в сложных предложениях с before, after, when, by the time, уже, к моменту. After she had finished the report, she went home. Второе: с by the time: By the time we got to the cinema, the film had started. Третье: в косвенной речи при сдвиге времён: She said she had seen the film. Четвёртое: с never, already, just, yet для более раннего опыта: I had never tasted sushi before that evening.\n\n## When Past Perfect не нужен\n\nЕсли порядок событий и так ясен из союзов before и after, носители часто обходятся Past Simple: After she finished the report, she went home. Оба варианта верны, но Past Perfect подчёркивает завершённость к моменту. В живой речи избыточный Past Perfect там, где хватает Past Simple, звучит книжно.\n\nНельзя ставить Past Perfect только потому, что действие давно было. Давность сама по себе не аргумент — нужна вторая точка отсчёта в прошлом.\n\n## Сравнение с Present Perfect\n\nPresent Perfect связывает прошлое с настоящим: I have lost my keys (и сейчас не могу войти). Past Perfect связывает два прошлых момента: I had lost my keys before I left the house. Если точка отсчёта — сейчас, нужно Present Perfect; если точка отсчёта — событие в прошлом, нужно Past Perfect.\n\n## Маркеры\n\nby, by the time, before, after, already, just, never, yet, when, until then, previously. Слово by требует завершения к моменту: By Friday she had written the whole article.\n\n## Алгоритм выбора\n\n1. Найдите два прошедших события в предложении или в контексте.\n2. Решите, какое из них раньше, — оно и получает had + V3.\n3. Проверьте, есть ли вторая точка отсчёта. Если нет, скорее всего, нужен Past Simple.\n4. Проверьте форму глагола: это должна быть третья форма, а не вторая.\n5. Убедитесь, что не смешали Past Perfect с Present Perfect.\n\n## Типичные ошибки\n\nУченики говорят I had went вместо I had gone, ставят had после подлежащего в вопросе или используют Past Perfect без второй точки отсчёта. Ещё одна ловушка — путать had + V3 с have + V3, когда речь идёт о прошлом.",
+    "tables": [
+      {
+        "title": "Образование Past Perfect",
+        "headers": [
+          "Тип предложения",
+          "Формула",
+          "Пример"
+        ],
+        "rows": [
+          [
+            "Утверждение",
+            "had + V3",
+            "They had left before midnight."
+          ],
+          [
+            "Отрицание",
+            "had + not + V3",
+            "I had not seen that film before."
+          ],
+          [
+            "Вопрос",
+            "Had + подлежащее + V3?",
+            "Had she finished the task?"
+          ],
+          [
+            "Короткий ответ",
+            "Yes, she had. / No, she had not.",
+            "Yes, she had."
+          ]
+        ]
+      },
+      {
+        "title": "Past Simple и Past Perfect: кто раньше",
+        "headers": [
+          "Предложение",
+          "Порядок событий",
+          "Комментарий"
+        ],
+        "rows": [
+          [
+            "When I arrived, the train had left.",
+            "Сначала поезд, потом я",
+            "Past Perfect показывает более раннее событие."
+          ],
+          [
+            "When I arrived, the train left.",
+            "Сначала я, потом поезд",
+            "Оба события в Past Simple идут по порядку."
+          ],
+          [
+            "By the time we got there, the shop had closed.",
+            "Сначала магазин закрылся",
+            "by the time задаёт точку отсчёта."
+          ]
+        ]
+      }
+    ],
+    "commonMistakes": [
+      {
+        "wrong": "I had went to London before I met her.",
+        "correct": "I had gone to London before I met her.",
+        "ru": "После had нужна третья форма глагола (gone), а не вторая (went)."
+      },
+      {
+        "wrong": "When I came home, my sister has cooked dinner.",
+        "correct": "When I came home, my sister had cooked dinner.",
+        "ru": "Точка отсчёта в прошлом требует Past Perfect, а не Present Perfect."
+      },
+      {
+        "wrong": "Had you finished the report when he called? — Yes, I did.",
+        "correct": "Had you finished the report when he called? — Yes, I had.",
+        "ru": "Короткий ответ на вопрос с had строится с had, а не с did."
+      },
+      {
+        "wrong": "I had visited Rome last year.",
+        "correct": "I visited Rome last year.",
+        "ru": "Без второй точки отсчёта в прошлом Past Perfect не нужен: достаточно Past Simple."
+      },
+      {
+        "wrong": "She said she has seen the film.",
+        "correct": "She said she had seen the film.",
+        "ru": "В косвенной речи после said более раннее действие передаётся через Past Perfect."
+      }
+    ],
+    "examples": [
+      {
+        "en": "When we arrived at the stadium, the match had already started.",
+        "ru": "Когда мы пришли на стадион, матч уже начался.",
+        "note": "Матч начался до нашего прихода — более раннее событие в Past Perfect."
+      },
+      {
+        "en": "She had never flown before that trip, so she was a little nervous.",
+        "ru": "До той поездки она никогда не летала, поэтому немного волновалась.",
+        "note": "never + Past Perfect описывает опыт до момента в прошлом."
+      },
+      {
+        "en": "By the time the police arrived, the thief had escaped.",
+        "ru": "К моменту прихода полиции вор уже сбежал.",
+        "note": "by the time — классический маркер Past Perfect."
+      },
+      {
+        "en": "After he had checked all the documents, he signed the contract.",
+        "ru": "После того как он проверил все документы, он подписал контракт.",
+        "note": "had checked подчёркивает завершённость первого действия."
+      },
+      {
+        "en": "I could not open the door because I had lost my keys.",
+        "ru": "Я не мог открыть дверь, потому что потерял ключи.",
+        "note": "Причина в прошлом, следствие позже — причина в Past Perfect."
+      },
+      {
+        "en": "They had been married for ten years when their first child was born.",
+        "ru": "К моменту рождения первого ребёнка они были женаты уже десять лет.",
+        "note": "Состояние длилось до точки отсчёта в прошлом."
+      }
+    ]
+  },
+  {
+    "slug": "past-tenses-comparison",
+    "title": "Past Tenses Comparison",
+    "titleRu": "Past Simple, Past Continuous и Past Perfect",
+    "level": "B1",
+    "order": 3,
+    "summary": "Система прошедших времён: как выбрать между фактом, процессом и более ранним событием, когда в предложении их несколько.",
+    "theoryMd": "## Зачем нужно сравнение\n\nВ английском три основных прошедших времени, и русскоязычному ученику они кажутся взаимозаменяемыми, потому что в русском всё чаще обходится одним прошедшим. На самом деле каждое время отвечает на свой вопрос: что произошло, что происходило в это время, что произошло раньше.\n\n## Past Simple: факт, последовательность, завершённость\n\nPast Simple сообщает о законченном действии или о цепочке действий: I visited my grandmother on Sunday. She opened the door, took off her coat and sat down. Важны факт, результат и последовательность. Маркеры: yesterday, last week, in 2015, two days ago, then, when.\n\n## Past Continuous: процесс в конкретный момент\n\nPast Continuous показывает действие в разгаре в определённый момент прошлого: At eight o'clock I was having breakfast. He was walking home when it started to rain. Второе действие, короткое и завершённое, обычно стоит в Past Simple и прерывает процесс. Маркеры: at 5 pm, while, when, all evening, at that moment.\n\n## Past Perfect: более раннее событие\n\nPast Perfect указывает на действие, завершившееся до другого прошедшего события: The film had started before we arrived. Это третья точка на шкале времени, и она нужна только тогда, когда есть вторая. Маркеры: by, by the time, before, after, already, never.\n\n## Три времени в одном рассказе\n\nПредставьте вечер: When I got home, my brother was cooking dinner and our parents had already gone to the theatre. Здесь got home — точка отсчёта, was cooking — процесс в этот момент, had gone — событие до него. Такое предложение сразу показывает, насколько система экономична: каждое время занимает свою позицию.\n\n## Как выбрать\n\nПервый вопрос: действие завершено и важно как факт? Past Simple. Второй: оно было в процессе в конкретный момент? Past Continuous. Третий: оно закончилось до другого прошедшего события? Past Perfect. Четвёртый: два процесса шли одновременно? Оба в Past Continuous: While I was reading, she was cooking.\n\n## Ловушки для русскоязычных\n\nРусское «делал» может означать и процесс, и привычку, и факт. Английский требует уточнения. Сравните: I read a book yesterday (факт), I was reading a book at five (процесс), I had read the book before the lesson (раньше другого события).\n\nЕщё одна ловушка — глаголы состояния. В Past Continuous они не употребляются: I knew the answer, а не I was knowing. И наоборот, действие, которое длилось и было прервано, почти всегда требует Continuous: I was crossing the street when I saw him.\n\n## Связки, которые помогают\n\nwhile обычно вводит фоновый процесс (Past Continuous), when — короткое событие (Past Simple), before и after помогают выстроить порядок, and then подчёркивает последовательность. Полезно проговаривать конструкцию вслух: сначала фон, потом событие, потом то, что было ещё раньше.\n\n## Алгоритм\n\n1. Выпишите все действия в предложении.\n2. Определите точку отсчёта — обычно это законченное действие.\n3. Действие до неё — Past Perfect.\n4. Действие вокруг неё, в процессе, — Past Continuous.\n5. Остальные завершённые действия — Past Simple.\n6. Проверьте глаголы состояния и не ставьте их в Continuous.",
+    "tables": [
+      {
+        "title": "Три прошедших времени",
+        "headers": [
+          "Время",
+          "Функция",
+          "Пример",
+          "Маркеры"
+        ],
+        "rows": [
+          [
+            "Past Simple",
+            "Завершённый факт, последовательность",
+            "I called her yesterday.",
+            "yesterday, ago, last week, then"
+          ],
+          [
+            "Past Continuous",
+            "Процесс в момент в прошлом",
+            "I was calling her at seven.",
+            "at 7 pm, while, when"
+          ],
+          [
+            "Past Perfect",
+            "Событие раньше другого прошедшего",
+            "I had called her before she left.",
+            "by, before, after, already"
+          ]
+        ]
+      },
+      {
+        "title": "Типичные комбинации в одном предложении",
+        "headers": [
+          "Комбинация",
+          "Что показывает",
+          "Пример"
+        ],
+        "rows": [
+          [
+            "Past Continuous + Past Simple",
+            "Процесс и прерывающее событие",
+            "I was cooking when the phone rang."
+          ],
+          [
+            "Past Perfect + Past Simple",
+            "Раньше и позже",
+            "She had cooked dinner before he arrived."
+          ],
+          [
+            "Past Continuous + Past Continuous",
+            "Два одновременных процесса",
+            "While I was cooking, he was cleaning."
+          ],
+          [
+            "Past Perfect + Past Continuous",
+            "Длительный фон до события",
+            "They had been waiting for hours when the bus came."
+          ]
+        ]
+      }
+    ],
+    "commonMistakes": [
+      {
+        "wrong": "When she called, I cooked dinner.",
+        "correct": "When she called, I was cooking dinner.",
+        "ru": "Если звонок застал процесс врасплох, нужен Past Continuous, иначе звучит, будто ужин начали после звонка."
+      },
+      {
+        "wrong": "I was knowing the answer.",
+        "correct": "I knew the answer.",
+        "ru": "know — глагол состояния, он не употребляется в Continuous."
+      },
+      {
+        "wrong": "Before we arrived, the concert started.",
+        "correct": "Before we arrived, the concert had started.",
+        "ru": "Концерт начался раньше нашего прихода — нужен Past Perfect."
+      },
+      {
+        "wrong": "While I was reading, she cooked dinner.",
+        "correct": "While I was reading, she was cooking dinner.",
+        "ru": "while подчёркивает одновременность двух процессов, поэтому оба глагола в Continuous."
+      },
+      {
+        "wrong": "I had seen him yesterday at the party.",
+        "correct": "I saw him yesterday at the party.",
+        "ru": "Одно завершённое событие с конкретным временем в прошлом — это Past Simple."
+      }
+    ],
+    "examples": [
+      {
+        "en": "I was walking to work when I realised I had left my phone at home.",
+        "ru": "Я шёл на работу, когда понял, что оставил телефон дома.",
+        "note": "Три слоя: процесс (was walking), событие (realised), более раннее действие (had left)."
+      },
+      {
+        "en": "While she was preparing the presentation, her colleagues were collecting data.",
+        "ru": "Пока она готовила презентацию, коллеги собирали данные.",
+        "note": "Два одновременных процесса — оба в Past Continuous."
+      },
+      {
+        "en": "We had finished dinner by the time the guests arrived.",
+        "ru": "К приходу гостей мы уже закончили ужин.",
+        "note": "by the time + Past Simple задаёт точку, до которой всё было готово."
+      },
+      {
+        "en": "He drove to the airport, checked in and boarded the plane.",
+        "ru": "Он доехал до аэропорта, зарегистрировался и сел в самолёт.",
+        "note": "Последовательность завершённых действий — Past Simple."
+      },
+      {
+        "en": "At midnight I was still working, although I had started at nine in the morning.",
+        "ru": "В полночь я всё ещё работал, хотя начал в девять утра.",
+        "note": "was still working — процесс в момент, had started — начало до него."
+      },
+      {
+        "en": "They had been dating for two years when they decided to get married.",
+        "ru": "Они встречались два года, когда решили пожениться.",
+        "note": "Past Perfect Continuous подчёркивает длительность до решения."
+      }
+    ]
+  },
+  {
+    "slug": "second-conditional",
+    "title": "Second Conditional",
+    "titleRu": "Второе условное",
+    "level": "B1",
+    "order": 4,
+    "summary": "Условные предложения о нереальном или маловероятном настоящем: if + Past Simple, then would + инфинитив.",
+    "theoryMd": "## Форма\n\nВторое условное состоит из двух частей: **if + Past Simple** и **would + инфинитив без to** в главной части. If I had more time, I would learn Italian. — Если бы у меня было больше времени, я бы учил итальянский.\n\nПорядок частей свободный. Если главная часть идёт первой, запятая не нужна: I would learn Italian if I had more time. В разговорной речи would часто сокращается до 'd: I'd learn Italian.\n\n## Смысл: воображаемая ситуация в настоящем\n\nМы говорим о том, что не соответствует действительности сейчас или почти невероятно. Прошедшая форма глагола здесь не означает прошлое — это способ показать нереальность. If I were rich, I would travel the world. — Если бы я был богат, я бы путешествовал по миру. На самом деле я не богат, и это главное.\n\nВторое условное часто звучит как мечта, совет или вежливое предположение: If I were you, I would apologise. — На твоём месте я бы извинился.\n\n## Почему would, а не will\n\nВ первом условном (реальная ситуация) используется will: If it rains, I will stay at home. Во втором условном ситуация нереальная, поэтому will запрещён — только would. Ошибка If I had time, I will help you звучит как смесь двух конструкций.\n\n## Правило с were\n\nС глаголом be в Past Simple для всех лиц традиционно используется were: If I were you, If he were here, If she were taller. В разговорном английском допустимо was, но на экзаменах и в формальной речи лучше were. Конструкция If I were you — устойчивая и всегда с were.\n\n## Маркеры и типичные контексты\n\nМаркеры нереальности: if only, imagine, suppose, what if, in your place, would rather. Слово if можно заменить на unless (если не): I would not go unless you came with me. Однако unless уже содержит отрицание, поэтому двойное not не нужно.\n\n## Сравнение с первым и третьим условными\n\nПервое условное: реально и вероятно, if + Present Simple, will. Второе: нереально сейчас или маловероятно, if + Past Simple, would. Третье: нереально в прошлом, if + Past Perfect, would have + V3. Сравните: If I win the lottery, I will buy a house (реально). If I won the lottery, I would buy a house (мечта). If I had won the lottery, I would have bought a house (сожаление о прошлом).\n\n## Алгоритм выбора\n\n1. Ситуация реальна и возможна? Первое условное.\n2. Ситуация нереальна сейчас или почти невозможна? Второе условное.\n3. Сожаление о несделанном в прошлом? Третье условное.\n4. Проверьте главную часть: would + инфинитив без to.\n5. Проверьте придаточную: Past Simple, а с be — were.\n\n## Типичные ошибки\n\nСамая частая — would в обеих частях: If I would have time. Вторая — will вместо would. Третья — инфинитив с to после would: I would to help. Четвёртая — смешение времён: If I had time, I helped you. И наконец, забытое were в устойчивом If I were you.",
+    "tables": [
+      {
+        "title": "Структура второго условного",
+        "headers": [
+          "Часть",
+          "Формула",
+          "Пример"
+        ],
+        "rows": [
+          [
+            "Придаточная (условие)",
+            "if + Past Simple",
+            "If I had a car,"
+          ],
+          [
+            "Главная (следствие)",
+            "would + инфинитив",
+            "I would drive to work."
+          ],
+          [
+            "Отрицание",
+            "if + did not + V / would not + V",
+            "If he did not work so much, he would not be tired."
+          ],
+          [
+            "Вопрос",
+            "Would + подлежащее + V?",
+            "Would you move abroad if you could?"
+          ]
+        ]
+      },
+      {
+        "title": "Три типа условных",
+        "headers": [
+          "Тип",
+          "Условие",
+          "Следствие",
+          "Смысл"
+        ],
+        "rows": [
+          [
+            "First",
+            "if + Present Simple",
+            "will + V",
+            "Реально и вероятно"
+          ],
+          [
+            "Second",
+            "if + Past Simple",
+            "would + V",
+            "Нереально сейчас, мечта"
+          ],
+          [
+            "Third",
+            "if + Past Perfect",
+            "would have + V3",
+            "Сожаление о прошлом"
+          ]
+        ]
+      }
+    ],
+    "commonMistakes": [
+      {
+        "wrong": "If I would have more money, I would buy a flat.",
+        "correct": "If I had more money, I would buy a flat.",
+        "ru": "В части с if не используется would: там нужен Past Simple."
+      },
+      {
+        "wrong": "If it rained tomorrow, we will stay at home.",
+        "correct": "If it rained tomorrow, we would stay at home.",
+        "ru": "Во втором условном главная часть строится с would, а не с will."
+      },
+      {
+        "wrong": "I would to help you if I could.",
+        "correct": "I would help you if I could.",
+        "ru": "После would идёт инфинитив без to."
+      },
+      {
+        "wrong": "If I were you, I will apologise.",
+        "correct": "If I were you, I would apologise.",
+        "ru": "Совет в форме If I were you всегда требует would в главной части."
+      },
+      {
+        "wrong": "If she would study harder, she would pass the exam.",
+        "correct": "If she studied harder, she would pass the exam.",
+        "ru": "Условие передаётся через Past Simple, would остаётся только в следствии."
+      }
+    ],
+    "examples": [
+      {
+        "en": "If I had more free time, I would take a photography course.",
+        "ru": "Если бы у меня было больше свободного времени, я бы пошёл на курс фотографии.",
+        "note": "Нереальная ситуация в настоящем: времени нет, поэтому Past Simple в условии."
+      },
+      {
+        "en": "If I were you, I would talk to your manager about it.",
+        "ru": "На твоём месте я бы поговорил об этом с менеджером.",
+        "note": "Устойчивый совет с were для всех лиц."
+      },
+      {
+        "en": "We would travel more if we did not have a small child.",
+        "ru": "Мы бы больше путешествовали, если бы у нас не было маленького ребёнка.",
+        "note": "Отрицательное условие через did not + инфинитив."
+      },
+      {
+        "en": "What would you do if you found a wallet full of money in the street?",
+        "ru": "Что бы ты сделал, если бы нашёл на улице кошелёк, полный денег?",
+        "note": "Вопрос в главной части, условие остаётся в Past Simple."
+      },
+      {
+        "en": "If this café were closer to my office, I would have lunch here every day.",
+        "ru": "Если бы это кафе было ближе к офису, я бы обедал здесь каждый день.",
+        "note": "were с be подчёркивает нереальность."
+      },
+      {
+        "en": "She would not be so tired if she went to bed earlier.",
+        "ru": "Она бы не была такой уставшей, если бы ложилась спать раньше.",
+        "note": "Следствие первым, запятая не нужна."
+      }
+    ]
+  },
+  {
+    "slug": "passive-voice",
+    "title": "Passive Voice",
+    "titleRu": "Страдательный залог",
+    "level": "B1",
+    "order": 5,
+    "summary": "Когда важно действие и его результат, а не исполнитель: be + третья форма глагола во всех временах.",
+    "theoryMd": "## Форма\n\nСтрадательный залог строится по схеме **be в нужном времени + третья форма глагола (V3)**. Present Simple: The report is written every week. Past Simple: The report was written yesterday. Present Perfect: The report has been written. Future Simple: The report will be written tomorrow. С модальными глаголами: The report must be written today.\n\nВремя меняется только у be, а смысловой глагол всегда остаётся в третьей форме. Именно поэтому важно твёрдо знать таблицу неправильных глаголов.\n\n## Зачем нужен страдательный залог\n\nМы выбираем passive, когда исполнитель неизвестен, очевиден или неважен. My bike was stolen. — Мой велосипед украли (кто — неизвестно). English is spoken all over the world. — На английском говорят по всему миру (кем — понятно). The road is being repaired. — Дорогу ремонтируют (нам важен процесс, а не бригада).\n\nВ научных и деловых текстах passive звучит нейтральнее и формальнее: The samples were collected in 2020. В новостях он помогает вынести факт на первый план.\n\n## Как превратить актив в пассив\n\nДополнение активного предложения становится подлежащим пассивного, глагол получает be + V3, а исполнитель при необходимости вводится через by: Someone stole my bike → My bike was stolen. The chef cooked the meal → The meal was cooked by the chef.\n\nЕсли в активном предложении два дополнения, подлежащим пассива может стать любое: They gave me a prize → I was given a prize / A prize was given to me.\n\n## Времена в пассиве\n\nPresent Continuous: The house is being built. Past Continuous: The house was being built. Present Perfect: The house has been built. Past Perfect: The house had been built. Future: The house will be built. Запомните: be принимает форму времени, been и being — вспомогательные для перфекта и длительности.\n\n## Глаголы, которые не любят пассив\n\nНепереходные глаголы не имеют дополнения, поэтому пассив с ними невозможен: happen, arrive, come, go, sleep, die, rise, fall. Нельзя сказать The accident was happened. Сравните переходный вариант: The accident was caused by ice.\n\n## Get-passive и устойчивые выражения\n\nВ разговорной речи вместо be часто используется get: He got fired. — Его уволили. I got my hair cut. — Меня подстригли. Get-passive звучит эмоциональнее и чаще встречается в неформальном общении.\n\n## Алгоритм\n\n1. Определите, важен ли исполнитель. Если да, скорее всего, нужен актив.\n2. Проверьте, переходный ли глагол.\n3. Поставьте be в нужное время.\n4. Добавьте V3.\n5. При необходимости введите исполнителя через by.\n\n## Типичные ошибки\n\nУченики забывают be (The report written), ставят вторую форму вместо третьей (The report was wrote), используют пассив с непереходными глаголами и путают being с been. Ещё одна ошибка — by там, где исполнитель не нужен и звучит искусственно. Полезный тест: если в русском предложении есть «кем-то» или «что-то было сделано», вероятен пассив; если назван конкретный исполнитель и он важен, чаще уместен актив.",
+    "tables": [
+      {
+        "title": "Пассив по временам",
+        "headers": [
+          "Время",
+          "Формула",
+          "Пример"
+        ],
+        "rows": [
+          [
+            "Present Simple",
+            "am / is / are + V3",
+            "The office is cleaned every day."
+          ],
+          [
+            "Past Simple",
+            "was / were + V3",
+            "The letter was sent yesterday."
+          ],
+          [
+            "Present Perfect",
+            "has / have been + V3",
+            "The task has been completed."
+          ],
+          [
+            "Past Continuous",
+            "was / were being + V3",
+            "The bridge was being repaired."
+          ],
+          [
+            "Future Simple",
+            "will be + V3",
+            "The results will be announced tomorrow."
+          ],
+          [
+            "Modal",
+            "modal + be + V3",
+            "The form must be signed."
+          ]
+        ]
+      },
+      {
+        "title": "Актив и пассив",
+        "headers": [
+          "Актив",
+          "Пассив",
+          "Что изменилось"
+        ],
+        "rows": [
+          [
+            "The manager signed the contract.",
+            "The contract was signed by the manager.",
+            "Дополнение стало подлежащим, появился by"
+          ],
+          [
+            "They are building a new school.",
+            "A new school is being built.",
+            "Исполнитель they исчез, важен процесс"
+          ],
+          [
+            "Someone has stolen my bag.",
+            "My bag has been stolen.",
+            "Исполнитель неизвестен"
+          ]
+        ]
+      }
+    ],
+    "commonMistakes": [
+      {
+        "wrong": "The report written by the intern.",
+        "correct": "The report was written by the intern.",
+        "ru": "В пассиве обязательно нужен вспомогательный глагол be в нужном времени."
+      },
+      {
+        "wrong": "The letter was wrote yesterday.",
+        "correct": "The letter was written yesterday.",
+        "ru": "После be используется третья форма глагола, а не вторая."
+      },
+      {
+        "wrong": "The accident was happened at night.",
+        "correct": "The accident happened at night.",
+        "ru": "happen — непереходный глагол, пассив с ним невозможен."
+      },
+      {
+        "wrong": "The house is been built.",
+        "correct": "The house is being built.",
+        "ru": "Для процесса в Present Continuous нужен being, а не been."
+      },
+      {
+        "wrong": "The book was written from a famous writer.",
+        "correct": "The book was written by a famous writer.",
+        "ru": "Исполнитель в пассиве вводится предлогом by."
+      }
+    ],
+    "examples": [
+      {
+        "en": "This bridge was built in 1932 and is still used every day.",
+        "ru": "Этот мост был построен в 1932 году и до сих пор используется каждый день.",
+        "note": "Два пассива в одном предложении: Past Simple и Present Simple."
+      },
+      {
+        "en": "The new hospital is being built on the outskirts of the city.",
+        "ru": "Новая больница строится на окраине города.",
+        "note": "Present Continuous Passive: процесс идёт прямо сейчас."
+      },
+      {
+        "en": "All the documents must be signed before Friday.",
+        "ru": "Все документы должны быть подписаны до пятницы.",
+        "note": "Модальный глагол + be + V3."
+      },
+      {
+        "en": "I was given a second chance, and I did not waste it.",
+        "ru": "Мне дали второй шанс, и я его не упустил.",
+        "note": "Пассив от глагола с двумя дополнениями: I was given."
+      },
+      {
+        "en": "The missing keys have finally been found in the kitchen drawer.",
+        "ru": "Пропавшие ключи наконец нашлись в кухонном ящике.",
+        "note": "Present Perfect Passive: результат важен сейчас."
+      },
+      {
+        "en": "He got promoted last month after three years of hard work.",
+        "ru": "В прошлом месяце его повысили после трёх лет упорной работы.",
+        "note": "Разговорный get-passive."
+      }
+    ]
+  },
+  {
+    "slug": "reported-speech",
+    "title": "Reported Speech",
+    "titleRu": "Косвенная речь",
+    "level": "B1",
+    "order": 6,
+    "summary": "Как передать чужие слова: сдвиг времён, замена местоимений и указателей времени, правила для вопросов и просьб.",
+    "theoryMd": "## Что происходит при переводе в косвенную речь\n\nКогда мы передаём чужие слова, меняются три вещи: время глагола сдвигается на шаг назад, местоимения подстраиваются под говорящего, а указатели времени и места заменяются. Прямая речь: \"I am tired,\" she said. Косвенная: She said she was tired. Present Simple стал Past Simple.\n\n## Сдвиг времён\n\nОбщее правило: каждое время отступает на шаг в прошлое. Present Simple → Past Simple. Present Continuous → Past Continuous. Present Perfect → Past Perfect. Past Simple → Past Perfect. will → would. can → could. may → might. must → had to. Сравните: \"I will call you,\" he said → He said he would call me.\n\n## Когда сдвиг не нужен\n\nЕсли глагол ввода стоит в настоящем времени (says, tells, claims), время не меняется: She says she is tired. Также сдвиг не обязателен, когда сообщается общеизвестный факт или информация всё ещё актуальна: He said the Earth goes around the Sun.\n\nВ разговорной речи сдвиг иногда не делают, если сказанное только что прозвучало: She said she is coming tonight. На экзамене лучше соблюдать классическое правило.\n\n## Местоимения и указатели\n\nI → he/she, my → his/her, we → they. Указатели времени и места: now → then, today → that day, tomorrow → the next day, yesterday → the day before, next week → the following week, here → there, this → that. Сравните: \"I will do it tomorrow,\" he said → He said he would do it the next day.\n\n## Вопросы\n\nОбщий вопрос превращается в придаточное с if или whether, прямой порядок слов сохраняется, вопросительный знак исчезает: \"Do you like coffee?\" → He asked if I liked coffee. Специальный вопрос сохраняет вопросительное слово: \"Where do you live?\" → She asked where I lived. Ошибка — сохранять инверсию: She asked where did I live.\n\n## Просьбы и приказы\n\nПриказ передаётся через tell + объект + инфинитив: \"Close the window,\" she said → She told me to close the window. Просьба — через ask: He asked me to help him. Отрицание: told me not to do it. Глагол say не может напрямую вводить объект: нельзя say me, нужно tell me или say to me.\n\n## Полезные глаголы ввода\n\nКроме say, tell и ask, в косвенной речи используются admit, deny, promise, refuse, offer, suggest, warn, remind. Каждый имеет свой шаблон: suggest + ing, promise + to + инфинитив, warn + объект + not to.\n\n## Алгоритм\n\n1. Определите тип высказывания: утверждение, вопрос, просьба.\n2. Выберите глагол ввода: said, told, asked, suggested.\n3. Сдвиньте время на шаг назад, если глагол ввода в прошлом.\n4. Замените местоимения и указатели.\n5. Уберите инверсию в вопросах и кавычки.\n\n## Типичные ошибки\n\nРусскоязычные ученики забывают сдвиг времён, сохраняют инверсию в косвенных вопросах, говорят say me вместо tell me и путают tomorrow с the next day.",
+    "tables": [
+      {
+        "title": "Сдвиг времён",
+        "headers": [
+          "Прямая речь",
+          "Косвенная речь",
+          "Пример"
+        ],
+        "rows": [
+          [
+            "Present Simple",
+            "Past Simple",
+            "I work → he said he worked"
+          ],
+          [
+            "Present Continuous",
+            "Past Continuous",
+            "I am working → he said he was working"
+          ],
+          [
+            "Present Perfect",
+            "Past Perfect",
+            "I have finished → he said he had finished"
+          ],
+          [
+            "Past Simple",
+            "Past Perfect",
+            "I saw her → he said he had seen her"
+          ],
+          [
+            "will",
+            "would",
+            "I will come → he said he would come"
+          ],
+          [
+            "can",
+            "could",
+            "I can swim → she said she could swim"
+          ]
+        ]
+      },
+      {
+        "title": "Замена указателей",
+        "headers": [
+          "Прямая речь",
+          "Косвенная речь"
+        ],
+        "rows": [
+          [
+            "now",
+            "then"
+          ],
+          [
+            "today",
+            "that day"
+          ],
+          [
+            "tomorrow",
+            "the next day"
+          ],
+          [
+            "yesterday",
+            "the day before"
+          ],
+          [
+            "here",
+            "there"
+          ],
+          [
+            "this / these",
+            "that / those"
+          ]
+        ]
+      }
+    ],
+    "commonMistakes": [
+      {
+        "wrong": "She said me that she was busy.",
+        "correct": "She told me that she was busy.",
+        "ru": "say не сочетается с прямым дополнением: нужно tell me или say to me."
+      },
+      {
+        "wrong": "He asked where did I live.",
+        "correct": "He asked where I lived.",
+        "ru": "В косвенном вопросе прямой порядок слов, инверсия не нужна."
+      },
+      {
+        "wrong": "They said they will arrive at six.",
+        "correct": "They said they would arrive at six.",
+        "ru": "После said в прошлом will заменяется на would."
+      },
+      {
+        "wrong": "She told to close the door.",
+        "correct": "She told me to close the door.",
+        "ru": "После tell обязательно указывается объект: tell somebody to do something."
+      },
+      {
+        "wrong": "He said he will do it tomorrow.",
+        "correct": "He said he would do it the next day.",
+        "ru": "Нужно сдвинуть и время, и указатель времени."
+      }
+    ],
+    "examples": [
+      {
+        "en": "She said she had never been to Italy before.",
+        "ru": "Она сказала, что раньше никогда не была в Италии.",
+        "note": "Present Perfect в прямой речи переходит в Past Perfect."
+      },
+      {
+        "en": "He asked me if I wanted to join them for dinner.",
+        "ru": "Он спросил, не хочу ли я поужинать с ними.",
+        "note": "Общий вопрос вводится через if, порядок слов прямой."
+      },
+      {
+        "en": "The teacher told us not to use our phones during the test.",
+        "ru": "Учитель сказал нам не пользоваться телефонами во время теста.",
+        "note": "Отрицательный приказ: tell + объект + not to + инфинитив."
+      },
+      {
+        "en": "My colleague asked where the meeting would take place.",
+        "ru": "Коллега спросил, где будет проходить встреча.",
+        "note": "Специальный вопрос: вопросительное слово + прямой порядок слов, will → would."
+      },
+      {
+        "en": "She promised to send the documents the next day.",
+        "ru": "Она пообещала отправить документы на следующий день.",
+        "note": "promise + to + инфинитив, tomorrow → the next day."
+      },
+      {
+        "en": "He admitted that he had made a mistake.",
+        "ru": "Он признал, что совершил ошибку.",
+        "note": "Past Simple в прямой речи становится Past Perfect."
+      }
+    ]
+  },
+  {
+    "slug": "relative-clauses-advanced",
+    "title": "Advanced Relative Clauses",
+    "titleRu": "Продвинутые относительные придаточные",
+    "level": "B1",
+    "order": 7,
+    "summary": "Определительные придаточные сверх базы: whose, where, when, неопределяющие запятые, опускание which и that в разговорной речи.",
+    "theoryMd": "## Что мы уже знаем и что добавляем\n\nБазовые who, which и that знакомы с A2. На уровне B1 важно освоить четыре вещи: притяжательное whose, относительные наречия where и when, неопределяющие придаточные с запятыми и правила опускания относительного местоимения.\n\n## Whose: чей\n\nWhose заменяет притяжательную конструкцию и присоединяет определение к человеку или предмету: That is the woman whose son won the competition. — Это женщина, чей сын выиграл соревнование. The company whose logo is blue has just opened an office here. Whose не сокращается и не опускается.\n\n## Where и when\n\nWhere используется для места: This is the café where we first met. When — для времени: I remember the day when we moved here. В формальном стиле после существительного о времени возможен that или ничего: the day we moved. После where и when предлог не нужен: This is the house where I grew up, а не where I grew up in it.\n\n## Why\n\nWhy присоединяется к слову reason: That is the reason why he left. В разговорной речи why часто опускается: the reason he left.\n\n## Определяющие и неопределяющие\n\nОпределяющее придаточное сообщает необходимую информацию и не отделяется запятой: The students who passed the exam went home. Неопределяющее добавляет дополнительную информацию и выделяется запятыми: My brother, who lives in Canada, is visiting us. В неопределяющем нельзя использовать that: ошибка My brother, that lives in Canada. Также в нём нельзя опускать who или which.\n\n## Опускание относительного местоимения\n\nЕсли who, which или that являются дополнением в придаточном, их можно опустить: The book (which) I bought yesterday is boring. Если они подлежащее, опускать нельзя: The man who called you is my uncle, а не The man called you is my uncle. Это различие часто проверяют на экзаменах.\n\n## Предлог в конце\n\nВ разговорной речи предлог остаётся в конце придаточного: the flat that I told you about. В формальном стиле предлог выносится вперёд: the flat about which I told you. Смешивать нельзя: the flat about that I told you — ошибка, потому что после предлога that не употребляется.\n\n## Вся конструкция целиком\n\nСложное подлежащее с придаточным: The project, which was started last year, has finally been completed. Здесь неопределяющее придаточное вставлено в середину и выделено запятыми с двух сторон.\n\n## Алгоритм\n\n1. Определите, о человеке, предмете, месте или времени идёт речь.\n2. Выберите who, which, whose, where или when.\n3. Решите, нужна ли запятая: информация обязательна или дополнительна.\n4. Проверьте, является ли местоимение подлежащим. Если да, опускать нельзя.\n5. Проверьте, не осталось ли лишнего предлога в конце.\n\n## Типичные ошибки\n\nУченики ставят that после запятой, забывают whose, оставляют предлог при where и опускают подлежащее местоимение, из-за чего придаточное ломается.",
+    "tables": [
+      {
+        "title": "Относительные слова",
+        "headers": [
+          "Слово",
+          "Для чего",
+          "Пример"
+        ],
+        "rows": [
+          [
+            "who",
+            "Люди",
+            "The doctor who examined me was very kind."
+          ],
+          [
+            "which",
+            "Предметы и животные",
+            "The phone which I bought is broken."
+          ],
+          [
+            "that",
+            "Люди и предметы в определяющих придаточных",
+            "The film that we watched was great."
+          ],
+          [
+            "whose",
+            "Принадлежность",
+            "The girl whose bike was stolen called the police."
+          ],
+          [
+            "where",
+            "Место",
+            "The town where I was born is small."
+          ],
+          [
+            "when",
+            "Время",
+            "The year when we met was difficult."
+          ]
+        ]
+      },
+      {
+        "title": "Определяющее и неопределяющее придаточное",
+        "headers": [
+          "Тип",
+          "Запятые",
+          "That разрешён",
+          "Пример"
+        ],
+        "rows": [
+          [
+            "Определяющее",
+            "Нет",
+            "Да",
+            "The students who study hard pass easily."
+          ],
+          [
+            "Неопределяющее",
+            "Да",
+            "Нет",
+            "My sister, who studies medicine, lives in Riga."
+          ]
+        ]
+      }
+    ],
+    "commonMistakes": [
+      {
+        "wrong": "My boss, that started the company, is retiring.",
+        "correct": "My boss, who started the company, is retiring.",
+        "ru": "В неопределяющем придаточном после запятой that не используется."
+      },
+      {
+        "wrong": "This is the house where I grew up in it.",
+        "correct": "This is the house where I grew up.",
+        "ru": "where уже содержит значение места, повторять предлог и it не нужно."
+      },
+      {
+        "wrong": "The man called you yesterday is my uncle.",
+        "correct": "The man who called you yesterday is my uncle.",
+        "ru": "Нельзя опускать относительное местоимение, если оно подлежащее придаточного."
+      },
+      {
+        "wrong": "I met a writer which book I had read.",
+        "correct": "I met a writer whose book I had read.",
+        "ru": "Для принадлежности нужен whose, а не which."
+      },
+      {
+        "wrong": "The flat about that I told you is on the third floor.",
+        "correct": "The flat that I told you about is on the third floor.",
+        "ru": "После предлога that не употребляется; в разговорном варианте предлог остаётся в конце."
+      }
+    ],
+    "examples": [
+      {
+        "en": "The engineer whose design won the award gave a short interview.",
+        "ru": "Инженер, чей проект получил награду, дал короткое интервью.",
+        "note": "whose связывает человека и его проект."
+      },
+      {
+        "en": "We stayed in a small hotel where every room had a sea view.",
+        "ru": "Мы остановились в маленьком отеле, где из каждого номера был вид на море.",
+        "note": "where описывает место, предлог не нужен."
+      },
+      {
+        "en": "I still remember the morning when the letter finally arrived.",
+        "ru": "Я до сих пор помню утро, когда письмо наконец пришло.",
+        "note": "when присоединяется к существительному о времени."
+      },
+      {
+        "en": "My laptop, which I bought three years ago, still works perfectly.",
+        "ru": "Мой ноутбук, который я купил три года назад, до сих пор отлично работает.",
+        "note": "Неопределяющее придаточное в середине предложения с запятыми с двух сторон."
+      },
+      {
+        "en": "The book you recommended turned out to be much better than I expected.",
+        "ru": "Книга, которую ты порекомендовал, оказалась гораздо лучше, чем я ожидал.",
+        "note": "Относительное местоимение-дополнение опущено: the book (which) you recommended."
+      },
+      {
+        "en": "That is the reason why she decided to change her career.",
+        "ru": "Вот причина, по которой она решила сменить профессию.",
+        "note": "why после слова reason."
+      }
+    ]
+  }
+]

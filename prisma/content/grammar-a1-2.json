@@ -1,0 +1,1402 @@
+[
+  {
+    "slug": "there-is-there-are",
+    "title": "There Is / There Are",
+    "titleRu": "Конструкция there is / there are",
+    "level": "A1",
+    "order": 9,
+    "summary": "Оборот there is / there are говорит о наличии предмета в определённом месте: формы, отрицания, вопросы и короткие ответы.",
+    "theoryMd": "## Цель\nНаучиться говорить, что что-то где-то есть или чего-то нет. В русском мы строим такие фразы свободно: «В комнате есть стол», «На столе нет книг». В английском для этого есть готовая конструкция **there is / there are**, и обойтись без неё нельзя.\n\n## Формы\n- **there is** — с исчисляемым существительным в единственном числе и с неисчисляемыми: *There is a lamp on the desk. There is some milk in the fridge.*\n- **there are** — с множественным числом: *There are two chairs in the room.*\nСокращения: *there’s*, *there’re* (второе почти не пишут). Слово there здесь не значит «там», это формальный элемент оборота; смысловое ударение падает на существительное.\n\n## Отрицание\n**there isn’t / there aren’t** перед существительным, часто с **any**: *There isn’t a shop near here. There aren’t any chairs in the hall.* С неисчисляемыми — *There isn’t any water.*\n\n## Вопрос и короткий ответ\nВопрос строится перестановкой: *Is there a bank near here? Are there any students in the class?*\nКороткие ответы: *Yes, there is. / No, there isn’t. Yes, there are. / No, there aren’t.*\nС вопросительным словом: *How many rooms are there in your flat?*\n\n## Порядок слов\nУтверждение: **there + is/are + существительное + где/когда**. Обстоятельство места обычно в конце: *There is a cat under the table.* Если в перечислении первое существительное в единственном числе, разговорный английский допускает *There is a table and two chairs*, но на письме лучше *There are two chairs and a table*.\n\n## There is и it is\nЭто разные конструкции. **It is** называет предмет или описывает его: *It is a book. It is cold.* **There is** сообщает о наличии: *There is a book on the table.* Сравните: *It is a big city* (что это за город) и *There is a big park in the city* (что в городе есть).\nВажно и другое: русское «У меня есть» переводится не через there is, а через **have got** или **have**: *I have got a dog.*\n\n## Сравнение с русским\nРусское «есть» часто опускается, а порядок слов свободный: «В сумке есть ключи». В английском конструкция обязательна, а порядок фиксирован: сначала there is/are, потом предмет, потом место. Запомните: there is не переводится как «там есть» — это просто «имеется».\n\n## Алгоритм\n1. Найдите предмет и определите его число.\n2. Один предмет или неисчисляемое — there is; несколько — there are.\n3. Для отрицания добавьте not и, как правило, any.\n4. Для вопроса поменяйте местами there и is/are.\n5. Поставьте место или время в конец.\n\n## Типичные ошибки\n- *There is many books* вместо *There are many books*.\n- *It has a book on the table* — «наличие» требует there is.\n- *There have two windows* — have здесь невозможно.\n- *There are a lamp* — форма не согласована с числом.\n- *In my room is a bed* — калька с русского.",
+    "tables": [
+      {
+        "title": "Утверждение",
+        "headers": [
+          "Форма",
+          "С чем",
+          "Пример"
+        ],
+        "rows": [
+          [
+            "there is",
+            "единственное число",
+            "There is a shop near my house."
+          ],
+          [
+            "there is",
+            "неисчисляемое",
+            "There is some bread on the table."
+          ],
+          [
+            "there are",
+            "множественное число",
+            "There are two beds in the room."
+          ]
+        ]
+      },
+      {
+        "title": "Отрицание",
+        "headers": [
+          "Форма",
+          "Пример",
+          "Перевод"
+        ],
+        "rows": [
+          [
+            "there isn’t",
+            "There isn’t a lift in this building.",
+            "В этом доме нет лифта."
+          ],
+          [
+            "there aren’t",
+            "There aren’t any shops here.",
+            "Здесь нет магазинов."
+          ],
+          [
+            "there isn’t any",
+            "There isn’t any milk.",
+            "Молока нет."
+          ]
+        ]
+      },
+      {
+        "title": "Вопросы и короткие ответы",
+        "headers": [
+          "Вопрос",
+          "Ответ",
+          "Перевод"
+        ],
+        "rows": [
+          [
+            "Is there a bank near here?",
+            "Yes, there is. / No, there isn’t.",
+            "Здесь есть банк?"
+          ],
+          [
+            "Are there any chairs?",
+            "Yes, there are. / No, there aren’t.",
+            "Есть стулья?"
+          ],
+          [
+            "How many rooms are there?",
+            "There are three rooms.",
+            "Сколько там комнат?"
+          ]
+        ]
+      }
+    ],
+    "commonMistakes": [
+      {
+        "wrong": "There is many books in the bag.",
+        "correct": "There are many books in the bag.",
+        "ru": "С множественным числом books нужен there are."
+      },
+      {
+        "wrong": "It has a book on the table.",
+        "correct": "There is a book on the table.",
+        "ru": "О наличии предмета говорим there is, а не it has."
+      },
+      {
+        "wrong": "There have two windows in the room.",
+        "correct": "There are two windows in the room.",
+        "ru": "В конструкции there is/are глагол have не используется."
+      },
+      {
+        "wrong": "There are a lamp in the corner.",
+        "correct": "There is a lamp in the corner.",
+        "ru": "A lamp — единственное число, поэтому there is."
+      },
+      {
+        "wrong": "In my room is a big bed.",
+        "correct": "There is a big bed in my room.",
+        "ru": "Нельзя калькировать русский порядок слов, нужен оборот there is."
+      }
+    ],
+    "examples": [
+      {
+        "en": "There is a park near my house.",
+        "ru": "Рядом с моим домом есть парк.",
+        "note": "Единственное число, поэтому there is."
+      },
+      {
+        "en": "There are two windows in the kitchen.",
+        "ru": "На кухне два окна.",
+        "note": "Множественное число — there are."
+      },
+      {
+        "en": "Is there a supermarket here? — Yes, there is.",
+        "ru": "Здесь есть супермаркет? — Да.",
+        "note": "Короткий ответ повторяет there is."
+      },
+      {
+        "en": "There isn’t any milk in the fridge.",
+        "ru": "В холодильнике нет молока.",
+        "note": "С неисчисляемым milk используем there isn’t any."
+      },
+      {
+        "en": "How many students are there in the class?",
+        "ru": "Сколько учеников в классе?",
+        "note": "Вопрос о количестве с how many."
+      },
+      {
+        "en": "There are some books on the table.",
+        "ru": "На столе есть несколько книг.",
+        "note": "Some в утвердительном предложении."
+      },
+      {
+        "en": "There is a cat under the chair.",
+        "ru": "Под стулом сидит кошка.",
+        "note": "Место действия стоит в конце предложения."
+      }
+    ]
+  },
+  {
+    "slug": "have-got",
+    "title": "Have Got / Has Got",
+    "titleRu": "Конструкция have got / has got",
+    "level": "A1",
+    "order": 10,
+    "summary": "Обладание, семья, внешность и самочувствие: формы have got и has got, отрицания, вопросы и отличие от have.",
+    "theoryMd": "## Цель\nНаучиться говорить, что у вас что-то есть: *I have got a car. She has got two sisters.* Конструкция **have got / has got** — самый естественный способ выразить принадлежность в разговорном британском английском.\n\n## Формы\n**have got** — с I, you, we, they; **has got** — с he, she, it. Сокращения: *I’ve got, you’ve got, he’s got, she’s got, it’s got, we’ve got, they’ve got*. Слово got не переводится отдельно, оно часть конструкции.\n\n## Отрицание\n**haven’t got / hasn’t got**: *I haven’t got a bike. He hasn’t got any brothers.* В отрицании часто появляется any: *We haven’t got any milk.*\n\n## Вопрос и короткий ответ\nВопрос: **Have/Has + подлежащее + got + ...?** — *Have you got a pen? Has she got a dog?*\nКороткий ответ: *Yes, I have. / No, I haven’t. Yes, she has. / No, she hasn’t.* Обратите внимание: в коротком ответе слово got не повторяется.\n\n## Когда используем\n1. **Принадлежность**: *I have got a new phone.*\n2. **Семья и друзья**: *She has got two brothers.*\n3. **Внешность**: *He has got short hair. They have got blue eyes.*\n4. **Самочувствие**: *I have got a headache. She has got a cold.*\n5. **Характеристики предметов и мест**: *The room has got a big window.*\n\n## Have got и have\nВ британском английском в значении «иметь» чаще говорят **have got**, в американском — **have**: *I have a car.* Оба варианта верны, но нельзя смешивать их в одном предложении: если выбрали have got, вопрос строится перестановкой (*Have you got a car?*), если have — через do (*Do you have a car?*).\nВажное ограничение: **have got** используется только для обладания и состояния. В действиях-фразах *have breakfast, have a shower, have a good time* конструкция got невозможна: *I have breakfast at seven*, а не *I have got breakfast*.\n\n## Сравнение с русским\nРусское «У меня есть брат» строится через «у + родительный падеж». Английский выбирает владельца подлежащим: *I have got a brother.* Нельзя переводить буквально *At me is a brother* или *With me is a brother*.\n\n## Алгоритм\n1. Определите владельца: I/you/we/they — have; he/she/it — has.\n2. Добавьте got: *have got / has got*.\n3. Для отрицания используйте haven’t got / hasn’t got.\n4. Для вопроса вынесите have/has в начало, got оставьте после подлежащего.\n5. Проверьте, что речь об обладании, а не о действии.\n\n## Типичные ошибки\n- *She have got a dog* вместо *She has got a dog*.\n- *I haven’t a car* — нужна либо конструкция с got, либо do: *I haven’t got a car / I don’t have a car*.\n- *Do you have got a pen?* — нельзя смешивать два способа.\n- *Has she got a dog? — Yes, she has got* — в коротком ответе got не нужно.\n- *I have got breakfast at seven* — про действие говорим *I have breakfast*.",
+    "tables": [
+      {
+        "title": "Утверждение",
+        "headers": [
+          "Подлежащее",
+          "Форма",
+          "Пример"
+        ],
+        "rows": [
+          [
+            "I / you / we / they",
+            "have got",
+            "I have got a bike."
+          ],
+          [
+            "he / she / it",
+            "has got",
+            "She has got long hair."
+          ],
+          [
+            "сокращение I",
+            "I’ve got",
+            "I’ve got two sisters."
+          ],
+          [
+            "сокращение he/she",
+            "he’s / she’s got",
+            "He’s got a new job."
+          ]
+        ]
+      },
+      {
+        "title": "Отрицание и вопрос",
+        "headers": [
+          "Тип",
+          "Пример",
+          "Перевод"
+        ],
+        "rows": [
+          [
+            "Отрицание",
+            "I haven’t got a car.",
+            "У меня нет машины."
+          ],
+          [
+            "Отрицание",
+            "He hasn’t got any brothers.",
+            "У него нет братьев."
+          ],
+          [
+            "Вопрос",
+            "Have you got a pen?",
+            "У тебя есть ручка?"
+          ],
+          [
+            "Ответ",
+            "Yes, I have. / No, I haven’t.",
+            "Да. / Нет."
+          ],
+          [
+            "Вопрос",
+            "Has she got a dog?",
+            "У неё есть собака?"
+          ]
+        ]
+      },
+      {
+        "title": "Have got или have",
+        "headers": [
+          "Ситуация",
+          "Правильно",
+          "Неправильно"
+        ],
+        "rows": [
+          [
+            "обладание",
+            "I have got a car.",
+            "I have got breakfast."
+          ],
+          [
+            "завтрак",
+            "I have breakfast at seven.",
+            "I have got breakfast."
+          ],
+          [
+            "душ",
+            "He has a shower every morning.",
+            "He has got a shower."
+          ],
+          [
+            "вопрос об обладании",
+            "Have you got a car?",
+            "Do you have got a car?"
+          ]
+        ]
+      }
+    ],
+    "commonMistakes": [
+      {
+        "wrong": "She have got a dog.",
+        "correct": "She has got a dog.",
+        "ru": "Для he, she, it используем has got."
+      },
+      {
+        "wrong": "I haven’t a car.",
+        "correct": "I haven’t got a car.",
+        "ru": "В британской конструкции отрицание строится через haven’t got."
+      },
+      {
+        "wrong": "Do you have got a pen?",
+        "correct": "Have you got a pen?",
+        "ru": "Нельзя смешивать do-вопрос и конструкцию с got."
+      },
+      {
+        "wrong": "Has she got a dog? — Yes, she has got.",
+        "correct": "Has she got a dog? — Yes, she has.",
+        "ru": "В коротком ответе got не повторяется."
+      },
+      {
+        "wrong": "I have got breakfast at seven.",
+        "correct": "I have breakfast at seven.",
+        "ru": "Have breakfast — действие, а не обладание, поэтому без got."
+      }
+    ],
+    "examples": [
+      {
+        "en": "I have got two brothers.",
+        "ru": "У меня два брата.",
+        "note": "Семья — типичный случай have got."
+      },
+      {
+        "en": "She has got long hair.",
+        "ru": "У неё длинные волосы.",
+        "note": "Внешность описываем через has got."
+      },
+      {
+        "en": "Have you got a pen? — Yes, I have.",
+        "ru": "У тебя есть ручка? — Да.",
+        "note": "В коротком ответе got не повторяем."
+      },
+      {
+        "en": "We haven’t got a car.",
+        "ru": "У нас нет машины.",
+        "note": "Отрицание haven’t got."
+      },
+      {
+        "en": "He has got a headache.",
+        "ru": "У него болит голова.",
+        "note": "Самочувствие: have got + a headache."
+      },
+      {
+        "en": "My parents have got a big house.",
+        "ru": "У моих родителей большой дом.",
+        "note": "Множественное число владельцев — have got."
+      },
+      {
+        "en": "I have breakfast at seven o’clock.",
+        "ru": "Я завтракаю в семь часов.",
+        "note": "Действие, поэтому have без got."
+      }
+    ]
+  },
+  {
+    "slug": "present-simple",
+    "title": "Present Simple",
+    "titleRu": "Настоящее простое время",
+    "level": "A1",
+    "order": 11,
+    "summary": "Привычки, факты и расписания: образование Present Simple, окончание -s, вопросы и отрицания с do/does.",
+    "theoryMd": "## Цель\nОсвоить время, которое описывает привычки, повторяющиеся действия и общеизвестные факты. Present Simple — самое частое время в английском, и на нём строится рассказ о себе: *I live in Moscow. I work in an office. I get up at seven.*\n\n## Формы\nУтверждение: **V1** для I, you, we, they и **V1 + s** для he, she, it. *I work. You work. We work. They work. He works. She works. It works.*\nПравила написания окончания -s: обычно просто **-s** (*works, plays*); после -s, -ss, -sh, -ch, -x, -o — **-es** (*goes, watches, does*); согласная + y → **-ies** (*study — studies, try — tries*); have → **has**.\n\n## Отрицание\n**don’t / doesn’t + V1**: *I don’t work on Sundays. She doesn’t live here.* После doesn’t глагол стоит без -s: *She doesn’t work*, а не *She doesn’t works*.\n\n## Вопрос\n**Do / Does + подлежащее + V1?**: *Do you like coffee? Does he speak French?* В коротком ответе используем только do/does: *Yes, I do. No, she doesn’t.*\n\n## Когда используем\n1. **Привычки и рутина**: *I go to the gym twice a week.*\n2. **Факты и законы природы**: *Water boils at 100 degrees. The sun rises in the east.*\n3. **Расписания и графики**: *The train leaves at 8:15. The shop opens at nine.*\n4. **Постоянные состояния и чувства**: *I like music. She lives in London. He knows my name.*\n5. **Инструкции и правила**: *You take the first turning and turn left.*\n\n## Маркеры\n**every day, every week, usually, often, sometimes, never, always, on Mondays, in the morning, at weekends, once a month**. Если в предложении есть такой маркер, почти всегда нужно Present Simple.\n\n## Сравнение с русским\nРусский настоящий глагол меняется по лицам: «я работаю, он работает». Английский меняет форму только в третьем лице единственного числа: *I work, he works*. Отсюда главная ошибка русскоязычных — забыть -s или, наоборот, добавить его после doesn’t.\nКроме того, русское «сейчас» не всегда означает длительное действие: *I understand now* — состояние, Present Simple.\n\n## Алгоритм\n1. Это привычка, факт или расписание? Тогда Present Simple.\n2. Подлежащее he/she/it? Добавьте -s к глаголу.\n3. Отрицание: don’t/doesn’t + глагол без -s.\n4. Вопрос: Do/Does в начале, глагол без -s.\n5. Поставьте маркер частотности перед смысловым глаголом.\n\n## Типичные ошибки\n- *He go to school* вместо *He goes to school*.\n- *Does he goes?* — после does глагол без -s.\n- *She doesn’t likes coffee*.\n- *I am go to work* — be не нужен.\n- *She studyes* вместо *She studies*.",
+    "tables": [
+      {
+        "title": "Утверждение",
+        "headers": [
+          "Подлежащее",
+          "Глагол",
+          "Пример"
+        ],
+        "rows": [
+          [
+            "I / you / we / they",
+            "V1",
+            "They live in London."
+          ],
+          [
+            "he / she / it",
+            "V1 + s",
+            "She lives in London."
+          ],
+          [
+            "he / she / it (go, do, watch)",
+            "V1 + es",
+            "He goes to school."
+          ],
+          [
+            "he / she / it (study)",
+            "y → ies",
+            "She studies English."
+          ],
+          [
+            "he / she / it (have)",
+            "has",
+            "He has a car."
+          ]
+        ]
+      },
+      {
+        "title": "Отрицание и вопрос",
+        "headers": [
+          "Тип",
+          "Форма",
+          "Пример"
+        ],
+        "rows": [
+          [
+            "Отрицание I/you/we/they",
+            "don’t + V1",
+            "I don’t work on Sundays."
+          ],
+          [
+            "Отрицание he/she/it",
+            "doesn’t + V1",
+            "He doesn’t work on Sundays."
+          ],
+          [
+            "Вопрос I/you/we/they",
+            "Do + подлежащее + V1",
+            "Do you like tea?"
+          ],
+          [
+            "Вопрос he/she/it",
+            "Does + подлежащее + V1",
+            "Does she like tea?"
+          ],
+          [
+            "Короткий ответ",
+            "Yes, I do. / No, she doesn’t.",
+            "Yes, I do."
+          ]
+        ]
+      },
+      {
+        "title": "Маркеры времени",
+        "headers": [
+          "Маркер",
+          "Перевод",
+          "Пример"
+        ],
+        "rows": [
+          [
+            "every day",
+            "каждый день",
+            "I run every day."
+          ],
+          [
+            "usually",
+            "обычно",
+            "We usually eat at home."
+          ],
+          [
+            "often",
+            "часто",
+            "He often calls me."
+          ],
+          [
+            "sometimes",
+            "иногда",
+            "She sometimes works late."
+          ],
+          [
+            "never",
+            "никогда",
+            "I never drink coffee."
+          ],
+          [
+            "on Mondays",
+            "по понедельникам",
+            "They play football on Mondays."
+          ]
+        ]
+      }
+    ],
+    "commonMistakes": [
+      {
+        "wrong": "He go to school every day.",
+        "correct": "He goes to school every day.",
+        "ru": "В третьем лице единственного числа нужен -s."
+      },
+      {
+        "wrong": "Does he goes to school?",
+        "correct": "Does he go to school?",
+        "ru": "После does глагол ставится в начальной форме."
+      },
+      {
+        "wrong": "She doesn’t likes coffee.",
+        "correct": "She doesn’t like coffee.",
+        "ru": "После doesn’t глагол без -s."
+      },
+      {
+        "wrong": "I am go to work at eight.",
+        "correct": "I go to work at eight.",
+        "ru": "В Present Simple глагол be не используется как вспомогательный."
+      },
+      {
+        "wrong": "She studyes English.",
+        "correct": "She studies English.",
+        "ru": "Согласная + y: окончание -ies."
+      }
+    ],
+    "examples": [
+      {
+        "en": "I get up at seven every day.",
+        "ru": "Я встаю в семь каждый день.",
+        "note": "Рутина с маркером every day."
+      },
+      {
+        "en": "She works in a hospital.",
+        "ru": "Она работает в больнице.",
+        "note": "She требует окончание -s."
+      },
+      {
+        "en": "We don’t watch TV in the morning.",
+        "ru": "Мы не смотрим телевизор утром.",
+        "note": "Отрицание с don’t для we."
+      },
+      {
+        "en": "Do you like coffee?",
+        "ru": "Ты любишь кофе?",
+        "note": "Вопрос с do для you."
+      },
+      {
+        "en": "The train leaves at 8:15.",
+        "ru": "Поезд отправляется в 8:15.",
+        "note": "Расписание — тоже Present Simple."
+      },
+      {
+        "en": "He doesn’t speak French.",
+        "ru": "Он не говорит по-французски.",
+        "note": "Doesn’t + глагол без -s."
+      },
+      {
+        "en": "Water boils at 100 degrees.",
+        "ru": "Вода кипит при 100 градусах.",
+        "note": "Закон природы — факт, Present Simple."
+      }
+    ]
+  },
+  {
+    "slug": "present-continuous",
+    "title": "Present Continuous",
+    "titleRu": "Настоящее длительное время",
+    "level": "A1",
+    "order": 12,
+    "summary": "Действие прямо сейчас: am/is/are + V-ing, правила написания -ing, отрицания, вопросы и типичные маркеры.",
+    "theoryMd": "## Цель\nНаучиться говорить о том, что происходит в момент речи: *I am reading. She is cooking.* Present Continuous нужен для описания картинок, телефонных разговоров и любых действий «здесь и сейчас».\n\n## Формы\n**am / is / are + V-ing**. *I am working. You are working. He is working. We are working. They are working.* Сокращения: *I’m, you’re, he’s, she’s, it’s, we’re, they’re*.\n\n## Написание -ing\n- Обычно просто добавляем **-ing**: *read — reading, play — playing*.\n- Немая **-e** отпадает: *make — making, write — writing, come — coming*.\n- Односложный глагол с кратким гласным и согласным на конце удваивает согласную: *run — running, sit — sitting, swim — swimming, stop — stopping*.\n- **-ie** переходит в **-y**: *lie — lying, die — dying*.\n- Глаголы на **-y** не меняются: *study — studying*.\n\n## Отрицание и вопрос\nОтрицание: **not** после am/is/are: *She is not sleeping. We aren’t working.*\nВопрос: форма be выходит вперёд: *Are you listening? Is he cooking?* Короткие ответы: *Yes, I am. No, she isn’t.*\nСпециальный вопрос: *What are you doing? Where is she going?*\n\n## Когда используем\n1. **Действие сейчас, в момент речи**: *Look! It is raining.*\n2. **Временная ситуация**: *I am living with my aunt this month.*\n3. **Изменения и развитие**: *The weather is getting colder.*\n4. **Договорённость на ближайшее будущее**: *We are meeting Anna tomorrow.*\n5. **Раздражение с always** (на уровне A1 — узнавание): *He is always losing his keys.*\n\n## Маркеры\n**now, right now, at the moment, currently, today, this week, Look!, Listen!** Слово *now* может стоять и в Present Simple, если речь о состоянии: *I understand now.*\n\n## Глаголы состояния\nНекоторые глаголы не употребляются в Continuous, потому что описывают состояние, а не действие: **like, love, hate, want, need, know, understand, believe, remember, have** (в значении «иметь»). Правильно: *I know the answer*, а не *I am knowing*.\n\n## Сравнение с русским\nРусский язык не различает «делаю» и «делаю сейчас» специальной формой — помогает контекст. В английском форма обязательна, если действие происходит в момент речи. Русское «Я читаю» может переводиться и *I read* (вообще, по привычке), и *I am reading* (прямо сейчас).\n\n## Алгоритм\n1. Действие происходит прямо сейчас или временно? Тогда Continuous.\n2. Выберите am/is/are по подлежащему.\n3. Образуйте V-ing по правилам написания.\n4. Для отрицания поставьте not после be.\n5. Для вопроса вынесите be в начало.\n\n## Типичные ошибки\n- *I am work* — пропущен -ing.\n- *He is runing* — нужно удвоение: running.\n- *I am knowing* — глагол состояния, нужен Present Simple.\n- *She is have a car* — have в значении «иметь» в Continuous не идёт.\n- *They is playing* — форма be не согласована.",
+    "tables": [
+      {
+        "title": "Утверждение",
+        "headers": [
+          "Подлежащее",
+          "Форма be",
+          "Пример"
+        ],
+        "rows": [
+          [
+            "I",
+            "am",
+            "I am reading a book."
+          ],
+          [
+            "you / we / they",
+            "are",
+            "They are playing football."
+          ],
+          [
+            "he / she / it",
+            "is",
+            "She is cooking dinner."
+          ]
+        ]
+      },
+      {
+        "title": "Отрицание и вопрос",
+        "headers": [
+          "Тип",
+          "Пример",
+          "Перевод"
+        ],
+        "rows": [
+          [
+            "Отрицание",
+            "I am not sleeping.",
+            "Я не сплю."
+          ],
+          [
+            "Отрицание",
+            "He isn’t working today.",
+            "Он сегодня не работает."
+          ],
+          [
+            "Вопрос",
+            "Are you listening?",
+            "Ты слушаешь?"
+          ],
+          [
+            "Вопрос",
+            "What is she doing?",
+            "Что она делает?"
+          ],
+          [
+            "Ответ",
+            "Yes, I am. / No, I’m not.",
+            "Да. / Нет."
+          ]
+        ]
+      },
+      {
+        "title": "Написание -ing",
+        "headers": [
+          "Правило",
+          "Инфинитив",
+          "Форма -ing"
+        ],
+        "rows": [
+          [
+            "обычно + ing",
+            "read",
+            "reading"
+          ],
+          [
+            "немая -e отпадает",
+            "make",
+            "making"
+          ],
+          [
+            "удвоение согласной",
+            "run",
+            "running"
+          ],
+          [
+            "удвоение согласной",
+            "sit",
+            "sitting"
+          ],
+          [
+            "-ie → y",
+            "lie",
+            "lying"
+          ],
+          [
+            "-y не меняется",
+            "study",
+            "studying"
+          ]
+        ]
+      }
+    ],
+    "commonMistakes": [
+      {
+        "wrong": "I am work now.",
+        "correct": "I am working now.",
+        "ru": "После be нужен глагол с -ing."
+      },
+      {
+        "wrong": "He is runing in the park.",
+        "correct": "He is running in the park.",
+        "ru": "Краткий гласный + согласный: согласная удваивается."
+      },
+      {
+        "wrong": "I am knowing the answer.",
+        "correct": "I know the answer.",
+        "ru": "Know — глагол состояния, Continuous с ним не употребляется."
+      },
+      {
+        "wrong": "She is have a car.",
+        "correct": "She has a car.",
+        "ru": "Have в значении «иметь» не ставится в Continuous."
+      },
+      {
+        "wrong": "They is playing outside.",
+        "correct": "They are playing outside.",
+        "ru": "С they используем are."
+      }
+    ],
+    "examples": [
+      {
+        "en": "I am writing an email now.",
+        "ru": "Я сейчас пишу письмо.",
+        "note": "Действие в момент речи, маркер now."
+      },
+      {
+        "en": "Look! It is raining.",
+        "ru": "Смотри! Идёт дождь.",
+        "note": "Look! — типичный маркер Continuous."
+      },
+      {
+        "en": "She is not working today.",
+        "ru": "Она сегодня не работает.",
+        "note": "Отрицание: is + not."
+      },
+      {
+        "en": "What are you doing?",
+        "ru": "Что ты делаешь?",
+        "note": "Специальный вопрос с be впереди."
+      },
+      {
+        "en": "We are meeting Anna tomorrow.",
+        "ru": "Мы встречаемся с Анной завтра.",
+        "note": "Договорённость на будущее."
+      },
+      {
+        "en": "The children are playing outside.",
+        "ru": "Дети играют на улице.",
+        "note": "Множественное число — are + playing."
+      },
+      {
+        "en": "My brother is studying for an exam this week.",
+        "ru": "Мой брат готовится к экзамену на этой неделе.",
+        "note": "Временная ситуация, а не постоянная привычка."
+      }
+    ]
+  },
+  {
+    "slug": "present-simple-vs-continuous",
+    "title": "Present Simple vs Present Continuous",
+    "titleRu": "Сравнение Present Simple и Present Continuous",
+    "level": "A1",
+    "order": 13,
+    "summary": "Когда говорить о привычке, а когда о действии сейчас: сравнение форм, маркеров и глаголов состояния.",
+    "theoryMd": "## Цель\nНаучиться выбирать между Present Simple и Present Continuous, не путая привычку с действием в момент речи. Это ключевое решение на уровне A1: одна и та же русская фраза может переводиться двумя способами.\n\n## Главное различие\n**Present Simple** — регулярное, постоянное, повторяющееся: *I play tennis every Sunday.* **Present Continuous** — происходит сейчас или временно: *I am playing tennis now.*\nСравните пары:\n- *She works in a bank.* (постоянная работа) — *She is working at home today.* (временно)\n- *I read books in the evening.* (привычка) — *I am reading a book now.* (процесс)\n- *He speaks English well.* (факт) — *He is speaking English now.* (действие)\n\n## Формы рядом\nСравните одно и то же лицо в двух временах: *I work* — *I am working*, *he works* — *he is working*. Отрицание: *I don’t work* — *I am not working*. Вопрос: *Do you work?* — *Are you working?*\nПоказательная деталь: в Continuous всегда есть **be**, а у смыслового глагола окончание **-ing**. В Simple глагол один, а в третьем лице появляется **-s**.\n\n## Маркеры\nSimple: **always, usually, often, sometimes, never, every day/week/year, on Mondays, at weekends, once a month**.\nContinuous: **now, right now, at the moment, today, this week, Look!, Listen!**\nМаркер — подсказка, но не правило: *I’m working late this week* (временно) и *I usually work late* (привычка).\n\n## Глаголы состояния\nГлаголы чувств, мышления и обладания (like, love, hate, want, need, know, understand, believe, remember, have, be) обычно не ставятся в Continuous. Правильно: *I want a coffee. I know him. She has a car.*\nНо **have** может означать действие: *I am having lunch* («обедаю сейчас»). Сравните: *I have a car* (обладание) и *I am having a shower* (действие).\n\n## Сравнение с русским\nВ русском одно настоящее время, и смысл уточняется словами «сейчас», «обычно». В английском форма сама несёт эту информацию, поэтому нужно каждый раз решать, что важнее: регулярность или процесс. Русское «Я работаю в банке» — это *I work in a bank* (постоянно), а не *I am working*.\n\n## Алгоритм\n1. Есть маркер now / at the moment / Look!? Скорее Continuous.\n2. Есть маркер every day / usually / never? Скорее Simple.\n3. Действие постоянное и характерное для человека? Simple.\n4. Действие временное или происходит прямо сейчас? Continuous.\n5. Глагол состояния (know, want, like)? Simple, даже если речь о моменте речи.\n\n## Типичные ошибки\n- *I am usually going to school by bus* — с usually нужен Simple.\n- *She is liking this film* — like не используется в Continuous.\n- *Look! He runs* — действие сейчас требует *He is running*.\n- *He is work every day* — смешение форм.\n- *I am knowing the answer* — know только в Simple.",
+    "tables": [
+      {
+        "title": "Сравнение форм",
+        "headers": [
+          "",
+          "Present Simple",
+          "Present Continuous"
+        ],
+        "rows": [
+          [
+            "Утверждение",
+            "I work",
+            "I am working"
+          ],
+          [
+            "he / she / it",
+            "he works",
+            "he is working"
+          ],
+          [
+            "Отрицание",
+            "I don’t work",
+            "I am not working"
+          ],
+          [
+            "Вопрос",
+            "Do you work?",
+            "Are you working?"
+          ],
+          [
+            "Смысл",
+            "привычка, факт",
+            "действие сейчас"
+          ]
+        ]
+      },
+      {
+        "title": "Сравнение в контексте",
+        "headers": [
+          "Present Simple",
+          "Present Continuous"
+        ],
+        "rows": [
+          [
+            "She works in a hospital.",
+            "She is working at home today."
+          ],
+          [
+            "I read every evening.",
+            "I am reading a book now."
+          ],
+          [
+            "He usually drinks tea.",
+            "He is drinking coffee now."
+          ],
+          [
+            "They play football on Sundays.",
+            "They are playing football in the yard."
+          ]
+        ]
+      },
+      {
+        "title": "Маркеры",
+        "headers": [
+          "Present Simple",
+          "Present Continuous"
+        ],
+        "rows": [
+          [
+            "always, usually, often",
+            "now, right now"
+          ],
+          [
+            "sometimes, never",
+            "at the moment"
+          ],
+          [
+            "every day / week / year",
+            "today, this week"
+          ],
+          [
+            "on Mondays, at weekends",
+            "Look! Listen!"
+          ]
+        ]
+      }
+    ],
+    "commonMistakes": [
+      {
+        "wrong": "I am usually going to school by bus.",
+        "correct": "I usually go to school by bus.",
+        "ru": "Usually указывает на привычку, нужен Present Simple."
+      },
+      {
+        "wrong": "She is liking this film.",
+        "correct": "She likes this film.",
+        "ru": "Like — глагол состояния, Continuous с ним не употребляется."
+      },
+      {
+        "wrong": "Look! He runs across the road.",
+        "correct": "Look! He is running across the road.",
+        "ru": "Look! означает действие в момент речи."
+      },
+      {
+        "wrong": "He is work every day.",
+        "correct": "He works every day.",
+        "ru": "Нельзя соединять be и смысловой глагол без -ing."
+      },
+      {
+        "wrong": "I am knowing the answer.",
+        "correct": "I know the answer.",
+        "ru": "Know не употребляется в длительной форме."
+      }
+    ],
+    "examples": [
+      {
+        "en": "I usually get up at seven, but today I am getting up at nine.",
+        "ru": "Обычно я встаю в семь, но сегодня встаю в девять.",
+        "note": "Прямое противопоставление привычки и сегодняшнего дня."
+      },
+      {
+        "en": "She works in a bank.",
+        "ru": "Она работает в банке.",
+        "note": "Постоянное место работы."
+      },
+      {
+        "en": "She is working at home this week.",
+        "ru": "На этой неделе она работает дома.",
+        "note": "Временная ситуация."
+      },
+      {
+        "en": "What are you doing? — I am cooking dinner.",
+        "ru": "Что ты делаешь? — Готовлю ужин.",
+        "note": "Действие прямо сейчас."
+      },
+      {
+        "en": "I don’t drink coffee in the evening.",
+        "ru": "Я не пью кофе вечером.",
+        "note": "Привычка с отрицанием в Present Simple."
+      },
+      {
+        "en": "Look! The baby is sleeping.",
+        "ru": "Смотри! Малыш спит.",
+        "note": "Маркер Look! и действие в моменте."
+      },
+      {
+        "en": "We are meeting friends tomorrow.",
+        "ru": "Завтра мы встречаемся с друзьями.",
+        "note": "Договорённость на будущее через Continuous."
+      }
+    ]
+  },
+  {
+    "slug": "questions-negatives",
+    "title": "Questions and Negatives",
+    "titleRu": "Вопросы и отрицания",
+    "level": "A1",
+    "order": 14,
+    "summary": "Общие вопросы и отрицания: do/does, формы be, have got и can, порядок слов и короткие ответы.",
+    "theoryMd": "## Цель\nНаучиться строить общие вопросы (на которые отвечают «да» или «нет») и отрицательные предложения. Это два самых частых речевых действия, и у них есть строгая схема, которую важно довести до автоматизма.\n\n## Два типа глаголов\nВсе английские предложения делятся на две группы:\n1. **С глаголом be, have got или can** — вопрос строится перестановкой, отрицание добавлением not.\n2. **Со смысловым глаголом** — нужен вспомогательный **do/does** (Present Simple) или **am/is/are** (Continuous).\n\n## Вопрос перестановкой\n*Are you tired? Is she at home? Have you got a pen? Can you swim?* Здесь ничего не добавляется: be, have или can просто выходят на первое место. Отрицание: *I am not tired. She isn’t at home. I haven’t got a pen. I can’t swim.*\n\n## Вопрос с do/does\n**Do/Does + подлежащее + V1?**: *Do you like tea? Does he work here?* Отрицание: **don’t/doesn’t + V1**: *I don’t like tea. He doesn’t work here.*\nПорядок слов запоминают как **ASI**: Auxiliary (вспомогательный) — Subject (подлежащее) — Infinitive (глагол в начальной форме). После does глагол теряет -s.\n\n## Вопрос с be + -ing\n*Are you listening? Is he working?* Отрицание: *I’m not listening. He isn’t working.* Здесь be одновременно и вспомогательный, и часть формы.\n\n## Короткие ответы\nНа общий вопрос отвечают кратко, повторяя вспомогательный глагол:\n- *Do you like tea? — Yes, I do. / No, I don’t.*\n- *Does she work here? — Yes, she does. / No, she doesn’t.*\n- *Are you tired? — Yes, I am. / No, I’m not.*\n- *Have you got a pen? — Yes, I have. / No, I haven’t.*\n- *Can you swim? — Yes, I can. / No, I can’t.*\nПолный ответ тоже возможен, но в разговоре он звучит тяжеловесно.\n\n## Сравнение с русским\nВ русском вопрос часто выражается только интонацией: «Ты любишь чай?» В английском интонации недостаточно — нужен вспомогательный глагол или перестановка. Русское двойное отрицание («Я никогда не...») в английском недопустимо: *I don’t never...* — ошибка.\n\n## Алгоритм\n1. Найдите в предложении be, have got или can. Если они есть — меняйте местами с подлежащим.\n2. Если их нет — добавьте do или does в начале.\n3. Уберите -s у смыслового глагола после does.\n4. Для отрицания поставьте not после вспомогательного.\n5. В коротком ответе повторите только вспомогательный глагол.\n\n## Типичные ошибки\n- *Do you are a student?* — be не требует do.\n- *He doesn’t likes coffee* — лишнее -s.\n- *I no like tea* — отрицание строится через don’t.\n- *Does she can swim?* — can не требует do.\n- *You like coffee?* — в разговорной речи возможно как переспрос, но стандартно *Do you like coffee?*",
+    "tables": [
+      {
+        "title": "Вопрос: два механизма",
+        "headers": [
+          "Тип предложения",
+          "Как строим вопрос",
+          "Пример"
+        ],
+        "rows": [
+          [
+            "с be",
+            "перестановка",
+            "Are you ready?"
+          ],
+          [
+            "с have got",
+            "перестановка",
+            "Have you got a pen?"
+          ],
+          [
+            "с can",
+            "перестановка",
+            "Can you swim?"
+          ],
+          [
+            "со смысловым глаголом",
+            "do/does + V1",
+            "Do you like tea?"
+          ],
+          [
+            "с Continuous",
+            "am/is/are + V-ing",
+            "Are you listening?"
+          ]
+        ]
+      },
+      {
+        "title": "Отрицания",
+        "headers": [
+          "Исходное",
+          "Отрицание",
+          "Сокращение"
+        ],
+        "rows": [
+          [
+            "I am tired.",
+            "I am not tired.",
+            "I’m not tired."
+          ],
+          [
+            "She is here.",
+            "She is not here.",
+            "She isn’t here."
+          ],
+          [
+            "They are ready.",
+            "They are not ready.",
+            "They aren’t ready."
+          ],
+          [
+            "I like tea.",
+            "I do not like tea.",
+            "I don’t like tea."
+          ],
+          [
+            "He works here.",
+            "He does not work here.",
+            "He doesn’t work here."
+          ]
+        ]
+      },
+      {
+        "title": "Короткие ответы",
+        "headers": [
+          "Вопрос",
+          "Да",
+          "Нет"
+        ],
+        "rows": [
+          [
+            "Do you like tea?",
+            "Yes, I do.",
+            "No, I don’t."
+          ],
+          [
+            "Does she work here?",
+            "Yes, she does.",
+            "No, she doesn’t."
+          ],
+          [
+            "Are you tired?",
+            "Yes, I am.",
+            "No, I’m not."
+          ],
+          [
+            "Have you got a pen?",
+            "Yes, I have.",
+            "No, I haven’t."
+          ],
+          [
+            "Can you swim?",
+            "Yes, I can.",
+            "No, I can’t."
+          ]
+        ]
+      }
+    ],
+    "commonMistakes": [
+      {
+        "wrong": "Do you are a student?",
+        "correct": "Are you a student?",
+        "ru": "Глагол be строит вопрос перестановкой, без do."
+      },
+      {
+        "wrong": "He doesn’t likes coffee.",
+        "correct": "He doesn’t like coffee.",
+        "ru": "После doesn’t глагол стоит без окончания -s."
+      },
+      {
+        "wrong": "I no like tea.",
+        "correct": "I don’t like tea.",
+        "ru": "Отрицание в Present Simple строится через don’t."
+      },
+      {
+        "wrong": "Does she can swim?",
+        "correct": "Can she swim?",
+        "ru": "Can — модальный глагол, вопрос строится перестановкой."
+      },
+      {
+        "wrong": "Do you have got a pen?",
+        "correct": "Have you got a pen?",
+        "ru": "Конструкция have got не сочетается с do."
+      }
+    ],
+    "examples": [
+      {
+        "en": "Do you like tea? — Yes, I do.",
+        "ru": "Ты любишь чай? — Да.",
+        "note": "Вопрос с do и короткий ответ с do."
+      },
+      {
+        "en": "She doesn’t work on Sundays.",
+        "ru": "Она не работает по воскресеньям.",
+        "note": "Отрицание doesn’t + глагол без -s."
+      },
+      {
+        "en": "Are you ready? — No, I’m not.",
+        "ru": "Ты готов? — Нет.",
+        "note": "Be строит вопрос без do."
+      },
+      {
+        "en": "Have you got a pen? — Yes, I have.",
+        "ru": "У тебя есть ручка? — Да.",
+        "note": "Have got в вопросе переставляется."
+      },
+      {
+        "en": "Can you swim? — No, I can’t.",
+        "ru": "Ты умеешь плавать? — Нет.",
+        "note": "Can не требует do."
+      },
+      {
+        "en": "What are you doing?",
+        "ru": "Что ты делаешь?",
+        "note": "Специальный вопрос с be впереди подлежащего."
+      },
+      {
+        "en": "My parents don’t live in Moscow.",
+        "ru": "Мои родители не живут в Москве.",
+        "note": "Отрицание с don’t для множественного числа."
+      }
+    ]
+  },
+  {
+    "slug": "wh-questions",
+    "title": "Wh-Questions",
+    "titleRu": "Специальные вопросы",
+    "level": "A1",
+    "order": 15,
+    "summary": "Вопросительные слова what, who, where, when, why, which, whose, how и порядок слов в специальном вопросе.",
+    "theoryMd": "## Цель\nНаучиться задавать вопросы, которые требуют развёрнутого ответа: «где», «когда», «почему», «сколько». Такие вопросы начинаются с вопросительного слова, и их схема немного отличается от общих вопросов.\n\n## Вопросительные слова\n**what** — что, какой; **who** — кто; **where** — где, куда; **when** — когда; **why** — почему; **which** — который из; **whose** — чей; **how** — как.\nОт **how** образуются важные сочетания: *how old* (сколько лет), *how much* (сколько, с неисчисляемыми), *how many* (сколько, с исчисляемыми), *how often* (как часто), *how long* (как долго), *how far* (как далеко).\n\n## Порядок слов\nСхема: **вопросительное слово + вспомогательный глагол + подлежащее + смысловой глагол + остальное**.\n*Where do you live? What does she do? Why are you late? How many books do you have?*\nЕсли в предложении be, have got или can, вспомогательный глагол — это они: *Where is my phone? Why can’t you come?*\n\n## Вопросы к подлежащему\nЕсли вопрос задаётся к подлежащему, **do/does не нужен** и порядок прямой: *Who lives here? Who wants tea? What happened?* Сравните:\n- *Who calls you every day?* — вопрос к подлежащему, без do.\n- *Who do you call every day?* — вопрос к дополнению, с do.\n\n## Предлог в конце\nВ разговорном английском предлог часто остаётся в конце: *Where are you from? Who are you waiting for? What are you looking at?* Это нормально и естественно, переносить предлог в начало не обязательно.\n\n## Типичные значения\n- *What is your name?* — имя.\n- *Where are you from?* — происхождение.\n- *How old are you?* — возраст.\n- *What do you do?* — профессия.\n- *How often do you go to the gym?* — частота.\n- *Whose bag is this?* — принадлежность.\n\n## Сравнение с русским\nВ русском вопросительное слово тоже стоит в начале, но порядок слов свободнее. В английском после вопросительного слова обязателен вспомогательный глагол, если вопрос не к подлежащему. Русское «Сколько тебе лет?» переводится *How old are you?*, а не *How many years are you?*\n\n## Алгоритм\n1. Определите, какая информация нужна: место, время, причина, количество.\n2. Выберите вопросительное слово.\n3. Если вопрос к подлежащему — прямой порядок без do.\n4. В остальных случаях добавьте вспомогательный глагол.\n5. Поставьте подлежащее и смысловой глагол, предлог оставьте в конце.\n\n## Типичные ошибки\n- *Where you live?* — пропущен do.\n- *What means this word?* — нужен вспомогательный: *What does this word mean?*\n- *How much years?* — years исчисляемое, нужно how many.\n- *Who did called you?* — в вопросе к подлежащему did не нужен.\n- *Why you are late?* — порядок слов: *Why are you late?*",
+    "tables": [
+      {
+        "title": "Вопросительные слова",
+        "headers": [
+          "Слово",
+          "Перевод",
+          "Пример"
+        ],
+        "rows": [
+          [
+            "what",
+            "что, какой",
+            "What is your name?"
+          ],
+          [
+            "who",
+            "кто",
+            "Who is that man?"
+          ],
+          [
+            "where",
+            "где, куда",
+            "Where do you live?"
+          ],
+          [
+            "when",
+            "когда",
+            "When does the film start?"
+          ],
+          [
+            "why",
+            "почему",
+            "Why are you sad?"
+          ],
+          [
+            "which",
+            "который из",
+            "Which bus goes to the centre?"
+          ],
+          [
+            "whose",
+            "чей",
+            "Whose phone is this?"
+          ]
+        ]
+      },
+      {
+        "title": "Сочетания с how",
+        "headers": [
+          "Сочетание",
+          "Перевод",
+          "Пример"
+        ],
+        "rows": [
+          [
+            "how old",
+            "сколько лет",
+            "How old are you?"
+          ],
+          [
+            "how much",
+            "сколько (неисчисл.)",
+            "How much water do you need?"
+          ],
+          [
+            "how many",
+            "сколько (исчисл.)",
+            "How many books do you have?"
+          ],
+          [
+            "how often",
+            "как часто",
+            "How often do you swim?"
+          ],
+          [
+            "how long",
+            "как долго",
+            "How long does the lesson last?"
+          ]
+        ]
+      },
+      {
+        "title": "Вопрос к подлежащему и к дополнению",
+        "headers": [
+          "Тип",
+          "Пример",
+          "Особенность"
+        ],
+        "rows": [
+          [
+            "к подлежащему",
+            "Who lives here?",
+            "без do/does"
+          ],
+          [
+            "к дополнению",
+            "Who do you know here?",
+            "с do/does"
+          ],
+          [
+            "к подлежащему",
+            "What happened?",
+            "без do"
+          ],
+          [
+            "к дополнению",
+            "What did you buy?",
+            "с вспомогательным глаголом"
+          ]
+        ]
+      }
+    ],
+    "commonMistakes": [
+      {
+        "wrong": "Where you live?",
+        "correct": "Where do you live?",
+        "ru": "После вопросительного слова нужен вспомогательный do."
+      },
+      {
+        "wrong": "What means this word?",
+        "correct": "What does this word mean?",
+        "ru": "Порядок слов: what + does + подлежащее + глагол."
+      },
+      {
+        "wrong": "How much years do you study?",
+        "correct": "How many years do you study?",
+        "ru": "Years исчисляемое, поэтому how many."
+      },
+      {
+        "wrong": "Who did called you?",
+        "correct": "Who called you?",
+        "ru": "Вопрос к подлежащему строится без did."
+      },
+      {
+        "wrong": "Why you are late?",
+        "correct": "Why are you late?",
+        "ru": "Be выходит перед подлежащим."
+      }
+    ],
+    "examples": [
+      {
+        "en": "Where do you live?",
+        "ru": "Где ты живёшь?",
+        "note": "Вопрос к дополнению с do."
+      },
+      {
+        "en": "What does your mother do?",
+        "ru": "Чем занимается твоя мама?",
+        "note": "Вопрос о профессии."
+      },
+      {
+        "en": "Who lives in this house?",
+        "ru": "Кто живёт в этом доме?",
+        "note": "Вопрос к подлежащему, без do."
+      },
+      {
+        "en": "How many brothers have you got?",
+        "ru": "Сколько у тебя братьев?",
+        "note": "How many с исчисляемым существительным."
+      },
+      {
+        "en": "When does the shop open?",
+        "ru": "Когда открывается магазин?",
+        "note": "Расписание, вопрос с does."
+      },
+      {
+        "en": "Where are you from?",
+        "ru": "Откуда ты?",
+        "note": "Предлог остаётся в конце."
+      },
+      {
+        "en": "Why is she crying?",
+        "ru": "Почему она плачет?",
+        "note": "Be перед подлежащим в специальном вопросе."
+      }
+    ]
+  },
+  {
+    "slug": "prepositions-place",
+    "title": "Prepositions of Place",
+    "titleRu": "Предлоги места",
+    "level": "A1",
+    "order": 16,
+    "summary": "In, on, at и другие предлоги места: где находится предмет, как описать комнату и дорогу.",
+    "theoryMd": "## Цель\nНаучиться отвечать на вопрос «где?». Предлоги места нужны постоянно: чтобы описать квартиру, найти здание в городе, объяснить, где лежит вещь.\n\n## Три главных предлога\n**in** — внутри чего-то, в пределах пространства: *in the box, in the room, in the city, in the car*.\n**on** — на поверхности, на линии: *on the table, on the wall, on the floor, on the bus* (на транспорте, где можно стоять).\n**at** — у точки, у ориентира: *at the door, at the bus stop, at the window, at home, at work, at school*. At не означает «внутри» — важен сам факт присутствия у места.\n\n## Другие предлоги\n**under** — под: *under the bed*. **behind** — за, позади: *behind the house*. **in front of** — перед: *in front of the shop*. **next to** — рядом с: *next to the bank*. **between** — между двумя: *between the shop and the cafe*. **opposite** — напротив: *opposite the station*. **near** — около: *near the park*. **above / below** — выше / ниже: *above the door, below the window*. **inside / outside** — внутри / снаружи. **on the left / on the right** — слева / справа.\n\n## Устойчивые сочетания\nАртикль в них не всегда подчиняется общим правилам: *at home, at work, at school, at university, in bed, on the bus, in the car, on foot, on the left, in the middle of*.\nСравните транспорт: **on the bus / on the train / on the plane** (можно ходить), но **in the car / in a taxi** (сидим внутри).\n\n## Порядок слов\nПредлог ставится **перед** существительным: *The book is on the table.* Вопрос: *Where is the book? — It is on the table.* Оборот there is/are тоже часто заканчивается предлогом места: *There is a lamp next to the bed.*\n\n## Сравнение с русским\nРусские предлоги не совпадают с английскими один к одному: «на столе» — on, «в столе» — in, «у стола» — at/by. Русское «на кухне» переводится *in the kitchen*, а «на работе» — *at work*, хотя в обоих случаях русский предлог «на».\n\n## Алгоритм\n1. Предмет внутри объёма? — in.\n2. На поверхности? — on.\n3. У ориентира, у точки? — at.\n4. Нужно уточнить взаимное расположение? — under, behind, next to, between и т. д.\n5. Проверьте устойчивое выражение: at home, on the bus, in bed.\n\n## Типичные ошибки\n- *in the table* вместо *on the table*.\n- *at the room* вместо *in the room*.\n- *on home* вместо *at home*.\n- *in the bus* вместо *on the bus*.\n- *between the three shops* — between только для двух, для трёх и более — among.",
+    "tables": [
+      {
+        "title": "In, on, at",
+        "headers": [
+          "Предлог",
+          "Значение",
+          "Пример"
+        ],
+        "rows": [
+          [
+            "in",
+            "внутри, в пределах",
+            "The keys are in my bag."
+          ],
+          [
+            "on",
+            "на поверхности",
+            "The cup is on the table."
+          ],
+          [
+            "at",
+            "у точки, у ориентира",
+            "She is at the bus stop."
+          ],
+          [
+            "in",
+            "в городе, стране",
+            "I live in Moscow."
+          ],
+          [
+            "on",
+            "на транспорте",
+            "He is on the bus."
+          ]
+        ]
+      },
+      {
+        "title": "Другие предлоги места",
+        "headers": [
+          "Предлог",
+          "Перевод",
+          "Пример"
+        ],
+        "rows": [
+          [
+            "under",
+            "под",
+            "The cat is under the chair."
+          ],
+          [
+            "behind",
+            "за, позади",
+            "The garden is behind the house."
+          ],
+          [
+            "in front of",
+            "перед",
+            "I am in front of the school."
+          ],
+          [
+            "next to",
+            "рядом с",
+            "The shop is next to the bank."
+          ],
+          [
+            "between",
+            "между (двумя)",
+            "The cafe is between the shop and the bank."
+          ],
+          [
+            "opposite",
+            "напротив",
+            "The hotel is opposite the station."
+          ],
+          [
+            "near",
+            "около",
+            "There is a park near my house."
+          ]
+        ]
+      },
+      {
+        "title": "Устойчивые выражения",
+        "headers": [
+          "Выражение",
+          "Перевод",
+          "Заметка"
+        ],
+        "rows": [
+          [
+            "at home",
+            "дома",
+            "без артикля"
+          ],
+          [
+            "at work",
+            "на работе",
+            "без артикля"
+          ],
+          [
+            "at school",
+            "в школе",
+            "о процессе учёбы"
+          ],
+          [
+            "in bed",
+            "в постели",
+            "без артикля"
+          ],
+          [
+            "on the bus",
+            "в автобусе",
+            "транспорт, где можно стоять"
+          ],
+          [
+            "in the car",
+            "в машине",
+            "внутри салона"
+          ]
+        ]
+      }
+    ],
+    "commonMistakes": [
+      {
+        "wrong": "The book is in the table.",
+        "correct": "The book is on the table.",
+        "ru": "На поверхности — on, внутри — in."
+      },
+      {
+        "wrong": "She is at the room.",
+        "correct": "She is in the room.",
+        "ru": "Внутри помещения говорим in the room."
+      },
+      {
+        "wrong": "I am on home now.",
+        "correct": "I am at home now.",
+        "ru": "Устойчивое выражение — at home, без артикля."
+      },
+      {
+        "wrong": "He is in the bus.",
+        "correct": "He is on the bus.",
+        "ru": "Для автобуса, поезда, самолёта используем on."
+      },
+      {
+        "wrong": "The cafe is between the shop, the bank and the park.",
+        "correct": "The cafe is between the shop and the bank.",
+        "ru": "Between употребляется для двух объектов."
+      }
+    ],
+    "examples": [
+      {
+        "en": "The book is on the table.",
+        "ru": "Книга на столе.",
+        "note": "Поверхность — on."
+      },
+      {
+        "en": "There is a cat under the chair.",
+        "ru": "Под стулом кошка.",
+        "note": "Under — под предметом."
+      },
+      {
+        "en": "My house is next to the school.",
+        "ru": "Мой дом рядом со школой.",
+        "note": "Next to — рядом с."
+      },
+      {
+        "en": "The bank is between the shop and the cafe.",
+        "ru": "Банк между магазином и кафе.",
+        "note": "Between + and для двух ориентиров."
+      },
+      {
+        "en": "He is at home now.",
+        "ru": "Он сейчас дома.",
+        "note": "At home — устойчивое выражение."
+      },
+      {
+        "en": "She is in the car.",
+        "ru": "Она в машине.",
+        "note": "В машине — in, а не on."
+      },
+      {
+        "en": "The picture is on the wall.",
+        "ru": "Картина на стене.",
+        "note": "Стена — поверхность, поэтому on."
+      }
+    ]
+  }
+]

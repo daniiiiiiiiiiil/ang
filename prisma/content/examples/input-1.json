@@ -1,0 +1,1904 @@
+[
+  {
+    "word": "name",
+    "translation": "имя, фамилия, называть",
+    "pos": "noun",
+    "level": "A1"
+  },
+  {
+    "word": "first name",
+    "translation": "имя",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "last name",
+    "translation": "фамилия",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "surname",
+    "translation": "фамилия",
+    "pos": "noun",
+    "level": "A2"
+  },
+  {
+    "word": "middle name",
+    "translation": "второе имя",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "full name",
+    "translation": "полное имя",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "nickname",
+    "translation": "прозвище",
+    "pos": "noun",
+    "level": "B1"
+  },
+  {
+    "word": "age",
+    "translation": "век, возраст",
+    "pos": "adjective",
+    "level": "A1"
+  },
+  {
+    "word": "date of birth",
+    "translation": "дата рождения",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "place of birth",
+    "translation": "место рождения",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "initials",
+    "translation": "инициалы",
+    "pos": "noun",
+    "level": "B1"
+  },
+  {
+    "word": "country",
+    "translation": "страна",
+    "pos": "noun",
+    "level": "A2"
+  },
+  {
+    "word": "nationality",
+    "translation": "национальность; гражданство",
+    "pos": "noun",
+    "level": "A1"
+  },
+  {
+    "word": "region",
+    "translation": "район, область",
+    "pos": "adjective",
+    "level": "B1"
+  },
+  {
+    "word": "hometown",
+    "translation": "родной город",
+    "pos": "noun",
+    "level": "A1"
+  },
+  {
+    "word": "address",
+    "translation": "адрес, обращение",
+    "pos": "noun",
+    "level": "A1"
+  },
+  {
+    "word": "apartment number",
+    "translation": "номер квартиры",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "postcode",
+    "translation": "почтовый индекс",
+    "pos": "noun",
+    "level": "B1"
+  },
+  {
+    "word": "phone number",
+    "translation": "номер телефона",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "email address",
+    "translation": "адрес электронной почты",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "job",
+    "translation": "работа",
+    "pos": "noun",
+    "level": "A1"
+  },
+  {
+    "word": "qualification",
+    "translation": "квалификация; образование",
+    "pos": "adjective",
+    "level": "B1"
+  },
+  {
+    "word": "occupation",
+    "translation": "занятие",
+    "pos": "noun",
+    "level": "A2"
+  },
+  {
+    "word": "gender",
+    "translation": "пол",
+    "pos": "noun",
+    "level": "A2"
+  },
+  {
+    "word": "male",
+    "translation": "мужчина, самец",
+    "pos": "noun",
+    "level": "A2"
+  },
+  {
+    "word": "female",
+    "translation": "женщина, самка",
+    "pos": "adjective",
+    "level": "A2"
+  },
+  {
+    "word": "married",
+    "translation": "женатый, замужняя",
+    "pos": "adjective",
+    "level": "A2"
+  },
+  {
+    "word": "single",
+    "translation": "один, одинокий",
+    "pos": "adjective",
+    "level": "A2"
+  },
+  {
+    "word": "divorced",
+    "translation": "разведённый; разведён",
+    "pos": "adjective",
+    "level": "B1"
+  },
+  {
+    "word": "marital status",
+    "translation": "семейное положение",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "native language",
+    "translation": "родной язык",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "signature",
+    "translation": "подпись",
+    "pos": "noun",
+    "level": "B1"
+  },
+  {
+    "word": "passport",
+    "translation": "паспорт",
+    "pos": "noun",
+    "level": "B1"
+  },
+  {
+    "word": "identity card",
+    "translation": "удостоверение личности",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "appearance",
+    "translation": "появление, внешность",
+    "pos": "noun",
+    "level": "A2"
+  },
+  {
+    "word": "height",
+    "translation": "высота",
+    "pos": "noun",
+    "level": "B1"
+  },
+  {
+    "word": "weight",
+    "translation": "вес, тяжесть, груз",
+    "pos": "verb",
+    "level": "A2"
+  },
+  {
+    "word": "eye color",
+    "translation": "цвет глаз",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "hair color",
+    "translation": "цвет волос",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "adult",
+    "translation": "взрослый",
+    "pos": "noun",
+    "level": "A2"
+  },
+  {
+    "word": "child",
+    "translation": "ребенок",
+    "pos": "adjective",
+    "level": "A1"
+  },
+  {
+    "word": "teenager",
+    "translation": "подросток",
+    "pos": "noun",
+    "level": "A2"
+  },
+  {
+    "word": "residence",
+    "translation": "резиденция",
+    "pos": "noun",
+    "level": "B1"
+  },
+  {
+    "word": "form",
+    "translation": "бланк, форма, формировать",
+    "pos": "noun",
+    "level": "A1"
+  },
+  {
+    "word": "birth certificate",
+    "translation": "свидетельство о рождении",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "emergency contact",
+    "translation": "контакт на случай чрезвычайной ситуации",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "complete",
+    "translation": "полный, законченный",
+    "pos": "adjective",
+    "level": "A2"
+  },
+  {
+    "word": "spell",
+    "translation": "писать или произносить (слово) по буквам",
+    "pos": "noun",
+    "level": "A1"
+  },
+  {
+    "word": "personal",
+    "translation": "личный",
+    "pos": "adjective",
+    "level": "A1"
+  },
+  {
+    "word": "contact details",
+    "translation": "контактные данные",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "mother",
+    "translation": "мама",
+    "pos": "noun",
+    "level": "A1"
+  },
+  {
+    "word": "father",
+    "translation": "папа",
+    "pos": "noun",
+    "level": "A1"
+  },
+  {
+    "word": "parent",
+    "translation": "родитель, родственник",
+    "pos": "noun",
+    "level": "A1"
+  },
+  {
+    "word": "parents",
+    "translation": "родители (от parent)",
+    "pos": "noun",
+    "level": "A1"
+  },
+  {
+    "word": "son",
+    "translation": "сын",
+    "pos": "noun",
+    "level": "A1"
+  },
+  {
+    "word": "daughter",
+    "translation": "дочь",
+    "pos": "noun",
+    "level": "A1"
+  },
+  {
+    "word": "child",
+    "translation": "ребенок",
+    "pos": "adjective",
+    "level": "A1"
+  },
+  {
+    "word": "children",
+    "translation": "дети",
+    "pos": "noun",
+    "level": "A1"
+  },
+  {
+    "word": "brother",
+    "translation": "брат",
+    "pos": "noun",
+    "level": "A1"
+  },
+  {
+    "word": "sister",
+    "translation": "сестра",
+    "pos": "noun",
+    "level": "A1"
+  },
+  {
+    "word": "sibling",
+    "translation": "брат или сестра",
+    "pos": "noun",
+    "level": "B1"
+  },
+  {
+    "word": "baby",
+    "translation": "ребенок",
+    "pos": "noun",
+    "level": "A1"
+  },
+  {
+    "word": "grandmother",
+    "translation": "бабушка",
+    "pos": "noun",
+    "level": "A1"
+  },
+  {
+    "word": "grandfather",
+    "translation": "дедушка",
+    "pos": "adjective",
+    "level": "A1"
+  },
+  {
+    "word": "grandparents",
+    "translation": "дедушка и бабушка",
+    "pos": "noun",
+    "level": "A1"
+  },
+  {
+    "word": "grandson",
+    "translation": "внук",
+    "pos": "noun",
+    "level": "A2"
+  },
+  {
+    "word": "granddaughter",
+    "translation": "внучка",
+    "pos": "noun",
+    "level": "A2"
+  },
+  {
+    "word": "uncle",
+    "translation": "дядя",
+    "pos": "noun",
+    "level": "A1"
+  },
+  {
+    "word": "aunt",
+    "translation": "тетя",
+    "pos": "noun",
+    "level": "A1"
+  },
+  {
+    "word": "cousin",
+    "translation": "двоюродный брат",
+    "pos": "noun",
+    "level": "A1"
+  },
+  {
+    "word": "nephew",
+    "translation": "племянник",
+    "pos": "noun",
+    "level": "B1"
+  },
+  {
+    "word": "niece",
+    "translation": "племянница",
+    "pos": "noun",
+    "level": "B1"
+  },
+  {
+    "word": "husband",
+    "translation": "муж",
+    "pos": "noun",
+    "level": "A1"
+  },
+  {
+    "word": "wife",
+    "translation": "жена",
+    "pos": "noun",
+    "level": "A1"
+  },
+  {
+    "word": "spouse",
+    "translation": "супруг; супруга",
+    "pos": "noun",
+    "level": "B1"
+  },
+  {
+    "word": "stepmother",
+    "translation": "мачеха",
+    "pos": "noun",
+    "level": "B1"
+  },
+  {
+    "word": "stepfather",
+    "translation": "отчим",
+    "pos": "noun",
+    "level": "B1"
+  },
+  {
+    "word": "half-brother",
+    "translation": "сводный брат",
+    "pos": "word",
+    "level": "A2"
+  },
+  {
+    "word": "half-sister",
+    "translation": "сводная сестра",
+    "pos": "word",
+    "level": "A2"
+  },
+  {
+    "word": "mother-in-law",
+    "translation": "свекровь; тёща",
+    "pos": "word",
+    "level": "A2"
+  },
+  {
+    "word": "father-in-law",
+    "translation": "свёкор; тесть",
+    "pos": "word",
+    "level": "A2"
+  },
+  {
+    "word": "son-in-law",
+    "translation": "зять",
+    "pos": "word",
+    "level": "A2"
+  },
+  {
+    "word": "daughter-in-law",
+    "translation": "невестка; сноха",
+    "pos": "word",
+    "level": "A2"
+  },
+  {
+    "word": "relative",
+    "translation": "родственник",
+    "pos": "noun",
+    "level": "B1"
+  },
+  {
+    "word": "family",
+    "translation": "семья",
+    "pos": "noun",
+    "level": "A1"
+  },
+  {
+    "word": "family tree",
+    "translation": "родословное древо",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "only child",
+    "translation": "единственный ребёнок в семье",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "twin",
+    "translation": "двойной, двойник, близнец",
+    "pos": "noun",
+    "level": "B1"
+  },
+  {
+    "word": "elder brother",
+    "translation": "старший брат",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "younger sister",
+    "translation": "младшая сестра",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "married couple",
+    "translation": "супружеская пара",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "single parent",
+    "translation": "родитель-одиночка",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "generation",
+    "translation": "поколение",
+    "pos": "adjective",
+    "level": "A2"
+  },
+  {
+    "word": "adoption",
+    "translation": "усыновление; удочерение",
+    "pos": "noun",
+    "level": "B1"
+  },
+  {
+    "word": "adopted child",
+    "translation": "приёмный ребёнок",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "guardian",
+    "translation": "опекун, попечитель",
+    "pos": "noun",
+    "level": "B1"
+  },
+  {
+    "word": "godparent",
+    "translation": "крёстный родитель",
+    "pos": "noun",
+    "level": "B1"
+  },
+  {
+    "word": "anniversary",
+    "translation": "годовщина",
+    "pos": "noun",
+    "level": "A2"
+  },
+  {
+    "word": "family member",
+    "translation": "член семьи",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "family reunion",
+    "translation": "встреча родственников",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "friend",
+    "translation": "друг",
+    "pos": "adjective",
+    "level": "A1"
+  },
+  {
+    "word": "best friend",
+    "translation": "лучший друг",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "close friend",
+    "translation": "близкий друг",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "pen friend",
+    "translation": "друг по переписке",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "flatmate",
+    "translation": "сосед по квартире",
+    "pos": "noun",
+    "level": "B1"
+  },
+  {
+    "word": "roommate",
+    "translation": "сосед по комнате",
+    "pos": "noun",
+    "level": "B1"
+  },
+  {
+    "word": "acquaintance",
+    "translation": "знакомство, знакомый",
+    "pos": "noun",
+    "level": "B1"
+  },
+  {
+    "word": "boyfriend",
+    "translation": "парень; возлюбленный",
+    "pos": "noun",
+    "level": "A1"
+  },
+  {
+    "word": "girlfriend",
+    "translation": "девушка; возлюбленная",
+    "pos": "noun",
+    "level": "A1"
+  },
+  {
+    "word": "soulmate",
+    "translation": "родственная душа",
+    "pos": "word",
+    "level": "A2"
+  },
+  {
+    "word": "couple",
+    "translation": "пара",
+    "pos": "adjective",
+    "level": "A2"
+  },
+  {
+    "word": "relationship",
+    "translation": "родственные связи",
+    "pos": "noun",
+    "level": "B1"
+  },
+  {
+    "word": "love",
+    "translation": "любовь, любить",
+    "pos": "verb",
+    "level": "A1"
+  },
+  {
+    "word": "fall in love",
+    "translation": "влюбиться",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "be in love",
+    "translation": "быть влюблённым",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "blind date",
+    "translation": "свидание вслепую",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "first date",
+    "translation": "первое свидание",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "propose",
+    "translation": "предлагать (не suggest)",
+    "pos": "verb",
+    "level": "B1"
+  },
+  {
+    "word": "get divorced",
+    "translation": "развестись",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "split up",
+    "translation": "расстаться; разойтись",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "make up",
+    "translation": "помириться",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "argue",
+    "translation": "спорить",
+    "pos": "verb",
+    "level": "A2"
+  },
+  {
+    "word": "argument",
+    "translation": "спор",
+    "pos": "noun",
+    "level": "A2"
+  },
+  {
+    "word": "trust",
+    "translation": "доверять, доверие, вера",
+    "pos": "verb",
+    "level": "A2"
+  },
+  {
+    "word": "respect",
+    "translation": "уважение, уважать",
+    "pos": "verb",
+    "level": "B1"
+  },
+  {
+    "word": "support",
+    "translation": "поддерживать, опора, поддержка",
+    "pos": "noun",
+    "level": "A2"
+  },
+  {
+    "word": "care about",
+    "translation": "заботиться о; беспокоиться о",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "spend time together",
+    "translation": "проводить время вместе",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "be close to",
+    "translation": "быть близким к",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "get on well",
+    "translation": "хорошо ладить",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "fall out",
+    "translation": "поссориться",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "reunite",
+    "translation": "воссоединиться; снова встретиться",
+    "pos": "verb",
+    "level": "A2"
+  },
+  {
+    "word": "get to know",
+    "translation": "познакомиться; узнать",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "accept",
+    "translation": "принимать",
+    "pos": "verb",
+    "level": "A2"
+  },
+  {
+    "word": "visit",
+    "translation": "визит, посещать, навещать",
+    "pos": "noun",
+    "level": "A1"
+  },
+  {
+    "word": "stay in contact",
+    "translation": "поддерживать связь",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "miss someone",
+    "translation": "скучать по кому-то",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "hug",
+    "translation": "крепко обнимать",
+    "pos": "verb",
+    "level": "A2"
+  },
+  {
+    "word": "kiss",
+    "translation": "целовать",
+    "pos": "noun",
+    "level": "A1"
+  },
+  {
+    "word": "hold hands",
+    "translation": "держаться за руки",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "promise",
+    "translation": "обещать",
+    "pos": "noun",
+    "level": "A2"
+  },
+  {
+    "word": "apology",
+    "translation": "извинение",
+    "pos": "noun",
+    "level": "B1"
+  },
+  {
+    "word": "forgive",
+    "translation": "прощать",
+    "pos": "verb",
+    "level": "B1"
+  },
+  {
+    "word": "caring",
+    "translation": "заботливый",
+    "pos": "noun",
+    "level": "B1"
+  },
+  {
+    "word": "trustworthy",
+    "translation": "надёжный; заслуживающий доверия",
+    "pos": "adjective",
+    "level": "B1"
+  },
+  {
+    "word": "faithful",
+    "translation": "верный",
+    "pos": "noun",
+    "level": "B1"
+  },
+  {
+    "word": "warm",
+    "translation": "теплый, согревать",
+    "pos": "adjective",
+    "level": "A1"
+  },
+  {
+    "word": "romantic",
+    "translation": "романтичный",
+    "pos": "adjective",
+    "level": "A2"
+  },
+  {
+    "word": "bond",
+    "translation": "связь; узы",
+    "pos": "noun",
+    "level": "B1"
+  },
+  {
+    "word": "engagement",
+    "translation": "занятие",
+    "pos": "noun",
+    "level": "B1"
+  },
+  {
+    "word": "wake up",
+    "translation": "просыпаться; будить",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "stay up late",
+    "translation": "не спать допоздна",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "brush teeth",
+    "translation": "чистить зубы",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "have a bath",
+    "translation": "принимать ванну",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "wash face",
+    "translation": "умываться",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "get dressed",
+    "translation": "одеваться",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "skip breakfast",
+    "translation": "пропускать завтрак",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "have lunch",
+    "translation": "обедать",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "have dinner",
+    "translation": "ужинать",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "have a snack",
+    "translation": "перекусить",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "drink coffee",
+    "translation": "пить кофе",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "go to work",
+    "translation": "идти на работу",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "go to school",
+    "translation": "ходить в школу",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "start work",
+    "translation": "начинать работу",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "finish work",
+    "translation": "заканчивать работу",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "come home",
+    "translation": "приходить домой",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "cook dinner",
+    "translation": "готовить ужин",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "make the bed",
+    "translation": "заправлять кровать",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "do housework",
+    "translation": "делать работу по дому",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "clean the room",
+    "translation": "убирать комнату",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "wash the dishes",
+    "translation": "мыть посуду",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "walk the dog",
+    "translation": "выгуливать собаку",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "feed the pet",
+    "translation": "кормить питомца",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "take a nap",
+    "translation": "вздремнуть",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "rest",
+    "translation": "остальное, остальные, остаток",
+    "pos": "verb",
+    "level": "B1"
+  },
+  {
+    "word": "unwind",
+    "translation": "расслабляться; отдыхать",
+    "pos": "verb",
+    "level": "B1"
+  },
+  {
+    "word": "watch TV",
+    "translation": "смотреть телевизор",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "listen to music",
+    "translation": "слушать музыку",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "read a book",
+    "translation": "читать книгу",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "check email",
+    "translation": "проверять почту",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "go to bed",
+    "translation": "ложиться спать",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "go to sleep",
+    "translation": "засыпать",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "fall asleep",
+    "translation": "заснуть",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "set an alarm",
+    "translation": "поставить будильник",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "alarm clock",
+    "translation": "будильник",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "morning",
+    "translation": "утро",
+    "pos": "noun",
+    "level": "A1"
+  },
+  {
+    "word": "afternoon",
+    "translation": "время после полудня",
+    "pos": "noun",
+    "level": "A1"
+  },
+  {
+    "word": "evening",
+    "translation": "вечер",
+    "pos": "noun",
+    "level": "A1"
+  },
+  {
+    "word": "night",
+    "translation": "ночь",
+    "pos": "noun",
+    "level": "A1"
+  },
+  {
+    "word": "early",
+    "translation": "рано",
+    "pos": "adverb",
+    "level": "A1"
+  },
+  {
+    "word": "late",
+    "translation": "поздно",
+    "pos": "adverb",
+    "level": "A1"
+  },
+  {
+    "word": "on time",
+    "translation": "вовремя",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "daily",
+    "translation": "ежедневно",
+    "pos": "adverb",
+    "level": "A2"
+  },
+  {
+    "word": "routine",
+    "translation": "распорядок; рутина",
+    "pos": "noun",
+    "level": "B1"
+  },
+  {
+    "word": "plan the day",
+    "translation": "планировать день",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "busy",
+    "translation": "занятый",
+    "pos": "adjective",
+    "level": "A1"
+  },
+  {
+    "word": "leisure time",
+    "translation": "свободное время",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "weekday",
+    "translation": "будний день",
+    "pos": "noun",
+    "level": "A2"
+  },
+  {
+    "word": "weekend",
+    "translation": "выходные",
+    "pos": "noun",
+    "level": "A1"
+  },
+  {
+    "word": "at noon",
+    "translation": "в полдень",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "house",
+    "translation": "дом",
+    "pos": "noun",
+    "level": "A1"
+  },
+  {
+    "word": "flat",
+    "translation": "квартира, плоский",
+    "pos": "noun",
+    "level": "A1"
+  },
+  {
+    "word": "apartment",
+    "translation": "квартира",
+    "pos": "noun",
+    "level": "A2"
+  },
+  {
+    "word": "room",
+    "translation": "комната",
+    "pos": "noun",
+    "level": "A1"
+  },
+  {
+    "word": "bedroom",
+    "translation": "спальня",
+    "pos": "adjective",
+    "level": "A1"
+  },
+  {
+    "word": "living room",
+    "translation": "гостиная",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "kitchen",
+    "translation": "кухня",
+    "pos": "noun",
+    "level": "A1"
+  },
+  {
+    "word": "bathroom",
+    "translation": "ванная комната",
+    "pos": "noun",
+    "level": "A1"
+  },
+  {
+    "word": "toilet",
+    "translation": "туалет",
+    "pos": "noun",
+    "level": "A1"
+  },
+  {
+    "word": "hallway",
+    "translation": "прихожая; коридор",
+    "pos": "noun",
+    "level": "B1"
+  },
+  {
+    "word": "balcony",
+    "translation": "балкон",
+    "pos": "noun",
+    "level": "A2"
+  },
+  {
+    "word": "yard",
+    "translation": "ярд, двор",
+    "pos": "adjective",
+    "level": "A1"
+  },
+  {
+    "word": "garage",
+    "translation": "гараж",
+    "pos": "noun",
+    "level": "A2"
+  },
+  {
+    "word": "floor",
+    "translation": "пол, этаж; одолеть, смутить",
+    "pos": "adjective",
+    "level": "A1"
+  },
+  {
+    "word": "wall",
+    "translation": "стена",
+    "pos": "noun",
+    "level": "A1"
+  },
+  {
+    "word": "ceiling",
+    "translation": "потолок",
+    "pos": "adjective",
+    "level": "B1"
+  },
+  {
+    "word": "roof",
+    "translation": "крыша",
+    "pos": "noun",
+    "level": "A2"
+  },
+  {
+    "word": "door",
+    "translation": "дверь",
+    "pos": "noun",
+    "level": "A1"
+  },
+  {
+    "word": "window",
+    "translation": "окно, оконный",
+    "pos": "noun",
+    "level": "A1"
+  },
+  {
+    "word": "stairs",
+    "translation": "лестница",
+    "pos": "noun",
+    "level": "A2"
+  },
+  {
+    "word": "furniture",
+    "translation": "мебель",
+    "pos": "noun",
+    "level": "A2"
+  },
+  {
+    "word": "table",
+    "translation": "стол, таблица, расписание",
+    "pos": "noun",
+    "level": "A1"
+  },
+  {
+    "word": "chair",
+    "translation": "стул",
+    "pos": "noun",
+    "level": "A1"
+  },
+  {
+    "word": "sofa",
+    "translation": "диван",
+    "pos": "noun",
+    "level": "A1"
+  },
+  {
+    "word": "armchair",
+    "translation": "кресло",
+    "pos": "noun",
+    "level": "A2"
+  },
+  {
+    "word": "bed",
+    "translation": "постель",
+    "pos": "adjective",
+    "level": "A1"
+  },
+  {
+    "word": "wardrobe",
+    "translation": "гардероб",
+    "pos": "noun",
+    "level": "B1"
+  },
+  {
+    "word": "cupboard",
+    "translation": "буфет",
+    "pos": "noun",
+    "level": "A2"
+  },
+  {
+    "word": "shelf",
+    "translation": "полка",
+    "pos": "adjective",
+    "level": "A1"
+  },
+  {
+    "word": "mirror",
+    "translation": "зеркало",
+    "pos": "noun",
+    "level": "A2"
+  },
+  {
+    "word": "lamp",
+    "translation": "лампа",
+    "pos": "noun",
+    "level": "A2"
+  },
+  {
+    "word": "carpet",
+    "translation": "ковер, устилать",
+    "pos": "noun",
+    "level": "B1"
+  },
+  {
+    "word": "curtain",
+    "translation": "занавеска, занавес",
+    "pos": "noun",
+    "level": "B1"
+  },
+  {
+    "word": "pillow",
+    "translation": "подушка",
+    "pos": "noun",
+    "level": "B1"
+  },
+  {
+    "word": "blanket",
+    "translation": "одеяло",
+    "pos": "noun",
+    "level": "A2"
+  },
+  {
+    "word": "sheet",
+    "translation": "простыня, лист, пласт",
+    "pos": "noun",
+    "level": "B1"
+  },
+  {
+    "word": "towel",
+    "translation": "полотенце",
+    "pos": "noun",
+    "level": "A1"
+  },
+  {
+    "word": "fridge",
+    "translation": "холодильник",
+    "pos": "noun",
+    "level": "A2"
+  },
+  {
+    "word": "oven",
+    "translation": "печь",
+    "pos": "noun",
+    "level": "A2"
+  },
+  {
+    "word": "stove",
+    "translation": "печь, плита",
+    "pos": "noun",
+    "level": "A2"
+  },
+  {
+    "word": "sink",
+    "translation": "тонуть",
+    "pos": "noun",
+    "level": "A2"
+  },
+  {
+    "word": "tap",
+    "translation": "постучать",
+    "pos": "noun",
+    "level": "A2"
+  },
+  {
+    "word": "bath",
+    "translation": "ванна",
+    "pos": "noun",
+    "level": "A1"
+  },
+  {
+    "word": "washing machine",
+    "translation": "стиральная машина",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "heating",
+    "translation": "отопление",
+    "pos": "verb",
+    "level": "A2"
+  },
+  {
+    "word": "key",
+    "translation": "ключ",
+    "pos": "adjective",
+    "level": "A1"
+  },
+  {
+    "word": "lock",
+    "translation": "замок, запирать на замок",
+    "pos": "noun",
+    "level": "A2"
+  },
+  {
+    "word": "rent",
+    "translation": "брать напрокат, снимать жилье, квартирная плата",
+    "pos": "noun",
+    "level": "A2"
+  },
+  {
+    "word": "move house",
+    "translation": "переезжать; менять жильё",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "landlord",
+    "translation": "домовладелец",
+    "pos": "noun",
+    "level": "B1"
+  },
+  {
+    "word": "food",
+    "translation": "пища (не meal)",
+    "pos": "noun",
+    "level": "A1"
+  },
+  {
+    "word": "meal",
+    "translation": "еда, есть, принимать пищу (не food)",
+    "pos": "noun",
+    "level": "A1"
+  },
+  {
+    "word": "breakfast",
+    "translation": "завтрак",
+    "pos": "noun",
+    "level": "A1"
+  },
+  {
+    "word": "lunch",
+    "translation": "второй завтрак, обед",
+    "pos": "noun",
+    "level": "A1"
+  },
+  {
+    "word": "dinner",
+    "translation": "обед",
+    "pos": "noun",
+    "level": "A1"
+  },
+  {
+    "word": "snack",
+    "translation": "закуска, часть, доля",
+    "pos": "noun",
+    "level": "A2"
+  },
+  {
+    "word": "bread",
+    "translation": "хлеб",
+    "pos": "adjective",
+    "level": "A1"
+  },
+  {
+    "word": "butter",
+    "translation": "масло",
+    "pos": "noun",
+    "level": "A1"
+  },
+  {
+    "word": "cheese",
+    "translation": "сыр",
+    "pos": "noun",
+    "level": "A1"
+  },
+  {
+    "word": "milk",
+    "translation": "молоко",
+    "pos": "verb",
+    "level": "A1"
+  },
+  {
+    "word": "egg",
+    "translation": "яйцо",
+    "pos": "noun",
+    "level": "A1"
+  },
+  {
+    "word": "meat",
+    "translation": "мясо, мясной",
+    "pos": "noun",
+    "level": "A1"
+  },
+  {
+    "word": "beef",
+    "translation": "говядина",
+    "pos": "noun",
+    "level": "A1"
+  },
+  {
+    "word": "chicken",
+    "translation": "цыпленок, кура",
+    "pos": "noun",
+    "level": "A1"
+  },
+  {
+    "word": "rice",
+    "translation": "рис",
+    "pos": "adjective",
+    "level": "A1"
+  },
+  {
+    "word": "pasta",
+    "translation": "макароны; паста",
+    "pos": "noun",
+    "level": "A2"
+  },
+  {
+    "word": "soup",
+    "translation": "суп",
+    "pos": "noun",
+    "level": "A1"
+  },
+  {
+    "word": "salad",
+    "translation": "салат, винегрет",
+    "pos": "noun",
+    "level": "A1"
+  },
+  {
+    "word": "sandwich",
+    "translation": "бутерброд",
+    "pos": "noun",
+    "level": "A1"
+  },
+  {
+    "word": "pizza",
+    "translation": "пицца",
+    "pos": "noun",
+    "level": "A1"
+  },
+  {
+    "word": "potato",
+    "translation": "картофель",
+    "pos": "noun",
+    "level": "A1"
+  },
+  {
+    "word": "tomato",
+    "translation": "томат, помидор",
+    "pos": "noun",
+    "level": "A1"
+  },
+  {
+    "word": "onion",
+    "translation": "лук",
+    "pos": "noun",
+    "level": "A2"
+  },
+  {
+    "word": "carrot",
+    "translation": "морковь",
+    "pos": "noun",
+    "level": "A2"
+  },
+  {
+    "word": "apple",
+    "translation": "яблоко",
+    "pos": "noun",
+    "level": "A1"
+  },
+  {
+    "word": "banana",
+    "translation": "банан",
+    "pos": "noun",
+    "level": "A1"
+  },
+  {
+    "word": "orange",
+    "translation": "апельсин, оранжевый",
+    "pos": "adjective",
+    "level": "A1"
+  },
+  {
+    "word": "lemon",
+    "translation": "лимон",
+    "pos": "noun",
+    "level": "A2"
+  },
+  {
+    "word": "strawberry",
+    "translation": "земляника",
+    "pos": "noun",
+    "level": "B1"
+  },
+  {
+    "word": "grape",
+    "translation": "виноград",
+    "pos": "noun",
+    "level": "A1"
+  },
+  {
+    "word": "sugar",
+    "translation": "сахар",
+    "pos": "noun",
+    "level": "A1"
+  },
+  {
+    "word": "salt",
+    "translation": "соль, соленый, солить",
+    "pos": "adjective",
+    "level": "A2"
+  },
+  {
+    "word": "pepper",
+    "translation": "перец",
+    "pos": "noun",
+    "level": "A2"
+  },
+  {
+    "word": "vinegar",
+    "translation": "уксус",
+    "pos": "noun",
+    "level": "B1"
+  },
+  {
+    "word": "sauce",
+    "translation": "соус, приправа, поливать соусом",
+    "pos": "noun",
+    "level": "A2"
+  },
+  {
+    "word": "cake",
+    "translation": "торт",
+    "pos": "noun",
+    "level": "A1"
+  },
+  {
+    "word": "chocolate",
+    "translation": "шоколад",
+    "pos": "noun",
+    "level": "A1"
+  },
+  {
+    "word": "ice cream",
+    "translation": "мороженое",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "biscuit",
+    "translation": "сухое печенье",
+    "pos": "noun",
+    "level": "A1"
+  },
+  {
+    "word": "juice",
+    "translation": "сок",
+    "pos": "noun",
+    "level": "A1"
+  },
+  {
+    "word": "sparkling water",
+    "translation": "газированная вода",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "tea",
+    "translation": "чай, отвар",
+    "pos": "noun",
+    "level": "A1"
+  },
+  {
+    "word": "milkshake",
+    "translation": "молочный коктейль",
+    "pos": "noun",
+    "level": "B1"
+  },
+  {
+    "word": "hungry",
+    "translation": "голодный (не от слова starve)",
+    "pos": "adjective",
+    "level": "A1"
+  },
+  {
+    "word": "thirsty",
+    "translation": "испытывающий жажду",
+    "pos": "noun",
+    "level": "A2"
+  },
+  {
+    "word": "delicious",
+    "translation": "восхитительный, прелестный, вкусный",
+    "pos": "adjective",
+    "level": "A1"
+  },
+  {
+    "word": "sweet",
+    "translation": "милый, сладкий, приятный",
+    "pos": "adjective",
+    "level": "A1"
+  },
+  {
+    "word": "salty",
+    "translation": "солёный",
+    "pos": "noun",
+    "level": "B1"
+  },
+  {
+    "word": "fresh",
+    "translation": "свежий, бодрый",
+    "pos": "adjective",
+    "level": "A2"
+  },
+  {
+    "word": "cook",
+    "translation": "готовить, повар",
+    "pos": "verb",
+    "level": "A1"
+  },
+  {
+    "word": "shop",
+    "translation": "магазин, мастерская",
+    "pos": "noun",
+    "level": "A1"
+  },
+  {
+    "word": "store",
+    "translation": "магазин, имущество, запасать, снабжать",
+    "pos": "noun",
+    "level": "A1"
+  },
+  {
+    "word": "supermarket",
+    "translation": "супермаркет",
+    "pos": "noun",
+    "level": "A1"
+  },
+  {
+    "word": "market",
+    "translation": "рынок",
+    "pos": "noun",
+    "level": "A2"
+  },
+  {
+    "word": "mall",
+    "translation": "торговый центр",
+    "pos": "noun",
+    "level": "A2"
+  },
+  {
+    "word": "shopping centre",
+    "translation": "торговый центр",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "buyer",
+    "translation": "покупатель",
+    "pos": "noun",
+    "level": "B1"
+  },
+  {
+    "word": "shop assistant",
+    "translation": "продавец",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "cashier",
+    "translation": "кассир",
+    "pos": "noun",
+    "level": "B1"
+  },
+  {
+    "word": "basket",
+    "translation": "корзина",
+    "pos": "noun",
+    "level": "A2"
+  },
+  {
+    "word": "trolley",
+    "translation": "тележка",
+    "pos": "noun",
+    "level": "B1"
+  },
+  {
+    "word": "price",
+    "translation": "цена",
+    "pos": "noun",
+    "level": "A1"
+  },
+  {
+    "word": "total",
+    "translation": "сумма, весь, полный",
+    "pos": "verb",
+    "level": "B1"
+  },
+  {
+    "word": "cheap",
+    "translation": "дешевый",
+    "pos": "adjective",
+    "level": "A2"
+  },
+  {
+    "word": "expensive",
+    "translation": "дорогой",
+    "pos": "adjective",
+    "level": "A1"
+  },
+  {
+    "word": "discount",
+    "translation": "скидка",
+    "pos": "noun",
+    "level": "B1"
+  },
+  {
+    "word": "sale",
+    "translation": "распродажа",
+    "pos": "adjective",
+    "level": "A1"
+  }
+]

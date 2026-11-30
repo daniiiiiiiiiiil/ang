@@ -1,0 +1,14 @@
+import puppeteer from 'puppeteer-core';
+const browser = await puppeteer.launch({ executablePath: 'C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe', headless: 'new', args: ['--no-sandbox'] });
+const page = await browser.newPage();
+await page.goto('http://127.0.0.1:3000/login.html', { waitUntil: 'networkidle2' });
+await page.type('#email', 'admin@english.local');
+await page.type('#password', 'Admin12345!');
+await Promise.all([page.waitForNavigation({ waitUntil: 'networkidle2' }), page.click('#login-form button[type="submit"]')]);
+await page.goto('http://127.0.0.1:3000/pages/tests.html', { waitUntil: 'networkidle2' });
+await new Promise((r) => setTimeout(r, 1500));
+console.log('rows', await page.$$eval('.test-row', (n) => n.length));
+console.log('modules group', await page.evaluate(() => document.body.innerText.includes('Расширенные проверки модулей')));
+console.log('title', await page.title());
+await page.screenshot({ path: 'tests/screenshots/tests-final.png' });
+await browser.close();

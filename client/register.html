@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Создайте аккаунт English Path и начните путь A1 → B1.">
+  <title>Регистрация — English Path</title>
+  <link rel="stylesheet" href="/css/variables.css">
+  <link rel="stylesheet" href="/css/reset.css">
+  <link rel="stylesheet" href="/css/global.css">
+  <link rel="stylesheet" href="/css/components.css">
+  <link rel="stylesheet" href="/css/pages/auth.css">
+  <script src="/js/theme-init.js"></script>
+</head>
+<body class="auth-page">
+  <aside class="auth-aside">
+    <a class="auth-brand" href="/">
+      <span class="brand-mark">E</span>
+      <span class="brand-text"><strong>English Path</strong><span>A1 → B1</span></span>
+    </a>
+    <div class="auth-quote">
+      <span class="eyebrow" style="color:#b9e6d2">Начните сегодня</span>
+      <h1>Не курс «когда-нибудь». Курс на каждый день.</h1>
+      <p>Диагностика определит пробелы, система соберёт маршрут, а вы просто открываете сегодняшний урок и занимаетесь.</p>
+      <div class="auth-points">
+        <span>диагностика A1</span><span>план на 34 недели</span><span>адаптивные повторы</span><span>видео и аудио</span>
+      </div>
+    </div>
+    <div class="auth-stats">
+      <div><strong>6–9</strong><span>месяцев до B1</span></div>
+      <div><strong>1,5–2,5</strong><span>часа в день</span></div>
+      <div><strong>100%</strong><span>внутри сайта</span></div>
+    </div>
+  </aside>
+
+  <main class="auth-main">
+    <div class="auth-card">
+      <a class="back-link" href="/"><i data-lucide="arrow-left" style="width:15px;height:15px"></i> На главную</a>
+      <h2>Создать аккаунт</h2>
+      <p>Бесплатно. Без рекламы и обязательных платных сервисов.</p>
+
+      <form class="auth-form" id="register-form" novalidate>
+        <div class="alert alert-danger form-alert" role="alert"></div>
+        <div class="field">
+          <label for="name">Как вас зовут</label>
+          <div class="input-group">
+            <i data-lucide="user"></i>
+            <input class="input" id="name" name="name" type="text" autocomplete="name" placeholder="Имя" required minlength="2" maxlength="80">
+          </div>
+        </div>
+        <div class="field">
+          <label for="email">Email</label>
+          <div class="input-group">
+            <i data-lucide="mail"></i>
+            <input class="input" id="email" name="email" type="email" autocomplete="email" placeholder="you@example.com" required>
+          </div>
+        </div>
+        <div class="field">
+          <label for="password">Пароль</label>
+          <div class="password-wrap">
+            <input class="input" id="password" name="password" type="password" autocomplete="new-password" placeholder="Минимум 8 символов, буква и цифра" required minlength="8">
+            <button class="password-toggle" type="button" aria-label="Показать пароль"><i data-lucide="eye" style="width:17px;height:17px"></i></button>
+          </div>
+          <span class="field-hint">Используйте букву и цифру. Пароль хранится только в виде bcrypt-хеша.</span>
+        </div>
+        <div class="field">
+          <label for="confirm">Повторите пароль</label>
+          <div class="password-wrap">
+            <input class="input" id="confirm" name="confirm" type="password" autocomplete="new-password" placeholder="Ещё раз" required minlength="8">
+            <button class="password-toggle" type="button" aria-label="Показать пароль"><i data-lucide="eye" style="width:17px;height:17px"></i></button>
+          </div>
+        </div>
+        <label class="checkbox">
+          <input type="checkbox" name="terms" id="terms" required>
+          <span>Я понимаю, что это персональная учебная платформа, и согласен с обработкой моих учебных результатов для построения прогресса.</span>
+        </label>
+        <button class="btn btn-primary btn-lg btn-block" type="submit">Создать аккаунт</button>
+      </form>
+
+      <p class="auth-foot">Уже есть аккаунт? <a href="/login.html">Войти</a></p>
+    </div>
+  </main>
+
+  <script src="/assets/vendor/lucide.min.js"></script>
+  <script type="module" src="/js/auth.js"></script>
+</body>
+</html>

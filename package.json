@@ -1,0 +1,60 @@
+{
+  "name": "english-platform",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "English A1 → B1: full-stack self-study platform",
+  "main": "server/index.js",
+  "engines": {
+    "node": ">=20.11"
+  },
+  "scripts": {
+    "dev": "nodemon server/index.js",
+    "start": "node server/index.js",
+    "db:check": "node scripts/db-check.js",
+    "prisma:generate": "prisma generate",
+    "prisma:migrate": "prisma migrate dev",
+    "prisma:deploy": "prisma migrate deploy",
+    "seed": "node prisma/seed.js",
+    "setup": "npm run prisma:generate && npm run prisma:deploy && npm run seed",
+    "import:course": "node scripts/import-course.js",
+    "validate:content": "node scripts/validate-content.js",
+    "verify:videos": "node scripts/verify-videos.js",
+    "content:vocab": "node scripts/build-vocabulary.js",
+    "content:examples": "node scripts/apply-examples.js",
+    "content:videos": "node scripts/generate-videos.js",
+    "content:categorize": "node scripts/categorize-videos.js",
+    "content:audio": "node scripts/generate-audio.js",
+    "content:build": "npm run content:vocab && npm run content:examples && npm run content:videos && npm run content:categorize && npm run content:audio && npm run validate:content",
+    "backup": "node scripts/backup.js",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "test:browser": "node tests/browser-smoke.mjs"
+  },
+  "prisma": {
+    "seed": "node prisma/seed.js"
+  },
+  "dependencies": {
+    "@prisma/client": "6.19.3",
+    "bcrypt": "6.0.0",
+    "compression": "1.8.1",
+    "connect-pg-simple": "10.0.0",
+    "dotenv": "17.2.3",
+    "express": "4.21.2",
+    "express-rate-limit": "8.1.0",
+    "express-session": "1.18.2",
+    "helmet": "8.1.0",
+    "morgan": "1.10.1",
+    "multer": "2.0.2",
+    "pg": "^8.23.1",
+    "zod": "3.25.76"
+  },
+  "devDependencies": {
+    "ipa-dict": "^1.0.3",
+    "nodemon": "3.1.10",
+    "prisma": "6.19.3",
+    "puppeteer-core": "^24.31.0",
+    "supertest": "7.1.4",
+    "vitest": "3.2.4"
+  }
+}

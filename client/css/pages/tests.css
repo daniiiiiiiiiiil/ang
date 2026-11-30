@@ -1,0 +1,21 @@
+.test-list { display: grid; gap: 11px; }
+.test-row { display: flex; align-items: center; gap: 14px; padding: 16px; border: 1px solid var(--border); border-radius: 14px; background: var(--surface); }
+.test-icon { width: 44px; height: 44px; border-radius: 12px; background: var(--primary-soft); color: var(--primary); display: grid; place-items: center; flex: none; }
+.test-icon.exam { background: var(--accent-soft); color: var(--accent); }
+.test-icon.diagnostic { background: var(--blue-soft); color: var(--blue); }
+.test-info { flex: 1; min-width: 0; }
+.test-info strong { display: block; font-size: 0.9rem; }
+.test-info span { font-size: 0.75rem; color: var(--muted); }
+.test-meta { display: flex; align-items: center; gap: 8px; flex: none; }
+.test-result-hero { text-align: center; padding: 28px; }
+.test-result-score { font-family: var(--font-serif); font-size: 4.6rem; line-height: 1; color: var(--primary); }
+.test-result-score.fail { color: var(--danger); }
+.diagnostic-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; margin-top: 20px; }
+.diag-card { background: var(--surface-2); border-radius: 12px; padding: 16px; }
+.diag-card h4 { font-size: 0.8rem; margin-bottom: 8px; }
+.diag-row { display: flex; justify-content: space-between; gap: 8px; font-size: 0.78rem; padding: 6px 0; border-bottom: 1px solid var(--border); }
+.diag-row:last-child { border-bottom: 0; }
+@media (max-width: 680px) {
+  .test-meta .badge { display: none; }
+  .diagnostic-grid { grid-template-columns: 1fr; }
+}

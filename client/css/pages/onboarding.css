@@ -1,0 +1,32 @@
+.onboarding-page { min-height: 100vh; background: var(--bg); }
+.onboarding-header { height: 78px; display: flex; align-items: center; justify-content: space-between; width: min(100% - 40px, 1040px); margin-inline: auto; }
+.onboarding-header .brand { padding: 0; }
+.onboarding-header .brand-text span { color: var(--muted); }
+.onboarding-main { width: min(100% - 40px, 1040px); margin: 10px auto 60px; }
+.onboarding-intro { display: grid; grid-template-columns: minmax(0, 0.95fr) minmax(0, 1.05fr); gap: 50px; align-items: center; padding: 40px 0; }
+.onboarding-copy h1 { font-family: var(--font-serif); font-weight: 500; font-size: clamp(2.3rem, 4.6vw, 3.8rem); line-height: 1.06; letter-spacing: -0.035em; }
+.onboarding-copy h1 em { color: var(--primary); font-style: italic; }
+.onboarding-copy p { color: var(--muted); font-size: 1rem; line-height: 1.7; margin-top: 16px; max-width: 500px; }
+.onboarding-features { display: grid; gap: 9px; margin-top: 22px; }
+.onboarding-feature { display: flex; gap: 10px; font-size: 0.86rem; color: var(--ink-soft); }
+.onboarding-feature svg { width: 17px; height: 17px; color: var(--primary); flex: none; margin-top: 2px; }
+.onboarding-card { background: var(--surface); border: 1px solid var(--border); border-radius: 24px; box-shadow: var(--shadow-lg); padding: clamp(22px, 3vw, 34px); }
+.onboarding-card h2 { font-size: 1.35rem; margin-bottom: 6px; }
+.onboarding-card > p { color: var(--muted); font-size: 0.86rem; margin-bottom: 20px; }
+.diagnostic-points { display: grid; gap: 8px; margin-bottom: 20px; }
+.diagnostic-point { display: flex; justify-content: space-between; gap: 10px; font-size: 0.82rem; padding: 10px 12px; border-radius: 9px; background: var(--surface-2); }
+.diagnostic-point span { color: var(--muted); }
+.onboarding-settings { display: grid; gap: 8px; margin-bottom: 18px; }
+.onboarding-settings label { font-size: 0.78rem; font-weight: 650; }
+.onboarding-settings select { min-height: 40px; padding: 8px 12px; }
+.onboarding-body { padding-top: 10px; }
+.onboarding-result-extra { margin-top: 18px; }
+.plan-strip { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; margin: 16px 0; }
+.plan-item { background: var(--surface-2); border-radius: 11px; padding: 12px; }
+.plan-item strong { display: block; font-size: 1.2rem; }
+.plan-item span { font-size: 0.7rem; color: var(--muted); }
+@media (max-width: 860px) {
+  .onboarding-intro { grid-template-columns: 1fr; gap: 26px; padding-top: 10px; }
+  .onboarding-copy h1 { font-size: 2.5rem; }
+  .plan-strip { grid-template-columns: 1fr; }
+}

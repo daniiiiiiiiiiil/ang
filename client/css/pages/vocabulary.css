@@ -1,0 +1,63 @@
+.vocab-top { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; margin-bottom: 22px; }
+.vocab-stat { padding: 14px 16px; border-radius: 13px; background: var(--surface); border: 1px solid var(--border); }
+.vocab-stat strong { display: block; font-size: 1.35rem; line-height: 1.2; }
+.vocab-stat span { font-size: 0.72rem; color: var(--muted); }
+.vocab-toolbar { display: flex; gap: 10px; flex-wrap: wrap; align-items: center; margin-bottom: 16px; }
+.vocab-toolbar .input-group { max-width: 320px; }
+.vocab-layout { display: grid; grid-template-columns: 220px minmax(0, 1fr); gap: 20px; align-items: start; }
+.category-list { display: grid; gap: 4px; position: sticky; top: 92px; max-height: calc(100vh - 120px); overflow-y: auto; padding-right: 4px; }
+.category-item { display: flex; align-items: center; gap: 8px; padding: 8px 10px; border-radius: 9px; font-size: 0.78rem; color: var(--muted); text-align: left; }
+.category-item:hover { background: var(--surface-2); color: var(--ink); }
+.category-item.active { background: var(--primary-soft); color: var(--primary-strong); font-weight: 650; }
+.category-item .count { margin-left: auto; font-size: 0.67rem; opacity: 0.7; }
+.word-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 11px; }
+.word-card { padding: 16px; display: flex; flex-direction: column; gap: 8px; }
+.word-card-head { display: flex; align-items: flex-start; justify-content: space-between; gap: 8px; }
+.word-main { min-width: 0; }
+.word-main strong { font-size: 1.06rem; font-family: var(--font-serif); letter-spacing: -0.01em; }
+.word-main .ipa { font-size: 0.76rem; color: var(--muted); margin-left: 6px; }
+.word-main .pos { display: inline-block; font-size: 0.65rem; color: var(--faint); background: var(--surface-2); padding: 1px 6px; border-radius: 4px; margin-left: 6px; vertical-align: 2px; }
+.word-translation { font-size: 0.88rem; font-weight: 550; }
+.word-example { font-size: 0.78rem; color: var(--muted); line-height: 1.55; border-left: 2px solid var(--border); padding-left: 9px; }
+.word-example .ru { color: var(--faint); font-size: 0.72rem; }
+.word-actions { display: flex; gap: 5px; margin-top: auto; padding-top: 4px; }
+.word-actions .btn { border-radius: 8px; }
+.word-status { font-size: 0.65rem; padding: 2px 7px; border-radius: 999px; background: var(--surface-2); color: var(--muted); }
+.word-status.known { background: var(--success-soft); color: var(--success); }
+.word-status.learning { background: var(--warning-soft); color: var(--warning); }
+.pagination { display: flex; justify-content: center; align-items: center; gap: 10px; margin-top: 22px; font-size: 0.8rem; color: var(--muted); }
+
+/* Review */
+.review-shell { max-width: 760px; margin-inline: auto; }
+.review-progress { display: flex; align-items: center; gap: 10px; margin-bottom: 18px; }
+.review-progress .progress { flex: 1; }
+.review-card { padding: clamp(24px, 4vw, 40px); text-align: center; }
+.review-label { font-size: 0.68rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--muted); font-weight: 700; }
+.review-word { font-family: var(--font-serif); font-size: clamp(2rem, 4.4vw, 3rem); letter-spacing: -0.03em; margin: 10px 0 2px; }
+.review-ipa { color: var(--muted); font-size: 0.9rem; }
+.review-prompt { color: var(--muted); font-size: 0.86rem; margin: 10px 0 20px; }
+.review-context { font-size: 1.02rem; line-height: 1.7; background: var(--surface-2); border-radius: 12px; padding: 16px; margin-bottom: 16px; }
+.review-options { display: grid; gap: 8px; max-width: 440px; margin: 0 auto; }
+.review-option { padding: 12px 15px; border: 1px solid var(--border); border-radius: 11px; background: var(--surface); font-size: 0.9rem; text-align: left; }
+.review-option:hover { border-color: var(--primary); background: var(--primary-soft); }
+.review-option.correct { border-color: var(--success); background: var(--success-soft); color: var(--success); }
+.review-option.wrong { border-color: var(--danger); background: var(--danger-soft); color: var(--danger); }
+.review-input { max-width: 440px; margin: 0 auto; text-align: left; }
+.review-feedback { margin-top: 18px; text-align: left; border-radius: 12px; padding: 14px 16px; font-size: 0.86rem; }
+.review-feedback.correct { background: var(--success-soft); color: var(--success); }
+.review-feedback.wrong { background: var(--danger-soft); color: var(--danger); }
+.review-feedback strong { display: block; margin-bottom: 3px; }
+.review-next { margin-top: 14px; }
+.review-done { text-align: center; padding: 42px 24px; }
+.review-done .big { font-family: var(--font-serif); font-size: 3rem; color: var(--primary); }
+
+@media (max-width: 900px) {
+  .vocab-layout { grid-template-columns: 1fr; }
+  .category-list { position: static; display: flex; overflow-x: auto; max-height: none; padding-bottom: 6px; }
+  .category-item { white-space: nowrap; }
+  .category-item .count { display: none; }
+}
+@media (max-width: 680px) {
+  .vocab-top { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .word-grid { grid-template-columns: 1fr; }
+}

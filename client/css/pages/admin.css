@@ -1,0 +1,11 @@
+.admin-stats { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; margin-bottom: 22px; }
+.admin-toolbar { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; margin-bottom: 14px; }
+.admin-toolbar .select { max-width: 260px; }
+.admin-toolbar .input-group { max-width: 280px; flex: 1; }
+.admin-table { font-size: 0.82rem; }
+.admin-table .id { font-family: ui-monospace, monospace; font-size: 0.68rem; color: var(--faint); }
+.admin-actions { display: flex; gap: 5px; }
+.admin-json { width: 100%; min-height: 52vh; font-family: ui-monospace, SFMono-Regular, Consolas, monospace; font-size: 0.78rem; line-height: 1.55; }
+.admin-hint { font-size: 0.76rem; color: var(--muted); }
+.import-drop { border: 1px dashed var(--border-strong); border-radius: 12px; padding: 30px; text-align: center; background: var(--surface-2); }
+@media (max-width: 1000px) { .admin-stats { grid-template-columns: repeat(2, minmax(0, 1fr)); } }

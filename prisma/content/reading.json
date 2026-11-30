@@ -1,0 +1,3180 @@
+[
+  {
+    "slug": "a-new-start",
+    "title": "A New Start",
+    "titleRu": "Новое начало",
+    "description": "Мия переезжает в маленький город и в первый же день находит добрую соседку и новых друзей.",
+    "level": "A1",
+    "category": "daily-life",
+    "text": "Mia moved to a small town in September. Her family moved into a new flat near the park. On the first morning, she could not find the bus stop. A woman with a brown dog smiled at her. 'Are you looking for the school bus?' she asked. Mia nodded.\n\nThe woman's name was Anna. She lived next door. Her dog, Biscuit, walked with them to the bus stop. Anna said, 'The bus comes at eight o'clock. It is never late.' At school, Mia met three girls in her class. They showed her the library and the art room. In the evening, Mia wrote a message to her old friend: 'The town is small, but the people are kind.'",
+    "wordCount": 118,
+    "newWords": [
+      {
+        "word": "neighbour",
+        "translation": "сосед"
+      },
+      {
+        "word": "flat",
+        "translation": "квартира"
+      },
+      {
+        "word": "nod",
+        "translation": "кивать"
+      },
+      {
+        "word": "library",
+        "translation": "библиотека"
+      },
+      {
+        "word": "kind",
+        "translation": "добрый"
+      },
+      {
+        "word": "bus stop",
+        "translation": "автобусная остановка"
+      },
+      {
+        "word": "message",
+        "translation": "сообщение"
+      },
+      {
+        "word": "move",
+        "translation": "переезжать"
+      }
+    ],
+    "questions": [
+      {
+        "id": "q1",
+        "type": "MULTIPLE_CHOICE",
+        "prompt": "Where does Mia's family live now?",
+        "options": [
+          "In a small town near the park",
+          "In a big city near the sea",
+          "In a village in the mountains",
+          "In a house next to the school"
+        ],
+        "correctAnswer": "In a small town near the park",
+        "explanation": "В тексте сказано, что семья переехала в маленький город и живёт в новой квартире рядом с парком.",
+        "points": 1
+      },
+      {
+        "id": "q2",
+        "type": "MULTIPLE_CHOICE",
+        "prompt": "How does Anna help Mia on the first morning?",
+        "options": [
+          "She walks with her to the bus stop.",
+          "She gives her a new school bag.",
+          "She drives her to school.",
+          "She calls Mia's teacher."
+        ],
+        "correctAnswer": "She walks with her to the bus stop.",
+        "explanation": "Анна и её собака проводят Мию до автобусной остановки и объясняют, когда приходит автобус.",
+        "points": 1
+      },
+      {
+        "id": "q3",
+        "type": "TRUE_FALSE",
+        "prompt": "Biscuit is Anna's dog.",
+        "options": [
+          "True",
+          "False"
+        ],
+        "correctAnswer": "True",
+        "explanation": "В тексте прямо сказано: «Her dog, Biscuit» — значит, Бисквит — собака Анны.",
+        "points": 1
+      },
+      {
+        "id": "q4",
+        "type": "TRUE_FALSE",
+        "prompt": "Mia did not meet any students on her first day.",
+        "options": [
+          "True",
+          "False"
+        ],
+        "correctAnswer": "False",
+        "explanation": "Мия познакомилась с тремя девочками из своего класса, и они показали ей библиотеку и кабинет рисования.",
+        "points": 1
+      },
+      {
+        "id": "q5",
+        "type": "FILL_BLANKS",
+        "prompt": "Complete the sentence: Mia's family has a new ___ near the park.",
+        "correctAnswer": "flat",
+        "explanation": "В первом абзаце говорится: «Her family had a new flat near the park».",
+        "points": 1
+      }
+    ],
+    "summaryTask": "Перескажи текст в 3–4 предложениях: откуда приехала Мия, кто помог ей утром и как прошёл её первый день в школе. Используй слова neighbour, bus stop и kind."
+  },
+  {
+    "slug": "the-lost-cat",
+    "title": "The Lost Cat",
+    "titleRu": "Потерявшийся кот",
+    "description": "Том находит на крыльце серого кота, делает объявление и возвращает питомца пожилой соседке.",
+    "level": "A1",
+    "category": "community",
+    "text": "On Tuesday evening, Tom heard a quiet sound at his door. A small grey cat was sitting on the step. It had no collar and looked hungry. Tom gave it some milk and a piece of fish. The cat ate everything and then slept on his old chair.\n\nIn the morning, Tom made a poster. He wrote: 'Found: a grey cat. Very friendly. Please call Tom.' He put the poster near the shop and the bus stop. In the afternoon, an old woman called Mrs. Green knocked at his door. 'That is my cat, Pepper!' she said. Pepper ran to her at once. Mrs. Green lived two streets away. Now Pepper visits Tom every week, and Tom always keeps a little fish in the fridge.",
+    "wordCount": 125,
+    "newWords": [
+      {
+        "word": "collar",
+        "translation": "ошейник"
+      },
+      {
+        "word": "hungry",
+        "translation": "голодный"
+      },
+      {
+        "word": "poster",
+        "translation": "объявление, плакат"
+      },
+      {
+        "word": "friendly",
+        "translation": "дружелюбный"
+      },
+      {
+        "word": "knock",
+        "translation": "стучать(ся)"
+      },
+      {
+        "word": "fridge",
+        "translation": "холодильник"
+      },
+      {
+        "word": "at once",
+        "translation": "сразу же"
+      },
+      {
+        "word": "street",
+        "translation": "улица"
+      }
+    ],
+    "questions": [
+      {
+        "id": "q1",
+        "type": "MULTIPLE_CHOICE",
+        "prompt": "Where was the cat when Tom found it?",
+        "options": [
+          "On the step outside his door",
+          "In the park near the shop",
+          "Under the bus stop",
+          "In Mrs. Green's garden"
+        ],
+        "correctAnswer": "On the step outside his door",
+        "explanation": "В начале текста сказано, что кот сидел на ступеньке у двери Тома.",
+        "points": 1
+      },
+      {
+        "id": "q2",
+        "type": "MULTIPLE_CHOICE",
+        "prompt": "What did Tom do to find the cat's owner?",
+        "options": [
+          "He made a poster and put it near the shop.",
+          "He called the police.",
+          "He took the cat to the vet.",
+          "He asked his neighbours for money."
+        ],
+        "correctAnswer": "He made a poster and put it near the shop.",
+        "explanation": "Том написал объявление о находке и повесил его у магазина и автобусной остановки.",
+        "points": 1
+      },
+      {
+        "id": "q3",
+        "type": "TRUE_FALSE",
+        "prompt": "The cat was wearing a collar.",
+        "options": [
+          "True",
+          "False"
+        ],
+        "correctAnswer": "False",
+        "explanation": "В тексте сказано «It had no collar» — ошейника у кота не было.",
+        "points": 1
+      },
+      {
+        "id": "q4",
+        "type": "TRUE_FALSE",
+        "prompt": "Mrs. Green lives two streets away from Tom.",
+        "options": [
+          "True",
+          "False"
+        ],
+        "correctAnswer": "True",
+        "explanation": "После встречи уточняется: «Mrs. Green lived two streets away».",
+        "points": 1
+      },
+      {
+        "id": "q5",
+        "type": "FILL_BLANKS",
+        "prompt": "Complete the sentence: Tom gave the cat some milk and a piece of ___.",
+        "correctAnswer": "fish",
+        "explanation": "Том дал коту молоко и кусочек рыбы, чтобы накормить его.",
+        "points": 1
+      }
+    ],
+    "summaryTask": "Перескажи историю в 3–4 предложениях: кого нашёл Том, как он искал хозяина и чем всё закончилось. Используй слова poster, collar и at once."
+  },
+  {
+    "slug": "breakfast-with-grandma",
+    "title": "Breakfast with Grandma",
+    "titleRu": "Завтрак с бабушкой",
+    "description": "Каждую субботу Лео и его бабушка пекут блины и делятся семейными историями.",
+    "level": "A1",
+    "category": "family",
+    "text": "Every Saturday, Leo visits his grandmother. They always make pancakes together. Grandma has a small kitchen with a red clock and many jars on the shelf.\n\nFirst, Leo puts flour, milk and two eggs in a big bowl. Grandma mixes everything with a wooden spoon. Then Leo adds a little sugar and a pinch of salt. Grandma heats the pan and pours the batter. The pancakes smell wonderful. Leo likes his with honey, but Grandma prefers jam. After breakfast, they wash the dishes and listen to the radio. Leo says Saturday is his favourite day because the kitchen is warm, the pancakes are sweet and Grandma tells funny stories about her childhood.",
+    "wordCount": 112,
+    "newWords": [
+      {
+        "word": "pancake",
+        "translation": "блин, оладья"
+      },
+      {
+        "word": "flour",
+        "translation": "мука"
+      },
+      {
+        "word": "bowl",
+        "translation": "миска"
+      },
+      {
+        "word": "mix",
+        "translation": "смешивать"
+      },
+      {
+        "word": "pour",
+        "translation": "наливать"
+      },
+      {
+        "word": "honey",
+        "translation": "мёд"
+      },
+      {
+        "word": "jam",
+        "translation": "варенье, джем"
+      },
+      {
+        "word": "childhood",
+        "translation": "детство"
+      }
+    ],
+    "questions": [
+      {
+        "id": "q1",
+        "type": "MULTIPLE_CHOICE",
+        "prompt": "What do Leo and his grandmother make every Saturday?",
+        "options": [
+          "Pancakes",
+          "A chocolate cake",
+          "Vegetable soup",
+          "Bread"
+        ],
+        "correctAnswer": "Pancakes",
+        "explanation": "В первом предложении текста сказано: «They always make pancakes together».",
+        "points": 1
+      },
+      {
+        "id": "q2",
+        "type": "MULTIPLE_CHOICE",
+        "prompt": "What does Leo put on his pancakes?",
+        "options": [
+          "Honey",
+          "Jam",
+          "Sugar",
+          "Butter"
+        ],
+        "correctAnswer": "Honey",
+        "explanation": "В тексте сказано: «Leo likes his with honey, but Grandma prefers jam».",
+        "points": 1
+      },
+      {
+        "id": "q3",
+        "type": "TRUE_FALSE",
+        "prompt": "Grandma uses a wooden spoon to mix the batter.",
+        "options": [
+          "True",
+          "False"
+        ],
+        "correctAnswer": "True",
+        "explanation": "Бабушка смешивает тесто деревянной ложкой — «with a wooden spoon».",
+        "points": 1
+      },
+      {
+        "id": "q4",
+        "type": "TRUE_FALSE",
+        "prompt": "Leo and his grandmother wash the dishes after breakfast.",
+        "options": [
+          "True",
+          "False"
+        ],
+        "correctAnswer": "True",
+        "explanation": "После завтрака они вместе моют посуду и слушают радио.",
+        "points": 1
+      },
+      {
+        "id": "q5",
+        "type": "FILL_BLANKS",
+        "prompt": "Complete the sentence: Grandma tells funny stories about her ___.",
+        "correctAnswer": "childhood",
+        "explanation": "Бабушка рассказывает смешные истории о своём детстве — «about her childhood».",
+        "points": 1
+      }
+    ],
+    "summaryTask": "Перескажи текст в 3–4 предложениях: что Лео и бабушка делают по субботам, какие продукты используют и почему этот день для Лео особенный. Используй слова pancake, mix и childhood."
+  },
+  {
+    "slug": "a-rainy-saturday",
+    "title": "A Rainy Saturday",
+    "titleRu": "Дождливая суббота",
+    "description": "Дождь испортил планы на пикник, но Эмма и Макс придумали, как провести день весело дома.",
+    "level": "A1",
+    "category": "daily-life",
+    "text": "Emma and her brother Max planned a picnic in the park. On Saturday morning, the sky was grey and rain hit the windows. Max looked outside and said, 'No picnic today.' Emma felt sad for a minute. Then she had an idea.\n\nThey made a picnic on the living-room floor. They put a blanket on the floor, made cheese sandwiches and cut an apple. They drank lemonade from two small cups. After lunch, they played a board game about animals. Max won, but Emma did not mind. In the evening, the rain stopped and a rainbow appeared over the houses. 'Next Saturday we will try again,' said Emma. 'And if it rains, we will have another indoor picnic.'",
+    "wordCount": 118,
+    "newWords": [
+      {
+        "word": "picnic",
+        "translation": "пикник"
+      },
+      {
+        "word": "blanket",
+        "translation": "плед, одеяло"
+      },
+      {
+        "word": "lemonade",
+        "translation": "лимонад"
+      },
+      {
+        "word": "board game",
+        "translation": "настольная игра"
+      },
+      {
+        "word": "rainbow",
+        "translation": "радуга"
+      },
+      {
+        "word": "indoor",
+        "translation": "в помещении"
+      },
+      {
+        "word": "mind",
+        "translation": "возражать, иметь что-то против"
+      }
+    ],
+    "questions": [
+      {
+        "id": "q1",
+        "type": "MULTIPLE_CHOICE",
+        "prompt": "Why did Emma and Max not go to the park?",
+        "options": [
+          "Because it was raining",
+          "Because the park was closed",
+          "Because Max was ill",
+          "Because they had no food"
+        ],
+        "correctAnswer": "Because it was raining",
+        "explanation": "Утром небо было серым и дождь стучал в окна, поэтому пикник в парке отменили.",
+        "points": 1
+      },
+      {
+        "id": "q2",
+        "type": "MULTIPLE_CHOICE",
+        "prompt": "What did they do after lunch?",
+        "options": [
+          "They played a board game.",
+          "They watched a film.",
+          "They went for a walk.",
+          "They cooked dinner."
+        ],
+        "correctAnswer": "They played a board game.",
+        "explanation": "После обеда они играли в настольную игру про животных.",
+        "points": 1
+      },
+      {
+        "id": "q3",
+        "type": "TRUE_FALSE",
+        "prompt": "They had their picnic on the floor.",
+        "options": [
+          "True",
+          "False"
+        ],
+        "correctAnswer": "True",
+        "explanation": "Дети устроили пикник на полу в гостиной, постелив плед.",
+        "points": 1
+      },
+      {
+        "id": "q4",
+        "type": "TRUE_FALSE",
+        "prompt": "Max was unhappy because Emma won the game.",
+        "options": [
+          "True",
+          "False"
+        ],
+        "correctAnswer": "False",
+        "explanation": "В игре победил Макс, а Эмма не расстроилась — «Emma did not mind».",
+        "points": 1
+      },
+      {
+        "id": "q5",
+        "type": "FILL_BLANKS",
+        "prompt": "Complete the sentence: In the evening, a ___ appeared over the houses.",
+        "correctAnswer": "rainbow",
+        "explanation": "Когда дождь закончился, над домами появилась радуга.",
+        "points": 1
+      }
+    ],
+    "summaryTask": "Перескажи текст в 3–4 предложениях: какие планы были у Эммы и Макса, почему они изменились и как прошёл день. Используй слова picnic, blanket и rainbow."
+  },
+  {
+    "slug": "a-small-garden",
+    "title": "A Small Garden",
+    "titleRu": "Маленький сад",
+    "description": "Нора выращивает помидоры на балконе и убеждается, что даже маленькое пространство может стать садом.",
+    "level": "A1",
+    "category": "home",
+    "text": "Nora lives in a flat on the fourth floor. She has no garden, but she has a small balcony. In April, she bought six tomato plants and two bags of soil.\n\nEvery morning, Nora gives the plants water before she goes to work. She moves the pots to the sunny side of the balcony. At first, nothing happened. Nora was afraid the plants were dead. Then, one week later, small yellow flowers appeared. In July, the first tomatoes were ready. They were sweet and red. Nora made a salad with tomatoes, cucumber and olive oil. Her friend said, 'This is the best salad in the city.' Nora smiled. 'It grew on my balcony,' she said. 'Next year I want to grow peppers too.'",
+    "wordCount": 123,
+    "newWords": [
+      {
+        "word": "balcony",
+        "translation": "балкон"
+      },
+      {
+        "word": "soil",
+        "translation": "почва, земля"
+      },
+      {
+        "word": "pot",
+        "translation": "горшок"
+      },
+      {
+        "word": "plant",
+        "translation": "растение"
+      },
+      {
+        "word": "appear",
+        "translation": "появляться"
+      },
+      {
+        "word": "cucumber",
+        "translation": "огурец"
+      },
+      {
+        "word": "olive oil",
+        "translation": "оливковое масло"
+      },
+      {
+        "word": "grow",
+        "translation": "выращивать, расти"
+      }
+    ],
+    "questions": [
+      {
+        "id": "q1",
+        "type": "MULTIPLE_CHOICE",
+        "prompt": "Where does Nora grow her tomatoes?",
+        "options": [
+          "On her balcony",
+          "In a garden behind the house",
+          "On the roof of the building",
+          "At her friend's house"
+        ],
+        "correctAnswer": "On her balcony",
+        "explanation": "У Норы нет сада, поэтому она выращивает помидоры на маленьком балконе.",
+        "points": 1
+      },
+      {
+        "id": "q2",
+        "type": "MULTIPLE_CHOICE",
+        "prompt": "What did Nora see one week after she started?",
+        "options": [
+          "Small yellow flowers",
+          "Big red tomatoes",
+          "Green peppers",
+          "A bag of soil"
+        ],
+        "correctAnswer": "Small yellow flowers",
+        "explanation": "Через неделю на растениях появились маленькие жёлтые цветы.",
+        "points": 1
+      },
+      {
+        "id": "q3",
+        "type": "TRUE_FALSE",
+        "prompt": "Nora waters her plants in the evening.",
+        "options": [
+          "True",
+          "False"
+        ],
+        "correctAnswer": "False",
+        "explanation": "Нора поливает растения каждое утро, перед работой.",
+        "points": 1
+      },
+      {
+        "id": "q4",
+        "type": "TRUE_FALSE",
+        "prompt": "Nora wants to grow peppers next year.",
+        "options": [
+          "True",
+          "False"
+        ],
+        "correctAnswer": "True",
+        "explanation": "В конце текста Нора говорит, что в следующем году хочет вырастить перец.",
+        "points": 1
+      },
+      {
+        "id": "q5",
+        "type": "FILL_BLANKS",
+        "prompt": "Complete the sentence: Nora made a salad with tomatoes, cucumber and ___ oil.",
+        "correctAnswer": "olive",
+        "explanation": "Для салата Нора использовала помидоры, огурец и оливковое масло.",
+        "points": 1
+      }
+    ],
+    "summaryTask": "Перескажи текст в 3–4 предложениях: где живёт Нора, что она посадила весной и какой результат получила летом. Используй слова balcony, soil и grow."
+  },
+  {
+    "slug": "the-bus-ride",
+    "title": "The Bus Ride",
+    "titleRu": "Поездка на автобусе",
+    "description": "Сара впервые едет одна на автобусе в художественную школу и чуть не проезжает нужную остановку.",
+    "level": "A1",
+    "category": "transport",
+    "text": "On Monday, Sara took the bus to her art class alone for the first time. She was ten years old and felt very grown-up. She had a blue bag with pencils and a new sketchbook.\n\nThe bus was full of people. Sara watched the streets and the shops. After twenty minutes, she saw a park she did not know. She stood up and said, 'Excuse me, is this the stop for the art school?' The driver smiled. 'No, not yet. It is two stops from here. Don't worry. Stay on the bus and I will tell you when to get off.' Sara sat down again. Ten minutes later, the driver called, 'Art school, young lady!' Sara thanked him and ran to her class. She was only five minutes late.",
+    "wordCount": 129,
+    "newWords": [
+      {
+        "word": "grown-up",
+        "translation": "взрослый"
+      },
+      {
+        "word": "sketchbook",
+        "translation": "альбом для рисования"
+      },
+      {
+        "word": "stop",
+        "translation": "остановка"
+      },
+      {
+        "word": "get off",
+        "translation": "выходить (из транспорта)"
+      },
+      {
+        "word": "driver",
+        "translation": "водитель"
+      },
+      {
+        "word": "late",
+        "translation": "опоздавший, поздно"
+      },
+      {
+        "word": "thank",
+        "translation": "благодарить"
+      }
+    ],
+    "questions": [
+      {
+        "id": "q1",
+        "type": "MULTIPLE_CHOICE",
+        "prompt": "Where was Sara going?",
+        "options": [
+          "To her art class",
+          "To the park",
+          "To a shop",
+          "To her friend's house"
+        ],
+        "correctAnswer": "To her art class",
+        "explanation": "В первом предложении сказано, что Сара ехала на автобусе на занятие по рисованию.",
+        "points": 1
+      },
+      {
+        "id": "q2",
+        "type": "MULTIPLE_CHOICE",
+        "prompt": "What did the driver tell Sara to do?",
+        "options": [
+          "To stay on the bus",
+          "To get off at the next stop",
+          "To take another bus",
+          "To walk to the school"
+        ],
+        "correctAnswer": "To stay on the bus",
+        "explanation": "Водитель сказал не волноваться, остаться в автобусе и ждать, пока он объявит нужную остановку.",
+        "points": 1
+      },
+      {
+        "id": "q3",
+        "type": "TRUE_FALSE",
+        "prompt": "Sara was late for her class by five minutes.",
+        "options": [
+          "True",
+          "False"
+        ],
+        "correctAnswer": "True",
+        "explanation": "В конце текста сказано: «She was only five minutes late».",
+        "points": 1
+      },
+      {
+        "id": "q4",
+        "type": "TRUE_FALSE",
+        "prompt": "Sara took the bus with her mother.",
+        "options": [
+          "True",
+          "False"
+        ],
+        "correctAnswer": "False",
+        "explanation": "Сара впервые ехала одна — «alone for the first time».",
+        "points": 1
+      },
+      {
+        "id": "q5",
+        "type": "FILL_BLANKS",
+        "prompt": "Complete the sentence: Sara had a blue bag with pencils and a new ___.",
+        "correctAnswer": "sketchbook",
+        "explanation": "В синей сумке у Сары были карандаши и новый альбом для рисования.",
+        "points": 1
+      }
+    ],
+    "summaryTask": "Перескажи текст в 3–4 предложениях: куда и зачем ехала Сара, что произошло в автобусе и чем закончилась поездка. Используй слова stop, get off и late."
+  },
+  {
+    "slug": "my-first-cookery-class",
+    "title": "My First Cookery Class",
+    "titleRu": "Мой первый урок кулинарии",
+    "description": "Бен впервые готовит овощной суп на школьном уроке и понимает, как важны соль и терпение.",
+    "level": "A1",
+    "category": "food",
+    "text": "Ben loves food, so he joined a cookery class at school. On the first day, the teacher, Mrs. Hill, showed the class how to make vegetable soup.\n\nBen cut carrots, potatoes and an onion. His eyes watered from the onion, and his pieces were not the same size. Then he put everything in a pot with water. After twenty minutes, the kitchen smelled good. Ben tasted the soup. Something was missing. 'Salt?' he asked. Mrs. Hill laughed. 'You forgot the salt at the start.' Ben added a little salt and tasted again. It was much better. At home, he made the same soup for his family. His father asked for a second bowl.",
+    "wordCount": 113,
+    "newWords": [
+      {
+        "word": "cookery class",
+        "translation": "урок кулинарии"
+      },
+      {
+        "word": "onion",
+        "translation": "лук"
+      },
+      {
+        "word": "pot",
+        "translation": "кастрюля"
+      },
+      {
+        "word": "taste",
+        "translation": "пробовать на вкус"
+      },
+      {
+        "word": "missing",
+        "translation": "отсутствующий, недостающий"
+      },
+      {
+        "word": "salt",
+        "translation": "соль"
+      },
+      {
+        "word": "second",
+        "translation": "второй"
+      }
+    ],
+    "questions": [
+      {
+        "id": "q1",
+        "type": "MULTIPLE_CHOICE",
+        "prompt": "What did Ben make in his first lesson?",
+        "options": [
+          "Vegetable soup",
+          "A chocolate cake",
+          "Cheese sandwiches",
+          "A salad"
+        ],
+        "correctAnswer": "Vegetable soup",
+        "explanation": "На первом уроке учительница показала, как готовить овощной суп, и Бен готовил именно его.",
+        "points": 1
+      },
+      {
+        "id": "q2",
+        "type": "MULTIPLE_CHOICE",
+        "prompt": "Why did Ben's eyes water?",
+        "options": [
+          "Because of the onion",
+          "Because of the salt",
+          "Because the kitchen was hot",
+          "Because he was tired"
+        ],
+        "correctAnswer": "Because of the onion",
+        "explanation": "В тексте сказано: «His eyes watered from the onion».",
+        "points": 1
+      },
+      {
+        "id": "q3",
+        "type": "TRUE_FALSE",
+        "prompt": "Ben's pieces of vegetables were all the same size.",
+        "options": [
+          "True",
+          "False"
+        ],
+        "correctAnswer": "False",
+        "explanation": "Текст уточняет, что кусочки получились разного размера.",
+        "points": 1
+      },
+      {
+        "id": "q4",
+        "type": "TRUE_FALSE",
+        "prompt": "Ben's father liked the soup and wanted more.",
+        "options": [
+          "True",
+          "False"
+        ],
+        "correctAnswer": "True",
+        "explanation": "Дома отец попросил вторую тарелку супа.",
+        "points": 1
+      },
+      {
+        "id": "q5",
+        "type": "FILL_BLANKS",
+        "prompt": "Complete the sentence: Ben forgot to add ___ to the soup at the start.",
+        "correctAnswer": "salt",
+        "explanation": "Бен забыл посолить суп в начале, поэтому вкус получился неполным.",
+        "points": 1
+      }
+    ],
+    "summaryTask": "Перескажи текст в 3–4 предложениях: что Бен готовил, что пошло не так и как он исправил блюдо. Используй слова taste, salt и pot."
+  },
+  {
+    "slug": "the-library-card",
+    "title": "The Library Card",
+    "titleRu": "Библиотечная карточка",
+    "description": "Лена получает свою первую библиотечную карточку и открывает для себя книги о китах.",
+    "level": "A1",
+    "category": "study",
+    "text": "Lena wanted a library card. On Saturday, she walked to the town library with her mother. The building was old and quiet. A woman at the desk gave Lena a form and a pencil.\n\nLena wrote her name and address. Then the woman gave her a small blue card. 'You can take four books for three weeks,' she said. Lena looked at the shelves for a long time. She chose a book about whales, a story about a brave girl and a cookbook. At home, she read about whales in bed. She learned that some whales sing and travel thousands of kilometres. Now Lena goes to the library every two weeks. She says the blue card is her favourite thing.",
+    "wordCount": 120,
+    "newWords": [
+      {
+        "word": "library card",
+        "translation": "библиотечная карточка"
+      },
+      {
+        "word": "form",
+        "translation": "анкета, бланк"
+      },
+      {
+        "word": "shelf",
+        "translation": "полка"
+      },
+      {
+        "word": "choose",
+        "translation": "выбирать"
+      },
+      {
+        "word": "whale",
+        "translation": "кит"
+      },
+      {
+        "word": "brave",
+        "translation": "смелый"
+      },
+      {
+        "word": "kilometre",
+        "translation": "километр"
+      }
+    ],
+    "questions": [
+      {
+        "id": "q1",
+        "type": "MULTIPLE_CHOICE",
+        "prompt": "What is Lena's new card used for?",
+        "options": [
+          "To take books home for three weeks",
+          "To buy books at the shop",
+          "To read in the park",
+          "To meet her friends"
+        ],
+        "correctAnswer": "To take books home for three weeks",
+        "explanation": "Библиотекарь объяснила, что по карточке можно взять четыре книги на три недели.",
+        "points": 1
+      },
+      {
+        "id": "q2",
+        "type": "MULTIPLE_CHOICE",
+        "prompt": "Which book did Lena NOT choose?",
+        "options": [
+          "A book about cars",
+          "A book about whales",
+          "A story about a brave girl",
+          "A cookbook"
+        ],
+        "correctAnswer": "A book about cars",
+        "explanation": "Лена выбрала книгу о китах, историю о смелой девочке и кулинарную книгу, но не книгу о машинах.",
+        "points": 1
+      },
+      {
+        "id": "q3",
+        "type": "TRUE_FALSE",
+        "prompt": "Lena can keep four books for three weeks.",
+        "options": [
+          "True",
+          "False"
+        ],
+        "correctAnswer": "True",
+        "explanation": "Именно такое правило назвала женщина за стойкой.",
+        "points": 1
+      },
+      {
+        "id": "q4",
+        "type": "TRUE_FALSE",
+        "prompt": "Lena goes to the library every week.",
+        "options": [
+          "True",
+          "False"
+        ],
+        "correctAnswer": "False",
+        "explanation": "Лена ходит в библиотеку раз в две недели — «every two weeks».",
+        "points": 1
+      },
+      {
+        "id": "q5",
+        "type": "FILL_BLANKS",
+        "prompt": "Complete the sentence: Lena learned that some whales sing and travel thousands of ___.",
+        "correctAnswer": "kilometres",
+        "explanation": "Из книги Лена узнала, что некоторые киты поют и проплывают тысячи километров.",
+        "points": 1
+      }
+    ],
+    "summaryTask": "Перескажи текст в 3–4 предложениях: как Лена получила библиотечную карточку, какие книги выбрала и что нового узнала. Используй слова library card, choose и whale."
+  },
+  {
+    "slug": "a-birthday-surprise",
+    "title": "A Birthday Surprise",
+    "titleRu": "Сюрприз на день рождения",
+    "description": "Дэн не может купить дорогой подарок, поэтому готовит для Ольги торт и открытку своими руками.",
+    "level": "A1",
+    "category": "celebrations",
+    "text": "Dan wanted to do something special for his friend Olga's birthday. He had no money for a big present, so he made a card and a small chocolate cake.\n\nOn Friday evening, he hid the cake in his bag and walked to Olga's house. Olga opened the door and looked surprised. 'Happy birthday!' said Dan. The cake was not perfect. It was a little flat, and the chocolate was not smooth. But Olga laughed and said it was the best cake she had ever seen. They drank tea and ate cake in the kitchen. Then three more friends arrived with balloons. They played music and danced. Olga said, 'I will remember this birthday for a long time.'",
+    "wordCount": 117,
+    "newWords": [
+      {
+        "word": "present",
+        "translation": "подарок"
+      },
+      {
+        "word": "hide",
+        "translation": "прятать"
+      },
+      {
+        "word": "surprised",
+        "translation": "удивлённый"
+      },
+      {
+        "word": "flat",
+        "translation": "плоский"
+      },
+      {
+        "word": "smooth",
+        "translation": "гладкий"
+      },
+      {
+        "word": "balloon",
+        "translation": "воздушный шарик"
+      },
+      {
+        "word": "remember",
+        "translation": "помнить"
+      }
+    ],
+    "questions": [
+      {
+        "id": "q1",
+        "type": "MULTIPLE_CHOICE",
+        "prompt": "What did Dan make for Olga?",
+        "options": [
+          "A card and a chocolate cake",
+          "A card and a birthday hat",
+          "A cake and a photo album",
+          "Balloons and a card"
+        ],
+        "correctAnswer": "A card and a chocolate cake",
+        "explanation": "У Дэна не было денег на большой подарок, поэтому он сделал открытку и небольшой шоколадный торт.",
+        "points": 1
+      },
+      {
+        "id": "q2",
+        "type": "MULTIPLE_CHOICE",
+        "prompt": "How did Olga react to the cake?",
+        "options": [
+          "She laughed and said it was the best cake.",
+          "She was angry because it was flat.",
+          "She did not want to eat it.",
+          "She asked Dan to buy another cake."
+        ],
+        "correctAnswer": "She laughed and said it was the best cake.",
+        "explanation": "Ольга засмеялась и сказала, что это лучший торт, который она когда-либо видела.",
+        "points": 1
+      },
+      {
+        "id": "q3",
+        "type": "TRUE_FALSE",
+        "prompt": "Dan bought an expensive present for Olga.",
+        "options": [
+          "True",
+          "False"
+        ],
+        "correctAnswer": "False",
+        "explanation": "У Дэна не было денег на большой подарок, поэтому он всё сделал сам.",
+        "points": 1
+      },
+      {
+        "id": "q4",
+        "type": "TRUE_FALSE",
+        "prompt": "Three more friends came with balloons.",
+        "options": [
+          "True",
+          "False"
+        ],
+        "correctAnswer": "True",
+        "explanation": "Позже пришли ещё трое друзей с воздушными шариками.",
+        "points": 1
+      },
+      {
+        "id": "q5",
+        "type": "FILL_BLANKS",
+        "prompt": "Complete the sentence: They drank tea and ate cake in the ___.",
+        "correctAnswer": "kitchen",
+        "explanation": "Друзья пили чай и ели торт на кухне.",
+        "points": 1
+      }
+    ],
+    "summaryTask": "Перескажи текст в 3–4 предложениях: что Дэн приготовил Ольге, как она отреагировала и как прошёл вечер. Используй слова present, surprised и remember."
+  },
+  {
+    "slug": "the-new-bicycle",
+    "title": "The New Bicycle",
+    "titleRu": "Новый велосипед",
+    "description": "Питер получает в подарок велосипед, учится кататься и впервые едет на нём в магазин.",
+    "level": "A1",
+    "category": "sport",
+    "text": "For his tenth birthday, Peter got a red bicycle. It had a silver bell and a small basket. Peter was happy, but he was also afraid. He did not know how to ride.\n\nOn Sunday morning, his father took him to the park. Peter sat on the bike. His father held the back. 'Look forward, not down,' he said. Peter moved the pedals and the bike went forward. After ten minutes, his father let go. Peter did not notice. He rode across the park and rang the bell. Then he saw a tree and stopped quickly. He fell on the grass, but he was not hurt. He stood up and rode again. In the evening, he rode to the shop with his father. The basket was full of bread and apples.",
+    "wordCount": 131,
+    "newWords": [
+      {
+        "word": "bicycle",
+        "translation": "велосипед"
+      },
+      {
+        "word": "bell",
+        "translation": "звонок"
+      },
+      {
+        "word": "basket",
+        "translation": "корзина"
+      },
+      {
+        "word": "hold",
+        "translation": "держать"
+      },
+      {
+        "word": "pedal",
+        "translation": "педаль"
+      },
+      {
+        "word": "notice",
+        "translation": "замечать"
+      },
+      {
+        "word": "hurt",
+        "translation": "ушибиться, ранить"
+      }
+    ],
+    "questions": [
+      {
+        "id": "q1",
+        "type": "MULTIPLE_CHOICE",
+        "prompt": "What did Peter get for his birthday?",
+        "options": [
+          "A red bicycle",
+          "A silver watch",
+          "A small basket",
+          "A new bell"
+        ],
+        "correctAnswer": "A red bicycle",
+        "explanation": "На десятый день рождения Питер получил красный велосипед с серебряным звонком и корзиной.",
+        "points": 1
+      },
+      {
+        "id": "q2",
+        "type": "MULTIPLE_CHOICE",
+        "prompt": "What did Peter's father tell him to do?",
+        "options": [
+          "To look forward, not down",
+          "To ride slowly",
+          "To ring the bell",
+          "To stop near the tree"
+        ],
+        "correctAnswer": "To look forward, not down",
+        "explanation": "Отец советовал смотреть вперёд, а не вниз.",
+        "points": 1
+      },
+      {
+        "id": "q3",
+        "type": "TRUE_FALSE",
+        "prompt": "Peter fell and hurt his leg.",
+        "options": [
+          "True",
+          "False"
+        ],
+        "correctAnswer": "False",
+        "explanation": "Питер упал на траву, но не ушибся — «he was not hurt».",
+        "points": 1
+      },
+      {
+        "id": "q4",
+        "type": "TRUE_FALSE",
+        "prompt": "Peter rode to the shop in the evening.",
+        "options": [
+          "True",
+          "False"
+        ],
+        "correctAnswer": "True",
+        "explanation": "Вечером Питер поехал в магазин с отцом, и корзина наполнилась хлебом и яблоками.",
+        "points": 1
+      },
+      {
+        "id": "q5",
+        "type": "FILL_BLANKS",
+        "prompt": "Complete the sentence: Peter's bicycle had a silver ___.",
+        "correctAnswer": "bell",
+        "explanation": "У нового велосипеда был серебряный звонок.",
+        "points": 1
+      }
+    ],
+    "summaryTask": "Перескажи текст в 3–4 предложениях: какой подарок получил Питер, как он учился кататься и куда поехал вечером. Используй слова bicycle, hold и notice."
+  },
+  {
+    "slug": "the-saturday-market",
+    "title": "The Saturday Market",
+    "titleRu": "Субботний рынок",
+    "description": "Субботний рынок — место, где покупают овощи и сыр, встречаются с соседями и узнают новости города.",
+    "level": "A2",
+    "category": "food",
+    "text": "Every Saturday morning, the square in our town turns into a market. Farmers arrive before seven o'clock and set up their tables under the old trees. There are baskets of apples, jars of honey, fresh bread and big bunches of flowers. Some musicians play near the fountain, and children run between the stalls. The smell of coffee and fresh bread follows you along every row.\n\nI usually go with my neighbour, Mrs. Doyle. She knows every seller and stops to ask about their families. Last week, we bought a piece of goat's cheese from a young farmer named Liam. He told us that the cheese comes from twelve goats and that it tastes best with warm bread. Mrs. Doyle bought two loaves and invited me for lunch. We made a simple salad, put the cheese on the bread and ate in her garden. By two o'clock, most stalls were closing, but nobody was in a hurry to leave. The market is not only a place to buy food. It is also a place to meet people and to hear the news of the town. I always leave with a full bag and a good mood.",
+    "wordCount": 195,
+    "newWords": [
+      {
+        "word": "stall",
+        "translation": "прилавок, палатка на рынке"
+      },
+      {
+        "word": "bunch",
+        "translation": "связка, букет"
+      },
+      {
+        "word": "loaf",
+        "translation": "буханка"
+      },
+      {
+        "word": "seller",
+        "translation": "продавец"
+      },
+      {
+        "word": "goat's cheese",
+        "translation": "козий сыр"
+      },
+      {
+        "word": "taste",
+        "translation": "иметь вкус"
+      },
+      {
+        "word": "in a hurry",
+        "translation": "спеша, в спешке"
+      },
+      {
+        "word": "mood",
+        "translation": "настроение"
+      }
+    ],
+    "questions": [
+      {
+        "id": "q1",
+        "type": "MULTIPLE_CHOICE",
+        "prompt": "When do the farmers arrive at the market?",
+        "options": [
+          "Before seven o'clock",
+          "At eight o'clock",
+          "At noon",
+          "In the evening"
+        ],
+        "correctAnswer": "Before seven o'clock",
+        "explanation": "В тексте сказано: «Farmers arrive before seven o'clock».",
+        "points": 1
+      },
+      {
+        "id": "q2",
+        "type": "MULTIPLE_CHOICE",
+        "prompt": "What did Mrs. Doyle buy from Liam?",
+        "options": [
+          "Two loaves of bread",
+          "A piece of cheese and two loaves",
+          "A jar of honey",
+          "A bunch of flowers"
+        ],
+        "correctAnswer": "A piece of cheese and two loaves",
+        "explanation": "Они купили кусок козьего сыра, а миссис Дойл — ещё и две буханки хлеба.",
+        "points": 1
+      },
+      {
+        "id": "q3",
+        "type": "TRUE_FALSE",
+        "prompt": "The market is only a place to buy food.",
+        "options": [
+          "True",
+          "False"
+        ],
+        "correctAnswer": "False",
+        "explanation": "В тексте подчёркнуто, что рынок — ещё и место встреч и новостей, а не только покупок.",
+        "points": 1
+      },
+      {
+        "id": "q4",
+        "type": "TRUE_FALSE",
+        "prompt": "The narrator and Mrs. Doyle ate lunch in her garden.",
+        "options": [
+          "True",
+          "False"
+        ],
+        "correctAnswer": "True",
+        "explanation": "Они приготовили салат с сыром и ели его в саду миссис Дойл.",
+        "points": 1
+      },
+      {
+        "id": "q5",
+        "type": "FILL_BLANKS",
+        "prompt": "Complete the sentence: Liam's cheese comes from twelve ___.",
+        "correctAnswer": "goats",
+        "explanation": "Фермер Лиам сказал, что сыр делают из молока двенадцати коз.",
+        "points": 1
+      }
+    ],
+    "summaryTask": "Перескажи текст в 4–5 предложениях: каким становится городская площадь в субботу, с кем ходит рассказчик и почему рынок важен для местных жителей. Используй слова stall, loaf и mood."
+  },
+  {
+    "slug": "a-weekend-in-the-mountains",
+    "title": "A Weekend in the Mountains",
+    "titleRu": "Выходные в горах",
+    "description": "Поход в горы застаёт путешественников врасплох дождём, но маленькая хижина и утренний вид всё меняют.",
+    "level": "A2",
+    "category": "travel",
+    "text": "Last summer, my cousin and I decided to spend a weekend in the mountains. We checked the weather forecast, packed warm clothes and took an early train. The path to the hut was easy at first, but after two hours the sky turned grey and it began to rain.\n\nWe walked faster and reached a small wooden hut just before the storm. Inside, we found a table, two benches and a dry fireplace. We made tea on a small gas cooker and shared our sandwiches. The rain hit the roof loudly, and the wind moved the trees. At first, I felt a little nervous. Then I noticed how peaceful the hut was. We played cards and talked until the evening. We also learned to put our boots near the fire so they would be dry in the morning. In the morning, the clouds disappeared. We climbed to the top of a hill and saw the whole valley, green and quiet. The walk was harder than we expected, but the view was worth every step. Next time, we will check the forecast twice.",
+    "wordCount": 182,
+    "newWords": [
+      {
+        "word": "forecast",
+        "translation": "прогноз"
+      },
+      {
+        "word": "hut",
+        "translation": "хижина, домик"
+      },
+      {
+        "word": "storm",
+        "translation": "гроза, буря"
+      },
+      {
+        "word": "fireplace",
+        "translation": "камин"
+      },
+      {
+        "word": "peaceful",
+        "translation": "спокойный, тихий"
+      },
+      {
+        "word": "valley",
+        "translation": "долина"
+      },
+      {
+        "word": "be worth",
+        "translation": "стоить (чего-либо)"
+      },
+      {
+        "word": "boots",
+        "translation": "ботинки"
+      }
+    ],
+    "questions": [
+      {
+        "id": "q1",
+        "type": "MULTIPLE_CHOICE",
+        "prompt": "What did the weather do during the walk?",
+        "options": [
+          "It started to rain.",
+          "It became very hot.",
+          "It began to snow.",
+          "It stayed sunny all day."
+        ],
+        "correctAnswer": "It started to rain.",
+        "explanation": "Через два часа небо стало серым и начался дождь, поэтому путники ускорили шаг.",
+        "points": 1
+      },
+      {
+        "id": "q2",
+        "type": "MULTIPLE_CHOICE",
+        "prompt": "What did they do inside the hut?",
+        "options": [
+          "They made tea and played cards.",
+          "They slept all afternoon.",
+          "They cooked a big dinner.",
+          "They called their parents."
+        ],
+        "correctAnswer": "They made tea and played cards.",
+        "explanation": "В хижине они вскипятили чай на газовой горелке, ели бутерброды и играли в карты.",
+        "points": 1
+      },
+      {
+        "id": "q3",
+        "type": "TRUE_FALSE",
+        "prompt": "They reached the hut after the storm had finished.",
+        "options": [
+          "True",
+          "False"
+        ],
+        "correctAnswer": "False",
+        "explanation": "Они добрались до хижины как раз перед грозой — «just before the storm».",
+        "points": 1
+      },
+      {
+        "id": "q4",
+        "type": "TRUE_FALSE",
+        "prompt": "The view from the hill was worth the difficult walk.",
+        "options": [
+          "True",
+          "False"
+        ],
+        "correctAnswer": "True",
+        "explanation": "В конце текста сказано: «the view was worth every step».",
+        "points": 1
+      },
+      {
+        "id": "q5",
+        "type": "FILL_BLANKS",
+        "prompt": "Complete the sentence: At first, the narrator felt a little ___.",
+        "correctAnswer": "nervous",
+        "explanation": "Сначала рассказчик немного нервничал, но потом почувствовал, как в хижине спокойно.",
+        "points": 1
+      }
+    ],
+    "summaryTask": "Перескажи текст в 4–5 предложениях: куда отправились герои, что изменилось в погоде, как они переждали грозу и каким было утро. Используй слова forecast, hut и peaceful."
+  },
+  {
+    "slug": "the-community-kitchen",
+    "title": "The Community Kitchen",
+    "titleRu": "Общественная кухня",
+    "description": "Волонтёрская кухня учит героя готовить, слушать людей и находить друзей среди соседей.",
+    "level": "A2",
+    "category": "community",
+    "text": "Last winter, I started volunteering at a community kitchen near my house. Every Thursday, a team of eight people cooks dinner for about sixty neighbours. Some of them are older people who live alone, and some are families with small children. The kitchen is in the basement of a church, and the walls are covered with drawings by local children.\n\nMy first task was simple: I washed and cut vegetables for two hours. I thought it would be boring, but the kitchen was full of conversation and laughter. Mrs. Patel, who has cooked there for ten years, showed me how to make a spicy lentil soup. She never uses a recipe. 'You taste, you add, you taste again,' she said. By seven o'clock, the tables were ready and the first guests arrived. I served soup and bread and listened to their stories. At the end of the evening, my arms were tired, but I felt useful. Now Thursday is my favourite day of the week. I have learned many recipes, and I have made friends of all ages.",
+    "wordCount": 178,
+    "newWords": [
+      {
+        "word": "volunteer",
+        "translation": "работать волонтёром"
+      },
+      {
+        "word": "neighbour",
+        "translation": "сосед"
+      },
+      {
+        "word": "basement",
+        "translation": "подвал"
+      },
+      {
+        "word": "lentil",
+        "translation": "чечевица"
+      },
+      {
+        "word": "recipe",
+        "translation": "рецепт"
+      },
+      {
+        "word": "serve",
+        "translation": "подавать (еду)"
+      },
+      {
+        "word": "useful",
+        "translation": "полезный"
+      },
+      {
+        "word": "of all ages",
+        "translation": "всех возрастов"
+      }
+    ],
+    "questions": [
+      {
+        "id": "q1",
+        "type": "MULTIPLE_CHOICE",
+        "prompt": "How often does the community kitchen cook dinner?",
+        "options": [
+          "Every Thursday",
+          "Every day",
+          "Once a month",
+          "Every Saturday"
+        ],
+        "correctAnswer": "Every Thursday",
+        "explanation": "В тексте сказано: «Every Thursday, a team of eight people cooks dinner».",
+        "points": 1
+      },
+      {
+        "id": "q2",
+        "type": "MULTIPLE_CHOICE",
+        "prompt": "What was the narrator's first task?",
+        "options": [
+          "Washing and cutting vegetables",
+          "Serving soup to guests",
+          "Cleaning the tables",
+          "Writing a recipe book"
+        ],
+        "correctAnswer": "Washing and cutting vegetables",
+        "explanation": "Первым заданием было мыть и резать овощи в течение двух часов.",
+        "points": 1
+      },
+      {
+        "id": "q3",
+        "type": "TRUE_FALSE",
+        "prompt": "Mrs. Patel always follows a written recipe.",
+        "options": [
+          "True",
+          "False"
+        ],
+        "correctAnswer": "False",
+        "explanation": "Миссис Патель никогда не пользуется рецептом: она пробует и добавляет специи по вкусу.",
+        "points": 1
+      },
+      {
+        "id": "q4",
+        "type": "TRUE_FALSE",
+        "prompt": "The narrator felt useful at the end of the evening.",
+        "options": [
+          "True",
+          "False"
+        ],
+        "correctAnswer": "True",
+        "explanation": "В конце вечера руки устали, но герой почувствовал себя полезным.",
+        "points": 1
+      },
+      {
+        "id": "q5",
+        "type": "FILL_BLANKS",
+        "prompt": "Complete the sentence: The kitchen is in the ___ of a church.",
+        "correctAnswer": "basement",
+        "explanation": "Кухня находится в подвале церкви.",
+        "points": 1
+      }
+    ],
+    "summaryTask": "Перескажи текст в 4–5 предложениях: где работает рассказчик, кому помогает кухня, чему его научила миссис Патель и что изменилось в его жизни. Используй слова volunteer, recipe и useful."
+  },
+  {
+    "slug": "learning-to-drive",
+    "title": "Learning to Drive",
+    "titleRu": "Учимся водить",
+    "description": "История о терпеливом инструкторе, сложной парковке и дождливом дне экзамена.",
+    "level": "A2",
+    "category": "daily-life",
+    "text": "I passed my driving test last month, but the journey was not easy. I started lessons in April with a teacher called Mr. Banks. He was patient, but he never pretended that driving was simple.\n\nMy first lesson took place in a quiet car park. I learned how to start the car, use the mirrors and stop smoothly. It felt strange to control a machine that weighed more than a tonne. In the following weeks, I drove on small roads, then on busier ones. Parallel parking was the hardest part. I hit the same cone four times, and once I parked so far from the pavement that Mr. Banks had to open his door with care. The day of the test arrived on a rainy morning. I was so nervous that I forgot to adjust my seat. But I drove carefully, checked my mirrors and stayed calm. When the examiner said 'You have passed', I could not believe it. Now I drive to work every day, and I still hear Mr. Banks saying, 'Mirror, signal, manoeuvre.'",
+    "wordCount": 176,
+    "newWords": [
+      {
+        "word": "driving test",
+        "translation": "экзамен по вождению"
+      },
+      {
+        "word": "patient",
+        "translation": "терпеливый"
+      },
+      {
+        "word": "smoothly",
+        "translation": "плавно"
+      },
+      {
+        "word": "parallel parking",
+        "translation": "параллельная парковка"
+      },
+      {
+        "word": "cone",
+        "translation": "конус (дорожный)"
+      },
+      {
+        "word": "pavement",
+        "translation": "тротуар"
+      },
+      {
+        "word": "examiner",
+        "translation": "экзаменатор"
+      },
+      {
+        "word": "manoeuvre",
+        "translation": "манёвр"
+      }
+    ],
+    "questions": [
+      {
+        "id": "q1",
+        "type": "MULTIPLE_CHOICE",
+        "prompt": "Where did the first lesson take place?",
+        "options": [
+          "In a quiet car park",
+          "On a busy road",
+          "Near the examiner's office",
+          "At the narrator's house"
+        ],
+        "correctAnswer": "In a quiet car park",
+        "explanation": "Первое занятие прошло на тихой парковке, где герой учился заводить машину и пользоваться зеркалами.",
+        "points": 1
+      },
+      {
+        "id": "q2",
+        "type": "MULTIPLE_CHOICE",
+        "prompt": "What was the hardest part of learning to drive?",
+        "options": [
+          "Parallel parking",
+          "Starting the car",
+          "Using the mirrors",
+          "Driving at night"
+        ],
+        "correctAnswer": "Parallel parking",
+        "explanation": "В тексте прямо сказано: «Parallel parking was the hardest part».",
+        "points": 1
+      },
+      {
+        "id": "q3",
+        "type": "TRUE_FALSE",
+        "prompt": "The narrator hit a cone only once.",
+        "options": [
+          "True",
+          "False"
+        ],
+        "correctAnswer": "False",
+        "explanation": "Герой сбил один и тот же конус четыре раза.",
+        "points": 1
+      },
+      {
+        "id": "q4",
+        "type": "TRUE_FALSE",
+        "prompt": "The narrator passed the test on a rainy morning.",
+        "options": [
+          "True",
+          "False"
+        ],
+        "correctAnswer": "True",
+        "explanation": "День экзамена был дождливым утром, и герой очень нервничал.",
+        "points": 1
+      },
+      {
+        "id": "q5",
+        "type": "FILL_BLANKS",
+        "prompt": "Complete the sentence: Mr. Banks always said, 'Mirror, signal, ___'.",
+        "correctAnswer": "manoeuvre",
+        "explanation": "Инструктор повторял эту фразу: зеркало, сигнал, манёвр.",
+        "points": 1
+      }
+    ],
+    "summaryTask": "Перескажи текст в 4–5 предложениях: как проходили уроки вождения, что давалось труднее всего и каким был день экзамена. Используй слова patient, parallel parking и examiner."
+  },
+  {
+    "slug": "the-phone-free-day",
+    "title": "The Phone-Free Day",
+    "titleRu": "День без телефона",
+    "description": "Один день без смартфона оказывается не потерянным временем, а неожиданным открытием.",
+    "level": "A2",
+    "category": "technology",
+    "text": "Last month, our teacher gave us an unusual challenge: spend one day without a phone. We could choose any day, but we had to write a short report about the experience.\n\nI chose Saturday. At first, I felt lost. I usually check my messages before breakfast, and I use my phone for music, maps and recipes. Without it, I did not know what the weather would be like or what time the shop closed. I decided to go for a walk instead. I noticed things I had never seen before: a small garden behind the bakery, a cat sleeping on a bicycle, and a neighbour who was happy to talk. In the afternoon, I read a paper book and met a friend in a café. We talked for two hours, and nobody looked at a screen. In the evening, I wrote my report by hand. The day was not perfect, and I missed my phone once or twice. However, I was surprised by how much free time I had. Now I try to leave my phone at home for a few hours every weekend.",
+    "wordCount": 184,
+    "newWords": [
+      {
+        "word": "challenge",
+        "translation": "испытание, вызов"
+      },
+      {
+        "word": "experience",
+        "translation": "опыт"
+      },
+      {
+        "word": "feel lost",
+        "translation": "чувствовать себя потерянным"
+      },
+      {
+        "word": "instead",
+        "translation": "вместо этого"
+      },
+      {
+        "word": "notice",
+        "translation": "замечать"
+      },
+      {
+        "word": "screen",
+        "translation": "экран"
+      },
+      {
+        "word": "by hand",
+        "translation": "от руки"
+      },
+      {
+        "word": "surprised",
+        "translation": "удивлённый"
+      }
+    ],
+    "questions": [
+      {
+        "id": "q1",
+        "type": "MULTIPLE_CHOICE",
+        "prompt": "What was the teacher's challenge?",
+        "options": [
+          "To spend a day without a phone",
+          "To write a report about films",
+          "To read a book every week",
+          "To stop using computers"
+        ],
+        "correctAnswer": "To spend a day without a phone",
+        "explanation": "Учитель предложил провести один день без телефона и написать об этом короткий отчёт.",
+        "points": 1
+      },
+      {
+        "id": "q2",
+        "type": "MULTIPLE_CHOICE",
+        "prompt": "What did the narrator do instead of using the phone?",
+        "options": [
+          "Went for a walk and met a friend",
+          "Stayed in bed all day",
+          "Bought a new phone",
+          "Watched television"
+        ],
+        "correctAnswer": "Went for a walk and met a friend",
+        "explanation": "Герой пошёл гулять, заметил новые вещи, читал бумажную книгу и встретился с другом в кафе.",
+        "points": 1
+      },
+      {
+        "id": "q3",
+        "type": "TRUE_FALSE",
+        "prompt": "The narrator did not miss the phone at all.",
+        "options": [
+          "True",
+          "False"
+        ],
+        "correctAnswer": "False",
+        "explanation": "Текст говорит: «I missed my phone once or twice» — герой всё же скучал по телефону.",
+        "points": 1
+      },
+      {
+        "id": "q4",
+        "type": "TRUE_FALSE",
+        "prompt": "The experiment gave the narrator more free time.",
+        "options": [
+          "True",
+          "False"
+        ],
+        "correctAnswer": "True",
+        "explanation": "Герой был удивлён тем, сколько свободного времени появилось.",
+        "points": 1
+      },
+      {
+        "id": "q5",
+        "type": "FILL_BLANKS",
+        "prompt": "Complete the sentence: The narrator wrote the report ___ hand.",
+        "correctAnswer": "by",
+        "explanation": "Отчёт был написан от руки — «by hand».",
+        "points": 1
+      }
+    ],
+    "summaryTask": "Перескажи текст в 4–5 предложениях: в чём заключалось задание, как прошла суббота без телефона и какой вывод сделал рассказчик. Используй слова challenge, notice и instead."
+  },
+  {
+    "slug": "a-letter-from-abroad",
+    "title": "A Letter from Abroad",
+    "titleRu": "Письмо из-за границы",
+    "description": "Письмо подруги из Португалии переносит рассказчика на летний праздник с сардинами, музыкой и фейерверком.",
+    "level": "A2",
+    "category": "culture",
+    "text": "My pen friend Ines lives in a small town in Portugal. We write to each other every month, and her letters are always full of details that make me feel as if I were there.\n\nLast week, she described the festival of São João. On the evening of 23 June, the whole town goes into the streets. People eat grilled sardines, dance to loud music and jump over small fires. Ines wrote that her grandmother makes a special cake with almonds and cinnamon. At midnight, everyone stops to watch the fireworks over the river. The next morning, the streets are covered with paper and empty bottles, and volunteers clean everything before lunch. Ines also told me about her new job at a bookshop. She is learning how to recommend books to customers, and she says it is harder than it looks. I am saving money because I hope to visit her next summer. I want to see the festival with my own eyes and, of course, taste that cake.",
+    "wordCount": 171,
+    "newWords": [
+      {
+        "word": "pen friend",
+        "translation": "друг по переписке"
+      },
+      {
+        "word": "describe",
+        "translation": "описывать"
+      },
+      {
+        "word": "grilled",
+        "translation": "жареный на гриле"
+      },
+      {
+        "word": "sardine",
+        "translation": "сардина"
+      },
+      {
+        "word": "fireworks",
+        "translation": "фейерверк"
+      },
+      {
+        "word": "volunteer",
+        "translation": "волонтёр"
+      },
+      {
+        "word": "recommend",
+        "translation": "рекомендовать"
+      },
+      {
+        "word": "save money",
+        "translation": "копить деньги"
+      }
+    ],
+    "questions": [
+      {
+        "id": "q1",
+        "type": "MULTIPLE_CHOICE",
+        "prompt": "Where does Ines live?",
+        "options": [
+          "In a small town in Portugal",
+          "In a big city in Spain",
+          "In a village in Italy",
+          "In Lisbon"
+        ],
+        "correctAnswer": "In a small town in Portugal",
+        "explanation": "В первом предложении сказано, что подруга по переписке Инеш живёт в маленьком городке в Португалии.",
+        "points": 1
+      },
+      {
+        "id": "q2",
+        "type": "MULTIPLE_CHOICE",
+        "prompt": "What do people do at the festival?",
+        "options": [
+          "They eat sardines and jump over fires.",
+          "They swim in the river all night.",
+          "They cook a big dinner indoors.",
+          "They go to the bookshop."
+        ],
+        "correctAnswer": "They eat sardines and jump over fires.",
+        "explanation": "На празднике едят жареные сардины, танцуют под громкую музыку и прыгают через небольшие костры.",
+        "points": 1
+      },
+      {
+        "id": "q3",
+        "type": "TRUE_FALSE",
+        "prompt": "Ines's grandmother makes a cake with almonds and cinnamon.",
+        "options": [
+          "True",
+          "False"
+        ],
+        "correctAnswer": "True",
+        "explanation": "Инеш писала, что её бабушка готовит особый торт с миндалём и корицей.",
+        "points": 1
+      },
+      {
+        "id": "q4",
+        "type": "TRUE_FALSE",
+        "prompt": "Ines finds her new job at the bookshop easy.",
+        "options": [
+          "True",
+          "False"
+        ],
+        "correctAnswer": "False",
+        "explanation": "Она говорит, что рекомендовать книги покупателям труднее, чем кажется.",
+        "points": 1
+      },
+      {
+        "id": "q5",
+        "type": "FILL_BLANKS",
+        "prompt": "Complete the sentence: At midnight, everyone watches the ___ over the river.",
+        "correctAnswer": "fireworks",
+        "explanation": "В полночь все смотрят фейерверк над рекой.",
+        "points": 1
+      }
+    ],
+    "summaryTask": "Перескажи текст в 4–5 предложениях: кто такая Инеш, что она рассказала о празднике и о своей работе и почему рассказчик хочет приехать. Используй слова describe, fireworks и recommend."
+  },
+  {
+    "slug": "the-old-bicycle-shop",
+    "title": "The Old Bicycle Shop",
+    "titleRu": "Старая веломастерская",
+    "description": "Старый велосипед дедушки попадает в руки мастера, и вместе они возвращают его к жизни.",
+    "level": "A2",
+    "category": "hobbies",
+    "text": "My grandfather left me an old blue bicycle. It had been in his garage for almost twenty years, and the tyres were flat. I did not know if it could be repaired, so I took it to a small shop at the end of our street.\n\nThe owner, Mr. Rossi, has worked there since 1985. He looked at the bike for a long moment and smiled. 'This is a good machine,' he said. 'It needs time, not money.' Every Saturday, I visited the shop and helped him. We cleaned the chain, changed the tyres and repaired the brakes. Mr. Rossi explained how each part worked and why old bicycles were often stronger than new ones. After a month, the bike was ready. It was still blue, but it looked almost new. I rode it home slowly, and the sound of the wheels made me think of my grandfather. Since then, I ride to work twice a week. The car stays in the garage, and I feel healthier and happier.",
+    "wordCount": 169,
+    "newWords": [
+      {
+        "word": "repair",
+        "translation": "ремонтировать"
+      },
+      {
+        "word": "tyre",
+        "translation": "шина"
+      },
+      {
+        "word": "chain",
+        "translation": "цепь"
+      },
+      {
+        "word": "brakes",
+        "translation": "тормоза"
+      },
+      {
+        "word": "wheel",
+        "translation": "колесо"
+      },
+      {
+        "word": "owner",
+        "translation": "владелец"
+      },
+      {
+        "word": "healthy",
+        "translation": "здоровый"
+      }
+    ],
+    "questions": [
+      {
+        "id": "q1",
+        "type": "MULTIPLE_CHOICE",
+        "prompt": "Why did the narrator take the bicycle to the shop?",
+        "options": [
+          "The tyres were flat and it needed repairs.",
+          "He wanted to sell it.",
+          "He wanted to paint it red.",
+          "The shop was giving away free bikes."
+        ],
+        "correctAnswer": "The tyres were flat and it needed repairs.",
+        "explanation": "Велосипед почти двадцать лет стоял в гараже, у него были спущены шины, и герой не знал, можно ли его починить.",
+        "points": 1
+      },
+      {
+        "id": "q2",
+        "type": "MULTIPLE_CHOICE",
+        "prompt": "What did Mr. Rossi say about the bicycle?",
+        "options": [
+          "It was a good machine that needed time.",
+          "It was too old to repair.",
+          "It was worth a lot of money.",
+          "It was the wrong size."
+        ],
+        "correctAnswer": "It was a good machine that needed time.",
+        "explanation": "Мастер сказал: «This is a good machine. It needs time, not money».",
+        "points": 1
+      },
+      {
+        "id": "q3",
+        "type": "TRUE_FALSE",
+        "prompt": "The narrator helped Mr. Rossi in the shop every Saturday.",
+        "options": [
+          "True",
+          "False"
+        ],
+        "correctAnswer": "True",
+        "explanation": "Каждую субботу герой приходил в мастерскую и помогал мастеру.",
+        "points": 1
+      },
+      {
+        "id": "q4",
+        "type": "TRUE_FALSE",
+        "prompt": "After the repairs, the bicycle was a different colour.",
+        "options": [
+          "True",
+          "False"
+        ],
+        "correctAnswer": "False",
+        "explanation": "Велосипед остался синим — «It was still blue».",
+        "points": 1
+      },
+      {
+        "id": "q5",
+        "type": "FILL_BLANKS",
+        "prompt": "Complete the sentence: The sound of the ___ made the narrator think of his grandfather.",
+        "correctAnswer": "wheels",
+        "explanation": "Звук колёс напомнил герою о дедушке.",
+        "points": 1
+      }
+    ],
+    "summaryTask": "Перескажи текст в 4–5 предложениях: что герой нашёл в гараже, как проходил ремонт, чему его научил мистер Росси и как изменилась его жизнь. Используй слова repair, tyre и wheel."
+  },
+  {
+    "slug": "moving-house",
+    "title": "Moving House",
+    "titleRu": "Переезд",
+    "description": "Переезд в новый район — это коробки, воспоминания и первый чай с новыми соседями.",
+    "level": "A2",
+    "category": "home",
+    "text": "Two months ago, my family moved from a noisy street in the city centre to a quiet flat near the river. We had lived in our old home for fifteen years, so packing was a slow process. Every box brought back memories.\n\nMy mother found a box of photographs from our first holiday together. My father discovered a broken radio that he had repaired three times. My sister and I spent a whole evening looking at old school books and toys. On moving day, four friends helped us carry everything down the stairs. The new flat was smaller, and the kitchen was not finished, so we ate dinner from paper plates on the floor. It was strange to sleep in an empty room. The next morning, I woke up to the sound of birds instead of traffic. We still have boxes in the hallway, and we still need to buy a table. But last Sunday, our new neighbours invited us for tea and cake. It already feels more like home.",
+    "wordCount": 170,
+    "newWords": [
+      {
+        "word": "move",
+        "translation": "переезжать"
+      },
+      {
+        "word": "packing",
+        "translation": "упаковка вещей"
+      },
+      {
+        "word": "memory",
+        "translation": "воспоминание"
+      },
+      {
+        "word": "discover",
+        "translation": "обнаружить, найти"
+      },
+      {
+        "word": "stairs",
+        "translation": "лестница"
+      },
+      {
+        "word": "hallway",
+        "translation": "прихожая, коридор"
+      },
+      {
+        "word": "traffic",
+        "translation": "уличное движение"
+      },
+      {
+        "word": "neighbour",
+        "translation": "сосед"
+      }
+    ],
+    "questions": [
+      {
+        "id": "q1",
+        "type": "MULTIPLE_CHOICE",
+        "prompt": "Why was packing a slow process?",
+        "options": [
+          "The family had lived there for fifteen years.",
+          "They had too many boxes.",
+          "The friends arrived late.",
+          "The new flat was far away."
+        ],
+        "correctAnswer": "The family had lived there for fifteen years.",
+        "explanation": "Семья прожила в старом доме пятнадцать лет, и каждая коробка вызывала воспоминания.",
+        "points": 1
+      },
+      {
+        "id": "q2",
+        "type": "MULTIPLE_CHOICE",
+        "prompt": "What did the father find?",
+        "options": [
+          "A broken radio",
+          "A box of photographs",
+          "Old school books",
+          "A new table"
+        ],
+        "correctAnswer": "A broken radio",
+        "explanation": "Отец нашёл сломанное радио, которое уже трижды ремонтировал.",
+        "points": 1
+      },
+      {
+        "id": "q3",
+        "type": "TRUE_FALSE",
+        "prompt": "The family ate dinner in the new flat from paper plates.",
+        "options": [
+          "True",
+          "False"
+        ],
+        "correctAnswer": "True",
+        "explanation": "Кухня ещё не была готова, поэтому ужинали с бумажных тарелок на полу.",
+        "points": 1
+      },
+      {
+        "id": "q4",
+        "type": "TRUE_FALSE",
+        "prompt": "The new flat is on a noisy street.",
+        "options": [
+          "True",
+          "False"
+        ],
+        "correctAnswer": "False",
+        "explanation": "Новая квартира находится в тихом месте у реки, и утром герой просыпается от пения птиц, а не от шума машин.",
+        "points": 1
+      },
+      {
+        "id": "q5",
+        "type": "FILL_BLANKS",
+        "prompt": "Complete the sentence: Last Sunday, the new ___ invited the family for tea.",
+        "correctAnswer": "neighbours",
+        "explanation": "В прошлое воскресенье новые соседи пригласили семью на чай с тортом.",
+        "points": 1
+      }
+    ],
+    "summaryTask": "Перескажи текст в 4–5 предложениях: почему переезд был медленным, что нашла семья в старых вещах и как прошли первые дни на новом месте. Используй слова packing, memory и neighbour."
+  },
+  {
+    "slug": "the-night-train",
+    "title": "The Night Train",
+    "titleRu": "Ночной поезд",
+    "description": "Ночной поезд из Вены в Венецию дарит герою не только экономию дня, но и незабываемое утро.",
+    "level": "A2",
+    "category": "travel",
+    "text": "Last autumn, I took a night train from Vienna to Venice. It was my first long journey on a sleeper train, and I did not know what to expect.\n\nI found my compartment at nine o'clock. There were two beds, a small table and a window. My travelling companion was a quiet man from Munich who was going to visit his daughter. We spoke for a while, then he went to sleep. I stayed by the window and watched the lights of small stations pass in the dark. The movement of the train was gentle, like a boat on a calm river. At some point, I fell asleep without noticing. In the morning, I woke up to the smell of coffee. The conductor was walking along the corridor with a tray. I bought a cup and opened the curtain. The mountains of northern Italy were shining in the light, and I felt excited about the day ahead. Travelling by night saved a day and gave me a memory I will not forget.",
+    "wordCount": 172,
+    "newWords": [
+      {
+        "word": "sleeper",
+        "translation": "спальный вагон"
+      },
+      {
+        "word": "compartment",
+        "translation": "купе"
+      },
+      {
+        "word": "companion",
+        "translation": "попутчик"
+      },
+      {
+        "word": "gentle",
+        "translation": "плавный, мягкий"
+      },
+      {
+        "word": "conductor",
+        "translation": "проводник"
+      },
+      {
+        "word": "curtain",
+        "translation": "занавеска"
+      },
+      {
+        "word": "ahead",
+        "translation": "впереди"
+      }
+    ],
+    "questions": [
+      {
+        "id": "q1",
+        "type": "MULTIPLE_CHOICE",
+        "prompt": "Where was the narrator travelling?",
+        "options": [
+          "From Vienna to Venice",
+          "From Munich to Vienna",
+          "From Venice to Rome",
+          "From Vienna to Munich"
+        ],
+        "correctAnswer": "From Vienna to Venice",
+        "explanation": "В первом предложении сказано: «I took a night train from Vienna to Venice».",
+        "points": 1
+      },
+      {
+        "id": "q2",
+        "type": "MULTIPLE_CHOICE",
+        "prompt": "Who was in the same compartment?",
+        "options": [
+          "A quiet man going to visit his daughter",
+          "A family with two children",
+          "A conductor on holiday",
+          "An old friend from Munich"
+        ],
+        "correctAnswer": "A quiet man going to visit his daughter",
+        "explanation": "Попутчиком был тихий мужчина из Мюнхена, который ехал к дочери.",
+        "points": 1
+      },
+      {
+        "id": "q3",
+        "type": "TRUE_FALSE",
+        "prompt": "The narrator could not sleep at all.",
+        "options": [
+          "True",
+          "False"
+        ],
+        "correctAnswer": "False",
+        "explanation": "Герой заснул незаметно для себя — «I fell asleep without noticing».",
+        "points": 1
+      },
+      {
+        "id": "q4",
+        "type": "TRUE_FALSE",
+        "prompt": "In the morning, the narrator saw the mountains of northern Italy.",
+        "options": [
+          "True",
+          "False"
+        ],
+        "correctAnswer": "True",
+        "explanation": "Утром герой открыл занавеску и увидел горы северной Италии.",
+        "points": 1
+      },
+      {
+        "id": "q5",
+        "type": "FILL_BLANKS",
+        "prompt": "Complete the sentence: The movement of the train was gentle, like a boat on a calm ___.",
+        "correctAnswer": "river",
+        "explanation": "Поезд шёл мягко, как лодка по спокойной реке.",
+        "points": 1
+      }
+    ],
+    "summaryTask": "Перескажи текст в 4–5 предложениях: куда ехал рассказчик, с кем он познакомился в купе, как прошла ночь и каким было утро. Используй слова compartment, gentle и conductor."
+  },
+  {
+    "slug": "the-school-play",
+    "title": "The School Play",
+    "titleRu": "Школьный спектакль",
+    "description": "Репетиции, забытая реплика и сцена, на которой страх превращается в удовольствие.",
+    "level": "A2",
+    "category": "school",
+    "text": "Last spring, our English class prepared a play for the end of the school year. Our teacher chose a short comedy about a hotel where everything goes wrong. I got the role of the manager, a man who speaks too quickly and drops his papers.\n\nWe rehearsed every Tuesday afternoon for six weeks. At first, we read the script and laughed at every joke. Later, we worked on movement and timing. I had a lot of lines, and I often mixed up similar sentences. Two days before the performance, I forgot the most important speech during the final rehearsal. I wanted to give up. My classmates told me to slow down and breathe. On the evening of the show, the hall was full of parents and teachers. When I stood behind the curtain, my hands were cold. Then the music started, and I walked on stage. I remembered my first line, and after that, everything felt easier. I made one small mistake, but the audience laughed. At the end, they clapped for a long time.",
+    "wordCount": 175,
+    "newWords": [
+      {
+        "word": "rehearse",
+        "translation": "репетировать"
+      },
+      {
+        "word": "script",
+        "translation": "сценарий, текст пьесы"
+      },
+      {
+        "word": "line",
+        "translation": "реплика, строка"
+      },
+      {
+        "word": "performance",
+        "translation": "спектакль, выступление"
+      },
+      {
+        "word": "give up",
+        "translation": "сдаваться"
+      },
+      {
+        "word": "audience",
+        "translation": "публика, зрители"
+      },
+      {
+        "word": "clap",
+        "translation": "аплодировать"
+      },
+      {
+        "word": "curtain",
+        "translation": "занавес"
+      }
+    ],
+    "questions": [
+      {
+        "id": "q1",
+        "type": "MULTIPLE_CHOICE",
+        "prompt": "What role did the narrator play?",
+        "options": [
+          "The hotel manager",
+          "A hotel guest",
+          "A teacher",
+          "The narrator of the play"
+        ],
+        "correctAnswer": "The hotel manager",
+        "explanation": "Герой получил роль менеджера отеля, который говорит слишком быстро и роняет бумаги.",
+        "points": 1
+      },
+      {
+        "id": "q2",
+        "type": "MULTIPLE_CHOICE",
+        "prompt": "What happened two days before the performance?",
+        "options": [
+          "The narrator forgot an important speech.",
+          "The teacher changed the play.",
+          "The hall was closed.",
+          "The narrator lost his costume."
+        ],
+        "correctAnswer": "The narrator forgot an important speech.",
+        "explanation": "На последней репетиции герой забыл самую важную речь и хотел всё бросить.",
+        "points": 1
+      },
+      {
+        "id": "q3",
+        "type": "TRUE_FALSE",
+        "prompt": "The class rehearsed every Tuesday for six weeks.",
+        "options": [
+          "True",
+          "False"
+        ],
+        "correctAnswer": "True",
+        "explanation": "Репетиции проходили каждый вторник в течение шести недель.",
+        "points": 1
+      },
+      {
+        "id": "q4",
+        "type": "TRUE_FALSE",
+        "prompt": "The audience did not laugh at all.",
+        "options": [
+          "True",
+          "False"
+        ],
+        "correctAnswer": "False",
+        "explanation": "Зрители засмеялись даже на маленькую ошибку героя, а в конце долго аплодировали.",
+        "points": 1
+      },
+      {
+        "id": "q5",
+        "type": "FILL_BLANKS",
+        "prompt": "Complete the sentence: Before the show, the narrator's hands were ___.",
+        "correctAnswer": "cold",
+        "explanation": "Когда герой стоял за занавесом, у него были холодные руки от волнения.",
+        "points": 1
+      }
+    ],
+    "summaryTask": "Перескажи текст в 4–5 предложениях: какую пьесу готовил класс, как проходили репетиции, что случилось перед выступлением и как прошёл спектакль. Используй слова rehearse, line и audience."
+  },
+  {
+    "slug": "the-slow-food-club",
+    "title": "The Slow Food Club",
+    "titleRu": "Клуб медленной еды",
+    "description": "Соседи начинают готовить вместе раз в месяц — и незаметно меняют не только меню, но и отношения в доме.",
+    "level": "B1",
+    "category": "food",
+    "text": "Three years ago, a group of neighbours in my building started a cooking club. The idea was simple: once a month, we meet in the courtyard, cook a meal together and share the cost. We call ourselves the Slow Food Club, although nobody is quite sure who chose the name.\n\nAt first, only five people came. We made pasta, salads and simple soups. Then word spread, and now we are almost thirty, including students, retired teachers and two families with small children. Each meeting has a theme. In September, we cooked only food that grew within fifty kilometres of the city. In November, everybody brought a recipe from their grandmother. That evening was my favourite. An old man from the third floor made a bean stew that his mother used to cook when he was a child. He did not have exact quantities, so we measured everything by eye and wrote the recipe down ourselves. The stew was smoky and rich, and it tasted even better the next day.\n\nThe club has changed more than our cooking. I know my neighbours now. I borrow tools from them, water their plants when they travel and ask them for advice. We also waste less food, because we plan meals together and use what we buy. The club is not a business and not a charity. It is simply a group of people who decided that eating is more enjoyable when it is shared.",
+    "wordCount": 241,
+    "newWords": [
+      {
+        "word": "courtyard",
+        "translation": "внутренний двор"
+      },
+      {
+        "word": "share the cost",
+        "translation": "делить расходы"
+      },
+      {
+        "word": "word spread",
+        "translation": "разнеслась молва"
+      },
+      {
+        "word": "theme",
+        "translation": "тема"
+      },
+      {
+        "word": "bean stew",
+        "translation": "рагу из фасоли"
+      },
+      {
+        "word": "quantity",
+        "translation": "количество"
+      },
+      {
+        "word": "by eye",
+        "translation": "на глаз"
+      },
+      {
+        "word": "waste",
+        "translation": "тратить впустую, отходы"
+      }
+    ],
+    "questions": [
+      {
+        "id": "q1",
+        "type": "MULTIPLE_CHOICE",
+        "prompt": "What is the name of the club?",
+        "options": [
+          "The Slow Food Club",
+          "The Courtyard Kitchen",
+          "The Bean Stew Club",
+          "The Neighbourhood Restaurant"
+        ],
+        "correctAnswer": "The Slow Food Club",
+        "explanation": "В первом абзаце сказано: «We call ourselves the Slow Food Club».",
+        "points": 1
+      },
+      {
+        "id": "q2",
+        "type": "MULTIPLE_CHOICE",
+        "prompt": "What was the theme of the November meeting?",
+        "options": [
+          "Recipes from grandmothers",
+          "Food grown within fifty kilometres",
+          "Vegetarian dishes",
+          "Food from the local market"
+        ],
+        "correctAnswer": "Recipes from grandmothers",
+        "explanation": "В ноябре каждый приносил рецепт своей бабушки.",
+        "points": 1
+      },
+      {
+        "id": "q3",
+        "type": "TRUE_FALSE",
+        "prompt": "At the first meeting, thirty people came.",
+        "options": [
+          "True",
+          "False"
+        ],
+        "correctAnswer": "False",
+        "explanation": "Сначала пришли только пять человек, а до тридцати клуб вырос позже.",
+        "points": 1
+      },
+      {
+        "id": "q4",
+        "type": "TRUE_FALSE",
+        "prompt": "The old man's bean stew tasted better the next day.",
+        "options": [
+          "True",
+          "False"
+        ],
+        "correctAnswer": "True",
+        "explanation": "В тексте сказано: «it tasted even better the next day».",
+        "points": 1
+      },
+      {
+        "id": "q5",
+        "type": "FILL_BLANKS",
+        "prompt": "Complete the sentence: In September, the club cooked only food that grew within fifty ___ of the city.",
+        "correctAnswer": "kilometres",
+        "explanation": "Тема сентябрьской встречи — продукты, выращенные в пределах пятидесяти километров от города.",
+        "points": 1
+      }
+    ],
+    "summaryTask": "Перескажи текст в 5–6 предложениях: как возник клуб, как менялись его встречи и как он повлиял на отношения между соседями. Используй слова theme, quantity и waste."
+  },
+  {
+    "slug": "a-year-without-a-car",
+    "title": "A Year Without a Car",
+    "titleRu": "Год без машины",
+    "description": "Семья отказывается от автомобиля и обнаруживает, что экономия и спокойствие важнее скорости.",
+    "level": "B1",
+    "category": "environment",
+    "text": "Last January, my family sold our car. It was an old diesel estate that had carried us to work, to the sea and to endless supermarket trips. We told ourselves we were doing it for the environment, but the real reason was simpler: the repairs had become too expensive.\n\nThe first month was difficult. My wife's journey to work took forty minutes by bus instead of twenty by car. I had to plan every shopping trip and carry bags home on my bicycle. Rain was the worst. On one particularly grey morning, I arrived at the office with wet trousers and a broken umbrella, and I seriously doubted our decision.\n\nGradually, however, the new routines became normal. My wife started listening to podcasts on the bus and said she actually enjoyed the time to herself. I discovered a bakery on my cycling route and began to know the people who worked there. We bought a trailer for the bicycle, which made large shopping trips possible. We also walked more, especially at weekends, and noticed details of our neighbourhood that had been invisible from behind a windscreen.\n\nAfter a year, we calculated our costs. We had spent less on transport than we used to spend on fuel, insurance and repairs. More importantly, we felt calmer. We still rent a car for holidays, and I do not think everyone can live without one. But for us, giving up the car was not a sacrifice. It was a change that made daily life slower, healthier and, in a strange way, richer.",
+    "wordCount": 258,
+    "newWords": [
+      {
+        "word": "estate car",
+        "translation": "универсал (автомобиль)"
+      },
+      {
+        "word": "repair",
+        "translation": "ремонт"
+      },
+      {
+        "word": "doubt",
+        "translation": "сомневаться"
+      },
+      {
+        "word": "routine",
+        "translation": "распорядок, привычный порядок"
+      },
+      {
+        "word": "trailer",
+        "translation": "прицеп"
+      },
+      {
+        "word": "windscreen",
+        "translation": "лобовое стекло"
+      },
+      {
+        "word": "insurance",
+        "translation": "страховка"
+      },
+      {
+        "word": "sacrifice",
+        "translation": "жертва"
+      }
+    ],
+    "questions": [
+      {
+        "id": "q1",
+        "type": "MULTIPLE_CHOICE",
+        "prompt": "Why did the family sell the car?",
+        "options": [
+          "The repairs had become too expensive.",
+          "They wanted a newer model.",
+          "The car was too small for the family.",
+          "They moved to another city."
+        ],
+        "correctAnswer": "The repairs had become too expensive.",
+        "explanation": "В первом абзаце прямо названа настоящая причина: ремонт стал слишком дорогим.",
+        "points": 1
+      },
+      {
+        "id": "q2",
+        "type": "MULTIPLE_CHOICE",
+        "prompt": "What made large shopping trips possible?",
+        "options": [
+          "A trailer for the bicycle",
+          "A delivery service",
+          "A friend's van",
+          "A monthly bus pass"
+        ],
+        "correctAnswer": "A trailer for the bicycle",
+        "explanation": "Семья купила прицеп для велосипеда, и это позволило возить большие покупки.",
+        "points": 1
+      },
+      {
+        "id": "q3",
+        "type": "TRUE_FALSE",
+        "prompt": "The wife disliked listening to podcasts on the bus.",
+        "options": [
+          "True",
+          "False"
+        ],
+        "correctAnswer": "False",
+        "explanation": "Наоборот: ей понравилось время, которое она проводила в автобусе за подкастами.",
+        "points": 1
+      },
+      {
+        "id": "q4",
+        "type": "TRUE_FALSE",
+        "prompt": "After a year, the family spent less on transport than before.",
+        "options": [
+          "True",
+          "False"
+        ],
+        "correctAnswer": "True",
+        "explanation": "Расходы на транспорт оказались меньше, чем раньше на топливо, страховку и ремонт.",
+        "points": 1
+      },
+      {
+        "id": "q5",
+        "type": "FILL_BLANKS",
+        "prompt": "Complete the sentence: On one grey morning, the narrator arrived at the office with wet trousers and a broken ___.",
+        "correctAnswer": "umbrella",
+        "explanation": "В один из дождливых дней герой пришёл на работу с мокрыми брюками и сломанным зонтом.",
+        "points": 1
+      }
+    ],
+    "summaryTask": "Перескажи текст в 5–6 предложениях: почему семья отказалась от машины, с какими трудностями столкнулась и что изменилось за год. Используй слова routine, doubt и sacrifice."
+  },
+  {
+    "slug": "the-repair-cafe",
+    "title": "The Repair Café",
+    "titleRu": "Мастерская-кафе",
+    "description": "Волонтёры чинят сломанные вещи и вместе с ними — привычку выбрасывать всё без раздумий.",
+    "level": "B1",
+    "category": "environment",
+    "text": "On the first Saturday of every month, the community hall in our town opens its doors to broken things. Toasters, lamps, bicycles, radios and even the occasional teddy bear arrive in plastic bags. Volunteers sit at long tables with screwdrivers, soldering irons and boxes of spare parts. This is the Repair Café.\n\nThe rules are simple. You bring an object, explain what is wrong and sit with the volunteer while they examine it. You are not allowed to leave it and come back later. The idea is that people should see how things work and learn how to fix them. There is no charge, although a small donation is welcome.\n\nLast month, I took a lamp that had stopped working. A retired electrician named George opened the base, tested the wires and found a loose connection. The repair took eleven minutes. While he worked, he explained why cheap lamps often fail and how to choose a better one. I asked him whether it was worth repairing something that cost only fifteen euros. He looked at me over his glasses and said, 'It is not about the money. It is about the habit of throwing things away without thinking.'\n\nThat sentence stayed with me. Since my visit, I have repaired two kitchen chairs and a pair of headphones. I have also started buying second-hand tools instead of new ones. The Repair Café does not solve the problem of waste on its own. But it teaches a skill that our grandparents had and that many of us have forgotten: the ability to look at a broken object and see a possibility instead of rubbish.",
+    "wordCount": 272,
+    "newWords": [
+      {
+        "word": "soldering iron",
+        "translation": "паяльник"
+      },
+      {
+        "word": "spare part",
+        "translation": "запасная деталь"
+      },
+      {
+        "word": "examine",
+        "translation": "осматривать"
+      },
+      {
+        "word": "donation",
+        "translation": "пожертвование"
+      },
+      {
+        "word": "loose connection",
+        "translation": "плохой контакт"
+      },
+      {
+        "word": "second-hand",
+        "translation": "бывший в употреблении"
+      },
+      {
+        "word": "rubbish",
+        "translation": "мусор"
+      },
+      {
+        "word": "possibility",
+        "translation": "возможность"
+      }
+    ],
+    "questions": [
+      {
+        "id": "q1",
+        "type": "MULTIPLE_CHOICE",
+        "prompt": "What must visitors do at the Repair Café?",
+        "options": [
+          "Stay with the volunteer while the object is repaired",
+          "Leave the object and return later",
+          "Pay for the repair in advance",
+          "Bring their own tools"
+        ],
+        "correctAnswer": "Stay with the volunteer while the object is repaired",
+        "explanation": "Правило требует оставаться рядом с волонтёром и наблюдать за ремонтом, а не оставлять вещь.",
+        "points": 1
+      },
+      {
+        "id": "q2",
+        "type": "MULTIPLE_CHOICE",
+        "prompt": "What was wrong with the narrator's lamp?",
+        "options": [
+          "A loose connection",
+          "A broken switch",
+          "A missing bulb",
+          "A burnt cable"
+        ],
+        "correctAnswer": "A loose connection",
+        "explanation": "Джордж открыл основание, проверил провода и нашёл плохой контакт.",
+        "points": 1
+      },
+      {
+        "id": "q3",
+        "type": "TRUE_FALSE",
+        "prompt": "George repaired the lamp in eleven minutes.",
+        "options": [
+          "True",
+          "False"
+        ],
+        "correctAnswer": "True",
+        "explanation": "В тексте сказано: «The repair took eleven minutes».",
+        "points": 1
+      },
+      {
+        "id": "q4",
+        "type": "TRUE_FALSE",
+        "prompt": "The narrator has repaired two kitchen chairs and headphones since the visit.",
+        "options": [
+          "True",
+          "False"
+        ],
+        "correctAnswer": "True",
+        "explanation": "После визита герой починил два кухонных стула и наушники.",
+        "points": 1
+      },
+      {
+        "id": "q5",
+        "type": "FILL_BLANKS",
+        "prompt": "Complete the sentence: George said it is about the habit of throwing things away without ___.",
+        "correctAnswer": "thinking",
+        "explanation": "Джордж считает, что проблема в привычке выбрасывать вещи не задумываясь.",
+        "points": 1
+      }
+    ],
+    "summaryTask": "Перескажи текст в 5–6 предложениях: как работает мастерская, что случилось с лампой рассказчика и какой урок он вынес. Используй слова examine, second-hand и rubbish."
+  },
+  {
+    "slug": "learning-a-language-at-thirty",
+    "title": "Learning a Language at Thirty",
+    "titleRu": "Иностранный язык в тридцать лет",
+    "description": "Взрослый ученик выясняет, что язык — это не стена, а дверь, которую можно открыть хотя бы наполовину.",
+    "level": "B1",
+    "category": "education",
+    "text": "When I turned thirty, I decided to learn Spanish. I had no practical reason. I did not need it for work, and I had no plans to move abroad. I simply wanted to read a book in another language and understand the songs I had been listening to for years.\n\nThe beginning was embarrassing. I could say 'hello' and 'thank you' and not much else. My first teacher was a cheerful woman from Valencia who insisted that we speak from the very first lesson. I made mistakes in every sentence. I confused the past and the present, used the wrong articles and once told her that I was 'very pregnant' when I meant to say I was 'very embarrassed'. She laughed, corrected me and asked me to continue.\n\nWhat surprised me was not the difficulty but the pleasure. Learning a language at thirty felt different from learning at school. I was not competing with anyone or preparing for an exam. I studied for twenty minutes on the train and listened to podcasts while cooking. Progress was slow, but it was mine.\n\nAfter a year, I went to Spain for two weeks. I could order food, ask for directions and have short conversations with shopkeepers. I understood perhaps half of what people said, and I often answered with the wrong tense. But something important had changed. The language was no longer a wall. It was a door that I could open, even if only halfway. I am still learning, and I expect to make mistakes for many years. That no longer worries me. I have learned to enjoy the process.",
+    "wordCount": 269,
+    "newWords": [
+      {
+        "word": "abroad",
+        "translation": "за границей"
+      },
+      {
+        "word": "embarrassing",
+        "translation": "неловкий, стыдный"
+      },
+      {
+        "word": "insist",
+        "translation": "настаивать"
+      },
+      {
+        "word": "confuse",
+        "translation": "путать"
+      },
+      {
+        "word": "compete",
+        "translation": "соревноваться"
+      },
+      {
+        "word": "progress",
+        "translation": "прогресс"
+      },
+      {
+        "word": "tense",
+        "translation": "время (грамматическое)"
+      },
+      {
+        "word": "process",
+        "translation": "процесс"
+      }
+    ],
+    "questions": [
+      {
+        "id": "q1",
+        "type": "MULTIPLE_CHOICE",
+        "prompt": "Why did the narrator decide to learn Spanish?",
+        "options": [
+          "For personal pleasure",
+          "For a job promotion",
+          "To move to Spain",
+          "To pass an exam"
+        ],
+        "correctAnswer": "For personal pleasure",
+        "explanation": "У героя не было практической цели: он хотел читать книги и понимать песни.",
+        "points": 1
+      },
+      {
+        "id": "q2",
+        "type": "MULTIPLE_CHOICE",
+        "prompt": "What funny mistake did the narrator make with the teacher?",
+        "options": [
+          "Said 'very pregnant' instead of 'very embarrassed'",
+          "Forgot the teacher's name",
+          "Spoke English during the lesson",
+          "Arrived late for the lesson"
+        ],
+        "correctAnswer": "Said 'very pregnant' instead of 'very embarrassed'",
+        "explanation": "Рассказчик перепутал испанское embarazada («беременная») с похожим английским словом embarrassed («смущённый, неловкий»).",
+        "points": 1
+      },
+      {
+        "id": "q3",
+        "type": "TRUE_FALSE",
+        "prompt": "The narrator studied for several hours every day.",
+        "options": [
+          "True",
+          "False"
+        ],
+        "correctAnswer": "False",
+        "explanation": "Герой занимался по двадцать минут в поезде и слушал подкасты во время готовки.",
+        "points": 1
+      },
+      {
+        "id": "q4",
+        "type": "TRUE_FALSE",
+        "prompt": "After a year, the narrator could have short conversations in Spanish.",
+        "options": [
+          "True",
+          "False"
+        ],
+        "correctAnswer": "True",
+        "explanation": "В Испании он мог заказывать еду, спрашивать дорогу и коротко разговаривать с продавцами.",
+        "points": 1
+      },
+      {
+        "id": "q5",
+        "type": "FILL_BLANKS",
+        "prompt": "Complete the sentence: The narrator says the language was no longer a wall but a ___.",
+        "correctAnswer": "door",
+        "explanation": "Герой сравнивает язык с дверью, которую можно открыть хотя бы наполовину.",
+        "points": 1
+      }
+    ],
+    "summaryTask": "Перескажи текст в 5–6 предложениях: почему герой начал учить испанский, как проходили занятия и что изменилось после поездки в Испанию. Используй слова embarrassing, progress и process."
+  },
+  {
+    "slug": "the-night-shift",
+    "title": "The Night Shift",
+    "titleRu": "Ночная смена",
+    "description": "Шесть лет ночной работы медсестрой: усталость, сплочённая команда и жизнь, которая идёт мимо.",
+    "level": "B1",
+    "category": "work",
+    "text": "For six years, my sister worked as a nurse on the night shift at a large hospital. She would leave home at nine in the evening, when the rest of us were having dinner, and return at seven in the morning, when the city was waking up. People often told her that night work must be peaceful. She would smile and say nothing.\n\nIn reality, the night shift is a different world. There are fewer doctors, fewer visitors and no managers walking through the corridors. Decisions have to be made quickly and independently. My sister learned to trust her judgment in a way that day shifts never taught her. She also learned to sleep in a dark room with curtains closed while the neighbours mowed their lawns.\n\nThe hardest part was not the work itself but the separation from ordinary life. She missed birthday parties, school concerts and Sunday lunches. Her friends stopped inviting her to evening events because they assumed she would be working. For years, her body never fully adjusted. She was tired on her days off and awake at three in the morning.\n\nLast spring, she changed to day shifts. She expected to feel relieved, and she does, but she also misses something. At night, the team was small and close. They shared coffee at four in the morning, told jokes in the quiet hours and celebrated small victories together. She says those years were exhausting, but they taught her more about people than any textbook. Now she goes to bed at eleven like everyone else. Sometimes, when she wakes in the dark, she still listens for the sound of the hospital.",
+    "wordCount": 275,
+    "newWords": [
+      {
+        "word": "night shift",
+        "translation": "ночная смена"
+      },
+      {
+        "word": "judgment",
+        "translation": "суждение, решение"
+      },
+      {
+        "word": "separation",
+        "translation": "разлука, отделённость"
+      },
+      {
+        "word": "adjust",
+        "translation": "приспосабливаться"
+      },
+      {
+        "word": "relieved",
+        "translation": "испытывающий облегчение"
+      },
+      {
+        "word": "exhausting",
+        "translation": "изнурительный"
+      },
+      {
+        "word": "victory",
+        "translation": "победа"
+      },
+      {
+        "word": "mow the lawn",
+        "translation": "стричь газон"
+      }
+    ],
+    "questions": [
+      {
+        "id": "q1",
+        "type": "MULTIPLE_CHOICE",
+        "prompt": "What was the sister's job?",
+        "options": [
+          "She worked as a nurse",
+          "She drove a taxi",
+          "She cleaned offices",
+          "She studied medicine"
+        ],
+        "correctAnswer": "She worked as a nurse",
+        "explanation": "В первом предложении сказано, что сестра шесть лет работала медсестрой в большой больнице.",
+        "points": 1
+      },
+      {
+        "id": "q2",
+        "type": "MULTIPLE_CHOICE",
+        "prompt": "What was the hardest part of night work?",
+        "options": [
+          "Being separated from ordinary life",
+          "The low pay",
+          "The long journeys to the hospital",
+          "The difficult doctors"
+        ],
+        "correctAnswer": "Being separated from ordinary life",
+        "explanation": "Самым трудным оказалось не сама работа, а отдаление от обычной жизни: пропущенные праздники и встречи.",
+        "points": 1
+      },
+      {
+        "id": "q3",
+        "type": "TRUE_FALSE",
+        "prompt": "Night shifts taught the sister to trust her own judgment.",
+        "options": [
+          "True",
+          "False"
+        ],
+        "correctAnswer": "True",
+        "explanation": "Ночью приходилось принимать решения быстро и самостоятельно, и это научило её доверять своим суждениям.",
+        "points": 1
+      },
+      {
+        "id": "q4",
+        "type": "TRUE_FALSE",
+        "prompt": "The sister now works day shifts and misses nothing about the night team.",
+        "options": [
+          "True",
+          "False"
+        ],
+        "correctAnswer": "False",
+        "explanation": "Она скучает по маленькой и сплочённой ночной команде, хотя рада смене графика.",
+        "points": 1
+      },
+      {
+        "id": "q5",
+        "type": "FILL_BLANKS",
+        "prompt": "Complete the sentence: At four in the morning, the team shared ___.",
+        "correctAnswer": "coffee",
+        "explanation": "Ночная команда пила кофе в четыре утра и делилась маленькими победами.",
+        "points": 1
+      }
+    ],
+    "summaryTask": "Перескажи текст в 5–6 предложениях: как проходила ночная смена сестры, что было самым трудным и что она вспоминает с теплом. Используй слова night shift, adjust и exhausting."
+  },
+  {
+    "slug": "the-village-that-sings",
+    "title": "The Village That Sings",
+    "titleRu": "Деревня, которая поёт",
+    "description": "Раз в год жители деревни собираются в холодной церкви и поют так, что деревня звучит как один человек.",
+    "level": "B1",
+    "category": "culture",
+    "text": "In the village where my grandmother grew up, there is an old tradition: on the first Sunday of December, the whole village sings. Nobody is quite sure when it started. Some say it began as a way for farmers to welcome the winter. Others believe it was a religious ceremony that gradually lost its religious meaning. Whatever its origin, the tradition survived, and every year people come back from the cities to take part.\n\nI visited last winter. In the morning, the church was cold, and the singers wore coats and scarves. There was no orchestra, only a small harmonium played by the schoolteacher. The conductor was a woman in her seventies who had been leading the choir since she was twenty-five. She did not use a score. She knew every part by heart, including the parts that nobody else remembered.\n\nThe rehearsal lasted three hours. At first, the singing was weak. People were shy, and the sopranos came in too early. The conductor stopped them again and again, patient but firm. By the afternoon, something had changed. The voices had found each other. When the altos came in under the melody, I felt the hair on my arms stand up.\n\nIn the evening, the church was full. The singing was not perfect, but perfection was not the point. Old people stood next to children, and people who had not seen each other for years sang the same notes. My grandmother, who is eighty-one, sang every word. Afterwards, we walked home through the snow. She said, 'This is the only time of year when the village sounds like one person.' I understood what she meant.",
+    "wordCount": 275,
+    "newWords": [
+      {
+        "word": "tradition",
+        "translation": "традиция"
+      },
+      {
+        "word": "ceremony",
+        "translation": "церемония, обряд"
+      },
+      {
+        "word": "harmonium",
+        "translation": "фисгармония"
+      },
+      {
+        "word": "conductor",
+        "translation": "дирижёр"
+      },
+      {
+        "word": "score",
+        "translation": "партитура, ноты"
+      },
+      {
+        "word": "by heart",
+        "translation": "наизусть"
+      },
+      {
+        "word": "soprano",
+        "translation": "сопрано"
+      },
+      {
+        "word": "melody",
+        "translation": "мелодия"
+      }
+    ],
+    "questions": [
+      {
+        "id": "q1",
+        "type": "MULTIPLE_CHOICE",
+        "prompt": "When does the village sing?",
+        "options": [
+          "On the first Sunday of December",
+          "On Christmas Day",
+          "In the middle of summer",
+          "Every Sunday"
+        ],
+        "correctAnswer": "On the first Sunday of December",
+        "explanation": "Традиция проводится в первое воскресенье декабря.",
+        "points": 1
+      },
+      {
+        "id": "q2",
+        "type": "MULTIPLE_CHOICE",
+        "prompt": "How did the conductor lead the choir?",
+        "options": [
+          "She knew every part by heart and used no score.",
+          "She followed a large printed score.",
+          "She played the harmonium herself.",
+          "She used a microphone and a recording."
+        ],
+        "correctAnswer": "She knew every part by heart and used no score.",
+        "explanation": "Дирижёр не пользовалась нотами: она знала все партии наизусть.",
+        "points": 1
+      },
+      {
+        "id": "q3",
+        "type": "TRUE_FALSE",
+        "prompt": "The rehearsal lasted three hours.",
+        "options": [
+          "True",
+          "False"
+        ],
+        "correctAnswer": "True",
+        "explanation": "В тексте сказано: «The rehearsal lasted three hours».",
+        "points": 1
+      },
+      {
+        "id": "q4",
+        "type": "TRUE_FALSE",
+        "prompt": "The evening performance was technically perfect.",
+        "options": [
+          "True",
+          "False"
+        ],
+        "correctAnswer": "False",
+        "explanation": "Пение не было идеальным, но идеальность и не была целью.",
+        "points": 1
+      },
+      {
+        "id": "q5",
+        "type": "FILL_BLANKS",
+        "prompt": "Complete the sentence: The grandmother said the village sounded like one ___.",
+        "correctAnswer": "person",
+        "explanation": "Бабушка сказала, что в этот день деревня звучит как один человек.",
+        "points": 1
+      }
+    ],
+    "summaryTask": "Перескажи текст в 5–6 предложениях: что это за традиция, как прошла репетиция и почему вечернее пение так взволновало рассказчика. Используй слова tradition, conductor и melody."
+  },
+  {
+    "slug": "the-digital-detox",
+    "title": "The Digital Detox",
+    "titleRu": "Цифровая разгрузка",
+    "description": "Месяц без соцсетей: скука, вернувшееся внимание и правило не брать телефон в спальню.",
+    "level": "B1",
+    "category": "technology",
+    "text": "Last year, I deleted social media for a month. I did not do it because I believed that technology was evil. I did it because I had noticed a pattern: every time I opened my phone, I felt slightly worse than before.\n\nThe first few days were uncomfortable. I reached for my phone during every quiet moment: while waiting for the kettle, on the bus, in the queue at the supermarket. Each time, I found nothing to do and put it down again. I felt bored in a way I had not felt since childhood. Then, slowly, the boredom turned into something else. I started reading on the bus. I looked out of the window and noticed the buildings. I had conversations that lasted longer than a notification.\n\nThe most surprising change was in my attention. Before the experiment, I could rarely read for more than twenty minutes without checking something. By the end of the month, I could read for an hour. I also slept better, although I cannot prove that social media was the cause.\n\nI did not become a person who lives in a forest without electricity. After the month, I reinstalled two apps and deleted the rest. I still use my phone, but I use it more deliberately. I have set a rule: no phone during meals and no phone in the bedroom. It sounds simple, and it is. The difficult part was noticing how much I had been missing. The experiment did not change my life dramatically. It changed my evenings, and that, I have learned, is where life actually happens.",
+    "wordCount": 266,
+    "newWords": [
+      {
+        "word": "evil",
+        "translation": "зло, злой"
+      },
+      {
+        "word": "pattern",
+        "translation": "закономерность, схема"
+      },
+      {
+        "word": "queue",
+        "translation": "очередь"
+      },
+      {
+        "word": "boredom",
+        "translation": "скука"
+      },
+      {
+        "word": "attention",
+        "translation": "внимание"
+      },
+      {
+        "word": "deliberately",
+        "translation": "осознанно"
+      },
+      {
+        "word": "dramatically",
+        "translation": "резко, значительно"
+      },
+      {
+        "word": "reinstall",
+        "translation": "устанавливать заново"
+      }
+    ],
+    "questions": [
+      {
+        "id": "q1",
+        "type": "MULTIPLE_CHOICE",
+        "prompt": "Why did the narrator delete social media?",
+        "options": [
+          "Because using it made them feel worse",
+          "Because a friend asked them to",
+          "Because of a school project",
+          "Because the apps stopped working"
+        ],
+        "correctAnswer": "Because using it made them feel worse",
+        "explanation": "Герой заметил закономерность: после каждого открытия телефона он чувствовал себя немного хуже.",
+        "points": 1
+      },
+      {
+        "id": "q2",
+        "type": "MULTIPLE_CHOICE",
+        "prompt": "What surprised the narrator most?",
+        "options": [
+          "The change in attention",
+          "The number of messages",
+          "The weather during the month",
+          "The price of the apps"
+        ],
+        "correctAnswer": "The change in attention",
+        "explanation": "Самым неожиданным изменением стало внимание: герой смог читать значительно дольше.",
+        "points": 1
+      },
+      {
+        "id": "q3",
+        "type": "TRUE_FALSE",
+        "prompt": "The narrator deleted all social media permanently.",
+        "options": [
+          "True",
+          "False"
+        ],
+        "correctAnswer": "False",
+        "explanation": "После эксперимента герой вернул два приложения, одно оставил, а остальные удалил.",
+        "points": 1
+      },
+      {
+        "id": "q4",
+        "type": "TRUE_FALSE",
+        "prompt": "The narrator now avoids the phone during meals and in the bedroom.",
+        "options": [
+          "True",
+          "False"
+        ],
+        "correctAnswer": "True",
+        "explanation": "Он установил правило: никакого телефона за едой и в спальне.",
+        "points": 1
+      },
+      {
+        "id": "q5",
+        "type": "FILL_BLANKS",
+        "prompt": "Complete the sentence: The experiment changed the narrator's evenings, and that is where life actually ___.",
+        "correctAnswer": "happens",
+        "explanation": "Герой пришёл к выводу, что настоящая жизнь происходит именно в такие обычные вечера.",
+        "points": 1
+      }
+    ],
+    "summaryTask": "Перескажи текст в 5–6 предложениях: почему герой отказался от соцсетей, как прошёл месяц и какие правила он оставил после эксперимента. Используй слова pattern, attention и deliberately."
+  },
+  {
+    "slug": "a-second-hand-wardrobe",
+    "title": "A Second-Hand Wardrobe",
+    "titleRu": "Гардероб из секонд-хенда",
+    "description": "Год без новых вещей: старые платья, обмен одеждой и понимание, зачем на самом деле совершаются покупки.",
+    "level": "B1",
+    "category": "environment",
+    "text": "For one year, I bought no new clothes. I did not announce it on social media or make a dramatic statement. I simply decided to see whether it was possible to dress well without buying anything new.\n\nThe first month was easy. I had enough clothes, and the challenge felt like a game. The second month was harder. A wedding invitation arrived, and I immediately thought I needed a new dress. I went to three shops, tried on six dresses and left with nothing. In the end, I wore a dark blue dress that I had bought five years earlier and had almost forgotten. Three people complimented it.\n\nWhat changed most was the way I looked at my wardrobe. I started repairing small holes, replacing buttons and washing clothes more carefully. I learned which fabrics last and which lose their shape after a few washes. I also discovered the pleasure of clothes swaps. Once a month, a group of friends meets in someone's living room, brings clothes they no longer wear and goes home with something new to them. It costs nothing, and the atmosphere is far more enjoyable than a shopping centre.\n\nI am not against buying new clothes. Some things, like shoes and underwear, are difficult to find second-hand. But the experiment taught me that I often bought clothes not because I needed them, but because I was bored, stressed or simply in a shop. That is not a good reason.\n\nA year later, my wardrobe is smaller and more useful. I know every item in it. That knowledge is oddly satisfying.",
+    "wordCount": 264,
+    "newWords": [
+      {
+        "word": "announce",
+        "translation": "объявлять"
+      },
+      {
+        "word": "compliment",
+        "translation": "делать комплимент"
+      },
+      {
+        "word": "wardrobe",
+        "translation": "гардероб"
+      },
+      {
+        "word": "fabric",
+        "translation": "ткань"
+      },
+      {
+        "word": "clothes swap",
+        "translation": "обмен одеждой"
+      },
+      {
+        "word": "atmosphere",
+        "translation": "атмосфера"
+      },
+      {
+        "word": "stressed",
+        "translation": "в стрессе"
+      },
+      {
+        "word": "satisfying",
+        "translation": "приносящий удовлетворение"
+      }
+    ],
+    "questions": [
+      {
+        "id": "q1",
+        "type": "MULTIPLE_CHOICE",
+        "prompt": "How long did the narrator buy no new clothes?",
+        "options": [
+          "For one year",
+          "For one month",
+          "For three years",
+          "For a summer"
+        ],
+        "correctAnswer": "For one year",
+        "explanation": "В первом предложении сказано: «For one year, I bought no new clothes».",
+        "points": 1
+      },
+      {
+        "id": "q2",
+        "type": "MULTIPLE_CHOICE",
+        "prompt": "What did the narrator wear to the wedding?",
+        "options": [
+          "An old dark blue dress",
+          "A new dress from a shop",
+          "A friend's suit",
+          "A second-hand coat"
+        ],
+        "correctAnswer": "An old dark blue dress",
+        "explanation": "Герой надел тёмно-синее платье, купленное пять лет назад, и получил три комплимента.",
+        "points": 1
+      },
+      {
+        "id": "q3",
+        "type": "TRUE_FALSE",
+        "prompt": "The narrator bought a new dress for the wedding in the end.",
+        "options": [
+          "True",
+          "False"
+        ],
+        "correctAnswer": "False",
+        "explanation": "Он обошёл три магазина и примерил шесть платьев, но ушёл без покупки.",
+        "points": 1
+      },
+      {
+        "id": "q4",
+        "type": "TRUE_FALSE",
+        "prompt": "Clothes swaps cost nothing and are more enjoyable than a shopping centre.",
+        "options": [
+          "True",
+          "False"
+        ],
+        "correctAnswer": "True",
+        "explanation": "Обмен одеждой бесплатный, а атмосфера приятнее, чем в торговом центре.",
+        "points": 1
+      },
+      {
+        "id": "q5",
+        "type": "FILL_BLANKS",
+        "prompt": "Complete the sentence: Once a month, friends meet and bring clothes they no longer ___.",
+        "correctAnswer": "wear",
+        "explanation": "Друзья приносят одежду, которую больше не носят, и выбирают что-то для себя.",
+        "points": 1
+      }
+    ],
+    "summaryTask": "Перескажи текст в 5–6 предложениях: в чём был эксперимент, какие трудности возникли и что герой понял о своих покупках. Используй слова wardrobe, fabric и satisfying."
+  },
+  {
+    "slug": "the-long-way-home",
+    "title": "The Long Way Home",
+    "titleRu": "Долгая дорога домой",
+    "description": "Забастовка автобусов заставляет героя пройти город пешком и увидеть район, в котором он живёт семь лет.",
+    "level": "B1",
+    "category": "city",
+    "text": "Last September, a bus strike changed my daily routine. The bus I normally took to work stopped running for two weeks, and I had to find another way. At first, I was annoyed. The alternative was a thirty-minute walk to a different bus stop, followed by a crowded bus that stopped at every corner.\n\nOn the third day, I decided to walk the whole way home. It took fifty minutes. I did not have a map, but I knew the general direction, so I followed the river and then turned inland. The first part was familiar. Then I entered streets I had never seen. There was a small square with a fountain and three cafés. There was a shop that sold only buttons. There was a community garden built on an old car park, where teenagers were planting vegetables.\n\nI walked home every evening that week. Each time, I chose a slightly different route. I found a bakery that opened at six in the morning, a narrow street with painted doors and a bench with a view of the whole city. None of these places was famous. They were simply there, waiting to be noticed.\n\nWhen the strike ended, I expected to return to my old routine. Instead, I kept walking twice a week. The bus is faster, but the walk gives me something the bus cannot: a sense of where I live. I had lived in the same neighbourhood for seven years and thought I knew it. It turned out that I knew only the way between my home, my work and the supermarket. A strike forced me to become a tourist in my own city. I am grateful for that.",
+    "wordCount": 283,
+    "newWords": [
+      {
+        "word": "strike",
+        "translation": "забастовка"
+      },
+      {
+        "word": "route",
+        "translation": "маршрут"
+      },
+      {
+        "word": "alternative",
+        "translation": "альтернатива"
+      },
+      {
+        "word": "crowded",
+        "translation": "переполненный"
+      },
+      {
+        "word": "inland",
+        "translation": "вглубь страны, от берега"
+      },
+      {
+        "word": "fountain",
+        "translation": "фонтан"
+      },
+      {
+        "word": "neighbourhood",
+        "translation": "район"
+      },
+      {
+        "word": "grateful",
+        "translation": "благодарный"
+      }
+    ],
+    "questions": [
+      {
+        "id": "q1",
+        "type": "MULTIPLE_CHOICE",
+        "prompt": "What caused the narrator to change their route?",
+        "options": [
+          "A bus strike",
+          "A new job",
+          "Road repairs",
+          "A move to a new house"
+        ],
+        "correctAnswer": "A bus strike",
+        "explanation": "Забастовка автобусов на две недели изменила привычный маршрут героя.",
+        "points": 1
+      },
+      {
+        "id": "q2",
+        "type": "MULTIPLE_CHOICE",
+        "prompt": "How long did the walk home take?",
+        "options": [
+          "Fifty minutes",
+          "Twenty minutes",
+          "Thirty minutes",
+          "Two hours"
+        ],
+        "correctAnswer": "Fifty minutes",
+        "explanation": "В тексте сказано: «It took fifty minutes».",
+        "points": 1
+      },
+      {
+        "id": "q3",
+        "type": "TRUE_FALSE",
+        "prompt": "The narrator discovered a shop that sold only buttons.",
+        "options": [
+          "True",
+          "False"
+        ],
+        "correctAnswer": "True",
+        "explanation": "Среди новых мест была лавка, где продавались только пуговицы.",
+        "points": 1
+      },
+      {
+        "id": "q4",
+        "type": "TRUE_FALSE",
+        "prompt": "After the strike, the narrator stopped walking completely.",
+        "options": [
+          "True",
+          "False"
+        ],
+        "correctAnswer": "False",
+        "explanation": "Герой продолжил ходить пешком два раза в неделю.",
+        "points": 1
+      },
+      {
+        "id": "q5",
+        "type": "FILL_BLANKS",
+        "prompt": "Complete the sentence: A strike forced the narrator to become a tourist in their own ___.",
+        "correctAnswer": "city",
+        "explanation": "Забастовка заставила героя стать туристом в собственном городе.",
+        "points": 1
+      }
+    ],
+    "summaryTask": "Перескажи текст в 5–6 предложениях: почему герой начал ходить пешком, что он открыл для себя и как изменилась его привычка. Используй слова route, neighbourhood и grateful."
+  },
+  {
+    "slug": "the-family-recipe",
+    "title": "The Family Recipe",
+    "titleRu": "Семейный рецепт",
+    "description": "После смерти бабушки семья пытается восстановить вкус её яблочного пирога — и вместе с ним память о ней.",
+    "level": "B1",
+    "category": "family",
+    "text": "My grandmother never wrote down her recipes. She kept them in her head, in a language of handfuls, pinches and 'until it looks right'. When she died, we realised that nobody in the family knew how to make her famous apple cake. We had eaten it hundreds of times, but we had never watched carefully.\n\nLast winter, my mother and I decided to recreate it. We found an old notebook with a single line: 'Apples, flour, butter, sugar, cinnamon, one egg, a little milk.' There were no quantities and no instructions. We tried three times. The first cake was dry. The second was too sweet. The third was better, but the texture was wrong.\n\nThen my aunt remembered something. She said that my grandmother used to add a spoonful of sour cream and that she always put the apples on the bottom, not the top. We tried again. This time, the kitchen smelled exactly as I remembered. When we took the cake out of the oven, we stood around it without speaking. It was not identical to hers. It was perhaps a little less sweet. But it was close enough.\n\nThat afternoon, I wrote the recipe down in my own notebook, with exact quantities and notes in the margins. I also wrote down how my grandmother used to hum while she worked and how she always saved the first slice for my grandfather. A recipe is more than a list of ingredients. It is a way of remembering someone. I am glad we did not let it disappear.",
+    "wordCount": 258,
+    "newWords": [
+      {
+        "word": "pinch",
+        "translation": "щепотка"
+      },
+      {
+        "word": "recreate",
+        "translation": "воссоздавать"
+      },
+      {
+        "word": "texture",
+        "translation": "текстура, структура"
+      },
+      {
+        "word": "sour cream",
+        "translation": "сметана"
+      },
+      {
+        "word": "oven",
+        "translation": "духовка"
+      },
+      {
+        "word": "identical",
+        "translation": "идентичный, точно такой же"
+      },
+      {
+        "word": "margin",
+        "translation": "поле (страницы)"
+      },
+      {
+        "word": "ingredient",
+        "translation": "ингредиент"
+      }
+    ],
+    "questions": [
+      {
+        "id": "q1",
+        "type": "MULTIPLE_CHOICE",
+        "prompt": "What did the grandmother leave in her notebook?",
+        "options": [
+          "One line of ingredients without quantities",
+          "A complete recipe with exact amounts",
+          "A shopping list",
+          "A letter to the family"
+        ],
+        "correctAnswer": "One line of ingredients without quantities",
+        "explanation": "В блокноте была только одна строка с перечнем продуктов, без количеств и указаний.",
+        "points": 1
+      },
+      {
+        "id": "q2",
+        "type": "MULTIPLE_CHOICE",
+        "prompt": "What did the aunt remember about the cake?",
+        "options": [
+          "A spoonful of sour cream and apples on the bottom",
+          "That the cake had no sugar",
+          "That the oven was always cold",
+          "That the recipe came from a magazine"
+        ],
+        "correctAnswer": "A spoonful of sour cream and apples on the bottom",
+        "explanation": "Тётя вспомнила про ложку сметаны и про то, что яблоки всегда клали на дно.",
+        "points": 1
+      },
+      {
+        "id": "q3",
+        "type": "TRUE_FALSE",
+        "prompt": "The family recreated the cake on the first attempt.",
+        "options": [
+          "True",
+          "False"
+        ],
+        "correctAnswer": "False",
+        "explanation": "Первые три попытки не удались: пирог был сухим, слишком сладким или с неправильной текстурой.",
+        "points": 1
+      },
+      {
+        "id": "q4",
+        "type": "TRUE_FALSE",
+        "prompt": "The narrator wrote down the recipe with exact quantities and notes.",
+        "options": [
+          "True",
+          "False"
+        ],
+        "correctAnswer": "True",
+        "explanation": "Герой записал рецепт с точными количествами и заметками на полях.",
+        "points": 1
+      },
+      {
+        "id": "q5",
+        "type": "FILL_BLANKS",
+        "prompt": "Complete the sentence: The grandmother always saved the first slice for the narrator's ___.",
+        "correctAnswer": "grandfather",
+        "explanation": "Бабушка всегда оставляла первый кусок пирога дедушке.",
+        "points": 1
+      }
+    ],
+    "summaryTask": "Перескажи текст в 5–6 предложениях: почему рецепт бабушки оказался под угрозой, как семья его восстанавливала и что для рассказчика значит этот пирог. Используй слова recreate, texture и ingredient."
+  }
+]

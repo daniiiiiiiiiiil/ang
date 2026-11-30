@@ -1,0 +1,2348 @@
+[
+  {
+    "slug": "a-person-i-admire",
+    "title": "A Person I Admire",
+    "titleRu": "Человек, которым я восхищаюсь",
+    "description": "Расскажите о человеке, который вам нравится и служит примером: внешность, характер, поступки.",
+    "level": "A2",
+    "category": "people",
+    "questions": [
+      "Who is the person you admire most, and how do you know them?",
+      "What does this person look like, and how would you describe their character?",
+      "What did this person do that made you admire them?",
+      "How often do you see or talk to this person?",
+      "What would you like to learn from them?"
+    ],
+    "sampleAnswers": [
+      "The person I admire most is my aunt Maria. She is my mother's sister, and I have known her all my life. She lives in a small town near the sea, so we usually see each other in summer.",
+      "My aunt is tall and slim, with short dark hair and a warm smile. She is very kind and patient, but she is also strong and never gives up. People feel calm when she is in the room.",
+      "Five years ago she opened a small bakery in her town. At first she had very little money and worked alone, but she did not stop. Now the bakery is popular, and she gives old bread to people in need.",
+      "We do not meet very often because we live far apart. We talk on the phone every Sunday and send photos during the week. In summer I usually spend two weeks at her home.",
+      "I would like to learn her patience and her courage. She always says that small steps are better than big dreams without action. I try to remember this when I have a difficult day."
+    ],
+    "usefulPhrases": [
+      "the person I admire most",
+      "She is tall and slim.",
+      "He has a warm smile.",
+      "She is kind and patient.",
+      "He never gives up.",
+      "People feel calm when she is around.",
+      "We keep in touch every week.",
+      "She taught me to ...",
+      "I would like to learn ... from her.",
+      "What I like most about him is ..."
+    ],
+    "dialogue": [
+      { "speaker": "Anna", "line": "Who is the person you admire most?" },
+      { "speaker": "Tom", "line": "My grandfather. He is seventy-eight, but he still works in his garden every morning." },
+      { "speaker": "Anna", "line": "What is he like?" },
+      { "speaker": "Tom", "line": "He is quiet and very patient. He never complains, even when things go wrong." },
+      { "speaker": "Anna", "line": "Why do you admire him?" },
+      { "speaker": "Tom", "line": "When I was a child, he taught me to fix bicycles. He said, 'If you break something, learn how it works.'" },
+      { "speaker": "Anna", "line": "That is a good lesson." },
+      { "speaker": "Tom", "line": "Yes. I try to be as calm and useful as he is." }
+    ],
+    "task": "Запишите монолог на 90–120 секунд. Расскажите о человеке, которым вы восхищаетесь: кто он, как он выглядит, какой у него характер и почему он важен для вас. Используйте не менее пяти фраз из списка.",
+    "minSeconds": 100
+  },
+  {
+    "slug": "my-favourite-place",
+    "title": "My Favourite Place",
+    "titleRu": "Моё любимое место",
+    "description": "Опишите место, где вам спокойно и хорошо: где оно находится, что там есть и почему вы туда возвращаетесь.",
+    "level": "A2",
+    "category": "places",
+    "questions": [
+      "Where is your favourite place, and how often do you go there?",
+      "What can you see and hear there?",
+      "What do you usually do in this place?",
+      "Who do you go there with?",
+      "Why is this place special for you?"
+    ],
+    "sampleAnswers": [
+      "My favourite place is a small park near my house. It is only ten minutes away on foot, and I go there two or three times a week. I usually go in the evening, when the shops close and the streets become quiet.",
+      "The park is not very big, but it is full of old trees. In spring there are yellow flowers near the gate, and you can hear birds and children playing. There is also a wooden bench under a big maple tree.",
+      "I usually sit on the bench and read a book or listen to music. Sometimes I buy a coffee and watch people walking their dogs. When I am tired, I just close my eyes for ten minutes.",
+      "I often go there alone, but on Sundays I meet my friend Kate. We walk around the pond and talk about our week. In winter we drink tea from a small café across the road.",
+      "This place is special because it is calm and simple. Nobody asks me questions there, and I can think clearly. After a hard day, thirty minutes in the park makes me feel like a new person."
+    ],
+    "usefulPhrases": [
+      "It is only ten minutes away on foot.",
+      "It is full of ...",
+      "You can see and hear ...",
+      "I usually go there when ...",
+      "It makes me feel ...",
+      "My favourite part is ...",
+      "It is a great place to relax.",
+      "I go there two or three times a week.",
+      "The best thing about it is ...",
+      "I never get bored there."
+    ],
+    "dialogue": [
+      { "speaker": "Ben", "line": "You look happy today. Where have you been?" },
+      { "speaker": "Lena", "line": "In the park near my house. It is my favourite place in the city." },
+      { "speaker": "Ben", "line": "Really? What is so special about it?" },
+      { "speaker": "Lena", "line": "It is quiet and green, and there is a big pond with ducks." },
+      { "speaker": "Ben", "line": "What do you do there?" },
+      { "speaker": "Lena", "line": "I read, drink coffee and watch people. Sometimes I meet my friend Kate." },
+      { "speaker": "Ben", "line": "I need a place like that. My street is so noisy." },
+      { "speaker": "Lena", "line": "Come with me on Sunday. I will show you the bench with the best view." }
+    ],
+    "task": "Запишите монолог на 90–120 секунд. Опишите любимое место: где оно, что вы там видите и слышите, что обычно делаете и почему оно для вас особенное. Используйте не менее пяти фраз из списка.",
+    "minSeconds": 100
+  },
+  {
+    "slug": "my-plans-for-the-future",
+    "title": "My Plans for the Future",
+    "titleRu": "Мои планы на будущее",
+    "description": "Поговорите о ближайших и далёких планах: что вы хотите сделать, где жить и кем работать.",
+    "level": "A2",
+    "category": "future",
+    "questions": [
+      "What are you going to do next weekend?",
+      "What do you want to do after this course?",
+      "Where would you like to live in five years?",
+      "What job would you like to have in the future?",
+      "What is one small thing you want to change this year?"
+    ],
+    "sampleAnswers": [
+      "Next weekend I am going to visit my grandparents. We are going to cook a big dinner and look at old photos. On Sunday I will probably stay at home and study English for two hours.",
+      "After this course I want to take a computer course. I am also going to look for a part-time job in an office. I hope I will speak English better by the end of the year.",
+      "In five years I would like to live in a bigger city, maybe near the sea. I want a small flat with a balcony and a lot of plants. I do not need a big house, but I need warm weather.",
+      "I would like to be a nurse. I like helping people, and I am good at staying calm. The job is difficult, but I think it is very useful.",
+      "This year I want to use my phone less in the evening. I am going to put it in another room after nine o'clock. I hope I will sleep better and have more time for books."
+    ],
+    "usefulPhrases": [
+      "Next weekend I am going to ...",
+      "I would like to ...",
+      "I hope I will ...",
+      "In five years I want to ...",
+      "My main goal is ...",
+      "I am planning to ...",
+      "I am not sure yet, but maybe ...",
+      "First, I want to ... Then ...",
+      "I have always dreamed of ...",
+      "It is important for me to ..."
+    ],
+    "dialogue": [
+      { "speaker": "Sara", "line": "What are you doing next weekend?" },
+      { "speaker": "Dan", "line": "I am going to visit my grandparents. We are going to cook dinner together." },
+      { "speaker": "Sara", "line": "Nice! And what about after the course?" },
+      { "speaker": "Dan", "line": "I want to take a computer course and find a part-time job." },
+      { "speaker": "Sara", "line": "Where do you see yourself in five years?" },
+      { "speaker": "Dan", "line": "I would like to live near the sea and work as a nurse." },
+      { "speaker": "Sara", "line": "That is a big plan." },
+      { "speaker": "Dan", "line": "I know. But I am going to start with small steps this year." }
+    ],
+    "task": "Запишите монолог на 90–120 секунд. Расскажите о своих планах: что вы собираетесь делать в ближайшее время, чего хотите достичь через пять лет и какой первый шаг сделаете в этом году. Используйте не менее пяти фраз из списка.",
+    "minSeconds": 110
+  },
+  {
+    "slug": "a-healthy-lifestyle",
+    "title": "A Healthy Lifestyle",
+    "titleRu": "Здоровый образ жизни",
+    "description": "Расскажите, что вы делаете для здоровья, что получается легко, а что даётся с трудом.",
+    "level": "A2",
+    "category": "health",
+    "questions": [
+      "What do you do every day to stay healthy?",
+      "How much sleep do you usually get?",
+      "Do you prefer cooking at home or eating out? Why?",
+      "What sport or exercise do you enjoy?",
+      "What is one healthy habit you want to start?"
+    ],
+    "sampleAnswers": [
+      "I try to walk for thirty minutes every day. I usually walk to work in the morning and take the stairs at home. I also drink water instead of sweet drinks during the day.",
+      "I usually sleep about seven hours, but not always well. I go to bed at eleven and look at my phone before sleeping. I know it is not good, so I am trying to read a book instead.",
+      "I prefer cooking at home because I know what is in my food. I usually cook rice, vegetables and chicken, and it does not take long. Eating out is nice, but I do it only once a week.",
+      "I enjoy swimming most of all. It is good for my back, and I feel relaxed in the water. In winter I go to the pool twice a week.",
+      "I want to start doing ten minutes of stretching in the morning. It is a small habit, but I think it will help my back. I am going to put a mat near my bed so I cannot forget."
+    ],
+    "usefulPhrases": [
+      "I try to ... every day",
+      "It is good for my health.",
+      "I usually get about ... hours of sleep.",
+      "I prefer ... because ...",
+      "It does not take long.",
+      "I feel much better after ...",
+      "I want to start ...",
+      "It is not easy, but ...",
+      "I am trying to ...",
+      "A small habit like ... can help a lot."
+    ],
+    "dialogue": [
+      { "speaker": "Mia", "line": "You look really well. Do you do anything special?" },
+      { "speaker": "Alex", "line": "Not really. I walk for thirty minutes every day and try to sleep seven hours." },
+      { "speaker": "Mia", "line": "Do you cook at home?" },
+      { "speaker": "Alex", "line": "Yes, most days. I make simple food with rice and vegetables." },
+      { "speaker": "Mia", "line": "And what about sport?" },
+      { "speaker": "Alex", "line": "I swim twice a week. It is good for my back." },
+      { "speaker": "Mia", "line": "I want to start something too, but I am always tired." },
+      { "speaker": "Alex", "line": "Start with ten minutes. A small habit is better than a big plan." }
+    ],
+    "task": "Запишите монолог на 90–120 секунд. Расскажите о своём образе жизни: что вы делаете для здоровья каждый день, сколько спите, как питаетесь, каким спортом занимаетесь и какую привычку хотите завести. Используйте не менее пяти фраз из списка.",
+    "minSeconds": 110
+  },
+  {
+    "slug": "buying-a-present",
+    "title": "Buying a Present",
+    "titleRu": "Покупка подарка",
+    "description": "Обсудите, как выбрать подарок: для кого он, сколько он стоит и что важнее — цена или внимание.",
+    "level": "A2",
+    "category": "shopping",
+    "questions": [
+      "Who was the last person you bought a present for, and what was the occasion?",
+      "How do you choose a present for someone?",
+      "Do you prefer giving money or buying a real gift? Why?",
+      "Have you ever bought a present that the person did not like?",
+      "What present would you like to receive this year?"
+    ],
+    "sampleAnswers": [
+      "Last month I bought a present for my sister's birthday. She loves coffee, so I got her a nice cup and some good coffee beans. She was very happy and used the cup the same day.",
+      "I usually listen to what people say during the year. If my friend says she needs a warm scarf, I write it down in my phone. Then I have good ideas when a birthday comes.",
+      "I prefer buying a real gift, even a small one. Money is useful, but it feels a little cold. A gift shows that you thought about the person.",
+      "Yes, once I bought my father a bright red sweater. He thanked me, but I never saw him wear it. Now I ask people for ideas before I buy something.",
+      "This year I would like to get a good dictionary or a ticket to a concert. I do not need expensive things. I like presents that I can use or remember."
+    ],
+    "usefulPhrases": [
+      "It was my sister's birthday.",
+      "I got her ...",
+      "She loves ...",
+      "I usually ask ... for ideas.",
+      "It depends on the person.",
+      "In my opinion, ...",
+      "A gift shows that you care.",
+      "It was not expensive, but ...",
+      "I would like to get ...",
+      "I am not sure what to buy for ..."
+    ],
+    "dialogue": [
+      { "speaker": "Nina", "line": "It is my dad's birthday next week, and I have no idea what to buy." },
+      { "speaker": "Paul", "line": "What does he like?" },
+      { "speaker": "Nina", "line": "He likes fishing and cooking, but he already has everything." },
+      { "speaker": "Paul", "line": "Maybe a good knife for the kitchen? Or a day trip?" },
+      { "speaker": "Nina", "line": "A day trip sounds nice. But is it a good present?" },
+      { "speaker": "Paul", "line": "I think so. You can spend time together, and it is not just a thing." },
+      { "speaker": "Nina", "line": "You are right. I will look for a fishing trip near the lake." },
+      { "speaker": "Paul", "line": "He will love it. And you can take photos for his album." }
+    ],
+    "task": "Запишите монолог на 90–120 секунд. Расскажите о подарке, который вы недавно выбирали: кому он был, как вы выбирали, сколько он стоил и что важнее — цена или внимание. Используйте не менее пяти фраз из списка.",
+    "minSeconds": 100
+  },
+  {
+    "slug": "moving-to-a-new-home",
+    "title": "Moving to a New Home",
+    "titleRu": "Переезд в новый дом",
+    "description": "Расскажите о переезде: как вы готовились, что было трудно и как устроились на новом месте.",
+    "level": "A2",
+    "category": "home",
+    "questions": [
+      "Have you ever moved to a new home? Where did you move?",
+      "What was the most difficult thing about moving?",
+      "How did you choose what to take with you?",
+      "What did you like about your new home or area?",
+      "What advice would you give to someone who is moving?"
+    ],
+    "sampleAnswers": [
+      "Yes, I moved to a new flat two years ago. It is on the fifth floor of an old building near the centre. The move took only one day, but we planned it for weeks.",
+      "The most difficult thing was packing all the small things. We had so many books, cups and papers. On the last day, we were very tired and just put everything into boxes.",
+      "I took my clothes, my laptop and my favourite chair. I gave old things to friends and took some books to a charity shop. It felt good to start with less.",
+      "I liked the big windows and the quiet street. There is a market near the house, and the neighbours say hello in the morning. It feels friendly.",
+      "My advice is to make a list and start early. Do not try to do everything in one day. Also, find the nearest shop and bus stop before you move in."
+    ],
+    "usefulPhrases": [
+      "We moved to ... two years ago.",
+      "The most difficult thing was ...",
+      "At first, ...",
+      "It felt good to ...",
+      "I gave ... to ...",
+      "The new place is ...",
+      "My advice is to ...",
+      "Do not try to ...",
+      "It took ... to ...",
+      "Now I feel at home."
+    ],
+    "dialogue": [
+      { "speaker": "Kate", "line": "How was your move?" },
+      { "speaker": "Omar", "line": "Tiring! We packed for a week and still forgot things." },
+      { "speaker": "Kate", "line": "What was the hardest part?" },
+      { "speaker": "Omar", "line": "The kitchen. We had so many plates and small boxes." },
+      { "speaker": "Kate", "line": "Do you like the new area?" },
+      { "speaker": "Omar", "line": "Yes, there is a market near the house and the neighbours are friendly." },
+      { "speaker": "Kate", "line": "Any advice for me? I am moving next month." },
+      { "speaker": "Omar", "line": "Start early, make a list and label every box." }
+    ],
+    "task": "Запишите монолог на 90–120 секунд. Расскажите о переезде: куда и когда вы переехали, как готовились, что было самым трудным и что бы вы посоветовали тому, кто переезжает. Используйте не менее пяти фраз из списка.",
+    "minSeconds": 110
+  },
+  {
+    "slug": "my-school-memories",
+    "title": "My School Memories",
+    "titleRu": "Школьные воспоминания",
+    "description": "Вспомните школьные годы: любимые предметы, учителей, друзей и самый яркий день.",
+    "level": "A2",
+    "category": "school",
+    "questions": [
+      "What was your favourite subject at school, and why?",
+      "Who was your favourite teacher?",
+      "What did you usually do during the breaks?",
+      "What is your best memory from school?",
+      "What do you miss about school, and what do you not miss?"
+    ],
+    "sampleAnswers": [
+      "My favourite subject was history. I liked stories about old cities and famous people. Our teacher showed us photos and maps, so the lessons were never boring.",
+      "My favourite teacher was Mrs Ivanova. She taught English and always smiled, even when we made mistakes. She let us play games and sing songs in class.",
+      "During the breaks we usually ate sandwiches and talked about films. In summer we played football in the school yard. The breaks were too short, as always.",
+      "My best memory is our school trip to the mountains in the ninth grade. We walked, sang songs and cooked food over a fire. It rained one night, but nobody cared.",
+      "I miss my friends and the long summer holidays. I do not miss the early mornings or the tests. School was hard sometimes, but it was also fun."
+    ],
+    "usefulPhrases": [
+      "My favourite subject was ...",
+      "I was good at ...",
+      "Our teacher always ...",
+      "During the breaks we ...",
+      "I will never forget ...",
+      "It was hard, but ...",
+      "I miss ...",
+      "I do not miss ...",
+      "When I was at school, ...",
+      "Those were good times."
+    ],
+    "dialogue": [
+      { "speaker": "Anna", "line": "Did you like school?" },
+      { "speaker": "Igor", "line": "Some parts. I loved history and art, but I hated maths." },
+      { "speaker": "Anna", "line": "Who was your favourite teacher?" },
+      { "speaker": "Igor", "line": "Mrs Ivanova. She taught English and never shouted." },
+      { "speaker": "Anna", "line": "What did you do in the breaks?" },
+      { "speaker": "Igor", "line": "We played football or talked about films." },
+      { "speaker": "Anna", "line": "Do you miss school?" },
+      { "speaker": "Igor", "line": "I miss my friends, but not the tests at eight in the morning." }
+    ],
+    "task": "Запишите монолог на 90–120 секунд. Вспомните школу: любимый предмет, учителя, перемены, лучший день и то, чего вам не хватает. Используйте не менее пяти фраз из списка.",
+    "minSeconds": 110
+  },
+  {
+    "slug": "weather-and-my-mood",
+    "title": "Weather and My Mood",
+    "titleRu": "Погода и настроение",
+    "description": "Свяжите погоду с настроением: какая погода вам нравится и как она меняет ваш день.",
+    "level": "A2",
+    "category": "feelings",
+    "questions": [
+      "What is your favourite kind of weather, and why?",
+      "How does rainy weather change your mood?",
+      "What do you usually do on a very hot day?",
+      "Does the weather in your city change often?",
+      "How can people feel better on a grey day?"
+    ],
+    "sampleAnswers": [
+      "I love warm sunny weather, but not too hot. I feel full of energy and want to walk outside. On days like that I open all the windows and clean the flat.",
+      "Rain usually makes me a little quiet and sleepy. I do not want to go out, so I make tea and read. Sometimes I even enjoy the sound of rain on the window.",
+      "On a very hot day I stay inside in the afternoon. I drink cold water and close the curtains. In the evening I go to the park or swim in the river.",
+      "Yes, the weather in my city changes very fast. In the morning it can be sunny, and after lunch it is cold and windy. I always carry a light jacket.",
+      "People can call a friend, cook something warm or go for a short walk. Light and music also help. A grey day is easier if you do not sit alone in the dark."
+    ],
+    "usefulPhrases": [
+      "I love it when ...",
+      "Rainy days make me feel ...",
+      "I feel full of energy.",
+      "The weather changes very fast.",
+      "On days like that I ...",
+      "It is a good day for ...",
+      "It makes me a little ...",
+      "I always carry ...",
+      "The weather affects my mood.",
+      "A grey day is easier if ..."
+    ],
+    "dialogue": [
+      { "speaker": "Tom", "line": "It is so grey today." },
+      { "speaker": "Lena", "line": "I know. Rain always makes me sleepy." },
+      { "speaker": "Tom", "line": "What do you do on days like this?" },
+      { "speaker": "Lena", "line": "I make tea, read and listen to the rain." },
+      { "speaker": "Tom", "line": "That sounds nice, actually." },
+      { "speaker": "Lena", "line": "What about you?" },
+      { "speaker": "Tom", "line": "I need sun. I feel much better when it is warm." },
+      { "speaker": "Lena", "line": "Then let us go to the café with big windows. It is almost like sunshine." }
+    ],
+    "task": "Запишите монолог на 90–120 секунд. Расскажите, как погода влияет на ваше настроение: какая погода вам нравится, что вы делаете в дождь и в жару и как можно поднять настроение в серый день. Используйте не менее пяти фраз из списка.",
+    "minSeconds": 100
+  },
+  {
+    "slug": "jobs-around-the-house",
+    "title": "Jobs Around the House",
+    "titleRu": "Домашние обязанности",
+    "description": "Расскажите, кто что делает по дому, какие обязанности вам нравятся и какие вы откладываете.",
+    "level": "A2",
+    "category": "home",
+    "questions": [
+      "What jobs do you do around the house every week?",
+      "Which household job do you like most, and which do you hate?",
+      "How do you share the housework in your family?",
+      "When do you usually do the cleaning?",
+      "What can make housework faster or more fun?"
+    ],
+    "sampleAnswers": [
+      "Every week I clean the kitchen, wash the floors and do the laundry. I also water the plants and take out the rubbish. It does not take long if I do a little every day.",
+      "I like cooking most because I can listen to music and eat the result. I hate ironing clothes. It is boring, and I am not very good at it.",
+      "In my family, everyone has one or two jobs. My mother cooks, my father washes the dishes, and I clean my room and go shopping. On Saturdays we clean the flat together.",
+      "I usually clean on Saturday morning, when the flat is quiet. I open the windows and start with the bathroom. After an hour, I take a short break with coffee.",
+      "Good music and a timer help a lot. I put on a happy playlist and clean for twenty minutes. If everyone helps, the work is faster and we finish early."
+    ],
+    "usefulPhrases": [
+      "I do the laundry.",
+      "I take out the rubbish.",
+      "I am responsible for ...",
+      "I hate ...",
+      "It does not take long.",
+      "We share the housework.",
+      "I usually clean on ...",
+      "Good music helps a lot.",
+      "If everyone helps, ...",
+      "After that, I ..."
+    ],
+    "dialogue": [
+      { "speaker": "Sam", "line": "Do you have to do much at home?" },
+      { "speaker": "Rita", "line": "A lot. I clean, cook and do the laundry." },
+      { "speaker": "Sam", "line": "Which job do you hate?" },
+      { "speaker": "Rita", "line": "Ironing. It is so boring." },
+      { "speaker": "Sam", "line": "Me too. I like cooking, though." },
+      { "speaker": "Rita", "line": "Who does what in your family?" },
+      { "speaker": "Sam", "line": "My sister cleans, I cook, and we both wash the dishes." },
+      { "speaker": "Rita", "line": "That is fair. Music makes it faster, I think." }
+    ],
+    "task": "Запишите монолог на 90–120 секунд. Расскажите о домашних обязанностях: что вы делаете каждую неделю, что любите и что ненавидите, как делите работу в семье и что помогает делать её быстрее. Используйте не менее пяти фраз из списка.",
+    "minSeconds": 100
+  },
+  {
+    "slug": "my-favourite-animal",
+    "title": "My Favourite Animal",
+    "titleRu": "Моё любимое животное",
+    "description": "Расскажите о любимом животном: домашнем или диком, чем оно интересно и какое воспоминание с ним связано.",
+    "level": "A2",
+    "category": "animals",
+    "questions": [
+      "What is your favourite animal, and why?",
+      "Do you have a pet, or did you have one as a child?",
+      "What do people need to know before they get this animal?",
+      "What is a funny or nice story about an animal you know?",
+      "Would you like to work with animals one day?"
+    ],
+    "sampleAnswers": [
+      "My favourite animal is the dog. Dogs are friendly, clever and always happy to see you. They can also help people in many ways.",
+      "We have a small dog called Biscuit. We got him three years ago from a shelter. He sleeps on my bed and loves cheese more than anything.",
+      "People need to know that a dog needs time, money and patience. You must walk it every day, even when it rains. It is not a toy.",
+      "Once Biscuit took a whole sausage from the table and hid under the sofa. We looked for it for ten minutes. When we found him, he looked so happy that nobody was angry.",
+      "Maybe. I would like to help animals in a shelter, but I do not want to be a vet. I am too soft, and I get sad when animals are ill."
+    ],
+    "usefulPhrases": [
+      "My favourite animal is ...",
+      "Dogs are friendly and clever.",
+      "We got him from a shelter.",
+      "He loves ... more than anything.",
+      "People need to know that ...",
+      "You must ... every day.",
+      "Once, ...",
+      "It was so funny that ...",
+      "I would like to ...",
+      "I am a little afraid of ..."
+    ],
+    "dialogue": [
+      { "speaker": "Ben", "line": "Is that your dog in the photo?" },
+      { "speaker": "Olga", "line": "Yes, that is Biscuit. We got him from a shelter." },
+      { "speaker": "Ben", "line": "He looks very happy." },
+      { "speaker": "Olga", "line": "He is. He loves cheese and sleeping on my bed." },
+      { "speaker": "Ben", "line": "Are dogs hard work?" },
+      { "speaker": "Olga", "line": "Yes. You must walk them every day, even in the rain." },
+      { "speaker": "Ben", "line": "I want a dog, but I am busy." },
+      { "speaker": "Olga", "line": "Then start by helping at a shelter. You can see if you have time." }
+    ],
+    "task": "Запишите монолог на 90–120 секунд. Расскажите о любимом животном: почему оно вам нравится, есть ли у вас питомец, что важно знать перед тем, как его завести, и какая история с ним связана. Используйте не менее пяти фраз из списка.",
+    "minSeconds": 100
+  },
+  {
+    "slug": "music-in-my-life",
+    "title": "Music in My Life",
+    "titleRu": "Музыка в моей жизни",
+    "description": "Поговорите о музыке: что вы слушаете, когда и почему, и есть ли песня, связанная с важным воспоминанием.",
+    "level": "A2",
+    "category": "music",
+    "questions": [
+      "What kind of music do you like, and who is your favourite singer or band?",
+      "When do you usually listen to music?",
+      "Is there a song that reminds you of a special time?",
+      "Do you like the same music as your parents or friends?",
+      "Can you play a musical instrument, or would you like to learn?"
+    ],
+    "sampleAnswers": [
+      "I like pop music and some old rock. My favourite band is Coldplay because their songs are calm and strong at the same time. I have listened to them since I was fifteen.",
+      "I listen to music in the morning when I get ready and on the bus. In the evening I put on quiet music while I cook. I cannot work with music, though, because I start singing.",
+      "Yes, one song always reminds me of my school trip. We sang it on the bus for two hours. When I hear it now, I see the mountains and my friends.",
+      "My father and I like different music. He loves jazz, and I find it a bit slow. But we both like one old band, so we listen to it in the car.",
+      "I cannot play any instrument, but I would like to learn the guitar. I tried once, but my fingers hurt. Maybe I will start again with easy songs."
+    ],
+    "usefulPhrases": [
+      "I am really into ...",
+      "My favourite band is ...",
+      "I listen to music when ...",
+      "It reminds me of ...",
+      "It makes me feel ...",
+      "We have different tastes.",
+      "I would like to learn ...",
+      "I cannot play ...",
+      "Their songs are ...",
+      "Music helps me relax."
+    ],
+    "dialogue": [
+      { "speaker": "Mia", "line": "What music do you listen to?" },
+      { "speaker": "Alex", "line": "Mostly pop and old rock. My favourite band is Coldplay." },
+      { "speaker": "Mia", "line": "When do you listen?" },
+      { "speaker": "Alex", "line": "On the bus and when I cook. It helps me relax." },
+      { "speaker": "Mia", "line": "Is there a song that reminds you of something?" },
+      { "speaker": "Alex", "line": "Yes, one song from our school trip. We sang it for two hours." },
+      { "speaker": "Mia", "line": "That is a nice memory." },
+      { "speaker": "Alex", "line": "It is. Music is like a photo for your ears." }
+    ],
+    "task": "Запишите монолог на 90–120 секунд. Расскажите о музыке в вашей жизни: что вы слушаете, когда, какая песня связана с воспоминанием и хотели бы вы научиться играть. Используйте не менее пяти фраз из списка.",
+    "minSeconds": 100
+  },
+  {
+    "slug": "my-summer-holiday",
+    "title": "My Summer Holiday",
+    "titleRu": "Мои летние каникулы",
+    "description": "Расскажите о летнем отдыхе: где вы были, с кем, что делали и что запомнилось больше всего.",
+    "level": "A2",
+    "category": "holidays",
+    "questions": [
+      "Where did you go last summer, and who did you go with?",
+      "What did you do on a typical day there?",
+      "What was the best part of your holiday?",
+      "Did anything go wrong?",
+      "What are your plans for next summer?"
+    ],
+    "sampleAnswers": [
+      "Last summer I went to the sea with my family. We stayed in a small hotel near the beach for ten days. The weather was hot, but the water was cool and clean.",
+      "On a typical day we got up early and had breakfast outside. Then we swam, read and ate ice cream. In the evening we walked along the sea and looked at the boats.",
+      "The best part was swimming at sunrise. The sea was quiet, and there were only a few people. I felt free and very happy.",
+      "One day we missed the last bus back to the hotel. We walked for an hour and laughed a lot. It was not funny then, but now it is a good story.",
+      "Next summer I would like to go to the mountains with friends. I want to walk, cook outside and sleep in a tent. I also want to spend less money."
+    ],
+    "usefulPhrases": [
+      "Last summer I went to ...",
+      "We stayed in ...",
+      "The best part was ...",
+      "On a typical day we ...",
+      "Something went wrong when ...",
+      "It was not funny then, but ...",
+      "Next summer I would like to ...",
+      "I want to ...",
+      "It was a great holiday.",
+      "I will never forget ..."
+    ],
+    "dialogue": [
+      { "speaker": "Nina", "line": "How was your holiday?" },
+      { "speaker": "Paul", "line": "Great! We went to the sea for ten days." },
+      { "speaker": "Nina", "line": "What did you do there?" },
+      { "speaker": "Paul", "line": "We swam, read and ate a lot of ice cream." },
+      { "speaker": "Nina", "line": "Was the weather good?" },
+      { "speaker": "Paul", "line": "Yes, very hot. But one day we missed the last bus." },
+      { "speaker": "Nina", "line": "Oh no. What did you do?" },
+      { "speaker": "Paul", "line": "We walked an hour and laughed. Now it is a funny story." }
+    ],
+    "task": "Запишите монолог на 90–120 секунд. Расскажите о летнем отдыхе: где вы были, с кем, что делали, что было лучшим и что пошло не так. Добавьте планы на следующее лето. Используйте не менее пяти фраз из списка.",
+    "minSeconds": 110
+  },
+  {
+    "slug": "a-sport-i-like",
+    "title": "A Sport I Like",
+    "titleRu": "Спорт, который мне нравится",
+    "description": "Расскажите о виде спорта, который вам нравится: играете ли вы сами, смотрите ли соревнования и почему это интересно.",
+    "level": "A2",
+    "category": "sport",
+    "questions": [
+      "What sport do you like, and do you play it or watch it?",
+      "When and where did you start?",
+      "What do you need to play this sport?",
+      "Do you like watching sport on TV? Why or why not?",
+      "What sport would you like to try?"
+    ],
+    "sampleAnswers": [
+      "I like basketball, and I play it with my friends once a week. We are not very good, but we have fun. I also watch big games on TV.",
+      "I started at school when I was twelve. Our teacher made a team, and I joined because I was tall. At first I could not throw the ball well.",
+      "You need a ball, comfortable shoes and a court. For our games we also need five people. We play in the school gym or in the park.",
+      "I like watching the final games, but not every match. On TV the game looks slower, and I already know the result sometimes. I prefer playing.",
+      "I would like to try climbing. It looks difficult but exciting. You need strong arms and a good teacher, so I would start at a climbing wall."
+    ],
+    "usefulPhrases": [
+      "I play ... once a week.",
+      "I started when I was ...",
+      "You need ...",
+      "At first, I could not ...",
+      "I prefer playing to watching.",
+      "It looks difficult but exciting.",
+      "I would like to try ...",
+      "We have fun even when we lose.",
+      "My favourite team is ...",
+      "It is good exercise."
+    ],
+    "dialogue": [
+      { "speaker": "Sam", "line": "Do you play any sport?" },
+      { "speaker": "Rita", "line": "Basketball. We play once a week." },
+      { "speaker": "Sam", "line": "Are you good?" },
+      { "speaker": "Rita", "line": "Not really, but we have fun." },
+      { "speaker": "Sam", "line": "What do you need for it?" },
+      { "speaker": "Rita", "line": "A ball, good shoes and a court. And four other people." },
+      { "speaker": "Sam", "line": "Do you watch it on TV?" },
+      { "speaker": "Rita", "line": "Only the finals. I prefer playing." }
+    ],
+    "task": "Запишите монолог на 90–120 секунд. Расскажите о спорте, который вам нравится: играете вы или смотрите, когда начали, что нужно для игры и какой вид спорта хотели бы попробовать. Используйте не менее пяти фраз из списка.",
+    "minSeconds": 100
+  },
+  {
+    "slug": "food-around-the-world",
+    "title": "Food Around the World",
+    "titleRu": "Еда в разных странах",
+    "description": "Обсудите кухни мира: что вы пробовали, что понравилось, а что показалось необычным.",
+    "level": "A2",
+    "category": "food",
+    "questions": [
+      "What country's food do you like most, and why?",
+      "Have you tried food from another country? What was it like?",
+      "Is there any food you do not want to try?",
+      "What dish from your country would you offer a visitor?",
+      "Do you like trying new food, or do you prefer familiar dishes?"
+    ],
+    "sampleAnswers": [
+      "I like Italian food most because it is simple and tasty. I love pizza and pasta with fresh tomatoes. It also reminds me of a trip to Rome.",
+      "I tried Japanese food last year. I had sushi and miso soup, and I liked both. The fish was very fresh, and the soup was warm and salty.",
+      "I do not want to try very spicy food. My stomach cannot take it, and I do not enjoy the pain. I also do not eat insects.",
+      "I would offer borscht with sour cream and black bread. It is warm, colourful and very Russian. For dessert, I would give blini with honey.",
+      "I like trying new food when I travel, but at home I eat simple things. I am not a brave eater, but I am always ready for dessert."
+    ],
+    "usefulPhrases": [
+      "I love ... food because ...",
+      "It is simple and tasty.",
+      "I tried ... last year.",
+      "It was ...",
+      "I would offer ...",
+      "I do not want to try ...",
+      "It reminds me of ...",
+      "I am not a brave eater.",
+      "My favourite dish is ...",
+      "It tastes ..."
+    ],
+    "dialogue": [
+      { "speaker": "Olga", "line": "What food do you like most?" },
+      { "speaker": "Ben", "line": "Italian. Pizza and pasta are simple and tasty." },
+      { "speaker": "Olga", "line": "Have you tried food from Asia?" },
+      { "speaker": "Ben", "line": "Yes, sushi last year. I liked it." },
+      { "speaker": "Olga", "line": "Is there food you will not try?" },
+      { "speaker": "Ben", "line": "Very spicy food. My stomach cannot take it." },
+      { "speaker": "Olga", "line": "What would you offer a visitor from another country?" },
+      { "speaker": "Ben", "line": "Borscht with sour cream and black bread." }
+    ],
+    "task": "Запишите монолог на 90–120 секунд. Расскажите о еде разных стран: какая кухня вам нравится, что вы пробовали, что не хотите пробовать и какое блюдо из вашей страны вы бы предложили гостю. Используйте не менее пяти фраз из списка.",
+    "minSeconds": 110
+  },
+  {
+    "slug": "talking-online",
+    "title": "Talking Online",
+    "titleRu": "Общение онлайн",
+    "description": "Расскажите, как вы общаетесь в интернете: с кем, как часто и что в этом удобно, а что мешает.",
+    "level": "A2",
+    "category": "communication",
+    "questions": [
+      "Who do you talk to online most often?",
+      "Which apps do you use for messages, and why?",
+      "How is online talking different from talking face to face?",
+      "Have you ever had a misunderstanding in a message?",
+      "How much time do you spend online every day?"
+    ],
+    "sampleAnswers": [
+      "I talk to my friends online most often. We live in different cities, so messages are the easiest way. I also call my grandmother every Sunday.",
+      "I use WhatsApp for friends and Telegram for news and groups. WhatsApp is simple, and everybody has it. Telegram is good for long texts and photos.",
+      "Online talking is faster, and you can answer later. But you cannot see the person's face, so jokes can sound serious. Face to face feels warmer.",
+      "Yes, once I wrote a short answer without a smile, and my friend thought I was angry. I explained it later, and we laughed. Now I use more emojis.",
+      "I spend about three hours online every day, maybe more at weekends. A lot of it is messages and videos. I am trying to put my phone away at dinner."
+    ],
+    "usefulPhrases": [
+      "I talk to ... online.",
+      "I use ... for ...",
+      "It is the easiest way to ...",
+      "You can answer later.",
+      "Face to face is ...",
+      "Once, I ...",
+      "It sounded ...",
+      "Now I ...",
+      "I spend about ... online.",
+      "I am trying to ..."
+    ],
+    "dialogue": [
+      { "speaker": "Kate", "line": "How do you talk to your friends?" },
+      { "speaker": "Omar", "line": "Mostly online. We live in different cities." },
+      { "speaker": "Kate", "line": "Which app do you use?" },
+      { "speaker": "Omar", "line": "WhatsApp for friends and Telegram for groups." },
+      { "speaker": "Kate", "line": "Is it the same as talking face to face?" },
+      { "speaker": "Omar", "line": "Not really. You cannot see the face, so jokes can sound serious." },
+      { "speaker": "Kate", "line": "Has that happened to you?" },
+      { "speaker": "Omar", "line": "Yes, once my short answer made my friend think I was angry." }
+    ],
+    "task": "Запишите монолог на 90–120 секунд. Расскажите, как вы общаетесь онлайн: с кем, в каких приложениях, чем это отличается от живого общения и случались ли недоразумения. Используйте не менее пяти фраз из списка.",
+    "minSeconds": 110
+  },
+  {
+    "slug": "my-neighbours",
+    "title": "My Neighbours",
+    "titleRu": "Мои соседи",
+    "description": "Опишите соседей: кто они, как вы общаетесь и что делает добрососедство приятным.",
+    "level": "A2",
+    "category": "community",
+    "questions": [
+      "Who are your neighbours, and how long have you lived near them?",
+      "Do you talk to your neighbours often? About what?",
+      "What makes a good neighbour?",
+      "Have you ever had a problem with a neighbour?",
+      "How could neighbours help each other more?"
+    ],
+    "sampleAnswers": [
+      "My neighbours are an old couple from the flat next door. They have lived here for thirty years, and I have known them for five. They always say hello and ask about my family.",
+      "We talk in the lift or near the door, usually about the weather or the garden. Sometimes they give us apples from their country house. We are friendly, but we are not close friends.",
+      "A good neighbour is quiet at night and says hello in the morning. They do not take your parking space or play loud music. Small things matter most.",
+      "Once the neighbours above us had a party until three in the morning. I could not sleep, so I went up and asked them to be quieter. They said sorry and stopped.",
+      "Neighbours could help old people with shopping or carry heavy bags. We could also make a small garden together. A few friendly words can change a whole building."
+    ],
+    "usefulPhrases": [
+      "My neighbours are ...",
+      "They have lived here for ...",
+      "We usually talk about ...",
+      "A good neighbour is ...",
+      "Once, ...",
+      "They said sorry and ...",
+      "Small things matter most.",
+      "We are friendly, but ...",
+      "Neighbours could ...",
+      "It is nice to have good neighbours."
+    ],
+    "dialogue": [
+      { "speaker": "Dan", "line": "Do you know your neighbours?" },
+      { "speaker": "Sara", "line": "Yes, an old couple next door." },
+      { "speaker": "Dan", "line": "Do you talk often?" },
+      { "speaker": "Sara", "line": "In the lift, mostly about the weather. They give us apples." },
+      { "speaker": "Dan", "line": "Have you had any problems?" },
+      { "speaker": "Sara", "line": "Once, a party above us until three. I asked them to stop." },
+      { "speaker": "Dan", "line": "Did they?" },
+      { "speaker": "Sara", "line": "Yes, they said sorry. Now they invite me to their parties!" }
+    ],
+    "task": "Запишите монолог на 90–120 секунд. Расскажите о соседях: кто они, как часто вы общаетесь, что делает соседа хорошим и была ли у вас какая-то история. Используйте не менее пяти фраз из списка.",
+    "minSeconds": 100
+  },
+  {
+    "slug": "getting-around-the-city",
+    "title": "Getting Around the City",
+    "titleRu": "Как добраться по городу",
+    "description": "Расскажите, как вы передвигаетесь по городу: чем пользуетесь, сколько это занимает и что было бы удобнее.",
+    "level": "A2",
+    "category": "transport",
+    "questions": [
+      "How do you usually get around your city?",
+      "How long does it take you to get to work or school?",
+      "Do you prefer the bus, the metro or a car? Why?",
+      "What is the traffic like in your city?",
+      "What would make transport in your city better?"
+    ],
+    "sampleAnswers": [
+      "I usually walk or take the metro. My work is near a metro station, so it is fast. On rainy days I take the bus.",
+      "It takes me about forty minutes from door to door. Ten minutes on foot, twenty on the metro and ten more to walk. I listen to music on the way.",
+      "I prefer the metro because it is fast and never late. The bus is cheaper, but it can be slow in traffic. A car is comfortable, but parking is hard.",
+      "The traffic is very heavy in the morning and after six. The centre is often full of cars. On Fridays it is better to walk.",
+      "The city needs more bike lanes and cheaper tickets. It would also help to have more buses in the evening. Then people would leave their cars at home."
+    ],
+    "usefulPhrases": [
+      "I usually get around by ...",
+      "It takes me about ...",
+      "I prefer ... because ...",
+      "It is fast and never late.",
+      "The traffic is heavy.",
+      "On rainy days I ...",
+      "It would help to ...",
+      "From door to door ...",
+      "It is cheaper, but ...",
+      "The best way to travel is ..."
+    ],
+    "dialogue": [
+      { "speaker": "Igor", "line": "How do you get to work?" },
+      { "speaker": "Mia", "line": "By metro. It takes about forty minutes." },
+      { "speaker": "Igor", "line": "Why not the bus?" },
+      { "speaker": "Mia", "line": "The bus is slow in traffic. The metro is never late." },
+      { "speaker": "Igor", "line": "Is the traffic bad in the morning?" },
+      { "speaker": "Mia", "line": "Very. The centre is full of cars after six." },
+      { "speaker": "Igor", "line": "What would make it better?" },
+      { "speaker": "Mia", "line": "More bike lanes and cheaper tickets." }
+    ],
+    "task": "Запишите монолог на 90–120 секунд. Расскажите, как вы добираетесь по городу: каким транспортом пользуетесь, сколько времени это занимает, какие есть проблемы и что нужно улучшить. Используйте не менее пяти фраз из списка.",
+    "minSeconds": 100
+  },
+  {
+    "slug": "the-job-i-would-love",
+    "title": "The Job I Would Love",
+    "titleRu": "Работа, о которой я мечтаю",
+    "description": "Опишите работу, о которой мечтаете: чем бы вы хотели заниматься, какие качества нужны и что для вас важно.",
+    "level": "A2",
+    "category": "work",
+    "questions": [
+      "What is your dream job, and why?",
+      "What would you do on a typical day in this job?",
+      "What skills or qualities do you need for it?",
+      "Would you like to work alone or with people?",
+      "What is more important for you: money, interest or free time?"
+    ],
+    "sampleAnswers": [
+      "My dream job is to be a travel photographer. I love taking photos and seeing new places. I would like to work outside and meet different people.",
+      "On a typical day I would get up early and go to a beautiful place. I would take photos, talk to local people and edit pictures in the evening. Every day would be different.",
+      "You need a good camera, patience and an eye for beauty. You also need to be friendly and ready to travel a lot. It is not an easy job.",
+      "I would like to work alone most of the time, but sometimes with a team. I enjoy quiet work, but I also like talking to people. A mix of both is perfect.",
+      "For me, interest is the most important. Money is necessary, but a boring job makes me tired. Free time is also nice, but I can work hard if I love what I do."
+    ],
+    "usefulPhrases": [
+      "My dream job is ...",
+      "I would like to ...",
+      "On a typical day I would ...",
+      "You need ...",
+      "It is not an easy job.",
+      "I enjoy ...",
+      "For me, ... is the most important.",
+      "I would like to work with ...",
+      "Every day would be different.",
+      "I am good at ..."
+    ],
+    "dialogue": [
+      { "speaker": "Paul", "line": "What is your dream job?" },
+      { "speaker": "Nina", "line": "A travel photographer." },
+      { "speaker": "Paul", "line": "What would you do on a typical day?" },
+      { "speaker": "Nina", "line": "Get up early, take photos and talk to local people." },
+      { "speaker": "Paul", "line": "What do you need for it?" },
+      { "speaker": "Nina", "line": "A good camera, patience and an eye for beauty." },
+      { "speaker": "Paul", "line": "Would you work alone?" },
+      { "speaker": "Nina", "line": "Mostly alone, but sometimes with a team." }
+    ],
+    "task": "Запишите монолог на 90–120 секунд. Опишите работу мечты: чем бы вы занимались, как выглядел бы ваш день, какие качества нужны и что для вас важнее — деньги, интерес или свободное время. Используйте не менее пяти фраз из списка.",
+    "minSeconds": 110
+  },
+  {
+    "slug": "a-book-i-like",
+    "title": "A Book I Like",
+    "titleRu": "Книга, которая мне нравится",
+    "description": "Расскажите о книге, которая вам понравилась: о чём она, кто герои и почему вы её советуете.",
+    "level": "A2",
+    "category": "books",
+    "questions": [
+      "What is your favourite book, and who wrote it?",
+      "What is the book about?",
+      "Who is your favourite character, and why?",
+      "When and where do you usually read?",
+      "Would you recommend this book? To whom?"
+    ],
+    "sampleAnswers": [
+      "My favourite book is The Little Prince by Antoine de Saint-Exupéry. I read it first at school, and I still read it sometimes. It is short, but it says a lot.",
+      "It is about a pilot who meets a small prince from another planet. The prince tells stories about his journey and the people he met. The book is simple but deep.",
+      "My favourite character is the fox. He teaches the prince that you are responsible for the people you love. His words are quiet but very strong.",
+      "I usually read in bed before sleeping, or on the bus. I like paper books more than screens. A paper book helps me slow down.",
+      "Yes, I recommend it to everyone, children and adults. It is easy to read but gives you something to think about. I think it is a book for life."
+    ],
+    "usefulPhrases": [
+      "My favourite book is ...",
+      "It is about ...",
+      "The main character is ...",
+      "It is simple but deep.",
+      "I read it first at school.",
+      "I usually read ...",
+      "I recommend it to ...",
+      "It gives you something to think about.",
+      "It is easy to read.",
+      "I could not put it down."
+    ],
+    "dialogue": [
+      { "speaker": "Lena", "line": "What are you reading?" },
+      { "speaker": "Tom", "line": "The Little Prince. It is my favourite book." },
+      { "speaker": "Lena", "line": "What is it about?" },
+      { "speaker": "Tom", "line": "A pilot meets a small prince from another planet." },
+      { "speaker": "Lena", "line": "Is it for children?" },
+      { "speaker": "Tom", "line": "Children can read it, but adults understand more." },
+      { "speaker": "Lena", "line": "Who is your favourite character?" },
+      { "speaker": "Tom", "line": "The fox. He teaches the prince about love and responsibility." }
+    ],
+    "task": "Запишите монолог на 90–120 секунд. Расскажите о книге, которая вам нравится: кто её написал, о чём она, кто ваш любимый герой и кому вы её порекомендуете. Используйте не менее пяти фраз из списка.",
+    "minSeconds": 100
+  },
+  {
+    "slug": "my-free-time",
+    "title": "My Free Time",
+    "titleRu": "Моё свободное время",
+    "description": "Поговорите о свободном времени: когда оно бывает, чем вы занимаетесь и чего вам не хватает.",
+    "level": "A2",
+    "category": "free-time",
+    "questions": [
+      "When do you usually have free time?",
+      "What do you like doing most in your free time?",
+      "Do you prefer quiet activities or active ones?",
+      "Do you spend your free time alone or with other people?",
+      "If you had one extra free day every week, what would you do?"
+    ],
+    "sampleAnswers": [
+      "I usually have free time in the evening after eight and on Sunday. Saturday is busy because I help my parents and do the shopping. My free time is short but I enjoy it.",
+      "I like reading and walking in the park most. I also watch films with my sister. I do not need much money to have a good time.",
+      "It depends on my mood. After work I want quiet activities like reading or music. At weekends I prefer walking or meeting friends.",
+      "Mostly alone, because my friends are busy. But I meet my best friend every other week. We walk, drink coffee and talk for hours.",
+      "If I had one more free day, I would sleep late and cook a big breakfast. Then I would go somewhere outside the city. I would also turn off my phone for the whole day."
+    ],
+    "usefulPhrases": [
+      "In my free time I usually ...",
+      "I like ... most.",
+      "It depends on my mood.",
+      "After work I want ...",
+      "At weekends I prefer ...",
+      "I meet my friends every ...",
+      "If I had more time, I would ...",
+      "I do not need much money to ...",
+      "I enjoy ...",
+      "I would turn off my phone."
+    ],
+    "dialogue": [
+      { "speaker": "Rita", "line": "What do you do in your free time?" },
+      { "speaker": "Ben", "line": "I read and walk in the park. Sometimes I watch films." },
+      { "speaker": "Rita", "line": "Quiet or active?" },
+      { "speaker": "Ben", "line": "It depends on my mood. After work I want quiet things." },
+      { "speaker": "Rita", "line": "Do you spend it alone?" },
+      { "speaker": "Ben", "line": "Mostly alone. But I meet my best friend every other week." },
+      { "speaker": "Rita", "line": "What would you do with an extra day?" },
+      { "speaker": "Ben", "line": "Sleep late, cook breakfast and go outside the city." }
+    ],
+    "task": "Запишите монолог на 90–120 секунд. Расскажите о свободном времени: когда оно у вас бывает, чем вы любите заниматься, предпочитаете тихий отдых или активный и что бы вы сделали с дополнительным выходным. Используйте не менее пяти фраз из списка.",
+    "minSeconds": 100
+  },
+  {
+    "slug": "an-important-object",
+    "title": "An Important Object",
+    "titleRu": "Важная для меня вещь",
+    "description": "Опишите дорогую вам вещь: как она появилась, как выглядит и почему вы её бережёте.",
+    "level": "A2",
+    "category": "memories",
+    "questions": [
+      "What object is important to you, and where did you get it?",
+      "What does it look like?",
+      "Why is it special for you?",
+      "Do you use it every day, or do you keep it somewhere safe?",
+      "Is there an object you would like to keep forever?"
+    ],
+    "sampleAnswers": [
+      "An important object for me is my father's old watch. He gave it to me when I finished school. It is not expensive, but it is very special.",
+      "It is a small silver watch with a black strap. The glass has a small scratch, and the strap is a little old. It still works well, and I wear it on important days.",
+      "It is special because my father wore it for twenty years. When I look at it, I remember his hands and his quiet voice. It feels like a part of him.",
+      "I do not wear it every day because I am afraid of losing it. I keep it in a small box near my bed. On exam days or big meetings, I put it on.",
+      "I would like to keep my grandmother's old recipe book forever. It is full of her notes and small mistakes. No phone can replace it."
+    ],
+    "usefulPhrases": [
+      "An important object for me is ...",
+      "He gave it to me when ...",
+      "It is not expensive, but ...",
+      "It looks like ...",
+      "It is special because ...",
+      "I keep it in ...",
+      "I wear it on ...",
+      "It reminds me of ...",
+      "I would like to keep ...",
+      "No phone can replace it."
+    ],
+    "dialogue": [
+      { "speaker": "Olga", "line": "What is that watch?" },
+      { "speaker": "Sam", "line": "It was my father's. He gave it to me when I finished school." },
+      { "speaker": "Olga", "line": "It looks old." },
+      { "speaker": "Sam", "line": "Yes, it has a scratch and an old strap. But it still works." },
+      { "speaker": "Olga", "line": "Do you wear it every day?" },
+      { "speaker": "Sam", "line": "No, I keep it in a box. I wear it on important days." },
+      { "speaker": "Olga", "line": "It must mean a lot to you." },
+      { "speaker": "Sam", "line": "It does. It reminds me of him." }
+    ],
+    "task": "Запишите монолог на 90–120 секунд. Опишите важную для вас вещь: откуда она, как выглядит, почему дорога вам и где вы её храните. Используйте не менее пяти фраз из списка.",
+    "minSeconds": 100
+  },
+  {
+    "slug": "a-small-act-of-kindness",
+    "title": "A Small Act of Kindness",
+    "titleRu": "Маленькое доброе дело",
+    "description": "Расскажите о добром поступке: что произошло, кто помог и как это изменило ваш день.",
+    "level": "A2",
+    "category": "values",
+    "questions": [
+      "When did someone do something kind for you?",
+      "What did you do to say thank you?",
+      "Have you helped a stranger recently?",
+      "Why do small acts of kindness matter?",
+      "What kind act could you do this week?"
+    ],
+    "sampleAnswers": [
+      "Last winter I forgot my wallet at home and could not pay for the bus. A woman next to me paid for my ticket. I did not know her, and she did not ask for anything.",
+      "I thanked her many times and asked for her phone number. She said it was nothing. I still remember her face and her warm smile.",
+      "Yes, last week I helped an old man carry his bags to the fifth floor. He lived alone and was very tired. We talked for a few minutes, and he told me about his garden.",
+      "Small acts matter because they make people feel seen. A kind word can change a bad day. We do not need money to be kind.",
+      "This week I want to write a real letter to my old teacher. I also want to buy coffee for the person behind me. Small things are easy, but they stay in the memory."
+    ],
+    "usefulPhrases": [
+      "Last winter I ...",
+      "A woman next to me ...",
+      "I thanked her many times.",
+      "She said it was nothing.",
+      "I still remember ...",
+      "Small acts matter because ...",
+      "A kind word can ...",
+      "We do not need money to ...",
+      "This week I want to ...",
+      "It made my day."
+    ],
+    "dialogue": [
+      { "speaker": "Nina", "line": "You look happy. What happened?" },
+      { "speaker": "Paul", "line": "A stranger paid for my bus ticket today." },
+      { "speaker": "Nina", "line": "Really? Why?" },
+      { "speaker": "Paul", "line": "I forgot my wallet. She just smiled and paid." },
+      { "speaker": "Nina", "line": "Did you thank her?" },
+      { "speaker": "Paul", "line": "Many times. She said it was nothing." },
+      { "speaker": "Nina", "line": "That is lovely." },
+      { "speaker": "Paul", "line": "It made my whole day. I want to do something kind this week too." }
+    ],
+    "task": "Запишите монолог на 90–120 секунд. Расскажите о добром поступке: что случилось, кто помог, как вы отреагировали и почему такие мелочи важны. Добавьте, что доброго вы хотите сделать на этой неделе. Используйте не менее пяти фраз из списка.",
+    "minSeconds": 110
+  },
+  {
+    "slug": "being-a-good-guest",
+    "title": "Being a Good Guest",
+    "titleRu": "В гостях: как быть хорошим гостем",
+    "description": "Обсудите правила поведения в гостях: что принести, как себя вести и что делает визит приятным для всех.",
+    "level": "A2",
+    "category": "manners",
+    "questions": [
+      "When did you last visit someone's home?",
+      "What do you usually bring when you are invited?",
+      "What are the most important rules for a guest?",
+      "Have you ever been an uncomfortable guest?",
+      "What makes a good host?"
+    ],
+    "sampleAnswers": [
+      "Last month I visited my friend's new flat. She invited four of us for dinner. We brought flowers, juice and a cake.",
+      "I usually bring something small: flowers, sweets or a bottle of juice. I do not bring a big gift because it can make people feel uncomfortable. A card is always nice.",
+      "A good guest comes on time and does not stay too long. You should offer to help and say thank you. Also, do not look into every room without asking.",
+      "Yes, once I stayed at a friend's house and forgot to ask about her cat. I am allergic, and I felt bad all evening. Now I always ask before I visit.",
+      "A good host makes people feel relaxed. They do not worry about perfect food or a clean flat. They give you tea, listen and let you feel at home."
+    ],
+    "usefulPhrases": [
+      "Last month I visited ...",
+      "I usually bring ...",
+      "A good guest ...",
+      "You should ...",
+      "Do not ...",
+      "It can make people feel ...",
+      "Once, I ...",
+      "A good host ...",
+      "Feel at home.",
+      "Thank you for having me."
+    ],
+    "dialogue": [
+      { "speaker": "Kate", "line": "Are you ready for dinner at Anna's?" },
+      { "speaker": "Omar", "line": "Yes, I have flowers and a cake." },
+      { "speaker": "Kate", "line": "Perfect. What time are we going?" },
+      { "speaker": "Omar", "line": "Seven. We should not be late." },
+      { "speaker": "Kate", "line": "What is the most important rule for a guest?" },
+      { "speaker": "Omar", "line": "Come on time, offer to help and do not stay too long." },
+      { "speaker": "Kate", "line": "And do not look into every room!" },
+      { "speaker": "Omar", "line": "Exactly. I learned that the hard way." }
+    ],
+    "task": "Запишите монолог на 90–120 секунд. Расскажите о правилах хорошего гостя: что принести, как себя вести, чего не делать и каким должен быть хороший хозяин. Приведите пример из жизни. Используйте не менее пяти фраз из списка.",
+    "minSeconds": 100
+  },
+  {
+    "slug": "a-funny-thing-that-happened",
+    "title": "A Funny Thing That Happened",
+    "titleRu": "Забавный случай",
+    "description": "Расскажите забавную историю из жизни: что случилось, кто был рядом и почему вы вспоминаете это с улыбкой.",
+    "level": "A2",
+    "category": "stories",
+    "questions": [
+      "What is the funniest thing that has happened to you recently?",
+      "Where were you, and who was with you?",
+      "What exactly happened?",
+      "How did people around you react?",
+      "Do you often laugh at yourself?"
+    ],
+    "sampleAnswers": [
+      "The funniest thing happened last month at the supermarket. I was tired after work and took the wrong shopping basket. It belonged to an old man with a very serious face.",
+      "I was alone, but there were many people around. I did not notice the mistake until I saw bread and cat food in my basket. I do not even have a cat.",
+      "I ran after the man to give him his basket back. He looked at me, then at the cat food, and suddenly laughed. He said the cat food was for his neighbour's cat.",
+      "People around us smiled, and a woman at the till laughed too. I felt a little silly, but the man was very kind. We laughed together and said goodbye.",
+      "Yes, I try to laugh at myself. Life is too short to be serious all the time. A funny story is often the best part of the day."
+    ],
+    "usefulPhrases": [
+      "The funniest thing happened ...",
+      "I was tired and ...",
+      "I did not notice until ...",
+      "I ran after ...",
+      "He looked at me and ...",
+      "People around us ...",
+      "I felt a little silly.",
+      "We laughed together.",
+      "Life is too short to ...",
+      "I try to laugh at myself."
+    ],
+    "dialogue": [
+      { "speaker": "Mia", "line": "Why are you smiling?" },
+      { "speaker": "Alex", "line": "I remembered something funny." },
+      { "speaker": "Mia", "line": "Tell me!" },
+      { "speaker": "Alex", "line": "Last month I took the wrong basket at the supermarket." },
+      { "speaker": "Mia", "line": "How did you notice?" },
+      { "speaker": "Alex", "line": "There was cat food in it. I do not have a cat." },
+      { "speaker": "Mia", "line": "Oh no! What did you do?" },
+      { "speaker": "Alex", "line": "I ran after the man. He laughed, and we laughed together." }
+    ],
+    "task": "Запишите монолог на 90–120 секунд. Расскажите забавную историю: где вы были, что случилось, как отреагировали люди и почему вы вспоминаете это с улыбкой. Используйте не менее пяти фраз из списка.",
+    "minSeconds": 110
+  },
+  {
+    "slug": "my-favourite-photo",
+    "title": "My Favourite Photo",
+    "titleRu": "Моя любимая фотография",
+    "description": "Опишите любимую фотографию: кто и что на ней, когда она сделана и какие чувства вызывает.",
+    "level": "A2",
+    "category": "memories",
+    "questions": [
+      "What is your favourite photo, and where is it?",
+      "Who and what can you see in the photo?",
+      "When and where was it taken?",
+      "Why do you like it so much?",
+      "Do you print photos, or do you keep them on your phone?"
+    ],
+    "sampleAnswers": [
+      "My favourite photo is on my desk, in a small wooden frame. It is a picture of my family at the sea. I look at it every morning.",
+      "In the photo I can see my parents, my sister and me. We are standing near the water in funny hats. My father is laughing, and my mother is trying to hold her hat.",
+      "It was taken six years ago during our summer holiday. We were in a small town by the sea. The weather was windy, and the photo is a little blurred.",
+      "I like it because everyone looks happy and natural. Nobody is posing. It reminds me of a simple, joyful day.",
+      "I print a few photos every year and put them on the wall. Most photos stay on my phone, but the important ones I want to touch. Paper photos feel warmer."
+    ],
+    "usefulPhrases": [
+      "My favourite photo is ...",
+      "In the photo I can see ...",
+      "It was taken ... years ago.",
+      "The weather was ...",
+      "I like it because ...",
+      "It reminds me of ...",
+      "Everyone looks happy.",
+      "Nobody is posing.",
+      "I print ... every year.",
+      "It makes me smile."
+    ],
+    "dialogue": [
+      { "speaker": "Ben", "line": "Is that your family in the photo?" },
+      { "speaker": "Olga", "line": "Yes, at the sea. It is my favourite photo." },
+      { "speaker": "Ben", "line": "When was it taken?" },
+      { "speaker": "Olga", "line": "Six years ago. It was windy, and the photo is a little blurred." },
+      { "speaker": "Ben", "line": "But everyone looks happy." },
+      { "speaker": "Olga", "line": "That is why I love it. Nobody is posing." },
+      { "speaker": "Ben", "line": "Do you print many photos?" },
+      { "speaker": "Olga", "line": "Only a few. The important ones go on the wall." }
+    ],
+    "task": "Запишите монолог на 90–120 секунд. Опишите любимую фотографию: кто на ней, где и когда она сделана, почему вам дорога и храните ли вы снимки на бумаге или в телефоне. Используйте не менее пяти фраз из списка.",
+    "minSeconds": 100
+  },
+  {
+    "slug": "a-difficult-decision",
+    "title": "A Difficult Decision",
+    "titleRu": "Трудное решение",
+    "description": "Расскажите о трудном выборе: в чём была дилемма, как вы принимали решение и что поняли после.",
+    "level": "B1",
+    "category": "decisions",
+    "questions": [
+      "What was the most difficult decision you have ever made?",
+      "What options did you have, and what were the pros and cons of each?",
+      "Who or what helped you decide?",
+      "How did you feel after making the decision?",
+      "What did you learn from that experience?"
+    ],
+    "sampleAnswers": [
+      "The most difficult decision I have ever made was whether to leave my stable job and go back to university. I had a good salary and friendly colleagues, but I felt stuck. I spent almost a year thinking about it.",
+      "On the one hand, staying meant security and a comfortable routine. On the other hand, studying could open new doors and give me the career I really wanted. The main risk was money: I would have to live on a small budget.",
+      "I talked to my parents and a friend who had changed careers. They did not tell me what to do, but they asked good questions. In the end, I made a list of my fears and realised most of them were about other people's opinions.",
+      "At first I felt relieved, but a week later I was terrified. I kept asking myself if I had made a mistake. After the first month, though, I knew it was the right choice for me.",
+      "I learned that a hard decision is rarely between good and bad. It is usually between two good things. What I mean is, you have to choose which value matters more to you right now."
+    ],
+    "usefulPhrases": [
+      "On the one hand ... on the other hand ...",
+      "It depends on what you value more.",
+      "What I mean is ...",
+      "I'd rather make a mistake than do nothing.",
+      "I was in two minds about it.",
+      "I weighed the pros and cons.",
+      "In the end, I decided to ...",
+      "It was a risky move, but ...",
+      "I have no regrets.",
+      "Looking back, ..."
+    ],
+    "dialogue": [
+      { "speaker": "Anna", "line": "You changed jobs last year, didn't you?" },
+      { "speaker": "Mark", "line": "Yes, and it was the hardest decision of my life." },
+      { "speaker": "Anna", "line": "What made it so difficult?" },
+      { "speaker": "Mark", "line": "On the one hand, I had security. On the other hand, I was unhappy." },
+      { "speaker": "Anna", "line": "How did you decide?" },
+      { "speaker": "Mark", "line": "I weighed the pros and cons and talked to a friend." },
+      { "speaker": "Anna", "line": "Were you scared?" },
+      { "speaker": "Mark", "line": "Terrified. But looking back, I have no regrets." },
+      { "speaker": "Anna", "line": "That is brave." },
+      { "speaker": "Mark", "line": "Or stubborn. Sometimes it is the same thing." }
+    ],
+    "task": "Запишите монолог на 120–180 секунд. Расскажите о трудном решении: в чём была дилемма, какие варианты вы рассматривали, что помогло выбрать и что вы поняли. Используйте не менее шести фраз из списка, включая On the one hand... и What I mean is...",
+    "minSeconds": 150
+  },
+  {
+    "slug": "success-and-failure",
+    "title": "Success and Failure",
+    "titleRu": "Успех и неудача",
+    "description": "Порассуждайте об успехе и неудаче: как вы их определяете, чему они учат и что важнее — результат или путь.",
+    "level": "B1",
+    "category": "success",
+    "questions": [
+      "How do you personally define success?",
+      "Can you think of a failure that later helped you?",
+      "Do you agree that failure is the best teacher?",
+      "How do people in your culture talk about success?",
+      "What would you tell a young person who is afraid of failing?"
+    ],
+    "sampleAnswers": [
+      "For me, success is not only money or a big title. It is the feeling that I am doing something useful and growing. I also count good relationships as a kind of success.",
+      "I failed my driving test twice. The first time I cried, and the second time I was angry. Looking back, those failures made me practise more and become a calmer driver.",
+      "I partly agree. Failure teaches you what does not work, but only if you analyse it. Some people fail and learn nothing because they blame everyone else. The lesson is in the reflection.",
+      "In my culture, people often show success through jobs, cars and holidays. On the one hand, this motivates people. On the other hand, it makes many feel that they are not good enough.",
+      "I would say that failure is data, not identity. It tells you what to change, not who you are. I'd rather try and fail than spend my life wondering what could have happened."
+    ],
+    "usefulPhrases": [
+      "For me, success is ...",
+      "I partly agree ...",
+      "On the one hand ... on the other hand ...",
+      "It depends on how you see it.",
+      "What I mean is ...",
+      "I'd rather try and fail than ...",
+      "Looking back, ...",
+      "It taught me that ...",
+      "Failure is data, not identity.",
+      "Success is not only about money."
+    ],
+    "dialogue": [
+      { "speaker": "Sara", "line": "Do you think failure is a good teacher?" },
+      { "speaker": "Dan", "line": "Yes, but only if you reflect on it." },
+      { "speaker": "Sara", "line": "Have you failed at something important?" },
+      { "speaker": "Dan", "line": "I failed my driving test twice. It made me calmer." },
+      { "speaker": "Sara", "line": "Did you feel like a failure?" },
+      { "speaker": "Dan", "line": "At first, yes. Then I realised it was just a skill I had not mastered." },
+      { "speaker": "Sara", "line": "How do you define success now?" },
+      { "speaker": "Dan", "line": "Doing something useful and growing, not just earning more." },
+      { "speaker": "Sara", "line": "That is a healthy way to see it." },
+      { "speaker": "Dan", "line": "It took me years to learn that." }
+    ],
+    "task": "Запишите монолог на 120–180 секунд. Порассуждайте об успехе и неудаче: как вы их определяете, какой опыт неудачи вас чему-то научил и что бы вы сказали человеку, который боится провала. Используйте не менее шести фраз из списка.",
+    "minSeconds": 150
+  },
+  {
+    "slug": "money-and-values",
+    "title": "Money and Values",
+    "titleRu": "Деньги и ценности",
+    "description": "Обсудите, как деньги связаны с ценностями: на что вы тратите, от чего отказываетесь и что для вас важнее богатства.",
+    "level": "B1",
+    "category": "money",
+    "questions": [
+      "What role does money play in your life?",
+      "What do you spend money on without regret?",
+      "Have you ever chosen less money for a better life? Would you?",
+      "How do your values affect the way you spend?",
+      "What is more important: earning more or needing less?"
+    ],
+    "sampleAnswers": [
+      "Money is a tool for me, not a goal. I need it for security, for my family and for small pleasures. When I have enough, I stop thinking about it, which is a luxury in itself.",
+      "I spend without regret on books, good food and time with friends. I also pay for courses because they make me better. I do not care much about brands or new phones.",
+      "Yes, I once chose a lower-paid job with fewer hours. I had more time for my daughter and my health. It was a difficult year financially, but I would do it again.",
+      "My values show up in small choices. I buy second-hand clothes, I cook at home and I do not replace things that still work. What I mean is, I try to spend on what I value, not on what I am told to want.",
+      "In my opinion, needing less is more powerful than earning more. It depends on your situation, of course. But if you can be happy with enough, you are free from a lot of pressure."
+    ],
+    "usefulPhrases": [
+      "Money is a tool, not a goal.",
+      "I spend without regret on ...",
+      "It depends on your situation.",
+      "What I mean is ...",
+      "On the one hand ... on the other hand ...",
+      "I'd rather have time than money.",
+      "I try to spend on what I value.",
+      "It was difficult, but I would do it again.",
+      "Enough is enough.",
+      "Values show up in small choices."
+    ],
+    "dialogue": [
+      { "speaker": "Mia", "line": "Would you take a lower salary for more free time?" },
+      { "speaker": "Alex", "line": "I already did. I chose fewer hours when my daughter was small." },
+      { "speaker": "Mia", "line": "Was it hard?" },
+      { "speaker": "Alex", "line": "Financially, yes. But I have never regretted it." },
+      { "speaker": "Mia", "line": "What do you spend on without regret?" },
+      { "speaker": "Alex", "line": "Books, good food and time with friends." },
+      { "speaker": "Mia", "line": "And what do you save on?" },
+      { "speaker": "Alex", "line": "Clothes and phones. I use things until they break." },
+      { "speaker": "Mia", "line": "So money is a tool for you." },
+      { "speaker": "Alex", "line": "Exactly. A tool, not a goal." }
+    ],
+    "task": "Запишите монолог на 120–180 секунд. Порассуждайте о деньгах и ценностях: какую роль деньги играют в вашей жизни, на что вы тратите без сожаления, от чего отказываетесь и что важнее — больше зарабатывать или меньше нужно. Используйте не менее шести фраз из списка.",
+    "minSeconds": 150
+  },
+  {
+    "slug": "life-on-social-media",
+    "title": "Life on Social Media",
+    "titleRu": "Жизнь в социальных сетях",
+    "description": "Порассуждайте о соцсетях: как вы их используете, что они дают и чем могут вредить.",
+    "level": "B1",
+    "category": "social-media",
+    "questions": [
+      "How much time do you spend on social media, and what for?",
+      "What are the positive sides of social media in your opinion?",
+      "What worries you about it?",
+      "Has social media changed the way you communicate?",
+      "What rules would you give to a teenager who is starting to use it?"
+    ],
+    "sampleAnswers": [
+      "I spend about an hour a day on social media, mostly on Instagram and Telegram. I use it to keep in touch with friends and to follow a few photographers. I try not to open it in the morning.",
+      "The positive side is connection. I live far from my family, and social media makes distance feel smaller. I also learn a lot from people who share their experience and skills.",
+      "What worries me is comparison. People show only the best moments, and it is easy to feel that your life is boring. I also dislike how quickly time disappears when I scroll.",
+      "Yes, it has changed things. We send short messages instead of calling, and we know what friends are doing without asking. On the one hand, it is convenient. On the other hand, conversations can feel shallow.",
+      "I would say: do not use it before you are fourteen, and never scroll before bed. Follow people who teach you something, not people who make you feel small. And remember that likes are not love."
+    ],
+    "usefulPhrases": [
+      "In my opinion, ...",
+      "On the one hand ... on the other hand ...",
+      "What worries me is ...",
+      "What I mean is ...",
+      "It depends on how you use it.",
+      "I'd rather talk face to face.",
+      "It makes distance feel smaller.",
+      "It is easy to ...",
+      "I try not to ...",
+      "Likes are not love."
+    ],
+    "dialogue": [
+      { "speaker": "Tom", "line": "How much time do you spend on social media?" },
+      { "speaker": "Lena", "line": "About an hour a day. Mostly to keep in touch." },
+      { "speaker": "Tom", "line": "Do you think it is a good thing?" },
+      { "speaker": "Lena", "line": "Partly. It connects people, but it also makes us compare ourselves." },
+      { "speaker": "Tom", "line": "What do you mean?" },
+      { "speaker": "Lena", "line": "Everyone shows their best moments. Your normal day looks boring next to that." },
+      { "speaker": "Tom", "line": "True. Have you changed your habits?" },
+      { "speaker": "Lena", "line": "Yes. I do not scroll before bed, and I follow people who teach me things." },
+      { "speaker": "Tom", "line": "That sounds healthy." }
+    ],
+    "task": "Запишите монолог на 120–180 секунд. Порассуждайте о социальных сетях: сколько времени вы там проводите, что хорошего они дают, что вас беспокоит и какие правила вы бы дали подростку. Используйте не менее шести фраз из списка.",
+    "minSeconds": 150
+  },
+  {
+    "slug": "ecology",
+    "title": "Ecology",
+    "titleRu": "Экология",
+    "description": "Обсудите экологию: что вы делаете для природы, какие проблемы вас тревожат и кто должен нести ответственность.",
+    "level": "B1",
+    "category": "environment",
+    "questions": [
+      "What do you do in your daily life to protect the environment?",
+      "Which environmental problem worries you most?",
+      "Do you think individual actions matter, or only government policy?",
+      "What stops people from being greener?",
+      "What one change would make your city greener?"
+    ],
+    "sampleAnswers": [
+      "I try to do small things: I carry a cloth bag, sort my rubbish and use public transport. I also buy less and repair things instead of replacing them. It is not perfect, but it is a start.",
+      "The problem that worries me most is plastic in the ocean. I once saw a video of a turtle caught in a plastic bag, and I could not forget it. It made me change how I shop.",
+      "I think both matter. Individual actions create habits and send a message, but real change needs policy. What I mean is, one person recycling is good, but a city with good public transport is better.",
+      "People are busy, and green choices often cost more time or money. Many do not trust that their small actions matter. Also, information is confusing, so they give up.",
+      "I would make the city greener by adding trees and safe bike lanes. It would also help to have more recycling points near homes. If green choices are easy, more people choose them."
+    ],
+    "usefulPhrases": [
+      "I try to ...",
+      "The problem that worries me most is ...",
+      "What I mean is ...",
+      "On the one hand ... on the other hand ...",
+      "It depends on ...",
+      "I'd rather take the bus than drive.",
+      "It made me change ...",
+      "If green choices are easy, ...",
+      "It is not perfect, but ...",
+      "Small actions add up."
+    ],
+    "dialogue": [
+      { "speaker": "Kate", "line": "Do you do anything for the environment?" },
+      { "speaker": "Omar", "line": "Small things. I sort rubbish, carry a cloth bag and take the bus." },
+      { "speaker": "Kate", "line": "Do you think one person can make a difference?" },
+      { "speaker": "Omar", "line": "Yes and no. Habits matter, but policy matters more." },
+      { "speaker": "Kate", "line": "What worries you most?" },
+      { "speaker": "Omar", "line": "Plastic in the ocean. I saw a video that I cannot forget." },
+      { "speaker": "Kate", "line": "What would you change in your city?" },
+      { "speaker": "Omar", "line": "More trees and safe bike lanes." },
+      { "speaker": "Kate", "line": "That would make green choices easier." }
+    ],
+    "task": "Запишите монолог на 120–180 секунд. Порассуждайте об экологии: что вы делаете сами, какая проблема тревожит вас больше всего, достаточно ли личных действий и что должно измениться в вашем городе. Используйте не менее шести фраз из списка.",
+    "minSeconds": 150
+  },
+  {
+    "slug": "education",
+    "title": "Education",
+    "titleRu": "Образование",
+    "description": "Порассуждайте об образовании: каким оно должно быть, что в нём важнее и чему школа не учит.",
+    "level": "B1",
+    "category": "education",
+    "questions": [
+      "What was the most useful thing you learned at school?",
+      "What should schools teach that they usually do not?",
+      "Is university necessary for a good career?",
+      "How has online learning changed education?",
+      "What would your ideal lesson look like?"
+    ],
+    "sampleAnswers": [
+      "The most useful thing I learned at school was how to work in a team. We did projects and argued, but we also learned to listen. I use that skill more often than any formula.",
+      "Schools should teach practical things: how to manage money, how to cook and how to recognise stress. They also need to teach students how to learn, because knowledge changes fast. These skills help young people in real life, not only in exams.",
+      "It depends on the field. For medicine or law, university is necessary. For design or programming, a strong portfolio can matter more. What I mean is, there is no single road to success.",
+      "Online learning has made education cheaper and more flexible. But it also requires discipline, and many people miss the energy of a real classroom. I'd rather mix both.",
+      "My ideal lesson would start with a real problem, not a rule. We would work in small groups, make mistakes and discuss them. The teacher would guide us instead of simply explaining."
+    ],
+    "usefulPhrases": [
+      "The most useful thing I learned was ...",
+      "It depends on the field.",
+      "What I mean is ...",
+      "On the one hand ... on the other hand ...",
+      "I'd rather mix both.",
+      "In my opinion, ...",
+      "Schools should teach ...",
+      "It requires discipline.",
+      "There is no single road to ...",
+      "My ideal lesson would ..."
+    ],
+    "dialogue": [
+      { "speaker": "Nina", "line": "What should schools teach that they do not?" },
+      { "speaker": "Paul", "line": "Money, cooking and how to deal with stress." },
+      { "speaker": "Nina", "line": "Do you think university is necessary?" },
+      { "speaker": "Paul", "line": "It depends on the field. For medicine, yes. For design, a portfolio can be enough." },
+      { "speaker": "Nina", "line": "What about online learning?" },
+      { "speaker": "Paul", "line": "It is flexible, but it needs discipline." },
+      { "speaker": "Nina", "line": "Would you study online?" },
+      { "speaker": "Paul", "line": "I'd rather mix both. I need people around me." },
+      { "speaker": "Nina", "line": "Me too. A real classroom gives me energy." }
+    ],
+    "task": "Запишите монолог на 120–180 секунд. Порассуждайте об образовании: что полезного дала вам школа, чему она должна учить, нужен ли университет и каким был бы ваш идеальный урок. Используйте не менее шести фраз из списка.",
+    "minSeconds": 150
+  },
+  {
+    "slug": "career",
+    "title": "Career",
+    "titleRu": "Карьера",
+    "description": "Поговорите о карьере: как выбрать путь, что важнее — рост или стабильность и как понять, что пора менять работу.",
+    "level": "B1",
+    "category": "career",
+    "questions": [
+      "How did you choose your career, or how are you choosing it?",
+      "What matters more to you: a high salary, growth or stability?",
+      "How do you know when it is time to change jobs?",
+      "Is it possible to have a career and a personal life?",
+      "What advice would you give someone starting their first job?"
+    ],
+    "sampleAnswers": [
+      "I chose my career quite late. I worked in sales for three years before I understood that I enjoy teaching. I watched people who loved their work and asked them what made the difference.",
+      "For me, growth matters most, but only with enough stability. I do not need a huge salary, but I need to know I can pay my bills. On the one hand, I want challenges. On the other hand, constant pressure burns me out.",
+      "I know it is time to change when I stop being curious. If every task feels the same for months, I start to lose energy. Also, if I cannot respect the company's values, I leave.",
+      "It is possible, but not always at the same time. There are seasons when work takes more energy. What I mean is, balance is not a daily fifty-fifty; it is a long-term average.",
+      "I would say: learn as much as you can in the first year and ask questions. Find a mentor and do not be afraid of boring tasks. And remember that your first job is not your last."
+    ],
+    "usefulPhrases": [
+      "For me, ... matters most.",
+      "It depends on the stage of your life.",
+      "What I mean is ...",
+      "On the one hand ... on the other hand ...",
+      "I'd rather grow slowly than stand still.",
+      "I know it is time to ...",
+      "Find a mentor.",
+      "Do not be afraid of ...",
+      "Balance is a long-term average.",
+      "My first job is not my last."
+    ],
+    "dialogue": [
+      { "speaker": "Dan", "line": "How did you choose your career?" },
+      { "speaker": "Sara", "line": "I did not. I worked in sales, then discovered I loved teaching." },
+      { "speaker": "Dan", "line": "What matters most to you now?" },
+      { "speaker": "Sara", "line": "Growth, but with enough stability." },
+      { "speaker": "Dan", "line": "How do you know when to change jobs?" },
+      { "speaker": "Sara", "line": "When I stop being curious. That is my signal." },
+      { "speaker": "Dan", "line": "Is balance possible?" },
+      { "speaker": "Sara", "line": "Yes, but not every day. It is a long-term average." },
+      { "speaker": "Dan", "line": "That is a relief to hear." }
+    ],
+    "task": "Запишите монолог на 120–180 секунд. Поговорите о карьере: как вы выбирали свой путь, что для вас важнее — деньги, рост или стабильность, как понять, что пора уходить, и что вы посоветуете новичку. Используйте не менее шести фраз из списка.",
+    "minSeconds": 150
+  },
+  {
+    "slug": "travelling-alone",
+    "title": "Travelling Alone",
+    "titleRu": "Путешествие в одиночку",
+    "description": "Порассуждайте о путешествиях в одиночку: плюсы и минусы, безопасность и чему это учит.",
+    "level": "B1",
+    "category": "travel",
+    "questions": [
+      "Have you ever travelled alone? What was it like?",
+      "What are the advantages of travelling alone?",
+      "What are the disadvantages or dangers?",
+      "What would you tell someone who is afraid to travel alone?",
+      "Would you prefer a solo trip or a trip with friends?"
+    ],
+    "sampleAnswers": [
+      "I travelled alone for the first time last spring. I went to Prague for four days, and I was nervous before the trip. By the second day, I loved the freedom of choosing my own pace.",
+      "The main advantage is freedom. You can change plans, sit in a café for two hours and see what you want. You also notice more because nobody is distracting you.",
+      "The disadvantages are loneliness and safety. Eating dinner alone can feel strange, and you have to be careful at night. It is also harder when something goes wrong.",
+      "I would say: start with a short trip to a safe city. Plan the first day but leave space for surprises. Share your location with someone and trust your instincts.",
+      "I like both, but for different reasons. With friends, the memories are shared and food is better. Alone, I grow more. Sometimes I'd rather travel alone, and other times I prefer being with friends."
+    ],
+    "usefulPhrases": [
+      "I travelled alone for the first time ...",
+      "What I liked most was ...",
+      "It depends on the destination.",
+      "What I mean is ...",
+      "On the one hand ... on the other hand ...",
+      "I'd rather travel alone sometimes.",
+      "The main advantage is ...",
+      "Trust your instincts.",
+      "Start with a short trip.",
+      "You notice more when ..."
+    ],
+    "dialogue": [
+      { "speaker": "Anna", "line": "Would you travel alone?" },
+      { "speaker": "Mark", "line": "I did last spring. Four days in Prague." },
+      { "speaker": "Anna", "line": "Were you scared?" },
+      { "speaker": "Mark", "line": "A little before the trip. But the freedom was amazing." },
+      { "speaker": "Anna", "line": "What was the best part?" },
+      { "speaker": "Mark", "line": "Choosing my own pace. I sat in cafés for hours." },
+      { "speaker": "Anna", "line": "And the worst?" },
+      { "speaker": "Mark", "line": "Dinner alone. And being careful at night." },
+      { "speaker": "Anna", "line": "Would you do it again?" },
+      { "speaker": "Mark", "line": "Definitely. But I also love travelling with friends." }
+    ],
+    "task": "Запишите монолог на 120–180 секунд. Порассуждайте о путешествии в одиночку: был ли у вас такой опыт, какие плюсы и минусы вы видите, что посоветуете новичку и что выберете — соло или с друзьями. Используйте не менее шести фраз из списка.",
+    "minSeconds": 150
+  },
+  {
+    "slug": "cultural-differences",
+    "title": "Cultural Differences",
+    "titleRu": "Культурные различия",
+    "description": "Обсудите культурные различия: что вас удивило, какие правила важно знать и как избежать неловкости.",
+    "level": "B1",
+    "category": "culture",
+    "questions": [
+      "Which culture or country interests you most, and why?",
+      "What cultural difference surprised you?",
+      "Why do misunderstandings happen between cultures?",
+      "What should a visitor know before coming to your country?",
+      "Can people from very different cultures become close friends?"
+    ],
+    "sampleAnswers": [
+      "Japan interests me most because it is both modern and traditional. I am curious about everyday rules, like how people greet each other and behave on trains. I would like to see it without being a tourist.",
+      "I was surprised by how direct some cultures are. In my country, we often soften bad news, but in Germany a colleague told me my idea was weak. At first I was hurt, then I understood it was not personal.",
+      "Misunderstandings happen because we read behaviour through our own culture. Silence can mean respect or disagreement. What I mean is, the same action can have different meanings.",
+      "A visitor should know that we take off shoes at home, we bring a small gift when invited and we do not smile at strangers on the street. We are warmer than we look. These rules are simple, but they show respect.",
+      "Yes, but it takes curiosity and patience. Friends from different cultures must ask instead of assuming. On the one hand, differences can be tiring. On the other hand, they make life richer."
+    ],
+    "usefulPhrases": [
+      "What surprised me was ...",
+      "At first I was ...",
+      "What I mean is ...",
+      "On the one hand ... on the other hand ...",
+      "It depends on the culture.",
+      "I'd rather ask than assume.",
+      "It was not personal.",
+      "A visitor should know that ...",
+      "It takes curiosity and patience.",
+      "Differences make life richer."
+    ],
+    "dialogue": [
+      { "speaker": "Olga", "line": "Which culture interests you most?" },
+      { "speaker": "Ben", "line": "Japan. Modern, but full of old rules." },
+      { "speaker": "Olga", "line": "What surprised you in another country?" },
+      { "speaker": "Ben", "line": "How direct people were. A colleague said my idea was weak." },
+      { "speaker": "Olga", "line": "Were you hurt?" },
+      { "speaker": "Ben", "line": "At first. Then I understood it was not personal." },
+      { "speaker": "Olga", "line": "Why do these misunderstandings happen?" },
+      { "speaker": "Ben", "line": "We read behaviour through our own culture." },
+      { "speaker": "Olga", "line": "So we need to ask more." },
+      { "speaker": "Ben", "line": "Exactly. Curiosity beats assumptions." }
+    ],
+    "task": "Запишите монолог на 120–180 секунд. Порассуждайте о культурных различиях: какая культура вам интересна, что вас удивило, почему возникают недоразумения и что стоит знать иностранцу о вашей стране. Используйте не менее шести фраз из списка.",
+    "minSeconds": 150
+  },
+  {
+    "slug": "health-and-stress",
+    "title": "Health and Stress",
+    "titleRu": "Здоровье и стресс",
+    "description": "Обсудите стресс и здоровье: откуда берётся напряжение, как вы справляетесь и что помогает другим.",
+    "level": "B1",
+    "category": "health",
+    "questions": [
+      "What causes you the most stress in everyday life?",
+      "How do you notice that you are stressed?",
+      "What do you do to reduce stress?",
+      "Do you think modern life is more stressful than in the past?",
+      "What should companies do to protect employees' health?"
+    ],
+    "sampleAnswers": [
+      "The biggest cause of stress for me is uncertainty. When I do not know what will happen at work, my mind keeps working at night. Too many small tasks at once also make me tense.",
+      "I notice it in my body first. My shoulders become tense, and I sleep badly. I also become impatient with people I love, which is a warning sign.",
+      "Walking helps me most. I leave my phone at home and walk for half an hour. I also write down what worries me, because on paper problems look smaller.",
+      "In some ways, yes. We are always available, and the news never stops. On the other hand, we know more about health and have better medicine. What I mean is, stress is different, not simply worse.",
+      "Companies should respect free time and not send messages after hours. They should also train managers to notice burnout. A culture where people can say no is healthier than free fruit."
+    ],
+    "usefulPhrases": [
+      "The biggest cause of stress for me is ...",
+      "It depends on the person.",
+      "What I mean is ...",
+      "On the one hand ... on the other hand ...",
+      "I'd rather slow down than burn out.",
+      "I notice it in my body first.",
+      "Walking helps me most.",
+      "It is a warning sign.",
+      "People should be able to say no.",
+      "Burnout is not a weakness."
+    ],
+    "dialogue": [
+      { "speaker": "Mia", "line": "What stresses you most?" },
+      { "speaker": "Alex", "line": "Uncertainty. When I do not know what is happening, I cannot sleep." },
+      { "speaker": "Mia", "line": "How do you notice stress?" },
+      { "speaker": "Alex", "line": "My shoulders hurt, and I become impatient." },
+      { "speaker": "Mia", "line": "What helps?" },
+      { "speaker": "Alex", "line": "Walking without my phone. And writing things down." },
+      { "speaker": "Mia", "line": "Do you think life is more stressful now?" },
+      { "speaker": "Alex", "line": "In some ways. We are always available." },
+      { "speaker": "Mia", "line": "What should companies change?" },
+      { "speaker": "Alex", "line": "Respect free time. No messages after hours." }
+    ],
+    "task": "Запишите монолог на 120–180 секунд. Порассуждайте о стрессе и здоровье: что вызывает напряжение, как вы его замечаете и снимаете, стало ли жить стрессовнее и что должны делать работодатели. Используйте не менее шести фраз из списка.",
+    "minSeconds": 150
+  },
+  {
+    "slug": "the-city-of-the-future",
+    "title": "The City of the Future",
+    "titleRu": "Город будущего",
+    "description": "Помечтайте о городе будущего: каким он будет, что изменится и что стоит сохранить.",
+    "level": "B1",
+    "category": "city",
+    "questions": [
+      "What will your city look like in thirty years?",
+      "What should be different from today?",
+      "What should stay the same?",
+      "How will people move around the city?",
+      "Would you like to live in a smart city? Why or why not?"
+    ],
+    "sampleAnswers": [
+      "I think my city will be greener and quieter. There will be more trees, electric buses and roofs with gardens. Cars will probably be shared and parked outside the centre.",
+      "Public transport should be so good that people do not need a car. There should also be more small parks and safe places for children. What I mean is, the city should be built for people, not for traffic.",
+      "I hope the old streets and small shops stay the same. They give the city character. A smart city without history would feel empty.",
+      "People will walk, cycle and use electric buses. Perhaps small robots will deliver food, and apps will plan the fastest route. I'd rather have fewer cars than more technology.",
+      "Yes, if smart technology makes life easier without watching us. It depends on who controls the data. A city that knows everything about you is not comfortable, even if it is efficient."
+    ],
+    "usefulPhrases": [
+      "I think ... will ...",
+      "What I mean is ...",
+      "I hope ... stays the same.",
+      "I'd rather have fewer cars.",
+      "It depends on who controls the data.",
+      "On the one hand ... on the other hand ...",
+      "There will be more ...",
+      "The city should be built for people.",
+      "A smart city without history would feel empty.",
+      "If technology makes life easier, ..."
+    ],
+    "dialogue": [
+      { "speaker": "Kate", "line": "What will your city look like in thirty years?" },
+      { "speaker": "Omar", "line": "Greener and quieter. More trees, electric buses, no cars in the centre." },
+      { "speaker": "Kate", "line": "What should stay the same?" },
+      { "speaker": "Omar", "line": "The old streets and small shops. They give the city character." },
+      { "speaker": "Kate", "line": "Would you live in a smart city?" },
+      { "speaker": "Omar", "line": "Yes, if it does not watch everything I do." },
+      { "speaker": "Kate", "line": "What do you mean?" },
+      { "speaker": "Omar", "line": "Smart is good. A city that knows all my data is not." },
+      { "speaker": "Kate", "line": "So technology should serve people." },
+      { "speaker": "Omar", "line": "Exactly. And keep some history." }
+    ],
+    "task": "Запишите монолог на 120–180 секунд. Опишите город будущего: каким вы видите свой город через тридцать лет, что должно измениться, что стоит сохранить и хотели бы вы жить в умном городе. Используйте не менее шести фраз из списка.",
+    "minSeconds": 150
+  },
+  {
+    "slug": "volunteering",
+    "title": "Volunteering",
+    "titleRu": "Волонтёрство",
+    "description": "Поговорите о волонтёрстве: какой опыт у вас есть, что оно даёт и почему люди помогают.",
+    "level": "B1",
+    "category": "volunteering",
+    "questions": [
+      "Have you ever done volunteer work? What did you do?",
+      "Why do people volunteer, in your opinion?",
+      "What kind of volunteering would you like to try?",
+      "Should schools make volunteering compulsory?",
+      "What are the dangers of volunteering?"
+    ],
+    "sampleAnswers": [
+      "I volunteered at a local animal shelter for six months. I cleaned, fed the cats and helped people choose a pet. It was hard work, but the animals made it worth it.",
+      "People volunteer for different reasons. Some want to help, some want experience, and some are lonely. What I mean is, the reason matters less than the result.",
+      "I would like to teach English to older people. Many of them want to travel but are afraid to speak. I think small lessons could give them confidence.",
+      "I do not think it should be compulsory, but schools should offer it. If you force people to help, they often do it badly. A taste of volunteering at school can lead to a real habit later.",
+      "The danger is helping in a way that makes people dependent. Volunteers also get tired and can lose boundaries. On the one hand, enthusiasm is good. On the other hand, it needs training and limits."
+    ],
+    "usefulPhrases": [
+      "I volunteered at ... for ...",
+      "It was hard work, but ...",
+      "What I mean is ...",
+      "It depends on the cause.",
+      "On the one hand ... on the other hand ...",
+      "I'd rather help regularly than once.",
+      "In my opinion, ...",
+      "It needs training and limits.",
+      "A taste of ... can lead to ...",
+      "The reason matters less than the result."
+    ],
+    "dialogue": [
+      { "speaker": "Tom", "line": "Have you ever volunteered?" },
+      { "speaker": "Lena", "line": "Yes, at an animal shelter for six months." },
+      { "speaker": "Tom", "line": "What did you do?" },
+      { "speaker": "Lena", "line": "Cleaned, fed the cats and helped people choose pets." },
+      { "speaker": "Tom", "line": "Was it difficult?" },
+      { "speaker": "Lena", "line": "Hard work, but the animals made it worth it." },
+      { "speaker": "Tom", "line": "Why do you think people volunteer?" },
+      { "speaker": "Lena", "line": "Different reasons. Experience, loneliness, kindness." },
+      { "speaker": "Tom", "line": "Does the reason matter?" },
+      { "speaker": "Lena", "line": "Not really. The result matters more." }
+    ],
+    "task": "Запишите монолог на 120–180 секунд. Расскажите о волонтёрстве: был ли у вас такой опыт, почему люди помогают, какой вид помощи вам интересен и в чём риски. Используйте не менее шести фраз из списка.",
+    "minSeconds": 150
+  },
+  {
+    "slug": "the-news",
+    "title": "The News",
+    "titleRu": "Новости",
+    "description": "Обсудите новости: откуда вы их берёте, как они влияют на вас и можно ли им доверять.",
+    "level": "B1",
+    "category": "news",
+    "questions": [
+      "How do you usually get the news?",
+      "How often do you check the news, and why?",
+      "How does the news affect your mood?",
+      "How can you tell if a piece of news is true?",
+      "Should young people follow the news?"
+    ],
+    "sampleAnswers": [
+      "I get the news from a few trusted websites and one Telegram channel. I do not watch TV news because it is too emotional. I prefer short facts that I can check.",
+      "I check the news twice a day: in the morning and after work. It is enough to know what is happening. During big events, I check more often, but I try not to.",
+      "Bad news affects me more than I would like. If I read about a disaster before bed, I cannot sleep. What I mean is, I need to control when and how much I read.",
+      "I look for the same story in two or three independent sources. I also check the date and the author. If a headline makes me very angry, it is often a sign that it is written to manipulate me.",
+      "Yes, but not too early and not too much. They should know what is happening in the world, but they also need to learn to think critically. The news should inform them, not scare them."
+    ],
+    "usefulPhrases": [
+      "I get the news from ...",
+      "What I mean is ...",
+      "It depends on the source.",
+      "On the one hand ... on the other hand ...",
+      "I'd rather read two sources than one.",
+      "It affects me more than I would like.",
+      "I check the same story in ...",
+      "It should inform, not scare.",
+      "I try not to ...",
+      "Think critically."
+    ],
+    "dialogue": [
+      { "speaker": "Dan", "line": "How do you get the news?" },
+      { "speaker": "Sara", "line": "A few websites and one Telegram channel." },
+      { "speaker": "Dan", "line": "Do you watch TV news?" },
+      { "speaker": "Sara", "line": "No. It is too emotional for me." },
+      { "speaker": "Dan", "line": "Does it affect your mood?" },
+      { "speaker": "Sara", "line": "Bad news does. I cannot read it before bed." },
+      { "speaker": "Dan", "line": "How do you check if it is true?" },
+      { "speaker": "Sara", "line": "I compare two or three independent sources." },
+      { "speaker": "Dan", "line": "That sounds wise." },
+      { "speaker": "Sara", "line": "And I check the date. Old news is everywhere." }
+    ],
+    "task": "Запишите монолог на 120–180 секунд. Порассуждайте о новостях: откуда вы их берёте, как часто проверяете, как они влияют на настроение и как отличить правду от манипуляции. Используйте не менее шести фраз из списка.",
+    "minSeconds": 150
+  },
+  {
+    "slug": "advertising",
+    "title": "Advertising",
+    "titleRu": "Реклама",
+    "description": "Порассуждайте о рекламе: замечаете ли вы её, как она влияет на покупки и можно ли ей доверять.",
+    "level": "B1",
+    "category": "advertising",
+    "questions": [
+      "Where do you see advertising most often?",
+      "Which advertisement do you remember, and why?",
+      "Does advertising make you buy things you do not need?",
+      "How does advertising affect children?",
+      "Should some advertising be banned?"
+    ],
+    "sampleAnswers": [
+      "I see advertising most often on my phone. It follows me on websites and in social media. There are also big posters at the metro station near my work.",
+      "I remember an ad for a coffee brand. It showed a person waking up early and smiling at the city. It was simple and warm. I do not drink that coffee, but I remember the feeling.",
+      "Sometimes it does. What I mean is, I do not buy the product, but I start to feel that I need something. Advertising sells a lifestyle, not just a thing. I try to wait a day before buying.",
+      "Advertising affects children strongly because they cannot separate a game from a message. They see toys in videos and believe that the toy will make them happy. This is why rules for ads aimed at children are important.",
+      "I think ads for cigarettes and gambling should be banned. On the one hand, adults can decide for themselves. On the other hand, some products hurt other people, and advertising makes them look normal."
+    ],
+    "usefulPhrases": [
+      "It follows me on ...",
+      "What I mean is ...",
+      "It depends on the product.",
+      "On the one hand ... on the other hand ...",
+      "I'd rather wait a day before buying.",
+      "It sells a lifestyle, not a thing.",
+      "I remember an ad for ...",
+      "This is why ...",
+      "It affects children strongly.",
+      "Adults can decide for themselves."
+    ],
+    "dialogue": [
+      { "speaker": "Ben", "line": "Where do you see the most advertising?" },
+      { "speaker": "Olga", "line": "On my phone. It follows me everywhere." },
+      { "speaker": "Ben", "line": "Does it make you buy things?" },
+      { "speaker": "Olga", "line": "Sometimes. It sells a lifestyle, not a product." },
+      { "speaker": "Ben", "line": "What do you do about it?" },
+      { "speaker": "Olga", "line": "I wait a day. Usually the wish disappears." },
+      { "speaker": "Ben", "line": "What about ads for children?" },
+      { "speaker": "Olga", "line": "They are powerful. Kids cannot see the difference." },
+      { "speaker": "Ben", "line": "Should some ads be banned?" },
+      { "speaker": "Olga", "line": "Yes. Cigarettes and gambling, for example." }
+    ],
+    "task": "Запишите монолог на 120–180 секунд. Порассуждайте о рекламе: где вы её встречаете, какая запомнилась, влияет ли она на ваши покупки, как действует на детей и что стоило бы запретить. Используйте не менее шести фраз из списка.",
+    "minSeconds": 150
+  },
+  {
+    "slug": "gadgets",
+    "title": "Gadgets",
+    "titleRu": "Гаджеты",
+    "description": "Обсудите гаджеты: какие вы используете, как они меняют привычки и что было бы без них.",
+    "level": "B1",
+    "category": "gadgets",
+    "questions": [
+      "Which gadgets do you use every day?",
+      "How have gadgets changed your daily habits?",
+      "What are the downsides of using so many devices?",
+      "Could you live without your smartphone for a week?",
+      "What gadget would you like to invent?"
+    ],
+    "sampleAnswers": [
+      "I use a smartphone, a laptop and wireless headphones every day. The phone is my alarm clock, map and camera. The laptop is for work, and the headphones help me focus on the bus.",
+      "Gadgets have made me faster but less patient. I expect answers immediately and get annoyed when a page loads slowly. They also changed my evenings: I used to read, now I scroll.",
+      "The main downside is attention. Every device asks for something, and my brain never rests. There is also the problem of repair: many gadgets are cheaper to replace than to fix.",
+      "I could live without it, but not easily. I would need a paper map and an alarm clock. What I mean is, the phone is not the problem; my dependence on it is.",
+      "I would like to invent a small device that helps people learn languages by listening. It would record real conversations and explain the difficult parts. On the one hand, it is useful. On the other hand, we might stop listening carefully."
+    ],
+    "usefulPhrases": [
+      "I use ... every day.",
+      "What I mean is ...",
+      "It depends on how we use it.",
+      "On the one hand ... on the other hand ...",
+      "I'd rather read on paper.",
+      "The main downside is ...",
+      "I used to ..., now I ...",
+      "I could live without it, but ...",
+      "I would like to invent ...",
+      "It helps me focus."
+    ],
+    "dialogue": [
+      { "speaker": "Rita", "line": "Which gadgets do you use every day?" },
+      { "speaker": "Sam", "line": "Phone, laptop and headphones." },
+      { "speaker": "Rita", "line": "How have they changed your habits?" },
+      { "speaker": "Sam", "line": "I am faster but less patient. I expect everything immediately." },
+      { "speaker": "Rita", "line": "What is the main downside?" },
+      { "speaker": "Sam", "line": "Attention. My brain never rests." },
+      { "speaker": "Rita", "line": "Could you live without your phone for a week?" },
+      { "speaker": "Sam", "line": "I could, but it would be uncomfortable." },
+      { "speaker": "Rita", "line": "What gadget would you invent?" },
+      { "speaker": "Sam", "line": "Something that helps people learn languages from real conversations." }
+    ],
+    "task": "Запишите монолог на 120–180 секунд. Порассуждайте о гаджетах: чем вы пользуетесь каждый день, как они изменили ваши привычки, в чём минусы и смогли бы вы прожить неделю без смартфона. Используйте не менее шести фраз из списка.",
+    "minSeconds": 150
+  },
+  {
+    "slug": "long-distance-friendship",
+    "title": "Long-Distance Friendship",
+    "titleRu": "Дружба на расстоянии",
+    "description": "Обсудите дружбу на расстоянии: как её сохранить, что меняется и стоит ли она усилий.",
+    "level": "B1",
+    "category": "friendship",
+    "questions": [
+      "Do you have a friend who lives far away? How do you stay in touch?",
+      "What is difficult about long-distance friendship?",
+      "How often should friends meet to stay close?",
+      "Can a friendship survive years without meeting?",
+      "What would you do if a close friend moved abroad?"
+    ],
+    "sampleAnswers": [
+      "My best friend moved to Canada three years ago. We send voice messages and have a video call every two weeks. We also send each other small photos of ordinary things, like coffee or a funny sign.",
+      "The hardest part is missing the small moments. You cannot meet for a walk or help when something goes wrong. Time zones also make simple plans complicated.",
+      "I do not think there is a rule. Some friends meet once a year and stay close. What I mean is, quality matters more than frequency. A good conversation can keep a friendship alive for months.",
+      "Yes, if both people make an effort. But it is easy to become strangers politely. On the one hand, old friends know you deeply. On the other hand, you need new memories together, not only the old ones.",
+      "I would not say goodbye. I would plan a visit and keep our traditions, like a birthday call. I'd rather have a friend far away than no friend at all."
+    ],
+    "usefulPhrases": [
+      "We stay in touch by ...",
+      "The hardest part is ...",
+      "What I mean is ...",
+      "It depends on the friendship.",
+      "On the one hand ... on the other hand ...",
+      "I'd rather have a friend far away than no friend at all.",
+      "Quality matters more than frequency.",
+      "It takes effort from both sides.",
+      "You need new memories together.",
+      "It is easy to become strangers politely."
+    ],
+    "dialogue": [
+      { "speaker": "Anna", "line": "Do you have friends far away?" },
+      { "speaker": "Mark", "line": "My best friend moved to Canada." },
+      { "speaker": "Anna", "line": "How do you stay in touch?" },
+      { "speaker": "Mark", "line": "Voice messages and a video call every two weeks." },
+      { "speaker": "Anna", "line": "What is the hardest part?" },
+      { "speaker": "Mark", "line": "Missing the small moments. And time zones." },
+      { "speaker": "Anna", "line": "Can friendship survive years apart?" },
+      { "speaker": "Mark", "line": "Yes, if both people make an effort." },
+      { "speaker": "Anna", "line": "What would you do if I moved abroad?" },
+      { "speaker": "Mark", "line": "Plan visits and keep our birthday calls. No goodbyes." }
+    ],
+    "task": "Запишите монолог на 120–180 секунд. Порассуждайте о дружбе на расстоянии: есть ли у вас такой опыт, как вы поддерживаете связь, что самое трудное и стоит ли это усилий. Используйте не менее шести фраз из списка.",
+    "minSeconds": 150
+  },
+  {
+    "slug": "competition",
+    "title": "Competition",
+    "titleRu": "Конкуренция",
+    "description": "Порассуждайте о конкуренции: где она полезна, где вредит и как вы к ней относитесь.",
+    "level": "B1",
+    "category": "competition",
+    "questions": [
+      "Where do you meet competition in your life?",
+      "Is competition good or bad for people?",
+      "How does competition affect children at school?",
+      "What is the difference between competition and cooperation?",
+      "When is competition unhealthy?"
+    ],
+    "sampleAnswers": [
+      "I meet competition at work and in small everyday things. My colleagues and I compete for interesting projects. Even in my hobby group, people compare their results.",
+      "It depends on the situation. Competition can push people to improve and make services better. But it can also create stress and make people selfish. What I mean is, the goal matters.",
+      "A little competition can motivate children, but too much is dangerous. If only the best students are praised, the others stop trying. Schools should reward effort, not only victory.",
+      "Competition is about being better than others, while cooperation is about doing something together. In real life, we need both. On the one hand, competition brings energy. On the other hand, cooperation brings trust.",
+      "It is unhealthy when winning becomes the only goal. If people hide information or hurt others to win, the price is too high. I'd rather lose honestly than win that way."
+    ],
+    "usefulPhrases": [
+      "I meet competition ...",
+      "It depends on the situation.",
+      "What I mean is ...",
+      "On the one hand ... on the other hand ...",
+      "I'd rather lose honestly than win badly.",
+      "The goal matters.",
+      "Competition can push people to ...",
+      "Too much is dangerous.",
+      "It is unhealthy when ...",
+      "Reward effort, not only victory."
+    ],
+    "dialogue": [
+      { "speaker": "Sara", "line": "Where do you meet competition?" },
+      { "speaker": "Dan", "line": "At work, mostly. We compete for interesting projects." },
+      { "speaker": "Sara", "line": "Is competition good?" },
+      { "speaker": "Dan", "line": "It depends. It can motivate, but it can also stress people." },
+      { "speaker": "Sara", "line": "What about children?" },
+      { "speaker": "Dan", "line": "A little is fine. Too much makes the others give up." },
+      { "speaker": "Sara", "line": "When is it unhealthy?" },
+      { "speaker": "Dan", "line": "When winning becomes the only goal." },
+      { "speaker": "Sara", "line": "What is the alternative?" },
+      { "speaker": "Dan", "line": "Cooperation. Or at least, competition with respect." }
+    ],
+    "task": "Запишите монолог на 120–180 секунд. Порассуждайте о конкуренции: где вы с ней сталкиваетесь, полезна она или вредна, как влияет на детей и когда становится нездоровой. Используйте не менее шести фраз из списка.",
+    "minSeconds": 150
+  },
+  {
+    "slug": "taking-risks",
+    "title": "Taking Risks",
+    "titleRu": "Риск",
+    "description": "Обсудите риск: когда он оправдан, как вы решаетесь и что помогает снизить опасность.",
+    "level": "B1",
+    "category": "risk",
+    "questions": [
+      "Are you a person who takes risks?",
+      "What is the biggest risk you have ever taken?",
+      "When is a risk worth taking?",
+      "How do you decide if a risk is too big?",
+      "What advice would you give to a cautious person?"
+    ],
+    "sampleAnswers": [
+      "I am careful by nature, but I take risks when I care about the result. I do not gamble or drive fast, but I once moved to a new city without a job. That felt like a big risk.",
+      "The biggest risk was leaving my hometown at twenty-four. I had no flat and only a little money. I was afraid, but I also knew that staying would make me unhappy.",
+      "A risk is worth taking when you can survive failure. If the worst result only costs money or time, it is usually worth trying. If it costs your health or someone's trust, think twice.",
+      "I ask myself what I would lose and what I would gain. I also imagine the worst case and ask if I could live with it. What I mean is, fear is information, not an order.",
+      "I would say: start with small risks and build confidence. Do not wait for perfect conditions, because they never come. On the one hand, caution protects you. On the other hand, too much caution keeps you still."
+    ],
+    "usefulPhrases": [
+      "I am careful by nature, but ...",
+      "It depends on the risk.",
+      "What I mean is ...",
+      "On the one hand ... on the other hand ...",
+      "I'd rather take a small risk than ...",
+      "A risk is worth taking when ...",
+      "Fear is information, not an order.",
+      "Think twice.",
+      "Build confidence with small risks.",
+      "The worst result would be ..."
+    ],
+    "dialogue": [
+      { "speaker": "Nina", "line": "Are you a risk-taker?" },
+      { "speaker": "Paul", "line": "Not really. But I once moved cities without a job." },
+      { "speaker": "Nina", "line": "That sounds brave." },
+      { "speaker": "Paul", "line": "It felt crazy. But staying would have made me unhappy." },
+      { "speaker": "Nina", "line": "When is a risk worth taking?" },
+      { "speaker": "Paul", "line": "When you can survive failure. If it costs health or trust, think twice." },
+      { "speaker": "Nina", "line": "How do you decide?" },
+      { "speaker": "Paul", "line": "I imagine the worst case and ask if I could live with it." },
+      { "speaker": "Nina", "line": "And fear?" },
+      { "speaker": "Paul", "line": "Fear is information. Not an order." }
+    ],
+    "task": "Запишите монолог на 120–180 секунд. Порассуждайте о риске: считаете ли вы себя рискующим человеком, какой самый большой риск вы брали, когда риск оправдан и как отличить смелость от глупости. Используйте не менее шести фраз из списка.",
+    "minSeconds": 150
+  },
+  {
+    "slug": "leadership",
+    "title": "Leadership",
+    "titleRu": "Лидерство",
+    "description": "Порассуждайте о лидерстве: каким должен быть лидер, есть ли он у вас в жизни и можно ли этому научиться.",
+    "level": "B1",
+    "category": "leadership",
+    "questions": [
+      "What makes a good leader in your opinion?",
+      "Have you ever been a leader, at work, at school or in a group?",
+      "Is leadership born or learned?",
+      "What is the difference between a boss and a leader?",
+      "Would you like to lead a team one day?"
+    ],
+    "sampleAnswers": [
+      "A good leader listens more than they speak and takes responsibility when things go wrong. They do not need to be the loudest person in the room. What I mean is, leadership is a service, not a show.",
+      "I was a team leader at school for a charity project. I had to plan tasks and solve small conflicts. I learned that people work better when they understand why the task matters.",
+      "I think it is mostly learned. Some people are naturally confident, but confidence is not the same as leadership. You learn it by doing, by making mistakes and by watching good leaders.",
+      "A boss gives orders, while a leader explains the goal and supports the team. A boss asks who is wrong, and a leader asks what went wrong. On the one hand, a company needs both. On the other hand, only one of them builds loyalty.",
+      "Yes, I would like to try, but not yet. I want to lead a small project first. I'd rather earn respect than demand it."
+    ],
+    "usefulPhrases": [
+      "A good leader ...",
+      "It depends on the team.",
+      "What I mean is ...",
+      "On the one hand ... on the other hand ...",
+      "I'd rather earn respect than demand it.",
+      "Leadership is a service, not a show.",
+      "It is mostly learned.",
+      "A boss ..., while a leader ...",
+      "It builds loyalty.",
+      "Take responsibility when things go wrong."
+    ],
+    "dialogue": [
+      { "speaker": "Olga", "line": "What makes a good leader?" },
+      { "speaker": "Ben", "line": "Someone who listens and takes responsibility." },
+      { "speaker": "Olga", "line": "Can leadership be learned?" },
+      { "speaker": "Ben", "line": "Mostly, yes. You learn by doing." },
+      { "speaker": "Olga", "line": "What is the difference between a boss and a leader?" },
+      { "speaker": "Ben", "line": "A boss gives orders. A leader explains why." },
+      { "speaker": "Olga", "line": "Would you like to lead a team?" },
+      { "speaker": "Ben", "line": "Yes, but I would start with a small project." },
+      { "speaker": "Olga", "line": "Why small?" },
+      { "speaker": "Ben", "line": "I'd rather earn respect than demand it." }
+    ],
+    "task": "Запишите монолог на 120–180 секунд. Порассуждайте о лидерстве: каким должен быть хороший лидер, был ли у вас такой опыт, врождённое это качество или приобретённое и чем лидер отличается от начальника. Используйте не менее шести фраз из списка.",
+    "minSeconds": 150
+  },
+  {
+    "slug": "art",
+    "title": "Art",
+    "titleRu": "Искусство",
+    "description": "Обсудите искусство: что вас трогает, нужно ли оно в школе и как отличить искусство от шума.",
+    "level": "B1",
+    "category": "art",
+    "questions": [
+      "What kind of art do you like: painting, music, cinema or something else?",
+      "Is there a work of art that influenced you?",
+      "Do you think art should be taught at school?",
+      "How do you decide if something is art?",
+      "Should governments spend money on art?"
+    ],
+    "sampleAnswers": [
+      "I like painting and photography most. I am not good at drawing, but I can spend hours in a gallery. I also love old black-and-white films because they are slow and quiet.",
+      "One painting influenced me: a simple landscape by a local artist. It showed an ordinary field, but the light was amazing. It taught me that beauty does not need a famous name.",
+      "Yes, art should be taught at school, but not only history. Children should try painting, music and drama. It helps them understand feelings and see the world differently.",
+      "It is hard to define. For me, art makes you stop and feel something. It can be ugly or strange, but it must have a voice. What I mean is, art is not only decoration.",
+      "Yes, but carefully. Public money should support small museums, libraries and local artists, not only big events. On the one hand, art is not a luxury. On the other hand, it must be available to everyone."
+    ],
+    "usefulPhrases": [
+      "I like ... most.",
+      "It depends on the work.",
+      "What I mean is ...",
+      "On the one hand ... on the other hand ...",
+      "I'd rather visit a small gallery than a big show.",
+      "It influenced me because ...",
+      "It taught me that ...",
+      "Art makes you stop and feel.",
+      "It should be available to everyone.",
+      "Beauty does not need a famous name."
+    ],
+    "dialogue": [
+      { "speaker": "Kate", "line": "What kind of art do you like?" },
+      { "speaker": "Omar", "line": "Painting and photography. And old black-and-white films." },
+      { "speaker": "Kate", "line": "Is there a work that influenced you?" },
+      { "speaker": "Omar", "line": "A local landscape. It showed an ordinary field with amazing light." },
+      { "speaker": "Kate", "line": "Should schools teach art?" },
+      { "speaker": "Omar", "line": "Yes. Children need to try it, not just study dates." },
+      { "speaker": "Kate", "line": "How do you know something is art?" },
+      { "speaker": "Omar", "line": "It makes you stop and feel something." },
+      { "speaker": "Kate", "line": "And should the government pay for it?" },
+      { "speaker": "Omar", "line": "Yes, for small museums and local artists. Art is not a luxury." }
+    ],
+    "task": "Запишите монолог на 120–180 секунд. Порассуждайте об искусстве: что вам близко, какое произведение повлияло, нужно ли искусство в школе, как отличить его от шума и должно ли государство его поддерживать. Используйте не менее шести фраз из списка.",
+    "minSeconds": 150
+  },
+  {
+    "slug": "personal-budget",
+    "title": "Personal Budget",
+    "titleRu": "Личный бюджет",
+    "description": "Обсудите личный бюджет: как вы планируете деньги, на что уходит больше всего и что помогает экономить.",
+    "level": "B1",
+    "category": "budget",
+    "questions": [
+      "Do you plan your monthly budget? How?",
+      "What do you spend most of your money on?",
+      "Have you ever had money problems? What did you learn?",
+      "What is the difference between saving and being mean?",
+      "What financial advice would you give to a student?"
+    ],
+    "sampleAnswers": [
+      "I plan my budget at the start of every month. I write down fixed costs like rent and bills, then decide how much to save. What is left is for food and fun.",
+      "Most of my money goes on rent and food. I also spend a lot on transport and small coffees. Those small things add up, and I was surprised when I counted them.",
+      "Yes, in my first year of work I spent more than I earned. I learned to track my spending for a month. It was uncomfortable, but it showed me where the money disappeared.",
+      "Saving means choosing not to spend today so you can spend later. Being mean means you never spend, even when it hurts you or others. On the one hand, saving is healthy. On the other hand, life is for living.",
+      "I would say: track your spending, even for one month. Save a small amount automatically and avoid buying on credit. I'd rather have a small emergency fund than a new phone."
+    ],
+    "usefulPhrases": [
+      "I plan my budget ...",
+      "It depends on the month.",
+      "What I mean is ...",
+      "On the one hand ... on the other hand ...",
+      "I'd rather save than buy on credit.",
+      "Most of my money goes on ...",
+      "Those small things add up.",
+      "I learned to ...",
+      "Saving is healthy.",
+      "A small emergency fund ..."
+    ],
+    "dialogue": [
+      { "speaker": "Mia", "line": "Do you plan your budget?" },
+      { "speaker": "Alex", "line": "Yes, at the start of every month." },
+      { "speaker": "Mia", "line": "What do you spend most on?" },
+      { "speaker": "Alex", "line": "Rent and food. And small coffees, unfortunately." },
+      { "speaker": "Mia", "line": "Have you had money problems?" },
+      { "speaker": "Alex", "line": "In my first year of work, yes. I spent more than I earned." },
+      { "speaker": "Mia", "line": "What did you learn?" },
+      { "speaker": "Alex", "line": "To track my spending. It was uncomfortable but useful." },
+      { "speaker": "Mia", "line": "Advice for a student?" },
+      { "speaker": "Alex", "line": "Save a little automatically. Avoid credit for small things." }
+    ],
+    "task": "Запишите монолог на 120–180 секунд. Расскажите о личном бюджете: как вы планируете деньги, на что уходит больше всего, какие были ошибки и что вы посоветуете студенту. Используйте не менее шести фраз из списка.",
+    "minSeconds": 150
+  },
+  {
+    "slug": "overtime",
+    "title": "Overtime",
+    "titleRu": "Переработки",
+    "description": "Обсудите переработки: как часто вы задерживаетесь, чем это грозит и где граница между старанием и выгоранием.",
+    "level": "B1",
+    "category": "worklife",
+    "questions": [
+      "How often do you work overtime?",
+      "Why do people work extra hours?",
+      "What are the effects of overtime on health and family?",
+      "Should companies pay for overtime?",
+      "How can you protect your free time?"
+    ],
+    "sampleAnswers": [
+      "I work overtime two or three times a month, usually before big deadlines. I do not mind short periods, but I hate it when it becomes normal. Last month I stayed late almost every day.",
+      "People work extra hours for different reasons. Some need the money, some are afraid to say no, and some simply love the work. What I mean is, not all overtime is forced.",
+      "The effects are serious. Tired people make mistakes, and mistakes create more work. Families also suffer because the person is physically there but mentally at work.",
+      "Yes, overtime should be paid or compensated with time off. If a company expects free extra hours, it is stealing time. On the one hand, sometimes flexibility is needed. On the other hand, it should not become a habit.",
+      "I protect my free time by leaving my laptop at work and turning off notifications. I also say no early, before the task becomes urgent. I'd rather do good work in eight hours than bad work in twelve."
+    ],
+    "usefulPhrases": [
+      "I work overtime ...",
+      "It depends on the period.",
+      "What I mean is ...",
+      "On the one hand ... on the other hand ...",
+      "I'd rather do good work in eight hours.",
+      "It should be compensated with ...",
+      "Tired people make mistakes.",
+      "I say no early.",
+      "It should not become a habit.",
+      "Protect your free time."
+    ],
+    "dialogue": [
+      { "speaker": "Ben", "line": "Do you work overtime often?" },
+      { "speaker": "Rita", "line": "Two or three times a month. More before deadlines." },
+      { "speaker": "Ben", "line": "Does the company pay for it?" },
+      { "speaker": "Rita", "line": "Sometimes. Often it is just expected." },
+      { "speaker": "Ben", "line": "How does it affect you?" },
+      { "speaker": "Rita", "line": "I make mistakes when I am tired. And my family notices." },
+      { "speaker": "Ben", "line": "How do you protect your free time?" },
+      { "speaker": "Rita", "line": "I leave my laptop at work and turn off notifications." },
+      { "speaker": "Ben", "line": "And say no?" },
+      { "speaker": "Rita", "line": "Early. Before it becomes urgent." }
+    ],
+    "task": "Запишите монолог на 120–180 секунд. Порассуждайте о переработках: как часто вы задерживаетесь, почему люди работают сверхурочно, как это влияет на здоровье и семью и как защитить личное время. Используйте не менее шести фраз из списка.",
+    "minSeconds": 150
+  },
+  {
+    "slug": "learning-languages",
+    "title": "Learning Languages",
+    "titleRu": "Изучение языков",
+    "description": "Обсудите изучение языков: какой опыт у вас есть, что помогает и что мешает заговорить.",
+    "level": "B1",
+    "category": "languages",
+    "questions": [
+      "How many languages do you speak, and how did you learn them?",
+      "What is the hardest part of learning a language for you?",
+      "What methods work best for you?",
+      "Can you learn a language without living in the country?",
+      "What advice would you give to someone who is afraid to speak?"
+    ],
+    "sampleAnswers": [
+      "I speak Russian and English, and I am learning Spanish. I learned English at school and then online. Speaking with real people helped me more than any textbook.",
+      "The hardest part is speaking without preparation. I understand a lot, but when I open my mouth, I forget simple words. Listening is easier for me than speaking.",
+      "What works best for me is a little every day. I listen to podcasts, write short texts and repeat phrases aloud. I also keep a list of mistakes and review it.",
+      "Yes, but you need contact with real language. Films, podcasts and online conversations can replace a lot. What I mean is, you do not need to live abroad, but you need to use the language.",
+      "I would say: make mistakes loudly and often. Nobody is judging you as much as you think. Start with short, safe topics and celebrate small wins. I'd rather speak badly than stay silent."
+    ],
+    "usefulPhrases": [
+      "It helped me more than ...",
+      "It depends on your goal.",
+      "What I mean is ...",
+      "On the one hand ... on the other hand ...",
+      "I'd rather speak badly than stay silent.",
+      "The hardest part is ...",
+      "What works best for me is ...",
+      "A little every day.",
+      "Make mistakes loudly.",
+      "Celebrate small wins."
+    ],
+    "dialogue": [
+      { "speaker": "Sara", "line": "How many languages do you speak?" },
+      { "speaker": "Dan", "line": "Russian, English and a little Spanish." },
+      { "speaker": "Sara", "line": "What is the hardest part?" },
+      { "speaker": "Dan", "line": "Speaking without preparation. I forget simple words." },
+      { "speaker": "Sara", "line": "What helps?" },
+      { "speaker": "Dan", "line": "A little every day. Podcasts, short texts, speaking aloud." },
+      { "speaker": "Sara", "line": "Can you learn without living abroad?" },
+      { "speaker": "Dan", "line": "Yes, if you use the language online and in films." },
+      { "speaker": "Sara", "line": "Advice for someone afraid to speak?" },
+      { "speaker": "Dan", "line": "Make mistakes loudly. Nobody judges you as much as you think." }
+    ],
+    "task": "Запишите монолог на 120–180 секунд. Расскажите об изучении языков: какие языки вы знаете, что было самым трудным, какие методы работают лично для вас и что вы посоветуете тому, кто боится говорить. Используйте не менее шести фраз из списка.",
+    "minSeconds": 150
+  },
+  {
+    "slug": "changing-habits",
+    "title": "Changing Habits",
+    "titleRu": "Изменение привычек",
+    "description": "Обсудите привычки: какую вы хотите изменить, почему это трудно и что реально помогает.",
+    "level": "B1",
+    "category": "habits",
+    "questions": [
+      "What habit would you like to change, and why?",
+      "Why are habits so hard to break?",
+      "Have you ever successfully changed a habit? How?",
+      "What role do other people play in our habits?",
+      "Is it better to change one big habit or several small ones?"
+    ],
+    "sampleAnswers": [
+      "I would like to spend less time on my phone in the evening. It steals my sleep and makes my mind noisy. I want to read more and go to bed earlier.",
+      "Habits are hard to break because they give us something: comfort, escape or a reward. The brain likes the familiar path. What I mean is, you cannot just delete a habit; you need to replace it.",
+      "Yes, I stopped drinking sweet coffee. I replaced it with tea and did not keep sugar at home. For the first two weeks it was hard, then I stopped thinking about it.",
+      "Other people matter a lot. If your friends exercise, you are more likely to exercise. On the one hand, a partner can support you. On the other hand, the same people can pull you back.",
+      "I think one habit at a time is better. Several small changes sound easy, but they need the same energy. I'd rather change one thing well than five things badly."
+    ],
+    "usefulPhrases": [
+      "I would like to ...",
+      "It depends on the habit.",
+      "What I mean is ...",
+      "On the one hand ... on the other hand ...",
+      "I'd rather change one thing well.",
+      "You need to replace it.",
+      "For the first two weeks ...",
+      "Other people matter a lot.",
+      "It steals my sleep.",
+      "One habit at a time."
+    ],
+    "dialogue": [
+      { "speaker": "Anna", "line": "What habit would you like to change?" },
+      { "speaker": "Mark", "line": "Phone time in the evening. It steals my sleep." },
+      { "speaker": "Anna", "line": "Why are habits hard to break?" },
+      { "speaker": "Mark", "line": "They give us comfort. You cannot just delete them." },
+      { "speaker": "Anna", "line": "Have you changed one successfully?" },
+      { "speaker": "Mark", "line": "Yes, sweet coffee. I replaced it with tea." },
+      { "speaker": "Anna", "line": "What helped?" },
+      { "speaker": "Mark", "line": "Not keeping sugar at home. The first two weeks were hard." },
+      { "speaker": "Anna", "line": "One habit or many?" },
+      { "speaker": "Mark", "line": "One at a time. I'd rather do one well." }
+    ],
+    "task": "Запишите монолог на 120–180 секунд. Порассуждайте о привычках: какую привычку вы хотите изменить, почему это трудно, был ли у вас успешный опыт и что помогает. Используйте не менее шести фраз из списка.",
+    "minSeconds": 150
+  },
+  {
+    "slug": "plans-for-five-years",
+    "title": "Plans for Five Years",
+    "titleRu": "Планы на пять лет",
+    "description": "Поговорите о планах на пять лет: чего вы хотите, что может измениться и как вы к этому готовитесь.",
+    "level": "B1",
+    "category": "future",
+    "questions": [
+      "Where do you see yourself in five years?",
+      "What would you like to have achieved by then?",
+      "What could go wrong with your plans?",
+      "How do you make long-term plans without worrying too much?",
+      "What is one step you can take this year towards your five-year goal?"
+    ],
+    "sampleAnswers": [
+      "In five years I would like to live in a bigger city and work in my field. I also hope to speak English fluently and have a small flat of my own. I do not need a perfect life, just a life that fits me.",
+      "I would like to finish my studies and save enough money for a flat. I also want to travel to two or three countries. What I mean is, my goals are simple but real.",
+      "Many things could go wrong: health, money, the job market. I try to have a plan B but not to live in fear. On the one hand, plans give direction. On the other hand, life is not a project.",
+      "I make plans in stages. I choose one goal for the year and break it into monthly steps. I also remind myself that plans can change, and that is not failure.",
+      "This year I want to improve my English and build a small emergency fund. Both steps are small, but they support my bigger plan. I'd rather move slowly than stand still."
+    ],
+    "usefulPhrases": [
+      "In five years I would like to ...",
+      "It depends on how life goes.",
+      "What I mean is ...",
+      "On the one hand ... on the other hand ...",
+      "I'd rather move slowly than stand still.",
+      "By then, I hope to ...",
+      "I try to have a plan B.",
+      "Break it into monthly steps.",
+      "Plans can change.",
+      "That is not failure."
+    ],
+    "dialogue": [
+      { "speaker": "Tom", "line": "Where do you see yourself in five years?" },
+      { "speaker": "Lena", "line": "In a bigger city, working in my field." },
+      { "speaker": "Tom", "line": "What would you like to achieve?" },
+      { "speaker": "Lena", "line": "Finish my studies and save for a flat." },
+      { "speaker": "Tom", "line": "What could go wrong?" },
+      { "speaker": "Lena", "line": "Health, money, the job market. I try to have a plan B." },
+      { "speaker": "Tom", "line": "Do plans make you anxious?" },
+      { "speaker": "Lena", "line": "Sometimes. I break them into small steps." },
+      { "speaker": "Tom", "line": "What is one step this year?" },
+      { "speaker": "Lena", "line": "Improve my English and start an emergency fund." }
+    ],
+    "task": "Запишите монолог на 120–180 секунд. Расскажите о планах на пять лет: где вы хотите оказаться, чего достичь, что может пойти не так и какой шаг вы сделаете уже в этом году. Используйте не менее шести фраз из списка.",
+    "minSeconds": 150
+  }
+]

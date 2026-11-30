@@ -1,0 +1,5038 @@
+[
+  {
+    "slug": "at-the-cafe",
+    "title": "At the Cafe",
+    "description": "Диалог в кафе: Анна заказывает чай и яблочный пирог.",
+    "source": "English Platform (original)",
+    "sourceUrl": null,
+    "audioUrl": "/audio/listening/at-the-cafe.mp3",
+    "level": "A1",
+    "category": "daily-life",
+    "transcript": "Waiter: Good morning. What would you like?\nAnna: Can I have a cup of tea, please?\nWaiter: Of course. Would you like milk in your tea?\nAnna: Yes, please. And a piece of chocolate cake.\nWaiter: I'm sorry, we don't have chocolate cake today. We have apple cake.\nAnna: That's fine. I'll take the apple cake.\nWaiter: That's six pounds fifty, please.\nAnna: Here you are. Can I pay by card?\nWaiter: Yes, of course. Here is your receipt.\nAnna: Thank you very much.",
+    "vocabulary": [
+      {
+        "word": "tea",
+        "translation": "чай"
+      },
+      {
+        "word": "cake",
+        "translation": "пирог, торт"
+      },
+      {
+        "word": "milk",
+        "translation": "молоко"
+      },
+      {
+        "word": "receipt",
+        "translation": "чек"
+      },
+      {
+        "word": "pay",
+        "translation": "платить"
+      },
+      {
+        "word": "piece",
+        "translation": "кусок"
+      }
+    ],
+    "questions": [
+      {
+        "id": "q1",
+        "type": "MULTIPLE_CHOICE",
+        "prompt": "What does Anna order to drink?",
+        "options": [
+          "tea",
+          "coffee",
+          "juice",
+          "water"
+        ],
+        "correctAnswer": "tea",
+        "explanation": "Анна просит чашку чая: «Can I have a cup of tea, please?».",
+        "points": 1
+      },
+      {
+        "id": "q2",
+        "type": "MULTIPLE_CHOICE",
+        "prompt": "Why does Anna take the apple cake?",
+        "options": [
+          "The cafe has no chocolate cake.",
+          "The apple cake is cheaper.",
+          "She does not like chocolate.",
+          "The waiter recommends it."
+        ],
+        "correctAnswer": "The cafe has no chocolate cake.",
+        "explanation": "Официант говорит, что шоколадного пирога сегодня нет, поэтому Анна берёт яблочный.",
+        "points": 1
+      },
+      {
+        "id": "q3",
+        "type": "TRUE_FALSE",
+        "prompt": "Anna pays in cash.",
+        "options": [
+          "True",
+          "False"
+        ],
+        "correctAnswer": "False",
+        "explanation": "Анна спрашивает «Can I pay by card?» и платит картой, а не наличными.",
+        "points": 1
+      },
+      {
+        "id": "q4",
+        "type": "TRUE_FALSE",
+        "prompt": "Anna's tea comes with milk.",
+        "options": [
+          "True",
+          "False"
+        ],
+        "correctAnswer": "True",
+        "explanation": "На вопрос официанта о молоке Анна отвечает: «Yes, please».",
+        "points": 1
+      },
+      {
+        "id": "q5",
+        "type": "FILL_BLANKS",
+        "prompt": "Anna pays for her order by _____.",
+        "correctAnswer": "card",
+        "explanation": "В конце диалога Анна спрашивает, можно ли оплатить картой, и официант соглашается.",
+        "points": 1
+      }
+    ],
+    "durationSec": 37
+  },
+  {
+    "slug": "my-first-day-at-school",
+    "title": "My First Day at School",
+    "description": "София рассказывает о первом дне в новой школе и знакомстве с одноклассницей.",
+    "source": "English Platform (original)",
+    "sourceUrl": null,
+    "audioUrl": "/audio/listening/my-first-day-at-school.mp3",
+    "level": "A1",
+    "category": "study",
+    "transcript": "Hello. My name is Sofia, and today was my first day at a new school. I was a little nervous in the morning. My teacher, Mrs. Brown, was very kind. She showed me my classroom and my desk. There are twenty students in my class. At lunch, a girl called Emma sat next to me. We talked about music and films. My favourite subject is art, but we also have maths, English and science. I have homework today: five words in English. I think I will like this school.",
+    "vocabulary": [
+      {
+        "word": "nervous",
+        "translation": "нервничающий, взволнованный"
+      },
+      {
+        "word": "kind",
+        "translation": "добрый"
+      },
+      {
+        "word": "desk",
+        "translation": "письменный стол, парта"
+      },
+      {
+        "word": "subject",
+        "translation": "учебный предмет"
+      },
+      {
+        "word": "homework",
+        "translation": "домашнее задание"
+      },
+      {
+        "word": "favourite",
+        "translation": "любимый"
+      }
+    ],
+    "questions": [
+      {
+        "id": "q1",
+        "type": "MULTIPLE_CHOICE",
+        "prompt": "How does Sofia feel before her first day?",
+        "options": [
+          "nervous",
+          "angry",
+          "bored",
+          "ill"
+        ],
+        "correctAnswer": "nervous",
+        "explanation": "София говорит: «I was a little nervous in the morning».",
+        "points": 1
+      },
+      {
+        "id": "q2",
+        "type": "MULTIPLE_CHOICE",
+        "prompt": "What does Sofia talk about with Emma?",
+        "options": [
+          "music and films",
+          "sport and weather",
+          "books and food",
+          "homework and teachers"
+        ],
+        "correctAnswer": "music and films",
+        "explanation": "За обедом София и Эмма говорили о музыке и фильмах.",
+        "points": 1
+      },
+      {
+        "id": "q3",
+        "type": "TRUE_FALSE",
+        "prompt": "Mrs. Brown is kind to Sofia.",
+        "options": [
+          "True",
+          "False"
+        ],
+        "correctAnswer": "True",
+        "explanation": "София называет учительницу очень доброй: «My teacher, Mrs. Brown, was very kind».",
+        "points": 1
+      },
+      {
+        "id": "q4",
+        "type": "TRUE_FALSE",
+        "prompt": "Sofia's favourite subject is maths.",
+        "options": [
+          "True",
+          "False"
+        ],
+        "correctAnswer": "False",
+        "explanation": "Её любимый предмет — рисование (art), а не математика.",
+        "points": 1
+      },
+      {
+        "id": "q5",
+        "type": "FILL_BLANKS",
+        "prompt": "There are _____ students in Sofia's class.",
+        "correctAnswer": "twenty",
+        "explanation": "В тексте сказано: «There are twenty students in my class».",
+        "points": 1
+      }
+    ],
+    "durationSec": 39
+  },
+  {
+    "slug": "the-bus-to-work",
+    "title": "The Bus to Work",
+    "description": "Том и Мария ждут опаздывающий автобус и обсуждают, успеют ли они на работу.",
+    "source": "English Platform (original)",
+    "sourceUrl": null,
+    "audioUrl": "/audio/listening/the-bus-to-work.mp3",
+    "level": "A1",
+    "category": "transport",
+    "transcript": "Tom: Good morning, Maria. Are you waiting for the number 12 bus?\nMaria: Yes, but it's late again. I have to start work at nine.\nTom: What time is it now?\nMaria: It's eight twenty-five. The next bus is at eight thirty-five.\nTom: That's only ten minutes. We can still arrive on time.\nMaria: I hope so. Yesterday I took a taxi because the bus didn't come.\nTom: Taxis are expensive. Let's wait inside the shop. It's cold.\nMaria: Good idea. I can buy a coffee and a newspaper.\nTom: Look, the bus is coming now!\nMaria: Great. Let's go.",
+    "vocabulary": [
+      {
+        "word": "wait",
+        "translation": "ждать"
+      },
+      {
+        "word": "late",
+        "translation": "опаздывающий, поздний"
+      },
+      {
+        "word": "arrive",
+        "translation": "прибывать"
+      },
+      {
+        "word": "expensive",
+        "translation": "дорогой"
+      },
+      {
+        "word": "taxi",
+        "translation": "такси"
+      },
+      {
+        "word": "newspaper",
+        "translation": "газета"
+      }
+    ],
+    "questions": [
+      {
+        "id": "q1",
+        "type": "MULTIPLE_CHOICE",
+        "prompt": "Why is Maria worried?",
+        "options": [
+          "She must start work at nine.",
+          "She has no bus ticket.",
+          "Tom is late again.",
+          "The shop is closed."
+        ],
+        "correctAnswer": "She must start work at nine.",
+        "explanation": "Мария говорит, что ей нужно начать работу в девять, а автобус опаздывает.",
+        "points": 1
+      },
+      {
+        "id": "q2",
+        "type": "MULTIPLE_CHOICE",
+        "prompt": "What time is the next bus?",
+        "options": [
+          "8:25",
+          "8:35",
+          "9:00",
+          "9:10"
+        ],
+        "correctAnswer": "8:35",
+        "explanation": "Мария говорит: «The next bus is at eight thirty-five».",
+        "points": 1
+      },
+      {
+        "id": "q3",
+        "type": "TRUE_FALSE",
+        "prompt": "Maria took a taxi yesterday.",
+        "options": [
+          "True",
+          "False"
+        ],
+        "correctAnswer": "True",
+        "explanation": "Мария объясняет, что вчера взяла такси, потому что автобус не пришёл.",
+        "points": 1
+      },
+      {
+        "id": "q4",
+        "type": "TRUE_FALSE",
+        "prompt": "Tom and Maria wait for the bus inside a shop.",
+        "options": [
+          "True",
+          "False"
+        ],
+        "correctAnswer": "True",
+        "explanation": "Том предлагает подождать в магазине, потому что холодно, и Мария соглашается.",
+        "points": 1
+      },
+      {
+        "id": "q5",
+        "type": "FILL_BLANKS",
+        "prompt": "Maria has to start work at _____.",
+        "correctAnswer": "nine",
+        "explanation": "В начале разговора Мария говорит: «I have to start work at nine».",
+        "points": 1
+      }
+    ],
+    "durationSec": 43
+  },
+  {
+    "slug": "at-the-supermarket",
+    "title": "At the Supermarket",
+    "description": "Эмма и Дэн покупают продукты к ужину с её родителями.",
+    "source": "English Platform (original)",
+    "sourceUrl": null,
+    "audioUrl": "/audio/listening/at-the-supermarket.mp3",
+    "level": "A1",
+    "category": "shopping",
+    "transcript": "Emma: Can you help me with the shopping, Dan?\nDan: Sure. What do we need?\nEmma: We need tomatoes, milk, bread and some chicken.\nDan: Do we need eggs?\nEmma: No, we have six eggs at home. But we don't have any rice.\nDan: The rice is on the next shelf. I'll get it. Is this list for tonight's dinner?\nEmma: Yes. My parents are coming, and I want to cook a big meal.\nDan: Then we should buy some fruit too. How about apples?\nEmma: Good idea. Let's get four apples and a bottle of water.\nDan: OK. I'll pay, and you can carry the bags.",
+    "vocabulary": [
+      {
+        "word": "tomatoes",
+        "translation": "помидоры"
+      },
+      {
+        "word": "milk",
+        "translation": "молоко"
+      },
+      {
+        "word": "shelf",
+        "translation": "полка"
+      },
+      {
+        "word": "meal",
+        "translation": "приём пищи, еда"
+      },
+      {
+        "word": "bottle",
+        "translation": "бутылка"
+      },
+      {
+        "word": "carry",
+        "translation": "нести"
+      }
+    ],
+    "questions": [
+      {
+        "id": "q1",
+        "type": "MULTIPLE_CHOICE",
+        "prompt": "Which item is NOT on Emma's shopping list?",
+        "options": [
+          "eggs",
+          "tomatoes",
+          "milk",
+          "bread"
+        ],
+        "correctAnswer": "eggs",
+        "explanation": "Эмма говорит, что яйца у них уже есть дома, поэтому покупать их не нужно.",
+        "points": 1
+      },
+      {
+        "id": "q2",
+        "type": "MULTIPLE_CHOICE",
+        "prompt": "Why is Emma shopping?",
+        "options": [
+          "Her parents are coming for dinner.",
+          "She is having a birthday party.",
+          "She is cooking for her neighbours.",
+          "She wants to make breakfast."
+        ],
+        "correctAnswer": "Her parents are coming for dinner.",
+        "explanation": "Эмма объясняет, что придут её родители и она хочет приготовить большой ужин.",
+        "points": 1
+      },
+      {
+        "id": "q3",
+        "type": "TRUE_FALSE",
+        "prompt": "They already have rice at home.",
+        "options": [
+          "True",
+          "False"
+        ],
+        "correctAnswer": "False",
+        "explanation": "Эмма говорит: «we don't have any rice», поэтому Дэн идёт за рисом.",
+        "points": 1
+      },
+      {
+        "id": "q4",
+        "type": "TRUE_FALSE",
+        "prompt": "Dan will pay for the shopping.",
+        "options": [
+          "True",
+          "False"
+        ],
+        "correctAnswer": "True",
+        "explanation": "В конце Дэн говорит: «I'll pay, and you can carry the bags».",
+        "points": 1
+      },
+      {
+        "id": "q5",
+        "type": "FILL_BLANKS",
+        "prompt": "They decide to buy _____ apples.",
+        "correctAnswer": "four",
+        "explanation": "Эмма предлагает взять четыре яблока: «Let's get four apples».",
+        "points": 1
+      }
+    ],
+    "durationSec": 47
+  },
+  {
+    "slug": "my-new-flat",
+    "title": "My New Flat",
+    "description": "Рассказ о новой квартире: две комнаты, вид на парк и сломанный лифт.",
+    "source": "English Platform (original)",
+    "sourceUrl": null,
+    "audioUrl": "/audio/listening/my-new-flat.mp3",
+    "level": "A1",
+    "category": "housing",
+    "transcript": "I moved into my new flat last week. It is on the third floor of a small building. There are two main rooms: a bedroom and a living room. There is also a small kitchen. I don't have a balcony, but my window looks at a park. The flat is near the bus stop and a supermarket. The best thing is that it is quiet at night. The worst thing is the stairs. The lift is broken, so I walk up and down every day. My legs are getting stronger! I am very happy here.",
+    "vocabulary": [
+      {
+        "word": "move in",
+        "translation": "въезжать, переезжать"
+      },
+      {
+        "word": "floor",
+        "translation": "этаж"
+      },
+      {
+        "word": "balcony",
+        "translation": "балкон"
+      },
+      {
+        "word": "quiet",
+        "translation": "тихий"
+      },
+      {
+        "word": "lift",
+        "translation": "лифт"
+      },
+      {
+        "word": "stairs",
+        "translation": "лестница"
+      }
+    ],
+    "questions": [
+      {
+        "id": "q1",
+        "type": "MULTIPLE_CHOICE",
+        "prompt": "On which floor is the flat?",
+        "options": [
+          "the third floor",
+          "the first floor",
+          "the second floor",
+          "the fifth floor"
+        ],
+        "correctAnswer": "the third floor",
+        "explanation": "В тексте сказано: «It is on the third floor of a small building».",
+        "points": 1
+      },
+      {
+        "id": "q2",
+        "type": "MULTIPLE_CHOICE",
+        "prompt": "What can the speaker see from the window?",
+        "options": [
+          "a park",
+          "a river",
+          "a school",
+          "a bus station"
+        ],
+        "correctAnswer": "a park",
+        "explanation": "Спикер говорит: «my window looks at a park».",
+        "points": 1
+      },
+      {
+        "id": "q3",
+        "type": "TRUE_FALSE",
+        "prompt": "The flat has a balcony.",
+        "options": [
+          "True",
+          "False"
+        ],
+        "correctAnswer": "False",
+        "explanation": "Спикер прямо говорит: «I don't have a balcony».",
+        "points": 1
+      },
+      {
+        "id": "q4",
+        "type": "TRUE_FALSE",
+        "prompt": "The lift does not work.",
+        "options": [
+          "True",
+          "False"
+        ],
+        "correctAnswer": "True",
+        "explanation": "В тексте сказано: «The lift is broken», поэтому герой ходит по лестнице.",
+        "points": 1
+      },
+      {
+        "id": "q5",
+        "type": "FILL_BLANKS",
+        "prompt": "There are _____ main rooms in the flat.",
+        "correctAnswer": "two",
+        "explanation": "Спикер называет две основные комнаты: спальню и гостиную.",
+        "points": 1
+      }
+    ],
+    "durationSec": 41
+  },
+  {
+    "slug": "a-call-to-the-doctor",
+    "title": "A Call to the Doctor",
+    "description": "Мистер Ли приходит к врачу с больным горлом и головной болью.",
+    "source": "English Platform (original)",
+    "sourceUrl": null,
+    "audioUrl": "/audio/listening/a-call-to-the-doctor.mp3",
+    "level": "A1",
+    "category": "health",
+    "transcript": "Doctor: Good afternoon, Mr. Lee. How can I help?\nMr. Lee: I have a sore throat and a headache. I feel very tired.\nDoctor: When did it start?\nMr. Lee: Three days ago. I also have a cough.\nDoctor: Let me check. Say \"ah\". Yes, your throat is red. Do you have a fever?\nMr. Lee: No, I don't think so.\nDoctor: It is a bad cold, not the flu. You need rest and a lot of water. Take this medicine twice a day.\nMr. Lee: Can I go to work tomorrow?\nDoctor: I think you should stay home for two days. Come back if you feel worse.\nMr. Lee: Thank you, doctor.",
+    "vocabulary": [
+      {
+        "word": "sore throat",
+        "translation": "больное горло"
+      },
+      {
+        "word": "headache",
+        "translation": "головная боль"
+      },
+      {
+        "word": "cough",
+        "translation": "кашель"
+      },
+      {
+        "word": "medicine",
+        "translation": "лекарство"
+      },
+      {
+        "word": "fever",
+        "translation": "температура, жар"
+      },
+      {
+        "word": "rest",
+        "translation": "отдых"
+      }
+    ],
+    "questions": [
+      {
+        "id": "q1",
+        "type": "MULTIPLE_CHOICE",
+        "prompt": "What is Mr. Lee's main problem?",
+        "options": [
+          "He has a bad cold.",
+          "He has a broken arm.",
+          "He has a stomach ache.",
+          "He has an ear infection."
+        ],
+        "correctAnswer": "He has a bad cold.",
+        "explanation": "Врач ставит диагноз: «It is a bad cold, not the flu».",
+        "points": 1
+      },
+      {
+        "id": "q2",
+        "type": "MULTIPLE_CHOICE",
+        "prompt": "How often should Mr. Lee take the medicine?",
+        "options": [
+          "twice a day",
+          "once a week",
+          "three times a day",
+          "every four hours"
+        ],
+        "correctAnswer": "twice a day",
+        "explanation": "Врач говорит: «Take this medicine twice a day».",
+        "points": 1
+      },
+      {
+        "id": "q3",
+        "type": "TRUE_FALSE",
+        "prompt": "Mr. Lee has a fever.",
+        "options": [
+          "True",
+          "False"
+        ],
+        "correctAnswer": "False",
+        "explanation": "На вопрос о температуре мистер Ли отвечает: «No, I don't think so».",
+        "points": 1
+      },
+      {
+        "id": "q4",
+        "type": "TRUE_FALSE",
+        "prompt": "The doctor tells Mr. Lee to stay home for two days.",
+        "options": [
+          "True",
+          "False"
+        ],
+        "correctAnswer": "True",
+        "explanation": "Врач советует остаться дома на два дня: «stay home for two days».",
+        "points": 1
+      },
+      {
+        "id": "q5",
+        "type": "FILL_BLANKS",
+        "prompt": "Mr. Lee should take the medicine _____ a day.",
+        "correctAnswer": "twice",
+        "explanation": "Врач назначает лекарство два раза в день — «twice a day».",
+        "points": 1
+      }
+    ],
+    "durationSec": 49
+  },
+  {
+    "slug": "the-weekend-plan",
+    "title": "The Weekend Plan",
+    "description": "Сэм и Джулия договариваются пойти в кино на научно-фантастический фильм.",
+    "source": "English Platform (original)",
+    "sourceUrl": null,
+    "audioUrl": "/audio/listening/the-weekend-plan.mp3",
+    "level": "A1",
+    "category": "plans",
+    "transcript": "Sam: Hi, Julia. What are you doing this weekend?\nJulia: I don't know yet. Why?\nSam: There is a new science fiction film at the cinema. Do you want to see it?\nJulia: I love science fiction! When is it on?\nSam: On Saturday at seven. We can meet at six thirty in front of the cinema.\nJulia: Perfect. How much is a ticket?\nSam: Eight pounds, but students pay six.\nJulia: Great. I'm a student. Should I buy the tickets online?\nSam: Yes, please. Then we don't have to queue.\nJulia: OK. I'll book two tickets tonight. See you on Saturday!",
+    "vocabulary": [
+      {
+        "word": "cinema",
+        "translation": "кинотеатр"
+      },
+      {
+        "word": "ticket",
+        "translation": "билет"
+      },
+      {
+        "word": "queue",
+        "translation": "очередь"
+      },
+      {
+        "word": "book",
+        "translation": "бронировать, заказывать"
+      },
+      {
+        "word": "science fiction",
+        "translation": "научная фантастика"
+      },
+      {
+        "word": "in front of",
+        "translation": "перед"
+      }
+    ],
+    "questions": [
+      {
+        "id": "q1",
+        "type": "MULTIPLE_CHOICE",
+        "prompt": "What kind of film do they want to see?",
+        "options": [
+          "science fiction",
+          "a comedy",
+          "a romance",
+          "a documentary"
+        ],
+        "correctAnswer": "science fiction",
+        "explanation": "Сэм предлагает новый научно-фантастический фильм, и Джулия говорит, что любит этот жанр.",
+        "points": 1
+      },
+      {
+        "id": "q2",
+        "type": "MULTIPLE_CHOICE",
+        "prompt": "How much will Julia pay for her ticket?",
+        "options": [
+          "six pounds",
+          "eight pounds",
+          "ten pounds",
+          "fourteen pounds"
+        ],
+        "correctAnswer": "six pounds",
+        "explanation": "Студенты платят шесть фунтов, а Джулия — студентка.",
+        "points": 1
+      },
+      {
+        "id": "q3",
+        "type": "TRUE_FALSE",
+        "prompt": "They plan to meet at seven o'clock.",
+        "options": [
+          "True",
+          "False"
+        ],
+        "correctAnswer": "False",
+        "explanation": "Встреча назначена на шесть тридцать, а фильм начинается в семь.",
+        "points": 1
+      },
+      {
+        "id": "q4",
+        "type": "TRUE_FALSE",
+        "prompt": "Julia will book the tickets online.",
+        "options": [
+          "True",
+          "False"
+        ],
+        "correctAnswer": "True",
+        "explanation": "Джулия обещает: «I'll book two tickets tonight» — она покупает их онлайн.",
+        "points": 1
+      },
+      {
+        "id": "q5",
+        "type": "FILL_BLANKS",
+        "prompt": "They are going to the cinema on _____.",
+        "correctAnswer": "Saturday",
+        "explanation": "Сэм говорит, что фильм идёт в субботу: «On Saturday at seven».",
+        "points": 1
+      }
+    ],
+    "durationSec": 44
+  },
+  {
+    "slug": "my-favourite-hobby",
+    "title": "My Favourite Hobby",
+    "description": "Монолог о фотографии: старая камера, любимые места и десять снимков на стене.",
+    "source": "English Platform (original)",
+    "sourceUrl": null,
+    "audioUrl": "/audio/listening/my-favourite-hobby.mp3",
+    "level": "A1",
+    "category": "hobbies",
+    "transcript": "My favourite hobby is photography. I got my first camera from my uncle when I was twelve. It is old, but I still use it. Every weekend I walk around the city and take photos of buildings, people and trees. I don't take pictures of animals because they move too fast! My favourite place is the river near my house. In the morning, the light is beautiful. I have many photos on my computer, but only ten on my wall. My friends say I should sell them, but I just enjoy it.",
+    "vocabulary": [
+      {
+        "word": "hobby",
+        "translation": "хобби"
+      },
+      {
+        "word": "camera",
+        "translation": "фотоаппарат, камера"
+      },
+      {
+        "word": "building",
+        "translation": "здание"
+      },
+      {
+        "word": "light",
+        "translation": "свет"
+      },
+      {
+        "word": "take photos",
+        "translation": "фотографировать, делать снимки"
+      },
+      {
+        "word": "sell",
+        "translation": "продавать"
+      }
+    ],
+    "questions": [
+      {
+        "id": "q1",
+        "type": "MULTIPLE_CHOICE",
+        "prompt": "Who gave the speaker the camera?",
+        "options": [
+          "an uncle",
+          "a friend",
+          "a teacher",
+          "a brother"
+        ],
+        "correctAnswer": "an uncle",
+        "explanation": "Спикер говорит: «I got my first camera from my uncle».",
+        "points": 1
+      },
+      {
+        "id": "q2",
+        "type": "MULTIPLE_CHOICE",
+        "prompt": "Why doesn't the speaker photograph animals?",
+        "options": [
+          "They move too fast.",
+          "They are difficult to find.",
+          "The camera is broken.",
+          "The speaker does not like them."
+        ],
+        "correctAnswer": "They move too fast.",
+        "explanation": "Спикер объясняет: «they move too fast» — животные двигаются слишком быстро.",
+        "points": 1
+      },
+      {
+        "id": "q3",
+        "type": "TRUE_FALSE",
+        "prompt": "The speaker's camera is new.",
+        "options": [
+          "True",
+          "False"
+        ],
+        "correctAnswer": "False",
+        "explanation": "Камера старая: «It is old, but I still use it».",
+        "points": 1
+      },
+      {
+        "id": "q4",
+        "type": "TRUE_FALSE",
+        "prompt": "There are ten photos on the speaker's wall.",
+        "options": [
+          "True",
+          "False"
+        ],
+        "correctAnswer": "True",
+        "explanation": "Спикер говорит: «only ten on my wall».",
+        "points": 1
+      },
+      {
+        "id": "q5",
+        "type": "FILL_BLANKS",
+        "prompt": "The speaker got the camera at the age of _____.",
+        "correctAnswer": "twelve",
+        "explanation": "В тексте сказано: «when I was twelve».",
+        "points": 1
+      }
+    ],
+    "durationSec": 40
+  },
+  {
+    "slug": "at-the-train-station",
+    "title": "At the Train Station",
+    "description": "Люси покупает билет до Оксфорда и узнаёт время отправления и платформу.",
+    "source": "English Platform (original)",
+    "sourceUrl": null,
+    "audioUrl": "/audio/listening/at-the-train-station.mp3",
+    "level": "A1",
+    "category": "travel",
+    "transcript": "Lucy: Excuse me, what time is the next train to Oxford?\nClerk: It leaves at ten forty from platform four.\nLucy: Thank you. How much is a return ticket?\nClerk: It's twenty-two pounds. Do you want a specific time to come back?\nLucy: Yes, the train at six thirty this evening.\nClerk: Fine. The journey takes about one hour. Please keep your ticket.\nLucy: Can I buy a coffee on the train?\nClerk: There is a small cafe in the last carriage.\nLucy: Good. One more thing: is there wifi?\nClerk: Yes, but it is sometimes slow.\nLucy: That's OK. Thank you for your help.",
+    "vocabulary": [
+      {
+        "word": "platform",
+        "translation": "платформа"
+      },
+      {
+        "word": "return ticket",
+        "translation": "билет туда и обратно"
+      },
+      {
+        "word": "journey",
+        "translation": "поездка"
+      },
+      {
+        "word": "carriage",
+        "translation": "вагон"
+      },
+      {
+        "word": "leave",
+        "translation": "отправляться"
+      },
+      {
+        "word": "slow",
+        "translation": "медленный"
+      }
+    ],
+    "questions": [
+      {
+        "id": "q1",
+        "type": "MULTIPLE_CHOICE",
+        "prompt": "Which platform does the train leave from?",
+        "options": [
+          "four",
+          "two",
+          "six",
+          "ten"
+        ],
+        "correctAnswer": "four",
+        "explanation": "Служащий говорит: «from platform four».",
+        "points": 1
+      },
+      {
+        "id": "q2",
+        "type": "MULTIPLE_CHOICE",
+        "prompt": "How long does the journey take?",
+        "options": [
+          "about one hour",
+          "about two hours",
+          "about forty minutes",
+          "about twenty minutes"
+        ],
+        "correctAnswer": "about one hour",
+        "explanation": "Служащий сообщает: «The journey takes about one hour».",
+        "points": 1
+      },
+      {
+        "id": "q3",
+        "type": "TRUE_FALSE",
+        "prompt": "Lucy buys a single ticket.",
+        "options": [
+          "True",
+          "False"
+        ],
+        "correctAnswer": "False",
+        "explanation": "Люси спрашивает цену билета туда и обратно: «a return ticket».",
+        "points": 1
+      },
+      {
+        "id": "q4",
+        "type": "TRUE_FALSE",
+        "prompt": "There is a cafe in the last carriage.",
+        "options": [
+          "True",
+          "False"
+        ],
+        "correctAnswer": "True",
+        "explanation": "Служащий говорит: «There is a small cafe in the last carriage».",
+        "points": 1
+      },
+      {
+        "id": "q5",
+        "type": "FILL_BLANKS",
+        "prompt": "Lucy's return train leaves at _____.",
+        "correctAnswer": "six thirty",
+        "explanation": "Люси выбирает обратный поезд на шесть тридцать вечера.",
+        "points": 1
+      }
+    ],
+    "durationSec": 46
+  },
+  {
+    "slug": "my-family",
+    "title": "My Family",
+    "description": "Монолог о семье, воскресных обедах у бабушки с дедушкой и собаке Максе.",
+    "source": "English Platform (original)",
+    "sourceUrl": null,
+    "audioUrl": "/audio/listening/my-family.mp3",
+    "level": "A1",
+    "category": "relationships",
+    "transcript": "This is a photo of my family. My mother is a nurse, and my father works in a bank. I have one sister. Her name is Lily, and she is a teacher. She lives in another city, so we don't see her very often. My grandparents live near us. Every Sunday, we have lunch together at their house. My grandmother makes soup and a big cake. I have a small dog called Max. He loves the garden and sleeping on the sofa. I love my family, and Sundays are my favourite day.",
+    "vocabulary": [
+      {
+        "word": "nurse",
+        "translation": "медсестра"
+      },
+      {
+        "word": "bank",
+        "translation": "банк"
+      },
+      {
+        "word": "grandparents",
+        "translation": "бабушка и дедушка"
+      },
+      {
+        "word": "together",
+        "translation": "вместе"
+      },
+      {
+        "word": "garden",
+        "translation": "сад"
+      },
+      {
+        "word": "sofa",
+        "translation": "диван"
+      }
+    ],
+    "questions": [
+      {
+        "id": "q1",
+        "type": "MULTIPLE_CHOICE",
+        "prompt": "What does the speaker's mother do?",
+        "options": [
+          "She is a nurse.",
+          "She is a teacher.",
+          "She works in a bank.",
+          "She is a cook."
+        ],
+        "correctAnswer": "She is a nurse.",
+        "explanation": "Спикер говорит: «My mother is a nurse».",
+        "points": 1
+      },
+      {
+        "id": "q2",
+        "type": "MULTIPLE_CHOICE",
+        "prompt": "When does the family have lunch together?",
+        "options": [
+          "on Sunday",
+          "on Saturday",
+          "on Friday",
+          "every morning"
+        ],
+        "correctAnswer": "on Sunday",
+        "explanation": "По воскресеньям семья обедает у бабушки и дедушки: «Every Sunday, we have lunch together».",
+        "points": 1
+      },
+      {
+        "id": "q3",
+        "type": "TRUE_FALSE",
+        "prompt": "Lily lives in the same city as the speaker.",
+        "options": [
+          "True",
+          "False"
+        ],
+        "correctAnswer": "False",
+        "explanation": "Лили живёт в другом городе: «She lives in another city».",
+        "points": 1
+      },
+      {
+        "id": "q4",
+        "type": "TRUE_FALSE",
+        "prompt": "Max is a dog.",
+        "options": [
+          "True",
+          "False"
+        ],
+        "correctAnswer": "True",
+        "explanation": "Спикер говорит: «I have a small dog called Max».",
+        "points": 1
+      },
+      {
+        "id": "q5",
+        "type": "FILL_BLANKS",
+        "prompt": "The dog's name is _____.",
+        "correctAnswer": "Max",
+        "explanation": "Собаку зовут Макс: «a small dog called Max».",
+        "points": 1
+      }
+    ],
+    "durationSec": 40
+  },
+  {
+    "slug": "the-weather-today",
+    "title": "The Weather Today",
+    "description": "Короткий прогноз погоды: холодное утро, дождь днём и сухие выходные.",
+    "source": "English Platform (original)",
+    "sourceUrl": null,
+    "audioUrl": "/audio/listening/the-weather-today.mp3",
+    "level": "A1",
+    "category": "daily-life",
+    "transcript": "Good morning, and here is the weather for today. It is cold this morning, only five degrees. Please wear a warm coat. In the afternoon, it will rain, so take an umbrella with you. The rain will stop at about six o'clock. Tomorrow will be sunny and warmer, with a temperature of twelve degrees. On Friday, it will be windy again. Many people are happy because the weekend will be dry. That's all for now. Have a nice day!",
+    "vocabulary": [
+      {
+        "word": "degrees",
+        "translation": "градусы"
+      },
+      {
+        "word": "warm",
+        "translation": "тёплый"
+      },
+      {
+        "word": "rain",
+        "translation": "дождь, идти (о дожде)"
+      },
+      {
+        "word": "umbrella",
+        "translation": "зонт"
+      },
+      {
+        "word": "windy",
+        "translation": "ветреный"
+      },
+      {
+        "word": "dry",
+        "translation": "сухой"
+      }
+    ],
+    "questions": [
+      {
+        "id": "q1",
+        "type": "MULTIPLE_CHOICE",
+        "prompt": "What is the temperature this morning?",
+        "options": [
+          "five degrees",
+          "twelve degrees",
+          "zero degrees",
+          "eight degrees"
+        ],
+        "correctAnswer": "five degrees",
+        "explanation": "В прогнозе сказано: «It is cold this morning, only five degrees».",
+        "points": 1
+      },
+      {
+        "id": "q2",
+        "type": "MULTIPLE_CHOICE",
+        "prompt": "When will the rain stop?",
+        "options": [
+          "at about six o'clock",
+          "at about four o'clock",
+          "in the morning",
+          "tomorrow evening"
+        ],
+        "correctAnswer": "at about six o'clock",
+        "explanation": "Спикер говорит: «The rain will stop at about six o'clock».",
+        "points": 1
+      },
+      {
+        "id": "q3",
+        "type": "TRUE_FALSE",
+        "prompt": "It will be windy on Friday.",
+        "options": [
+          "True",
+          "False"
+        ],
+        "correctAnswer": "True",
+        "explanation": "В тексте сказано: «On Friday, it will be windy again».",
+        "points": 1
+      },
+      {
+        "id": "q4",
+        "type": "TRUE_FALSE",
+        "prompt": "The weekend will be wet.",
+        "options": [
+          "True",
+          "False"
+        ],
+        "correctAnswer": "False",
+        "explanation": "Спикер обещает сухие выходные: «the weekend will be dry».",
+        "points": 1
+      },
+      {
+        "id": "q5",
+        "type": "FILL_BLANKS",
+        "prompt": "Tomorrow will be sunny and _____.",
+        "correctAnswer": "warmer",
+        "explanation": "В прогнозе сказано: «Tomorrow will be sunny and warmer».",
+        "points": 1
+      }
+    ],
+    "durationSec": 34
+  },
+  {
+    "slug": "at-the-hotel",
+    "title": "At the Hotel",
+    "description": "Мистер Кларк заселяется в отель и уточняет время завтрака и пароль от wifi.",
+    "source": "English Platform (original)",
+    "sourceUrl": null,
+    "audioUrl": "/audio/listening/at-the-hotel.mp3",
+    "level": "A1",
+    "category": "travel",
+    "transcript": "Receptionist: Good evening. Welcome to the Park Hotel.\nGuest: Thank you. I have a reservation under the name Clark.\nReceptionist: Let me check. Yes, a single room for two nights. You are in room three oh five.\nGuest: What time is breakfast?\nReceptionist: From seven to ten in the dining room on the ground floor.\nGuest: Is wifi free?\nReceptionist: Yes. The password is on your key card.\nGuest: Great. Is there a lift?\nReceptionist: Yes, it is behind the stairs. Do you need help with your bags?\nGuest: No, thank you. I can manage. Good night.\nReceptionist: Good night, Mr. Clark.",
+    "vocabulary": [
+      {
+        "word": "reservation",
+        "translation": "бронь, бронирование"
+      },
+      {
+        "word": "single room",
+        "translation": "одноместный номер"
+      },
+      {
+        "word": "ground floor",
+        "translation": "первый этаж"
+      },
+      {
+        "word": "key card",
+        "translation": "карточка-ключ"
+      },
+      {
+        "word": "lift",
+        "translation": "лифт"
+      },
+      {
+        "word": "behind",
+        "translation": "за, позади"
+      }
+    ],
+    "questions": [
+      {
+        "id": "q1",
+        "type": "MULTIPLE_CHOICE",
+        "prompt": "Which room is Mr. Clark in?",
+        "options": [
+          "room 305",
+          "room 350",
+          "room 235",
+          "room 503"
+        ],
+        "correctAnswer": "room 305",
+        "explanation": "Администратор говорит: «You are in room three oh five», то есть 305.",
+        "points": 1
+      },
+      {
+        "id": "q2",
+        "type": "MULTIPLE_CHOICE",
+        "prompt": "Where is breakfast served?",
+        "options": [
+          "in the dining room on the ground floor",
+          "in the room",
+          "in the cafe next door",
+          "on the roof"
+        ],
+        "correctAnswer": "in the dining room on the ground floor",
+        "explanation": "Завтрак проходит в столовой на первом этаже: «in the dining room on the ground floor».",
+        "points": 1
+      },
+      {
+        "id": "q3",
+        "type": "TRUE_FALSE",
+        "prompt": "Wifi costs extra.",
+        "options": [
+          "True",
+          "False"
+        ],
+        "correctAnswer": "False",
+        "explanation": "На вопрос «Is wifi free?» администратор отвечает «Yes».",
+        "points": 1
+      },
+      {
+        "id": "q4",
+        "type": "TRUE_FALSE",
+        "prompt": "The lift is behind the stairs.",
+        "options": [
+          "True",
+          "False"
+        ],
+        "correctAnswer": "True",
+        "explanation": "Администратор говорит: «it is behind the stairs».",
+        "points": 1
+      },
+      {
+        "id": "q5",
+        "type": "FILL_BLANKS",
+        "prompt": "Mr. Clark is staying for _____ nights.",
+        "correctAnswer": "two",
+        "explanation": "Бронь оформлена на две ночи: «a single room for two nights».",
+        "points": 1
+      }
+    ],
+    "durationSec": 44
+  },
+  {
+    "slug": "my-dream-job",
+    "title": "My Dream Job",
+    "description": "Шестнадцатилетняя девушка мечтает стать ветеринаром и помогает в клинике по субботам.",
+    "source": "English Platform (original)",
+    "sourceUrl": null,
+    "audioUrl": "/audio/listening/my-dream-job.mp3",
+    "level": "A1",
+    "category": "work",
+    "transcript": "When I was a child, I wanted to be a vet. I love animals, and I wanted to help them. Now I am sixteen, and I still have the same dream. A vet needs to be patient and kind. They also need to study for many years. At school, my best subjects are biology and chemistry. In my free time, I walk my neighbour's dog and help at an animal hospital on Saturdays. Last week, I watched a doctor treat a small cat. It was amazing. I hope to study at university one day.",
+    "vocabulary": [
+      {
+        "word": "vet",
+        "translation": "ветеринар"
+      },
+      {
+        "word": "patient",
+        "translation": "терпеливый"
+      },
+      {
+        "word": "biology",
+        "translation": "биология"
+      },
+      {
+        "word": "chemistry",
+        "translation": "химия"
+      },
+      {
+        "word": "treat",
+        "translation": "лечить"
+      },
+      {
+        "word": "university",
+        "translation": "университет"
+      }
+    ],
+    "questions": [
+      {
+        "id": "q1",
+        "type": "MULTIPLE_CHOICE",
+        "prompt": "What job did the speaker want as a child?",
+        "options": [
+          "a vet",
+          "a teacher",
+          "a doctor",
+          "a farmer"
+        ],
+        "correctAnswer": "a vet",
+        "explanation": "Спикер говорит: «When I was a child, I wanted to be a vet».",
+        "points": 1
+      },
+      {
+        "id": "q2",
+        "type": "MULTIPLE_CHOICE",
+        "prompt": "What does the speaker do on Saturdays?",
+        "options": [
+          "helps at an animal hospital",
+          "works in a shop",
+          "studies chemistry",
+          "walks her own dog"
+        ],
+        "correctAnswer": "helps at an animal hospital",
+        "explanation": "Она помогает в клинике для животных по субботам: «help at an animal hospital on Saturdays».",
+        "points": 1
+      },
+      {
+        "id": "q3",
+        "type": "TRUE_FALSE",
+        "prompt": "The speaker's best subjects are biology and chemistry.",
+        "options": [
+          "True",
+          "False"
+        ],
+        "correctAnswer": "True",
+        "explanation": "В тексте сказано: «my best subjects are biology and chemistry».",
+        "points": 1
+      },
+      {
+        "id": "q4",
+        "type": "TRUE_FALSE",
+        "prompt": "A vet does not need to study for many years.",
+        "options": [
+          "True",
+          "False"
+        ],
+        "correctAnswer": "False",
+        "explanation": "Спикер говорит обратное: ветеринару нужно учиться много лет.",
+        "points": 1
+      },
+      {
+        "id": "q5",
+        "type": "FILL_BLANKS",
+        "prompt": "Last week, the speaker watched a doctor treat a small _____.",
+        "correctAnswer": "cat",
+        "explanation": "Она наблюдала, как врач лечит маленькую кошку: «treat a small cat».",
+        "points": 1
+      }
+    ],
+    "durationSec": 41
+  },
+  {
+    "slug": "a-birthday-present",
+    "title": "A Birthday Present",
+    "description": "Кейт выбирает шарф в подарок маме, а Бен предлагает одолжить недостающие деньги.",
+    "source": "English Platform (original)",
+    "sourceUrl": null,
+    "audioUrl": "/audio/listening/a-birthday-present.mp3",
+    "level": "A1",
+    "category": "shopping",
+    "transcript": "Kate: I need a birthday present for my mother. Her birthday is on Sunday.\nBen: What does she like?\nKate: She loves books and warm clothes. I want to buy her a scarf.\nBen: That's a nice idea. What colour?\nKate: Blue. It matches her coat. I saw one in the shop near the station for twenty pounds.\nBen: That's not too expensive. Is it good quality?\nKate: Yes, it is very soft. But I only have fifteen pounds.\nBen: I can lend you five pounds. You can pay me next week.\nKate: Really? Thank you! Let's go to the shop now.\nBen: OK, but we should hurry. It closes at six.",
+    "vocabulary": [
+      {
+        "word": "present",
+        "translation": "подарок"
+      },
+      {
+        "word": "scarf",
+        "translation": "шарф"
+      },
+      {
+        "word": "match",
+        "translation": "подходить по цвету, сочетаться"
+      },
+      {
+        "word": "quality",
+        "translation": "качество"
+      },
+      {
+        "word": "soft",
+        "translation": "мягкий"
+      },
+      {
+        "word": "lend",
+        "translation": "одалживать"
+      }
+    ],
+    "questions": [
+      {
+        "id": "q1",
+        "type": "MULTIPLE_CHOICE",
+        "prompt": "What present does Kate want to buy?",
+        "options": [
+          "a blue scarf",
+          "a book",
+          "a warm coat",
+          "a bag"
+        ],
+        "correctAnswer": "a blue scarf",
+        "explanation": "Кейт хочет купить маме синий шарф, который подходит к её пальто.",
+        "points": 1
+      },
+      {
+        "id": "q2",
+        "type": "MULTIPLE_CHOICE",
+        "prompt": "How much money does Kate have?",
+        "options": [
+          "fifteen pounds",
+          "twenty pounds",
+          "five pounds",
+          "twenty-five pounds"
+        ],
+        "correctAnswer": "fifteen pounds",
+        "explanation": "Кейт говорит: «I only have fifteen pounds».",
+        "points": 1
+      },
+      {
+        "id": "q3",
+        "type": "TRUE_FALSE",
+        "prompt": "Ben will lend Kate five pounds.",
+        "options": [
+          "True",
+          "False"
+        ],
+        "correctAnswer": "True",
+        "explanation": "Бен предлагает: «I can lend you five pounds».",
+        "points": 1
+      },
+      {
+        "id": "q4",
+        "type": "TRUE_FALSE",
+        "prompt": "The shop closes at seven.",
+        "options": [
+          "True",
+          "False"
+        ],
+        "correctAnswer": "False",
+        "explanation": "Магазин закрывается в шесть: «It closes at six».",
+        "points": 1
+      },
+      {
+        "id": "q5",
+        "type": "FILL_BLANKS",
+        "prompt": "Kate's mother's birthday is on _____.",
+        "correctAnswer": "Sunday",
+        "explanation": "Кейт говорит: «Her birthday is on Sunday».",
+        "points": 1
+      }
+    ],
+    "durationSec": 49
+  },
+  {
+    "slug": "learning-to-swim",
+    "title": "Learning to Swim",
+    "description": "История о преодолении страха воды: занятия по вторникам и цель — плавать в море.",
+    "source": "English Platform (original)",
+    "sourceUrl": null,
+    "audioUrl": "/audio/listening/learning-to-swim.mp3",
+    "level": "A1",
+    "category": "sport",
+    "transcript": "I started learning to swim last month. I was afraid of water before, so I decided to take lessons. My teacher is called Rachel. She is very friendly and explains everything slowly. There are five people in my class. We have a lesson every Tuesday evening. At first, I could not put my face in the water. Now I can swim ten metres without stopping! I still need to learn how to breathe better. After the lesson, I feel tired but happy. My next goal is to swim in the sea this summer.",
+    "vocabulary": [
+      {
+        "word": "afraid",
+        "translation": "испуганный, боящийся"
+      },
+      {
+        "word": "lesson",
+        "translation": "занятие, урок"
+      },
+      {
+        "word": "slowly",
+        "translation": "медленно"
+      },
+      {
+        "word": "breathe",
+        "translation": "дышать"
+      },
+      {
+        "word": "goal",
+        "translation": "цель"
+      },
+      {
+        "word": "sea",
+        "translation": "море"
+      }
+    ],
+    "questions": [
+      {
+        "id": "q1",
+        "type": "MULTIPLE_CHOICE",
+        "prompt": "Who is Rachel?",
+        "options": [
+          "the swimming teacher",
+          "the speaker's sister",
+          "a student in the class",
+          "a lifeguard"
+        ],
+        "correctAnswer": "the swimming teacher",
+        "explanation": "Спикер говорит: «My teacher is called Rachel».",
+        "points": 1
+      },
+      {
+        "id": "q2",
+        "type": "MULTIPLE_CHOICE",
+        "prompt": "How far can the speaker swim now?",
+        "options": [
+          "ten metres",
+          "five metres",
+          "one hundred metres",
+          "twenty metres"
+        ],
+        "correctAnswer": "ten metres",
+        "explanation": "Спикер говорит: «Now I can swim ten metres without stopping».",
+        "points": 1
+      },
+      {
+        "id": "q3",
+        "type": "TRUE_FALSE",
+        "prompt": "The speaker was not afraid of water before.",
+        "options": [
+          "True",
+          "False"
+        ],
+        "correctAnswer": "False",
+        "explanation": "В начале сказано: «I was afraid of water before».",
+        "points": 1
+      },
+      {
+        "id": "q4",
+        "type": "TRUE_FALSE",
+        "prompt": "The lessons are on Tuesday evenings.",
+        "options": [
+          "True",
+          "False"
+        ],
+        "correctAnswer": "True",
+        "explanation": "Занятия проходят каждый вторник вечером: «every Tuesday evening».",
+        "points": 1
+      },
+      {
+        "id": "q5",
+        "type": "FILL_BLANKS",
+        "prompt": "Her next goal is to swim in the _____.",
+        "correctAnswer": "sea",
+        "explanation": "Спикер говорит: «My next goal is to swim in the sea this summer».",
+        "points": 1
+      }
+    ],
+    "durationSec": 40
+  },
+  {
+    "slug": "at-the-bank",
+    "title": "At the Bank",
+    "description": "Студент открывает банковский счёт и узнаёт, какие документы нужны.",
+    "source": "English Platform (original)",
+    "sourceUrl": null,
+    "audioUrl": "/audio/listening/at-the-bank.mp3",
+    "level": "A1",
+    "category": "services",
+    "transcript": "Clerk: Good morning. How can I help?\nCustomer: I would like to open a bank account.\nClerk: Are you a student?\nCustomer: Yes, I am. I study at the city college.\nClerk: Then you can have a student account with no monthly fee.\nCustomer: That sounds good. What do I need?\nClerk: Your passport and a letter with your address.\nCustomer: I have my passport, but I don't have a letter.\nClerk: A phone bill is also fine. Do you have one?\nCustomer: Yes, I have a phone bill.\nClerk: Perfect. Please fill in this form. It takes about ten minutes.\nCustomer: Thank you. Can I get a card today?\nClerk: Yes, we can print it here.",
+    "vocabulary": [
+      {
+        "word": "account",
+        "translation": "счёт (в банке)"
+      },
+      {
+        "word": "monthly fee",
+        "translation": "ежемесячная плата"
+      },
+      {
+        "word": "passport",
+        "translation": "паспорт"
+      },
+      {
+        "word": "address",
+        "translation": "адрес"
+      },
+      {
+        "word": "fill in",
+        "translation": "заполнять"
+      },
+      {
+        "word": "print",
+        "translation": "печатать"
+      }
+    ],
+    "questions": [
+      {
+        "id": "q1",
+        "type": "MULTIPLE_CHOICE",
+        "prompt": "Why can the customer have a student account?",
+        "options": [
+          "She studies at the city college.",
+          "She works at the bank.",
+          "She is eighteen years old.",
+          "She has a letter from her employer."
+        ],
+        "correctAnswer": "She studies at the city college.",
+        "explanation": "Клиентка говорит, что учится в городском колледже, поэтому может открыть студенческий счёт.",
+        "points": 1
+      },
+      {
+        "id": "q2",
+        "type": "MULTIPLE_CHOICE",
+        "prompt": "What document does the customer have with her?",
+        "options": [
+          "a phone bill",
+          "a letter from the college",
+          "a driving licence",
+          "a bank card"
+        ],
+        "correctAnswer": "a phone bill",
+        "explanation": "У неё нет письма с адресом, но есть телефонный счёт: «I have a phone bill in my bag».",
+        "points": 1
+      },
+      {
+        "id": "q3",
+        "type": "TRUE_FALSE",
+        "prompt": "The student account has a monthly fee.",
+        "options": [
+          "True",
+          "False"
+        ],
+        "correctAnswer": "False",
+        "explanation": "Служащий говорит: «a student account with no monthly fee» — без ежемесячной платы.",
+        "points": 1
+      },
+      {
+        "id": "q4",
+        "type": "TRUE_FALSE",
+        "prompt": "The customer can get a card today.",
+        "options": [
+          "True",
+          "False"
+        ],
+        "correctAnswer": "True",
+        "explanation": "На вопрос, можно ли получить карту сегодня, служащий отвечает: «Yes, we can print it here».",
+        "points": 1
+      },
+      {
+        "id": "q5",
+        "type": "FILL_BLANKS",
+        "prompt": "The form takes about _____ minutes.",
+        "correctAnswer": "ten",
+        "explanation": "Служащий говорит: «It takes about ten minutes».",
+        "points": 1
+      }
+    ],
+    "durationSec": 51
+  },
+  {
+    "slug": "my-pet-rabbit",
+    "title": "My Pet Rabbit",
+    "description": "Рассказ о белом кролике Сноуи, его привычках и любимой еде.",
+    "source": "English Platform (original)",
+    "sourceUrl": null,
+    "audioUrl": "/audio/listening/my-pet-rabbit.mp3",
+    "level": "A1",
+    "category": "animals",
+    "transcript": "My pet rabbit is called Snowy. She is white with long ears and pink eyes. I got her two years ago, when she was very small. Snowy lives in a cage in my garden, but every afternoon I let her run around the grass. Her favourite food is carrots, but she also eats apples and fresh leaves. She does not like loud noises. When my little brother shouts, she hides under the table. Snowy cannot speak, but she makes a soft sound when she is happy. I think she is the best pet in the world.",
+    "vocabulary": [
+      {
+        "word": "rabbit",
+        "translation": "кролик"
+      },
+      {
+        "word": "ears",
+        "translation": "уши"
+      },
+      {
+        "word": "cage",
+        "translation": "клетка"
+      },
+      {
+        "word": "grass",
+        "translation": "трава"
+      },
+      {
+        "word": "loud",
+        "translation": "громкий"
+      },
+      {
+        "word": "hide",
+        "translation": "прятаться"
+      }
+    ],
+    "questions": [
+      {
+        "id": "q1",
+        "type": "MULTIPLE_CHOICE",
+        "prompt": "What colour is Snowy?",
+        "options": [
+          "white",
+          "brown",
+          "black",
+          "grey"
+        ],
+        "correctAnswer": "white",
+        "explanation": "В тексте сказано: «She is white with long ears and pink eyes».",
+        "points": 1
+      },
+      {
+        "id": "q2",
+        "type": "MULTIPLE_CHOICE",
+        "prompt": "What does Snowy do when the brother shouts?",
+        "options": [
+          "She hides under the table.",
+          "She runs into the garden.",
+          "She makes a loud sound.",
+          "She eats a carrot."
+        ],
+        "correctAnswer": "She hides under the table.",
+        "explanation": "Кролик не любит громких звуков и прячется под стол, когда брат кричит.",
+        "points": 1
+      },
+      {
+        "id": "q3",
+        "type": "TRUE_FALSE",
+        "prompt": "Snowy lives inside the house.",
+        "options": [
+          "True",
+          "False"
+        ],
+        "correctAnswer": "False",
+        "explanation": "Сноуи живёт в клетке в саду: «a cage in my garden».",
+        "points": 1
+      },
+      {
+        "id": "q4",
+        "type": "TRUE_FALSE",
+        "prompt": "Snowy makes a soft sound when she is happy.",
+        "options": [
+          "True",
+          "False"
+        ],
+        "correctAnswer": "True",
+        "explanation": "Спикер говорит: «she makes a soft sound when she is happy».",
+        "points": 1
+      },
+      {
+        "id": "q5",
+        "type": "FILL_BLANKS",
+        "prompt": "Snowy's favourite food is _____.",
+        "correctAnswer": "carrots",
+        "explanation": "В тексте сказано: «Her favourite food is carrots».",
+        "points": 1
+      }
+    ],
+    "durationSec": 42
+  },
+  {
+    "slug": "a-phone-call-to-a-friend",
+    "title": "A Phone Call to a Friend",
+    "description": "Алекс приглашает Нину на ужин в пятницу и просит её принести десерт.",
+    "source": "English Platform (original)",
+    "sourceUrl": null,
+    "audioUrl": "/audio/listening/a-phone-call-to-a-friend.mp3",
+    "level": "A1",
+    "category": "relationships",
+    "transcript": "Alex: Hi, Nina. It's Alex. Are you free on Friday evening?\nNina: I think so. Why?\nAlex: I'm having a small dinner at my flat. Would you like to come?\nNina: I'd love to. What time?\nAlex: At seven. I'm making pasta with vegetables.\nNina: That sounds delicious. Can I bring something?\nAlex: Maybe a dessert. But please don't bring anything expensive.\nNina: OK. I'll make my chocolate biscuits. My friends love them.\nAlex: Perfect. My sister will be here too. She wants to meet you.\nNina: Great. I'm a little shy, but I'm sure we'll get on well.\nAlex: Don't worry. See you on Friday!",
+    "vocabulary": [
+      {
+        "word": "free",
+        "translation": "свободный"
+      },
+      {
+        "word": "dessert",
+        "translation": "десерт"
+      },
+      {
+        "word": "biscuits",
+        "translation": "печенье"
+      },
+      {
+        "word": "shy",
+        "translation": "застенчивый"
+      },
+      {
+        "word": "get on well",
+        "translation": "хорошо ладить"
+      },
+      {
+        "word": "delicious",
+        "translation": "вкусный"
+      }
+    ],
+    "questions": [
+      {
+        "id": "q1",
+        "type": "MULTIPLE_CHOICE",
+        "prompt": "What is Alex making for dinner?",
+        "options": [
+          "pasta with vegetables",
+          "chicken and rice",
+          "soup and bread",
+          "pizza"
+        ],
+        "correctAnswer": "pasta with vegetables",
+        "explanation": "Алекс говорит: «I'm making pasta with vegetables».",
+        "points": 1
+      },
+      {
+        "id": "q2",
+        "type": "MULTIPLE_CHOICE",
+        "prompt": "What will Nina bring?",
+        "options": [
+          "chocolate biscuits",
+          "a bottle of wine",
+          "a dessert from a shop",
+          "some vegetables"
+        ],
+        "correctAnswer": "chocolate biscuits",
+        "explanation": "Нина обещает приготовить шоколадное печенье: «I'll make my chocolate biscuits».",
+        "points": 1
+      },
+      {
+        "id": "q3",
+        "type": "TRUE_FALSE",
+        "prompt": "Alex's sister wants to meet Nina.",
+        "options": [
+          "True",
+          "False"
+        ],
+        "correctAnswer": "True",
+        "explanation": "Алекс говорит: «She wants to meet you».",
+        "points": 1
+      },
+      {
+        "id": "q4",
+        "type": "TRUE_FALSE",
+        "prompt": "Nina is very confident.",
+        "options": [
+          "True",
+          "False"
+        ],
+        "correctAnswer": "False",
+        "explanation": "Нина признаётся: «I'm a little shy» — она немного застенчива.",
+        "points": 1
+      },
+      {
+        "id": "q5",
+        "type": "FILL_BLANKS",
+        "prompt": "Dinner starts at _____ o'clock.",
+        "correctAnswer": "seven",
+        "explanation": "Алекс приглашает на семь часов: «At seven».",
+        "points": 1
+      }
+    ],
+    "durationSec": 46
+  },
+  {
+    "slug": "a-weekend-in-the-mountains",
+    "title": "A Weekend in the Mountains",
+    "description": "Поход в горы: неожиданный дождь, укрытие и помощь местного фермера.",
+    "source": "English Platform (original)",
+    "sourceUrl": null,
+    "audioUrl": "/audio/listening/a-weekend-in-the-mountains.mp3",
+    "level": "A2",
+    "category": "travel",
+    "transcript": "Last weekend, my friend Daniel and I went hiking in the mountains. We left the city early on Saturday morning and took a train to a small village. The weather forecast was good, so we only packed light jackets. However, in the afternoon, dark clouds appeared and it started to rain heavily. The path was steep and slippery. We found a small wooden shelter near the path and waited there for an hour. We were cold and hungry, but we had sandwiches and hot tea. When the rain stopped, the view was incredible: the valley was full of mist. We missed the last bus, so a local farmer drove us to the station. It was an exhausting day, but I would definitely do it again.",
+    "vocabulary": [
+      {
+        "word": "hike",
+        "translation": "ходить в поход, совершать пешую прогулку"
+      },
+      {
+        "word": "forecast",
+        "translation": "прогноз"
+      },
+      {
+        "word": "shelter",
+        "translation": "укрытие"
+      },
+      {
+        "word": "valley",
+        "translation": "долина"
+      },
+      {
+        "word": "mist",
+        "translation": "туман, дымка"
+      },
+      {
+        "word": "exhausting",
+        "translation": "изматывающий"
+      }
+    ],
+    "questions": [
+      {
+        "id": "q1",
+        "type": "MULTIPLE_CHOICE",
+        "prompt": "How does the speaker feel about the trip?",
+        "options": [
+          "It was hard but worth repeating.",
+          "It was boring and too easy.",
+          "It was a complete disaster.",
+          "It was better than staying at home."
+        ],
+        "correctAnswer": "It was hard but worth repeating.",
+        "explanation": "День был изматывающим, но спикер говорит: «I would definitely do it again».",
+        "points": 1
+      },
+      {
+        "id": "q2",
+        "type": "MULTIPLE_CHOICE",
+        "prompt": "How did they get to the station?",
+        "options": [
+          "A farmer drove them.",
+          "They took the last bus.",
+          "They walked all the way.",
+          "Daniel's friend collected them."
+        ],
+        "correctAnswer": "A farmer drove them.",
+        "explanation": "Они опоздали на последний автобус, и местный фермер отвёз их на станцию.",
+        "points": 1
+      },
+      {
+        "id": "q3",
+        "type": "TRUE_FALSE",
+        "prompt": "They packed heavy winter coats.",
+        "options": [
+          "True",
+          "False"
+        ],
+        "correctAnswer": "False",
+        "explanation": "Прогноз был хорошим, поэтому они взяли только лёгкие куртки: «light jackets».",
+        "points": 1
+      },
+      {
+        "id": "q4",
+        "type": "TRUE_FALSE",
+        "prompt": "They waited in a shelter for an hour.",
+        "options": [
+          "True",
+          "False"
+        ],
+        "correctAnswer": "True",
+        "explanation": "В тексте сказано: «waited there for an hour».",
+        "points": 1
+      },
+      {
+        "id": "q5",
+        "type": "FILL_BLANKS",
+        "prompt": "They missed the last _____.",
+        "correctAnswer": "bus",
+        "explanation": "Спикер говорит: «We missed the last bus».",
+        "points": 1
+      }
+    ],
+    "durationSec": 54
+  },
+  {
+    "slug": "the-job-interview",
+    "title": "The Job Interview",
+    "description": "Собеседование в службе поддержки: опыт, сильные стороны и пример решения проблемы.",
+    "source": "English Platform (original)",
+    "sourceUrl": null,
+    "audioUrl": "/audio/listening/the-job-interview.mp3",
+    "level": "A2",
+    "category": "work",
+    "transcript": "Interviewer: Good morning, Ms. Patel. Please have a seat. Why do you want to work with us?\nMs. Patel: I have worked in customer service for three years, and I enjoy helping people. Your company has a good reputation for training staff.\nInterviewer: What would you say is your greatest strength?\nMs. Patel: I stay calm when a customer is angry. I listen carefully and try to find a solution.\nInterviewer: Can you give me an example?\nMs. Patel: Last month, a customer received the wrong order. I apologised, sent the correct item, and called her the next day. She later wrote a positive review.\nInterviewer: That's impressive. We need someone to start on Monday. Is that possible?\nMs. Patel: Yes, I can start on Monday.\nInterviewer: Good. We will contact you by email tomorrow.\nMs. Patel: Thank you for your time.",
+    "vocabulary": [
+      {
+        "word": "reputation",
+        "translation": "репутация"
+      },
+      {
+        "word": "strength",
+        "translation": "сильная сторона"
+      },
+      {
+        "word": "calm",
+        "translation": "спокойный"
+      },
+      {
+        "word": "solution",
+        "translation": "решение"
+      },
+      {
+        "word": "apologise",
+        "translation": "извиняться"
+      },
+      {
+        "word": "review",
+        "translation": "отзыв"
+      }
+    ],
+    "questions": [
+      {
+        "id": "q1",
+        "type": "MULTIPLE_CHOICE",
+        "prompt": "Why does Ms. Patel want the job?",
+        "options": [
+          "She enjoys helping people and likes the company's training.",
+          "She wants a higher salary than her current job.",
+          "She lives next to the office.",
+          "She wants to change her career completely."
+        ],
+        "correctAnswer": "She enjoys helping people and likes the company's training.",
+        "explanation": "Она говорит, что любит помогать людям и что у компании хорошая репутация в обучении сотрудников.",
+        "points": 1
+      },
+      {
+        "id": "q2",
+        "type": "MULTIPLE_CHOICE",
+        "prompt": "What does her example show?",
+        "options": [
+          "She stays calm and solves problems.",
+          "She can work very fast.",
+          "She knows the interviewer.",
+          "She dislikes angry customers."
+        ],
+        "correctAnswer": "She stays calm and solves problems.",
+        "explanation": "История с неправильным заказом показывает, что она спокойно решает проблему и доводит дело до конца.",
+        "points": 1
+      },
+      {
+        "id": "q3",
+        "type": "TRUE_FALSE",
+        "prompt": "She can start on Monday.",
+        "options": [
+          "True",
+          "False"
+        ],
+        "correctAnswer": "True",
+        "explanation": "На вопрос о понедельнике она отвечает: «Yes, I can start on Monday».",
+        "points": 1
+      },
+      {
+        "id": "q4",
+        "type": "TRUE_FALSE",
+        "prompt": "The interviewer will phone her tomorrow.",
+        "options": [
+          "True",
+          "False"
+        ],
+        "correctAnswer": "False",
+        "explanation": "Интервьюер говорит: «We will contact you by email tomorrow» — по электронной почте, а не по телефону.",
+        "points": 1
+      },
+      {
+        "id": "q5",
+        "type": "FILL_BLANKS",
+        "prompt": "She has worked in customer service for _____ years.",
+        "correctAnswer": "three",
+        "explanation": "В начале собеседования она говорит: «I have worked in customer service for three years».",
+        "points": 1
+      }
+    ],
+    "durationSec": 62
+  },
+  {
+    "slug": "moving-to-a-new-city",
+    "title": "Moving to a New City",
+    "description": "Переезд в Манчестер: аренда, соседка, велосипед и тоска по дому.",
+    "source": "English Platform (original)",
+    "sourceUrl": null,
+    "audioUrl": "/audio/listening/moving-to-a-new-city.mp3",
+    "level": "A2",
+    "category": "housing",
+    "transcript": "Two years ago, I moved from a small town to Manchester for work. At first, I was excited, but also worried about making friends. I found a flat near the city centre. The rent was higher than I expected, so I decided to share it with another young woman. The flat has a small balcony, which I love. We get on well and often cook together. I also started cycling to the office instead of taking the bus. It is faster and cheaper, and I feel healthier. The biggest difference is the noise. In my hometown, the streets were quiet at night. Here, there is always something happening. I still miss my family, but I visit them once a month. Now Manchester feels like home.",
+    "vocabulary": [
+      {
+        "word": "rent",
+        "translation": "арендная плата"
+      },
+      {
+        "word": "share",
+        "translation": "делить, снимать вместе"
+      },
+      {
+        "word": "get on well",
+        "translation": "хорошо ладить"
+      },
+      {
+        "word": "instead of",
+        "translation": "вместо"
+      },
+      {
+        "word": "hometown",
+        "translation": "родной город"
+      },
+      {
+        "word": "feel like home",
+        "translation": "ощущаться как дом"
+      }
+    ],
+    "questions": [
+      {
+        "id": "q1",
+        "type": "MULTIPLE_CHOICE",
+        "prompt": "Why did the speaker move to Manchester?",
+        "options": [
+          "for work",
+          "to study at university",
+          "to be near her family",
+          "to open a cafe"
+        ],
+        "correctAnswer": "for work",
+        "explanation": "В начале сказано: «I moved from a small town to Manchester for work».",
+        "points": 1
+      },
+      {
+        "id": "q2",
+        "type": "MULTIPLE_CHOICE",
+        "prompt": "How does the speaker feel about Manchester now?",
+        "options": [
+          "It feels like home.",
+          "She wants to leave immediately.",
+          "She still feels like a stranger.",
+          "She prefers her hometown in every way."
+        ],
+        "correctAnswer": "It feels like home.",
+        "explanation": "Последняя фраза текста: «Now Manchester feels like home».",
+        "points": 1
+      },
+      {
+        "id": "q3",
+        "type": "TRUE_FALSE",
+        "prompt": "The rent was lower than she expected.",
+        "options": [
+          "True",
+          "False"
+        ],
+        "correctAnswer": "False",
+        "explanation": "Аренда оказалась выше, чем она ожидала: «higher than I expected».",
+        "points": 1
+      },
+      {
+        "id": "q4",
+        "type": "TRUE_FALSE",
+        "prompt": "Cycling is faster and cheaper than taking the bus.",
+        "options": [
+          "True",
+          "False"
+        ],
+        "correctAnswer": "True",
+        "explanation": "Она говорит: «It is faster and cheaper, and I feel healthier».",
+        "points": 1
+      },
+      {
+        "id": "q5",
+        "type": "FILL_BLANKS",
+        "prompt": "She visits her family once a _____.",
+        "correctAnswer": "month",
+        "explanation": "Спикер говорит: «I visit them once a month».",
+        "points": 1
+      }
+    ],
+    "durationSec": 54
+  },
+  {
+    "slug": "the-school-trip",
+    "title": "The School Trip",
+    "description": "Учитель объясняет правила поездки в музей: время сбора, обед и форма согласия.",
+    "source": "English Platform (original)",
+    "sourceUrl": null,
+    "audioUrl": "/audio/listening/the-school-trip.mp3",
+    "level": "A2",
+    "category": "study",
+    "transcript": "Teacher: Before we leave for the museum tomorrow, I want to go over the plan.\nStudents: OK.\nTeacher: We meet at the school gate at eight fifteen. The coach leaves at eight thirty, so don't be late.\nStudent: What should we bring?\nTeacher: A packed lunch, a bottle of water and a notebook. The museum shop is small, so bring a little money if you want a souvenir.\nStudent: Are we allowed to take photos?\nTeacher: Yes, but not in the special exhibition. There are signs. Also, stay with your group at all times.\nStudent: What time will we be back?\nTeacher: Around four o'clock, depending on traffic. Please give this consent form to your parents tonight and bring it signed tomorrow.\nStudent: My parents are away. Can my aunt sign it?\nTeacher: Yes, that's fine. Any other questions?\nStudent: No, thank you.",
+    "vocabulary": [
+      {
+        "word": "coach",
+        "translation": "автобус для дальних поездок"
+      },
+      {
+        "word": "packed lunch",
+        "translation": "обед, взятый с собой"
+      },
+      {
+        "word": "souvenir",
+        "translation": "сувенир"
+      },
+      {
+        "word": "allowed",
+        "translation": "разрешённый"
+      },
+      {
+        "word": "consent form",
+        "translation": "бланк согласия"
+      },
+      {
+        "word": "exhibition",
+        "translation": "выставка"
+      }
+    ],
+    "questions": [
+      {
+        "id": "q1",
+        "type": "MULTIPLE_CHOICE",
+        "prompt": "What time does the coach leave?",
+        "options": [
+          "8:30",
+          "8:15",
+          "8:00",
+          "9:00"
+        ],
+        "correctAnswer": "8:30",
+        "explanation": "Учитель говорит: «The coach leaves at eight thirty».",
+        "points": 1
+      },
+      {
+        "id": "q2",
+        "type": "MULTIPLE_CHOICE",
+        "prompt": "Who can sign the consent form?",
+        "options": [
+          "the student's aunt",
+          "only a parent",
+          "the teacher",
+          "an older brother"
+        ],
+        "correctAnswer": "the student's aunt",
+        "explanation": "Учитель разрешает, чтобы форму подписала тётя: «Yes, that's fine».",
+        "points": 1
+      },
+      {
+        "id": "q3",
+        "type": "TRUE_FALSE",
+        "prompt": "Students can take photos everywhere in the museum.",
+        "options": [
+          "True",
+          "False"
+        ],
+        "correctAnswer": "False",
+        "explanation": "Фотографировать нельзя в специальной выставке: «not in the special exhibition».",
+        "points": 1
+      },
+      {
+        "id": "q4",
+        "type": "TRUE_FALSE",
+        "prompt": "They will return around four o'clock.",
+        "options": [
+          "True",
+          "False"
+        ],
+        "correctAnswer": "True",
+        "explanation": "Учитель говорит: «Around four o'clock, depending on traffic».",
+        "points": 1
+      },
+      {
+        "id": "q5",
+        "type": "FILL_BLANKS",
+        "prompt": "Students should bring a packed lunch, water and a _____.",
+        "correctAnswer": "notebook",
+        "explanation": "В списке вещей учитель называет бутерброды, воду и блокнот.",
+        "points": 1
+      }
+    ],
+    "durationSec": 62
+  },
+  {
+    "slug": "healthy-habits",
+    "title": "Healthy Habits",
+    "description": "Три небольшие привычки, которые помогли героине чувствовать себя лучше.",
+    "source": "English Platform (original)",
+    "sourceUrl": null,
+    "audioUrl": "/audio/listening/healthy-habits.mp3",
+    "level": "A2",
+    "category": "health",
+    "transcript": "Last year, I felt tired all the time. I worked at a desk for eight hours and then watched television in the evening. I decided to make three small changes. First, I started going to bed at eleven instead of one in the morning. Second, I began walking to work. It takes thirty minutes, but I listen to podcasts on the way. Third, I stopped drinking coffee after lunch and switched to water. I also drink more water during the day. I didn't change my diet completely, because I knew I would give up. After two months, I had more energy and slept better. My advice is to start with something easy. You don't need a perfect plan; you just need to keep going.",
+    "vocabulary": [
+      {
+        "word": "energy",
+        "translation": "энергия"
+      },
+      {
+        "word": "switch",
+        "translation": "переключаться, переходить"
+      },
+      {
+        "word": "give up",
+        "translation": "сдаваться, отказываться"
+      },
+      {
+        "word": "advice",
+        "translation": "совет"
+      },
+      {
+        "word": "keep going",
+        "translation": "продолжать"
+      },
+      {
+        "word": "instead of",
+        "translation": "вместо"
+      }
+    ],
+    "questions": [
+      {
+        "id": "q1",
+        "type": "MULTIPLE_CHOICE",
+        "prompt": "What was the speaker's first change?",
+        "options": [
+          "She went to bed earlier.",
+          "She stopped watching television.",
+          "She started running.",
+          "She changed her diet completely."
+        ],
+        "correctAnswer": "She went to bed earlier.",
+        "explanation": "Первое изменение — ложиться спать в одиннадцать вместо часа ночи.",
+        "points": 1
+      },
+      {
+        "id": "q2",
+        "type": "MULTIPLE_CHOICE",
+        "prompt": "What is the speaker's main advice?",
+        "options": [
+          "Start with something easy.",
+          "Make a perfect plan first.",
+          "Change everything at once.",
+          "Stop drinking coffee completely."
+        ],
+        "correctAnswer": "Start with something easy.",
+        "explanation": "В конце она советует: «start with something easy» и просто продолжать.",
+        "points": 1
+      },
+      {
+        "id": "q3",
+        "type": "TRUE_FALSE",
+        "prompt": "She stopped drinking coffee completely.",
+        "options": [
+          "True",
+          "False"
+        ],
+        "correctAnswer": "False",
+        "explanation": "Она перестала пить кофе только после обеда: «after lunch».",
+        "points": 1
+      },
+      {
+        "id": "q4",
+        "type": "TRUE_FALSE",
+        "prompt": "Walking to work takes thirty minutes.",
+        "options": [
+          "True",
+          "False"
+        ],
+        "correctAnswer": "True",
+        "explanation": "В тексте сказано: «It takes thirty minutes».",
+        "points": 1
+      },
+      {
+        "id": "q5",
+        "type": "FILL_BLANKS",
+        "prompt": "She listens to _____ while walking to work.",
+        "correctAnswer": "podcasts",
+        "explanation": "Она говорит: «I listen to podcasts on the way».",
+        "points": 1
+      }
+    ],
+    "durationSec": 54
+  },
+  {
+    "slug": "a-surprise-party",
+    "title": "A Surprise Party",
+    "description": "Марк и Софи организуют вечеринку-сюрприз для Елены: торт, гости и музыка.",
+    "source": "English Platform (original)",
+    "sourceUrl": null,
+    "audioUrl": "/audio/listening/a-surprise-party.mp3",
+    "level": "A2",
+    "category": "relationships",
+    "transcript": "Mark: We need to organise a surprise party for Elena's birthday. It's next Saturday.\nSophie: I know. She thinks we're just having dinner at my house.\nMark: Good. Can you make the cake?\nSophie: Of course. But last time I made a cake, it was a disaster. Maybe I should order one.\nMark: Let's order one from the bakery. Chocolate is her favourite.\nSophie: OK. Who are we inviting?\nMark: About fifteen people. I'll send the invitations tonight.\nSophie: We must tell everyone to arrive at seven, but Elena will come at seven thirty.\nMark: Right. I'll ask my brother to keep her at the cafe until then.\nSophie: What about music?\nMark: I'll make a playlist. Nothing too loud.\nSophie: Perfect. I'm excited. She has no idea!\nMark: Let's keep it that way.",
+    "vocabulary": [
+      {
+        "word": "organise",
+        "translation": "организовывать"
+      },
+      {
+        "word": "surprise",
+        "translation": "сюрприз"
+      },
+      {
+        "word": "disaster",
+        "translation": "катастрофа, неудача"
+      },
+      {
+        "word": "invitation",
+        "translation": "приглашение"
+      },
+      {
+        "word": "playlist",
+        "translation": "плейлист"
+      },
+      {
+        "word": "keep it that way",
+        "translation": "оставить так, сохранить в тайне"
+      }
+    ],
+    "questions": [
+      {
+        "id": "q1",
+        "type": "MULTIPLE_CHOICE",
+        "prompt": "Where does Elena think the dinner will be?",
+        "options": [
+          "at Sophie's house",
+          "at a restaurant",
+          "at Mark's flat",
+          "at a cafe"
+        ],
+        "correctAnswer": "at Sophie's house",
+        "explanation": "Софи говорит: «She thinks we're just having dinner at my house».",
+        "points": 1
+      },
+      {
+        "id": "q2",
+        "type": "MULTIPLE_CHOICE",
+        "prompt": "What kind of cake will they order?",
+        "options": [
+          "chocolate",
+          "apple",
+          "lemon",
+          "cheese"
+        ],
+        "correctAnswer": "chocolate",
+        "explanation": "Марк говорит: «Chocolate is her favourite».",
+        "points": 1
+      },
+      {
+        "id": "q3",
+        "type": "TRUE_FALSE",
+        "prompt": "The party is on Sunday.",
+        "options": [
+          "True",
+          "False"
+        ],
+        "correctAnswer": "False",
+        "explanation": "Вечеринка в следующую субботу: «It's next Saturday».",
+        "points": 1
+      },
+      {
+        "id": "q4",
+        "type": "TRUE_FALSE",
+        "prompt": "Elena will arrive at seven thirty.",
+        "options": [
+          "True",
+          "False"
+        ],
+        "correctAnswer": "True",
+        "explanation": "Софи говорит: «Elena will come at seven thirty».",
+        "points": 1
+      },
+      {
+        "id": "q5",
+        "type": "FILL_BLANKS",
+        "prompt": "They are inviting about _____ people.",
+        "correctAnswer": "fifteen",
+        "explanation": "Марк говорит: «About fifteen people».",
+        "points": 1
+      }
+    ],
+    "durationSec": 58
+  },
+  {
+    "slug": "the-lost-wallet",
+    "title": "The Lost Wallet",
+    "description": "Мужчина ищет потерянный кошелёк на вокзале и описывает его сотруднику.",
+    "source": "English Platform (original)",
+    "sourceUrl": null,
+    "audioUrl": "/audio/listening/the-lost-wallet.mp3",
+    "level": "A2",
+    "category": "daily-life",
+    "transcript": "Man: Excuse me, I think I left my wallet on the train. Can you help me?\nStaff: I'll try. Which train did you take?\nMan: The fast train from Bristol to London, the one that arrived at ten fifteen.\nStaff: Do you remember where you were sitting?\nMan: In the third carriage, near the window. It's a brown leather wallet.\nStaff: What was inside?\nMan: About forty pounds, my bank card and a photo of my daughter. The photo is the most important thing.\nStaff: I'll call the lost property office. Please wait here.\nMan: Thank you. I'm sure I had it when I bought a coffee.\nStaff: They have found a brown wallet. Can you describe it in more detail?\nMan: It has a small tear on the corner and my initials, J.W., inside.\nStaff: That matches. You can collect it at the office on platform two.\nMan: That's a relief. Thank you so much!",
+    "vocabulary": [
+      {
+        "word": "wallet",
+        "translation": "кошелёк"
+      },
+      {
+        "word": "carriage",
+        "translation": "вагон"
+      },
+      {
+        "word": "lost property",
+        "translation": "бюро находок"
+      },
+      {
+        "word": "initials",
+        "translation": "инициалы"
+      },
+      {
+        "word": "tear",
+        "translation": "трещина, разрыв"
+      },
+      {
+        "word": "relief",
+        "translation": "облегчение"
+      }
+    ],
+    "questions": [
+      {
+        "id": "q1",
+        "type": "MULTIPLE_CHOICE",
+        "prompt": "What is the most important thing in the wallet?",
+        "options": [
+          "a photo of his daughter",
+          "forty pounds",
+          "his bank card",
+          "his train ticket"
+        ],
+        "correctAnswer": "a photo of his daughter",
+        "explanation": "Мужчина говорит: «The photo is the most important thing».",
+        "points": 1
+      },
+      {
+        "id": "q2",
+        "type": "MULTIPLE_CHOICE",
+        "prompt": "Where can the man collect the wallet?",
+        "options": [
+          "at the office on platform two",
+          "at the ticket desk",
+          "in the third carriage",
+          "at the cafe"
+        ],
+        "correctAnswer": "at the office on platform two",
+        "explanation": "Сотрудник говорит: «You can collect it at the office on platform two».",
+        "points": 1
+      },
+      {
+        "id": "q3",
+        "type": "TRUE_FALSE",
+        "prompt": "The wallet was found.",
+        "options": [
+          "True",
+          "False"
+        ],
+        "correctAnswer": "True",
+        "explanation": "Сотрудник сообщает: «They have found a brown wallet».",
+        "points": 1
+      },
+      {
+        "id": "q4",
+        "type": "TRUE_FALSE",
+        "prompt": "The man lost the wallet on a bus.",
+        "options": [
+          "True",
+          "False"
+        ],
+        "correctAnswer": "False",
+        "explanation": "Он оставил кошелёк в поезде: «I left my wallet on the train».",
+        "points": 1
+      },
+      {
+        "id": "q5",
+        "type": "FILL_BLANKS",
+        "prompt": "There was about _____ pounds in the wallet.",
+        "correctAnswer": "forty",
+        "explanation": "Мужчина говорит: «About forty pounds».",
+        "points": 1
+      }
+    ],
+    "durationSec": 68
+  },
+  {
+    "slug": "learning-a-language",
+    "title": "Learning a Language",
+    "description": "Как героиня учила испанский: приложение, подкасты и языковой партнёр.",
+    "source": "English Platform (original)",
+    "sourceUrl": null,
+    "audioUrl": "/audio/listening/learning-a-language.mp3",
+    "level": "A2",
+    "category": "study",
+    "transcript": "Six months ago, I decided to learn Spanish because I wanted to travel to South America. I downloaded a language app and started practising for twenty minutes every morning. At first, I enjoyed the games, but I soon realised that I couldn't understand real conversations. So I changed my approach. I began listening to a podcast for beginners while I cooked dinner. I also found a language partner online. We speak for half an hour every Sunday. She corrects my mistakes, and I help her with English. Last month I ordered a meal in Spanish during my trip to Madrid. I still make many mistakes, but I am no longer afraid of speaking. My advice is simple: use the language every day, even if it is only for a few minutes.",
+    "vocabulary": [
+      {
+        "word": "download",
+        "translation": "скачивать"
+      },
+      {
+        "word": "realise",
+        "translation": "осознавать, понимать"
+      },
+      {
+        "word": "approach",
+        "translation": "подход"
+      },
+      {
+        "word": "language partner",
+        "translation": "языковой партнёр"
+      },
+      {
+        "word": "mistake",
+        "translation": "ошибка"
+      },
+      {
+        "word": "afraid",
+        "translation": "боящийся"
+      }
+    ],
+    "questions": [
+      {
+        "id": "q1",
+        "type": "MULTIPLE_CHOICE",
+        "prompt": "Why did the speaker start learning Spanish?",
+        "options": [
+          "She wanted to travel to South America.",
+          "She needed it for her job.",
+          "Her friend asked her to learn it.",
+          "She wanted to read Spanish books."
+        ],
+        "correctAnswer": "She wanted to travel to South America.",
+        "explanation": "В начале текста: «I wanted to travel to South America».",
+        "points": 1
+      },
+      {
+        "id": "q2",
+        "type": "MULTIPLE_CHOICE",
+        "prompt": "Why did the speaker change her approach?",
+        "options": [
+          "The app games did not help with real conversations.",
+          "The app became too expensive.",
+          "She had no time in the morning.",
+          "She did not like the app's design."
+        ],
+        "correctAnswer": "The app games did not help with real conversations.",
+        "explanation": "Она поняла, что не может понимать настоящие разговоры, и поэтому изменила подход.",
+        "points": 1
+      },
+      {
+        "id": "q3",
+        "type": "TRUE_FALSE",
+        "prompt": "She practised for twenty minutes every evening.",
+        "options": [
+          "True",
+          "False"
+        ],
+        "correctAnswer": "False",
+        "explanation": "Она занималась по утрам: «every morning», а не вечером.",
+        "points": 1
+      },
+      {
+        "id": "q4",
+        "type": "TRUE_FALSE",
+        "prompt": "She speaks with a language partner for thirty minutes on Sundays.",
+        "options": [
+          "True",
+          "False"
+        ],
+        "correctAnswer": "True",
+        "explanation": "В тексте сказано: «We speak for half an hour every Sunday».",
+        "points": 1
+      },
+      {
+        "id": "q5",
+        "type": "FILL_BLANKS",
+        "prompt": "The podcast she listens to is for _____.",
+        "correctAnswer": "beginners",
+        "explanation": "Она слушает подкаст для начинающих: «a podcast for beginners».",
+        "points": 1
+      }
+    ],
+    "durationSec": 57
+  },
+  {
+    "slug": "a-community-garden",
+    "title": "A Community Garden",
+    "description": "Интервью о городском саде на месте старой парковки и о помощи местному банку еды.",
+    "source": "English Platform (original)",
+    "sourceUrl": null,
+    "audioUrl": "/audio/listening/a-community-garden.mp3",
+    "level": "A2",
+    "category": "community",
+    "transcript": "Reporter: Why did you start this community garden?\nVolunteer: The land used to be an empty car park. A group of neighbours wanted to turn it into something useful. We asked the council for permission, raised money, and started planting two years ago.\nReporter: Who looks after the garden now?\nVolunteer: About twenty volunteers. We work here every Saturday morning from nine until twelve. Some people grow vegetables, others take care of the flowers.\nReporter: Do you sell the vegetables?\nVolunteer: We give most of them to the local food bank. Members can also take some home. Last year, we gave away more than three hundred kilos of food.\nReporter: What has changed in the neighbourhood?\nVolunteer: People talk to each other more. Children learn where food comes from. It has become a real meeting place.\nReporter: What do you need most?\nVolunteer: Tools and young volunteers! Anyone is welcome.",
+    "vocabulary": [
+      {
+        "word": "permission",
+        "translation": "разрешение"
+      },
+      {
+        "word": "raise money",
+        "translation": "собирать деньги"
+      },
+      {
+        "word": "food bank",
+        "translation": "банк еды"
+      },
+      {
+        "word": "give away",
+        "translation": "отдавать, раздавать"
+      },
+      {
+        "word": "tools",
+        "translation": "инструменты"
+      },
+      {
+        "word": "neighbourhood",
+        "translation": "район"
+      }
+    ],
+    "questions": [
+      {
+        "id": "q1",
+        "type": "MULTIPLE_CHOICE",
+        "prompt": "What was the land before the garden?",
+        "options": [
+          "an empty car park",
+          "a school playground",
+          "a small park",
+          "a supermarket"
+        ],
+        "correctAnswer": "an empty car park",
+        "explanation": "Волонтёр говорит: «The land used to be an empty car park».",
+        "points": 1
+      },
+      {
+        "id": "q2",
+        "type": "MULTIPLE_CHOICE",
+        "prompt": "What happens to most of the vegetables?",
+        "options": [
+          "They are given to a local food bank.",
+          "They are sold at a market.",
+          "They are used in a restaurant.",
+          "They are sent to schools."
+        ],
+        "correctAnswer": "They are given to a local food bank.",
+        "explanation": "Большую часть овощей отдают в местный банк еды: «We give most of them to the local food bank».",
+        "points": 1
+      },
+      {
+        "id": "q3",
+        "type": "TRUE_FALSE",
+        "prompt": "Volunteers work every Saturday from nine to twelve.",
+        "options": [
+          "True",
+          "False"
+        ],
+        "correctAnswer": "True",
+        "explanation": "В тексте сказано: «every Saturday morning from nine until twelve».",
+        "points": 1
+      },
+      {
+        "id": "q4",
+        "type": "TRUE_FALSE",
+        "prompt": "The garden started last year.",
+        "options": [
+          "True",
+          "False"
+        ],
+        "correctAnswer": "False",
+        "explanation": "Сад начали два года назад: «started planting two years ago».",
+        "points": 1
+      },
+      {
+        "id": "q5",
+        "type": "FILL_BLANKS",
+        "prompt": "Last year, they gave away more than _____ kilos of food.",
+        "correctAnswer": "three hundred",
+        "explanation": "Волонтёр говорит: «more than three hundred kilos of food».",
+        "points": 1
+      }
+    ],
+    "durationSec": 65
+  },
+  {
+    "slug": "the-cycling-commute",
+    "title": "The Cycling Commute",
+    "description": "Переход с машины на велосипед: маршрут через парк, экономия и дождливые дни.",
+    "source": "English Platform (original)",
+    "sourceUrl": null,
+    "audioUrl": "/audio/listening/the-cycling-commute.mp3",
+    "level": "A2",
+    "category": "transport",
+    "transcript": "I used to drive to work every day. The journey took about forty minutes, and I often got stuck in traffic. Then my office moved closer to my home, and I decided to try cycling. At first, I was nervous about cycling in the city. I chose a quieter route through the park, and now I feel safe. The ride takes twenty-five minutes, so it is faster than driving. I also save money on petrol and parking. The best part is that I arrive at work feeling awake. There is one problem: on rainy days, I take the bus because I don't want to get wet. I bought a good rain jacket, but I still prefer dry clothes. Overall, cycling has made my mornings much better.",
+    "vocabulary": [
+      {
+        "word": "save",
+        "translation": "экономить"
+      },
+      {
+        "word": "stuck in traffic",
+        "translation": "застрять в пробке"
+      },
+      {
+        "word": "route",
+        "translation": "маршрут"
+      },
+      {
+        "word": "petrol",
+        "translation": "бензин"
+      },
+      {
+        "word": "parking",
+        "translation": "парковка"
+      },
+      {
+        "word": "overall",
+        "translation": "в целом"
+      }
+    ],
+    "questions": [
+      {
+        "id": "q1",
+        "type": "MULTIPLE_CHOICE",
+        "prompt": "Why is cycling faster than driving?",
+        "options": [
+          "The bike ride takes twenty-five minutes instead of forty.",
+          "The speaker lives next to the office.",
+          "There are no cars in the city.",
+          "The speaker cycles very fast."
+        ],
+        "correctAnswer": "The bike ride takes twenty-five minutes instead of forty.",
+        "explanation": "На машине дорога занимала около сорока минут, а на велосипеде — двадцать пять.",
+        "points": 1
+      },
+      {
+        "id": "q2",
+        "type": "MULTIPLE_CHOICE",
+        "prompt": "What does the speaker do on rainy days?",
+        "options": [
+          "takes the bus",
+          "drives a car",
+          "works from home",
+          "walks to work"
+        ],
+        "correctAnswer": "takes the bus",
+        "explanation": "В дождливые дни спикер едет на автобусе: «on rainy days, I take the bus».",
+        "points": 1
+      },
+      {
+        "id": "q3",
+        "type": "TRUE_FALSE",
+        "prompt": "The speaker's route goes through a park.",
+        "options": [
+          "True",
+          "False"
+        ],
+        "correctAnswer": "True",
+        "explanation": "Он выбрал более тихий маршрут через парк: «a quieter route through the park».",
+        "points": 1
+      },
+      {
+        "id": "q4",
+        "type": "TRUE_FALSE",
+        "prompt": "Cycling has made the speaker's mornings worse.",
+        "options": [
+          "True",
+          "False"
+        ],
+        "correctAnswer": "False",
+        "explanation": "В конце сказано: «cycling has made my mornings much better».",
+        "points": 1
+      },
+      {
+        "id": "q5",
+        "type": "FILL_BLANKS",
+        "prompt": "The bike ride takes _____ minutes.",
+        "correctAnswer": "twenty-five",
+        "explanation": "В тексте сказано: «The ride takes twenty-five minutes».",
+        "points": 1
+      }
+    ],
+    "durationSec": 55
+  },
+  {
+    "slug": "a-difficult-customer",
+    "title": "A Difficult Customer",
+    "description": "Лео рассказывает менеджеру, как спокойно решил проблему с недовольным клиентом.",
+    "source": "English Platform (original)",
+    "sourceUrl": null,
+    "audioUrl": "/audio/listening/a-difficult-customer.mp3",
+    "level": "A2",
+    "category": "work",
+    "transcript": "Manager: You wanted to see me, Leo?\nLeo: Yes. A customer complained about his order this morning. He ordered a vegetarian sandwich, but he received a chicken one.\nManager: Did you apologise?\nLeo: I did. I offered him a new sandwich immediately, but he was still angry because he had waited twenty minutes.\nManager: I understand. Did he speak to you politely?\nLeo: Not really. He raised his voice in front of other customers. I stayed calm and asked my colleague to make the correct order.\nManager: You handled it well. Did he accept the new sandwich?\nLeo: Yes, and I gave him a free coffee. He calmed down and said the sandwich was good.\nManager: Next time, tell me immediately if a customer becomes aggressive. You don't have to deal with that alone.\nLeo: Thank you. I will.",
+    "vocabulary": [
+      {
+        "word": "complain",
+        "translation": "жаловаться"
+      },
+      {
+        "word": "vegetarian",
+        "translation": "вегетарианский"
+      },
+      {
+        "word": "apologise",
+        "translation": "извиняться"
+      },
+      {
+        "word": "raise one's voice",
+        "translation": "повышать голос"
+      },
+      {
+        "word": "calm",
+        "translation": "спокойный"
+      },
+      {
+        "word": "aggressive",
+        "translation": "агрессивный"
+      }
+    ],
+    "questions": [
+      {
+        "id": "q1",
+        "type": "MULTIPLE_CHOICE",
+        "prompt": "What was wrong with the customer's order?",
+        "options": [
+          "He got chicken instead of vegetarian.",
+          "The sandwich was cold.",
+          "The order was late by an hour.",
+          "He received no coffee."
+        ],
+        "correctAnswer": "He got chicken instead of vegetarian.",
+        "explanation": "Он заказал вегетарианский сэндвич, а получил куриный.",
+        "points": 1
+      },
+      {
+        "id": "q2",
+        "type": "MULTIPLE_CHOICE",
+        "prompt": "How did Leo handle the problem?",
+        "options": [
+          "He stayed calm and fixed the order.",
+          "He argued with the customer.",
+          "He called the police.",
+          "He refused to help."
+        ],
+        "correctAnswer": "He stayed calm and fixed the order.",
+        "explanation": "Лео сохранял спокойствие и попросил коллегу приготовить правильный заказ.",
+        "points": 1
+      },
+      {
+        "id": "q3",
+        "type": "TRUE_FALSE",
+        "prompt": "The customer waited twenty minutes.",
+        "options": [
+          "True",
+          "False"
+        ],
+        "correctAnswer": "True",
+        "explanation": "Клиент был зол, потому что ждал двадцать минут: «he had waited twenty minutes».",
+        "points": 1
+      },
+      {
+        "id": "q4",
+        "type": "TRUE_FALSE",
+        "prompt": "The manager tells Leo to deal with aggressive customers alone.",
+        "options": [
+          "True",
+          "False"
+        ],
+        "correctAnswer": "False",
+        "explanation": "Менеджер говорит обратное: «You don't have to deal with that alone».",
+        "points": 1
+      },
+      {
+        "id": "q5",
+        "type": "FILL_BLANKS",
+        "prompt": "Leo gave the customer a free _____.",
+        "correctAnswer": "coffee",
+        "explanation": "Лео говорит: «I gave him a free coffee».",
+        "points": 1
+      }
+    ],
+    "durationSec": 60
+  },
+  {
+    "slug": "my-favourite-book",
+    "title": "My Favourite Book",
+    "description": "Отзыв на роман «The Lighthouse Keeper»: сюжет, атмосфера и неожиданный финал.",
+    "source": "English Platform (original)",
+    "sourceUrl": null,
+    "audioUrl": "/audio/listening/my-favourite-book.mp3",
+    "level": "A2",
+    "category": "culture",
+    "transcript": "I recently finished a novel called The Lighthouse Keeper. It is about an old man who lives alone on a small island and writes letters to his daughter. She never answers, and he doesn't know why. The story is slow, but the writing is beautiful. What I liked most was the description of the sea in winter. It made me feel cold and peaceful at the same time. I didn't expect the ending. For most of the book, I thought the daughter was angry with him. In the final chapter, we learn the truth, and it changed how I understood the whole story. I would recommend it to anyone who enjoys quiet, emotional books, but not to readers who want fast action.",
+    "vocabulary": [
+      {
+        "word": "novel",
+        "translation": "роман"
+      },
+      {
+        "word": "lighthouse",
+        "translation": "маяк"
+      },
+      {
+        "word": "keeper",
+        "translation": "смотритель"
+      },
+      {
+        "word": "description",
+        "translation": "описание"
+      },
+      {
+        "word": "ending",
+        "translation": "концовка, финал"
+      },
+      {
+        "word": "recommend",
+        "translation": "рекомендовать"
+      }
+    ],
+    "questions": [
+      {
+        "id": "q1",
+        "type": "MULTIPLE_CHOICE",
+        "prompt": "What is the novel mainly about?",
+        "options": [
+          "An old man writing letters to his daughter.",
+          "A family living in a big city.",
+          "A young sailor looking for treasure.",
+          "Two friends travelling around the world."
+        ],
+        "correctAnswer": "An old man writing letters to his daughter.",
+        "explanation": "Главный герой — старик, который живёт на острове и пишет письма дочери.",
+        "points": 1
+      },
+      {
+        "id": "q2",
+        "type": "MULTIPLE_CHOICE",
+        "prompt": "Who would the speaker recommend the book to?",
+        "options": [
+          "Readers who enjoy quiet, emotional stories.",
+          "Readers who want fast action.",
+          "Children learning to read.",
+          "People who like science fiction."
+        ],
+        "correctAnswer": "Readers who enjoy quiet, emotional stories.",
+        "explanation": "Спикер рекомендует книгу тем, кто любит спокойные эмоциональные истории.",
+        "points": 1
+      },
+      {
+        "id": "q3",
+        "type": "TRUE_FALSE",
+        "prompt": "The daughter answers the letters.",
+        "options": [
+          "True",
+          "False"
+        ],
+        "correctAnswer": "False",
+        "explanation": "В тексте сказано: «She never answers».",
+        "points": 1
+      },
+      {
+        "id": "q4",
+        "type": "TRUE_FALSE",
+        "prompt": "The ending surprised the speaker.",
+        "options": [
+          "True",
+          "False"
+        ],
+        "correctAnswer": "True",
+        "explanation": "Спикер говорит: «I didn't expect the ending».",
+        "points": 1
+      },
+      {
+        "id": "q5",
+        "type": "FILL_BLANKS",
+        "prompt": "The story takes place on a small _____.",
+        "correctAnswer": "island",
+        "explanation": "Старик живёт один на маленьком острове: «on a small island».",
+        "points": 1
+      }
+    ],
+    "durationSec": 53
+  },
+  {
+    "slug": "a-small-business",
+    "title": "A Small Business",
+    "description": "История пекарни: трудный первый год, обратная связь клиентов и Instagram.",
+    "source": "English Platform (original)",
+    "sourceUrl": null,
+    "audioUrl": "/audio/listening/a-small-business.mp3",
+    "level": "A2",
+    "category": "work",
+    "transcript": "Three years ago, I opened a small bakery in my neighbourhood. I had worked in restaurants for ten years, but I wanted to be my own boss. The first year was difficult. I opened at six in the morning and often worked until nine at night. I made too much bread, and some of it was wasted. Then I started asking customers what they wanted. I reduced the number of products and focused on fresh bread and two kinds of cake. I also created an Instagram account. Young people began visiting and taking photos. Now the bakery is profitable, and I employ two people. My advice to new business owners is to listen to customers and not to spend money on things you don't really need.",
+    "vocabulary": [
+      {
+        "word": "bakery",
+        "translation": "пекарня"
+      },
+      {
+        "word": "own boss",
+        "translation": "сам себе начальник"
+      },
+      {
+        "word": "waste",
+        "translation": "тратить впустую, выбрасывать"
+      },
+      {
+        "word": "reduce",
+        "translation": "сокращать"
+      },
+      {
+        "word": "profitable",
+        "translation": "прибыльный"
+      },
+      {
+        "word": "employ",
+        "translation": "нанимать на работу"
+      }
+    ],
+    "questions": [
+      {
+        "id": "q1",
+        "type": "MULTIPLE_CHOICE",
+        "prompt": "Why did the speaker open the bakery?",
+        "options": [
+          "She wanted to be her own boss.",
+          "She could not find another job.",
+          "Her family owned the building.",
+          "She wanted to leave the city."
+        ],
+        "correctAnswer": "She wanted to be her own boss.",
+        "explanation": "Она говорит: «I wanted to be my own boss».",
+        "points": 1
+      },
+      {
+        "id": "q2",
+        "type": "MULTIPLE_CHOICE",
+        "prompt": "What helped attract young customers?",
+        "options": [
+          "Instagram",
+          "a television advertisement",
+          "a newspaper article",
+          "free bread"
+        ],
+        "correctAnswer": "Instagram",
+        "explanation": "Она создала аккаунт в Instagram, и молодые люди начали приходить и фотографировать.",
+        "points": 1
+      },
+      {
+        "id": "q3",
+        "type": "TRUE_FALSE",
+        "prompt": "She wasted some bread in the first year.",
+        "options": [
+          "True",
+          "False"
+        ],
+        "correctAnswer": "True",
+        "explanation": "В первый год она делала слишком много хлеба, и часть выбрасывалась.",
+        "points": 1
+      },
+      {
+        "id": "q4",
+        "type": "TRUE_FALSE",
+        "prompt": "The bakery now employs three people.",
+        "options": [
+          "True",
+          "False"
+        ],
+        "correctAnswer": "False",
+        "explanation": "Она говорит: «I employ two people» — двух человек, не трёх.",
+        "points": 1
+      },
+      {
+        "id": "q5",
+        "type": "FILL_BLANKS",
+        "prompt": "She focused on fresh bread and two kinds of _____.",
+        "correctAnswer": "cake",
+        "explanation": "Она сократила ассортимент до свежего хлеба и двух видов пирога.",
+        "points": 1
+      }
+    ],
+    "durationSec": 55
+  },
+  {
+    "slug": "the-weather-warning",
+    "title": "The Weather Warning",
+    "description": "Местные новости предупреждают о сильном шторме, отменах рейсов и позднем открытии школ.",
+    "source": "English Platform (original)",
+    "sourceUrl": null,
+    "audioUrl": "/audio/listening/the-weather-warning.mp3",
+    "level": "A2",
+    "category": "news",
+    "transcript": "Good evening. This is the local news at six o'clock. A severe storm is moving towards the coast tonight. Winds of up to eighty kilometres an hour are expected, and heavy rain may cause flooding in low areas. The police advise people to stay at home after eight o'clock and avoid driving unless it is necessary. Several flights from the city airport have been cancelled, and the airport is closed. Some trains will stop running at nine. Schools will open two hours later tomorrow morning. If you lose power, do not use candles. Use a torch and keep your phone charged. Emergency services are ready to help anyone in danger. We will bring you another update at ten o'clock. Stay safe.",
+    "vocabulary": [
+      {
+        "word": "severe",
+        "translation": "сильный, суровый"
+      },
+      {
+        "word": "flood",
+        "translation": "наводнение, затоплять"
+      },
+      {
+        "word": "avoid",
+        "translation": "избегать"
+      },
+      {
+        "word": "cancel",
+        "translation": "отменять"
+      },
+      {
+        "word": "power",
+        "translation": "электричество"
+      },
+      {
+        "word": "emergency",
+        "translation": "чрезвычайная ситуация"
+      }
+    ],
+    "questions": [
+      {
+        "id": "q1",
+        "type": "MULTIPLE_CHOICE",
+        "prompt": "How strong may the winds be?",
+        "options": [
+          "up to eighty kilometres an hour",
+          "up to forty kilometres an hour",
+          "up to one hundred kilometres an hour",
+          "up to twenty kilometres an hour"
+        ],
+        "correctAnswer": "up to eighty kilometres an hour",
+        "explanation": "В прогнозе сказано: «Winds of up to eighty kilometres an hour».",
+        "points": 1
+      },
+      {
+        "id": "q2",
+        "type": "MULTIPLE_CHOICE",
+        "prompt": "What should people avoid after eight o'clock?",
+        "options": [
+          "driving unless necessary",
+          "using a torch",
+          "charging their phones",
+          "staying at home"
+        ],
+        "correctAnswer": "driving unless necessary",
+        "explanation": "Полиция советует избегать поездок на машине без необходимости.",
+        "points": 1
+      },
+      {
+        "id": "q3",
+        "type": "TRUE_FALSE",
+        "prompt": "Schools will open two hours later tomorrow.",
+        "options": [
+          "True",
+          "False"
+        ],
+        "correctAnswer": "True",
+        "explanation": "В новостях сказано: «Schools will open two hours later tomorrow morning».",
+        "points": 1
+      },
+      {
+        "id": "q4",
+        "type": "TRUE_FALSE",
+        "prompt": "The next update will be at nine o'clock.",
+        "options": [
+          "True",
+          "False"
+        ],
+        "correctAnswer": "False",
+        "explanation": "Следующий выпуск будет в десять: «another update at ten o'clock».",
+        "points": 1
+      },
+      {
+        "id": "q5",
+        "type": "FILL_BLANKS",
+        "prompt": "The next update will be at _____ o'clock.",
+        "correctAnswer": "ten",
+        "explanation": "В конце выпуска говорится: «another update at ten o'clock».",
+        "points": 1
+      }
+    ],
+    "durationSec": 53
+  },
+  {
+    "slug": "a-new-phone",
+    "title": "A New Phone",
+    "description": "Мия рассказывает о новом телефоне: камера, батарея и отсутствие разъёма для наушников.",
+    "source": "English Platform (original)",
+    "sourceUrl": null,
+    "audioUrl": "/audio/listening/a-new-phone.mp3",
+    "level": "A2",
+    "category": "technology",
+    "transcript": "Ryan: Is that your new phone? It looks expensive.\nMia: It was, but I saved for six months. My old phone stopped working completely.\nRyan: What do you like most about it?\nMia: The camera is amazing. I took photos at my cousin's wedding, and they look professional. The battery also lasts all day.\nRyan: Does it have a good screen?\nMia: Yes, it's bright and easy to read. But there is one thing I don't like.\nRyan: What's that?\nMia: It doesn't have a headphone jack. I had to buy wireless headphones.\nRyan: That's annoying. Did you get a case?\nMia: Yes, a clear one. I dropped my last phone, so I'm being careful.\nRyan: Smart. Can you transfer your old photos?\nMia: I already did. It took an hour, but everything is there now.\nRyan: Nice. Maybe I'll get one next year.",
+    "vocabulary": [
+      {
+        "word": "save",
+        "translation": "копить, экономить"
+      },
+      {
+        "word": "battery",
+        "translation": "аккумулятор"
+      },
+      {
+        "word": "screen",
+        "translation": "экран"
+      },
+      {
+        "word": "headphone jack",
+        "translation": "разъём для наушников"
+      },
+      {
+        "word": "wireless",
+        "translation": "беспроводной"
+      },
+      {
+        "word": "transfer",
+        "translation": "переносить"
+      }
+    ],
+    "questions": [
+      {
+        "id": "q1",
+        "type": "MULTIPLE_CHOICE",
+        "prompt": "Why did Mia buy a new phone?",
+        "options": [
+          "Her old phone stopped working.",
+          "She wanted a better camera for a wedding.",
+          "Her friend gave her one.",
+          "She lost her old phone."
+        ],
+        "correctAnswer": "Her old phone stopped working.",
+        "explanation": "Мия говорит: «My old phone stopped working completely».",
+        "points": 1
+      },
+      {
+        "id": "q2",
+        "type": "MULTIPLE_CHOICE",
+        "prompt": "What does Mia dislike about the phone?",
+        "options": [
+          "It has no headphone jack.",
+          "The screen is too small.",
+          "The battery does not last.",
+          "The camera is poor."
+        ],
+        "correctAnswer": "It has no headphone jack.",
+        "explanation": "Ей не нравится, что нет разъёма для наушников: «It doesn't have a headphone jack».",
+        "points": 1
+      },
+      {
+        "id": "q3",
+        "type": "TRUE_FALSE",
+        "prompt": "The battery lasts all day.",
+        "options": [
+          "True",
+          "False"
+        ],
+        "correctAnswer": "True",
+        "explanation": "Мия говорит: «The battery also lasts all day».",
+        "points": 1
+      },
+      {
+        "id": "q4",
+        "type": "TRUE_FALSE",
+        "prompt": "Mia bought a case for the phone.",
+        "options": [
+          "True",
+          "False"
+        ],
+        "correctAnswer": "True",
+        "explanation": "На вопрос о чехле она отвечает: «Yes, a clear one».",
+        "points": 1
+      },
+      {
+        "id": "q5",
+        "type": "FILL_BLANKS",
+        "prompt": "Mia saved for _____ months.",
+        "correctAnswer": "six",
+        "explanation": "Она говорит: «I saved for six months».",
+        "points": 1
+      }
+    ],
+    "durationSec": 63
+  },
+  {
+    "slug": "a-volunteer-experience",
+    "title": "A Volunteer Experience",
+    "description": "Волонтёрство в приюте для животных: прогулки с собаками, фотографии и радость от адаптации.",
+    "source": "English Platform (original)",
+    "sourceUrl": null,
+    "audioUrl": "/audio/listening/a-volunteer-experience.mp3",
+    "level": "A2",
+    "category": "community",
+    "transcript": "Every Sunday, I volunteer at an animal shelter. I started last year because I wanted to do something useful with my free time. My main job is to walk the dogs and clean their cages. Some of the animals are nervous, especially the ones that were found on the street. We have to be patient and move slowly. The shelter also needs people to help with the website and social media. I sometimes take photos of the animals, and these photos help them find new homes. It is hard work, and sometimes I feel sad when an animal is sick. But when a family adopts a dog, I feel proud. The shelter is always looking for volunteers, so anyone can join.",
+    "vocabulary": [
+      {
+        "word": "shelter",
+        "translation": "приют"
+      },
+      {
+        "word": "cage",
+        "translation": "клетка"
+      },
+      {
+        "word": "nervous",
+        "translation": "нервный, пугливый"
+      },
+      {
+        "word": "patient",
+        "translation": "терпеливый"
+      },
+      {
+        "word": "adopt",
+        "translation": "брать животное из приюта"
+      },
+      {
+        "word": "proud",
+        "translation": "гордый"
+      }
+    ],
+    "questions": [
+      {
+        "id": "q1",
+        "type": "MULTIPLE_CHOICE",
+        "prompt": "What is the speaker's main job at the shelter?",
+        "options": [
+          "walking dogs and cleaning cages",
+          "answering the phone",
+          "cooking for the animals",
+          "driving the animals to the vet"
+        ],
+        "correctAnswer": "walking dogs and cleaning cages",
+        "explanation": "Спикер говорит: «My main job is to walk the dogs and clean their cages».",
+        "points": 1
+      },
+      {
+        "id": "q2",
+        "type": "MULTIPLE_CHOICE",
+        "prompt": "How do the animal photos help?",
+        "options": [
+          "They help the animals find new homes.",
+          "They are sold to raise money.",
+          "They decorate the shelter.",
+          "They help the staff identify lost pets."
+        ],
+        "correctAnswer": "They help the animals find new homes.",
+        "explanation": "Спикер говорит: «these photos help them find new homes».",
+        "points": 1
+      },
+      {
+        "id": "q3",
+        "type": "TRUE_FALSE",
+        "prompt": "The speaker volunteers every Saturday.",
+        "options": [
+          "True",
+          "False"
+        ],
+        "correctAnswer": "False",
+        "explanation": "Волонтёрство происходит каждое воскресенье: «Every Sunday».",
+        "points": 1
+      },
+      {
+        "id": "q4",
+        "type": "TRUE_FALSE",
+        "prompt": "The speaker feels proud when a family adopts a dog.",
+        "options": [
+          "True",
+          "False"
+        ],
+        "correctAnswer": "True",
+        "explanation": "В тексте сказано: «when a family adopts a dog, I feel proud».",
+        "points": 1
+      },
+      {
+        "id": "q5",
+        "type": "FILL_BLANKS",
+        "prompt": "The shelter also needs help with its website and _____ media.",
+        "correctAnswer": "social",
+        "explanation": "Приюту нужна помощь с сайтом и социальными сетями: «the website and social media».",
+        "points": 1
+      }
+    ],
+    "durationSec": 53
+  },
+  {
+    "slug": "dinner-with-neighbours",
+    "title": "Dinner with Neighbours",
+    "description": "Луиза приглашает мистера Харриса на ужин и уточняет, нет ли у него аллергии.",
+    "source": "English Platform (original)",
+    "sourceUrl": null,
+    "audioUrl": "/audio/listening/dinner-with-neighbours.mp3",
+    "level": "A2",
+    "category": "relationships",
+    "transcript": "Louise: Hello, Mr. Harris. We're having a small dinner on Friday for our new neighbours. Would you like to join us?\nMr. Harris: That's very kind. I'd love to. What can I bring?\nLouise: Just yourself. We're making a vegetable curry and rice.\nMr. Harris: That sounds good. I should tell you that I'm allergic to nuts.\nLouise: Thanks for telling me. I won't put any nuts in the curry. Are you allergic to anything else?\nMr. Harris: Only nuts. My wife is a vegetarian, but she is visiting her sister this weekend.\nLouise: No problem. Dinner is at seven thirty. We'll eat in the garden if the weather is nice.\nMr. Harris: Perfect. Can I bring some lemonade?\nLouise: That would be lovely. See you on Friday.\nMr. Harris: See you then.",
+    "vocabulary": [
+      {
+        "word": "join",
+        "translation": "присоединяться"
+      },
+      {
+        "word": "allergic",
+        "translation": "имеющий аллергию"
+      },
+      {
+        "word": "nuts",
+        "translation": "орехи"
+      },
+      {
+        "word": "vegetarian",
+        "translation": "вегетарианец"
+      },
+      {
+        "word": "lemonade",
+        "translation": "лимонад"
+      },
+      {
+        "word": "lovely",
+        "translation": "прекрасный, милый"
+      }
+    ],
+    "questions": [
+      {
+        "id": "q1",
+        "type": "MULTIPLE_CHOICE",
+        "prompt": "What is Louise making?",
+        "options": [
+          "vegetable curry and rice",
+          "chicken and potatoes",
+          "soup and salad",
+          "pasta with tomato sauce"
+        ],
+        "correctAnswer": "vegetable curry and rice",
+        "explanation": "Луиза говорит: «We're making a vegetable curry and rice».",
+        "points": 1
+      },
+      {
+        "id": "q2",
+        "type": "MULTIPLE_CHOICE",
+        "prompt": "What is Mr. Harris allergic to?",
+        "options": [
+          "nuts",
+          "rice",
+          "vegetables",
+          "lemonade"
+        ],
+        "correctAnswer": "nuts",
+        "explanation": "Мистер Харрис предупреждает: «I'm allergic to nuts».",
+        "points": 1
+      },
+      {
+        "id": "q3",
+        "type": "TRUE_FALSE",
+        "prompt": "Dinner is at seven thirty.",
+        "options": [
+          "True",
+          "False"
+        ],
+        "correctAnswer": "True",
+        "explanation": "Луиза говорит: «Dinner is at seven thirty».",
+        "points": 1
+      },
+      {
+        "id": "q4",
+        "type": "TRUE_FALSE",
+        "prompt": "Mr. Harris's wife is coming to dinner.",
+        "options": [
+          "True",
+          "False"
+        ],
+        "correctAnswer": "False",
+        "explanation": "Жена мистера Харриса в эти выходные навещает сестру и не придёт.",
+        "points": 1
+      },
+      {
+        "id": "q5",
+        "type": "FILL_BLANKS",
+        "prompt": "Mr. Harris offers to bring some _____.",
+        "correctAnswer": "lemonade",
+        "explanation": "Он спрашивает: «Can I bring some lemonade?».",
+        "points": 1
+      }
+    ],
+    "durationSec": 58
+  },
+  {
+    "slug": "a-problem-with-an-online-order",
+    "title": "A Problem with an Online Order",
+    "description": "Покупательница получает куртку не того размера и обсуждает замену с поддержкой.",
+    "source": "English Platform (original)",
+    "sourceUrl": null,
+    "audioUrl": "/audio/listening/a-problem-with-an-online-order.mp3",
+    "level": "B1",
+    "category": "shopping",
+    "transcript": "Customer: Hello. I ordered a blue jacket online last week, but the wrong size arrived.\nSupport agent: I'm sorry about that. Can you tell me your order number?\nCustomer: Yes, it's 48219. I ordered a medium, but you sent a small.\nAgent: Thank you. I can send you a replacement today, or you can return it for a refund.\nCustomer: I'd prefer the medium jacket if it is available.\nAgent: Let me check. Yes, we have one. You should receive it in two working days.\nCustomer: Will the replacement arrive before Friday? I need it for a trip.\nAgent: It should arrive by Thursday. If it doesn't, call us and we will send another one.\nCustomer: Do I need to pay for delivery again?\nAgent: No, delivery is free for replacements. Please use the return label in the box to send the small jacket back.\nCustomer: Do I need to print the label?\nAgent: No, you can show the QR code at the post office.\nCustomer: That's easy. Thank you for your help.\nAgent: You're welcome. Is there anything else?\nCustomer: No, that's all.",
+    "vocabulary": [
+      {
+        "word": "size",
+        "translation": "размер"
+      },
+      {
+        "word": "replacement",
+        "translation": "замена"
+      },
+      {
+        "word": "refund",
+        "translation": "возмещение, возврат денег"
+      },
+      {
+        "word": "delivery",
+        "translation": "доставка"
+      },
+      {
+        "word": "return label",
+        "translation": "ярлык для возврата"
+      },
+      {
+        "word": "available",
+        "translation": "доступный, имеющийся"
+      }
+    ],
+    "questions": [
+      {
+        "id": "q1",
+        "type": "MULTIPLE_CHOICE",
+        "prompt": "What is the main purpose of the customer's call?",
+        "options": [
+          "to arrange a replacement jacket",
+          "to complain about a late delivery",
+          "to ask for a different colour",
+          "to cancel the order and get a refund"
+        ],
+        "correctAnswer": "to arrange a replacement jacket",
+        "explanation": "Покупательница хочет получить куртку нужного размера: она обсуждает замену, а не возврат денег.",
+        "points": 1
+      },
+      {
+        "id": "q2",
+        "type": "MULTIPLE_CHOICE",
+        "prompt": "What does the customer choose?",
+        "options": [
+          "a replacement in medium",
+          "a full refund",
+          "a different colour",
+          "a larger size"
+        ],
+        "correctAnswer": "a replacement in medium",
+        "explanation": "Она говорит: «I'd prefer the medium jacket if it is available».",
+        "points": 1
+      },
+      {
+        "id": "q3",
+        "type": "TRUE_FALSE",
+        "prompt": "She must pay for delivery again.",
+        "options": [
+          "True",
+          "False"
+        ],
+        "correctAnswer": "False",
+        "explanation": "Агент говорит: «delivery is free for replacements».",
+        "points": 1
+      },
+      {
+        "id": "q4",
+        "type": "TRUE_FALSE",
+        "prompt": "She can show a QR code at the post office.",
+        "options": [
+          "True",
+          "False"
+        ],
+        "correctAnswer": "True",
+        "explanation": "Печатать ярлык не нужно: «you can show the QR code at the post office».",
+        "points": 1
+      },
+      {
+        "id": "q5",
+        "type": "FILL_BLANKS",
+        "prompt": "The order number is _____.",
+        "correctAnswer": "48219",
+        "explanation": "Покупательница называет номер заказа: «it's 48219».",
+        "points": 1
+      }
+    ],
+    "durationSec": 80
+  },
+  {
+    "slug": "a-missed-flight",
+    "title": "A Missed Flight",
+    "description": "Пассажир с отменённым рейсом в Рим выбирает утренний рейс и отель.",
+    "source": "English Platform (original)",
+    "sourceUrl": null,
+    "audioUrl": "/audio/listening/a-missed-flight.mp3",
+    "level": "B1",
+    "category": "travel",
+    "transcript": "Passenger: Excuse me, my flight to Rome was cancelled. What should I do?\nAgent: I'm sorry. The next available flight is tomorrow at ten in the morning.\nPassenger: I have an important meeting in Rome at nine. Is there another airline?\nAgent: Let me check. There is a flight with another company at six this evening, but it stops in Paris.\nPassenger: How long is the stop?\nAgent: Two hours. You would arrive in Rome at eleven thirty tonight.\nPassenger: That's still late, but better than tomorrow. Can you book it for me?\nAgent: I can, but your original ticket cannot be transferred. You will need to pay the difference.\nPassenger: How much is it?\nAgent: One hundred and twenty euros.\nPassenger: That's a lot. Is there a hotel near the airport? I could take the morning flight and join the meeting online.\nAgent: Yes, we can arrange a hotel for tonight at no extra cost.\nPassenger: What about my suitcase? Will it be transferred to the morning flight?\nAgent: Yes, we will move it automatically. You only need to keep your booking reference.\nPassenger: Then I'll do that. Please book the morning flight.",
+    "vocabulary": [
+      {
+        "word": "available",
+        "translation": "доступный"
+      },
+      {
+        "word": "airline",
+        "translation": "авиакомпания"
+      },
+      {
+        "word": "transfer",
+        "translation": "передавать, переносить"
+      },
+      {
+        "word": "difference",
+        "translation": "разница (в цене)"
+      },
+      {
+        "word": "arrange",
+        "translation": "организовать, устроить"
+      },
+      {
+        "word": "suitcase",
+        "translation": "чемодан"
+      }
+    ],
+    "questions": [
+      {
+        "id": "q1",
+        "type": "MULTIPLE_CHOICE",
+        "prompt": "What is the passenger's destination?",
+        "options": [
+          "Rome",
+          "Paris",
+          "London",
+          "Madrid"
+        ],
+        "correctAnswer": "Rome",
+        "explanation": "В начале пассажир говорит: «my flight to Rome was cancelled».",
+        "points": 1
+      },
+      {
+        "id": "q2",
+        "type": "MULTIPLE_CHOICE",
+        "prompt": "What solution does the passenger choose?",
+        "options": [
+          "take the morning flight and stay in a hotel",
+          "take the evening flight through Paris",
+          "cancel the trip completely",
+          "travel by train"
+        ],
+        "correctAnswer": "take the morning flight and stay in a hotel",
+        "explanation": "Он решает переночевать в отеле и улететь утренним рейсом, а на встречу подключиться онлайн.",
+        "points": 1
+      },
+      {
+        "id": "q3",
+        "type": "TRUE_FALSE",
+        "prompt": "The evening flight stops in Paris for two hours.",
+        "options": [
+          "True",
+          "False"
+        ],
+        "correctAnswer": "True",
+        "explanation": "Агент говорит: «it stops in Paris» и «Two hours».",
+        "points": 1
+      },
+      {
+        "id": "q4",
+        "type": "TRUE_FALSE",
+        "prompt": "The passenger must pay for the hotel.",
+        "options": [
+          "True",
+          "False"
+        ],
+        "correctAnswer": "False",
+        "explanation": "Агент говорит: «we can arrange a hotel for tonight at no extra cost».",
+        "points": 1
+      },
+      {
+        "id": "q5",
+        "type": "FILL_BLANKS",
+        "prompt": "The passenger's meeting is at _____ in the morning.",
+        "correctAnswer": "nine",
+        "explanation": "Пассажир говорит: «I have an important meeting in Rome at nine».",
+        "points": 1
+      }
+    ],
+    "durationSec": 84
+  },
+  {
+    "slug": "the-four-day-week",
+    "title": "The Four-Day Week",
+    "description": "Шестимесячный эксперимент с четырёхдневной рабочей неделей: плюсы, трудности и выводы.",
+    "source": "English Platform (original)",
+    "sourceUrl": null,
+    "audioUrl": "/audio/listening/the-four-day-week.mp3",
+    "level": "B1",
+    "category": "work",
+    "transcript": "Last year, my company took part in a six-month trial of a four-day working week. We worked from Monday to Thursday, ten hours a day, and kept the same salary. At first, I was worried that the days would be too long and that clients would complain. In fact, most of us adapted quickly. Meetings became shorter because nobody wanted to waste time. I used my Friday to study for a qualification, which I had postponed for years. However, the trial did not suit everyone. Some parents found the longer days difficult because they had to arrange childcare. Others said they felt pressure to answer emails on their day off. The company decided to continue the scheme, but with clearer rules about communication. For me, it has been a positive change. I am more focused, and I value my extra day. I also spend more time outdoors, which has improved my mood. I sleep better and worry less about work. The main lesson is that flexibility matters more than the number of hours.",
+    "vocabulary": [
+      {
+        "word": "trial",
+        "translation": "испытание, пробный период"
+      },
+      {
+        "word": "salary",
+        "translation": "заработная плата"
+      },
+      {
+        "word": "adapt",
+        "translation": "адаптироваться"
+      },
+      {
+        "word": "postpone",
+        "translation": "откладывать"
+      },
+      {
+        "word": "childcare",
+        "translation": "уход за детьми"
+      },
+      {
+        "word": "pressure",
+        "translation": "давление"
+      },
+      {
+        "word": "flexibility",
+        "translation": "гибкость"
+      }
+    ],
+    "questions": [
+      {
+        "id": "q1",
+        "type": "MULTIPLE_CHOICE",
+        "prompt": "What is the speaker's overall view of the four-day week?",
+        "options": [
+          "It worked well for the speaker, though not for everyone.",
+          "It was a complete failure for the company.",
+          "It made all employees less productive.",
+          "It reduced the speaker's salary."
+        ],
+        "correctAnswer": "It worked well for the speaker, though not for everyone.",
+        "explanation": "Спикер называет перемену положительной, но признаёт, что она подошла не всем.",
+        "points": 1
+      },
+      {
+        "id": "q2",
+        "type": "MULTIPLE_CHOICE",
+        "prompt": "What problem did some parents have?",
+        "options": [
+          "arranging childcare",
+          "travelling to work",
+          "learning new software",
+          "attending meetings"
+        ],
+        "correctAnswer": "arranging childcare",
+        "explanation": "Родителям было сложно организовать уход за детьми из-за более длинных дней.",
+        "points": 1
+      },
+      {
+        "id": "q3",
+        "type": "TRUE_FALSE",
+        "prompt": "Meetings became shorter during the trial.",
+        "options": [
+          "True",
+          "False"
+        ],
+        "correctAnswer": "True",
+        "explanation": "В тексте сказано: «Meetings became shorter because nobody wanted to waste time».",
+        "points": 1
+      },
+      {
+        "id": "q4",
+        "type": "TRUE_FALSE",
+        "prompt": "The company stopped the four-day week.",
+        "options": [
+          "True",
+          "False"
+        ],
+        "correctAnswer": "False",
+        "explanation": "Компания решила продолжить схему, но с более чёткими правилами коммуникации.",
+        "points": 1
+      },
+      {
+        "id": "q5",
+        "type": "FILL_BLANKS",
+        "prompt": "The trial lasted _____ months.",
+        "correctAnswer": "six",
+        "explanation": "В начале сказано: «a six-month trial».",
+        "points": 1
+      }
+    ],
+    "durationSec": 75
+  },
+  {
+    "slug": "living-without-plastic",
+    "title": "Living Without Plastic",
+    "description": "Месячный эксперимент семьи без пластиковой упаковки: трудности, результаты и новые привычки.",
+    "source": "English Platform (original)",
+    "sourceUrl": null,
+    "audioUrl": "/audio/listening/living-without-plastic.mp3",
+    "level": "B1",
+    "category": "environment",
+    "transcript": "At the beginning of this year, my family decided to try a month without buying anything in plastic packaging. We soon discovered that this was much harder than we expected. Almost every product in the supermarket, from pasta to cheese, came wrapped in plastic. We started shopping at a local market, where we could fill our own containers with rice, beans and nuts. The first week was frustrating, and we spent far more time planning meals. By the end of the month, however, we had reduced our rubbish by almost half. We also noticed how much food we used to throw away. The experiment did not turn us into perfect zero-waste consumers. Sometimes we still buy a plastic bottle when we forget our own. But it made us question habits we had never noticed, and most of those changes have lasted. My children now remind me to take bags to the shop, and they have started a small vegetable garden on our balcony. That is probably the most valuable result.",
+    "vocabulary": [
+      {
+        "word": "packaging",
+        "translation": "упаковка"
+      },
+      {
+        "word": "container",
+        "translation": "контейнер"
+      },
+      {
+        "word": "frustrating",
+        "translation": "вызывающий раздражение"
+      },
+      {
+        "word": "rubbish",
+        "translation": "мусор"
+      },
+      {
+        "word": "throw away",
+        "translation": "выбрасывать"
+      },
+      {
+        "word": "habit",
+        "translation": "привычка"
+      },
+      {
+        "word": "valuable",
+        "translation": "ценный"
+      }
+    ],
+    "questions": [
+      {
+        "id": "q1",
+        "type": "MULTIPLE_CHOICE",
+        "prompt": "What is the main lesson of the family's experiment?",
+        "options": [
+          "Small changes can last even if perfection is impossible.",
+          "Plastic packaging is impossible to avoid completely.",
+          "Supermarkets are the only source of plastic.",
+          "Children cannot learn to reduce waste."
+        ],
+        "correctAnswer": "Small changes can last even if perfection is impossible.",
+        "explanation": "Семья не стала идеальной, но большинство изменений сохранилось, а дети переняли новые привычки.",
+        "points": 1
+      },
+      {
+        "id": "q2",
+        "type": "MULTIPLE_CHOICE",
+        "prompt": "What was one result of the month?",
+        "options": [
+          "their rubbish was reduced by almost half",
+          "they stopped buying food at markets",
+          "they saved enough money for a car",
+          "they gave up fresh vegetables"
+        ],
+        "correctAnswer": "their rubbish was reduced by almost half",
+        "explanation": "К концу месяца количество мусора сократилось почти вдвое: «by almost half».",
+        "points": 1
+      },
+      {
+        "id": "q3",
+        "type": "TRUE_FALSE",
+        "prompt": "The family became perfect zero-waste consumers.",
+        "options": [
+          "True",
+          "False"
+        ],
+        "correctAnswer": "False",
+        "explanation": "Спикер говорит: «did not turn us into perfect zero-waste consumers».",
+        "points": 1
+      },
+      {
+        "id": "q4",
+        "type": "TRUE_FALSE",
+        "prompt": "Most of the changes have continued.",
+        "options": [
+          "True",
+          "False"
+        ],
+        "correctAnswer": "True",
+        "explanation": "В тексте сказано: «most of those changes have lasted».",
+        "points": 1
+      },
+      {
+        "id": "q5",
+        "type": "FILL_BLANKS",
+        "prompt": "They reduced their rubbish by almost _____.",
+        "correctAnswer": "half",
+        "explanation": "Спикер говорит, что количество мусора сократилось почти вдвое.",
+        "points": 1
+      }
+    ],
+    "durationSec": 74
+  },
+  {
+    "slug": "a-podcast-about-sleep",
+    "title": "A Podcast About Sleep",
+    "description": "Интервью с врачом о сне: восемь часов, экраны, алкоголь и утренний свет.",
+    "source": "English Platform (original)",
+    "sourceUrl": null,
+    "audioUrl": "/audio/listening/a-podcast-about-sleep.mp3",
+    "level": "B1",
+    "category": "health",
+    "transcript": "Host: Today we're talking about sleep with Dr. Helen Marsh. Dr. Marsh, many people believe eight hours is the magic number. Is that true?\nDr. Marsh: Eight hours is a useful average, but sleep needs vary. Some people function well on seven, while others need nine. The quality of sleep matters as much as the length.\nHost: What are the most common mistakes people make?\nDr. Marsh: Using screens late at night is a big one. The light makes the brain think it is still daytime. Another mistake is drinking alcohol to help you sleep. It may make you fall asleep faster, but it reduces deep sleep.\nHost: What about weekends?\nDr. Marsh: Sleeping until noon on Sunday can disturb your body clock. It is better to keep roughly the same schedule.\nHost: And if someone cannot sleep?\nDr. Marsh: Don't stay in bed for hours feeling anxious. Get up, do something calming in dim light, and return when you feel sleepy.\nHost: What is your simplest advice?\nDr. Marsh: Go outside in the morning. Daylight helps set your internal clock for the night. Keep your bedroom cool and dark, too.",
+    "vocabulary": [
+      {
+        "word": "average",
+        "translation": "средний показатель"
+      },
+      {
+        "word": "vary",
+        "translation": "варьироваться, различаться"
+      },
+      {
+        "word": "quality",
+        "translation": "качество"
+      },
+      {
+        "word": "alcohol",
+        "translation": "алкоголь"
+      },
+      {
+        "word": "deep sleep",
+        "translation": "глубокий сон"
+      },
+      {
+        "word": "body clock",
+        "translation": "биологические часы"
+      },
+      {
+        "word": "anxious",
+        "translation": "тревожный"
+      }
+    ],
+    "questions": [
+      {
+        "id": "q1",
+        "type": "MULTIPLE_CHOICE",
+        "prompt": "What does Dr. Marsh say about eight hours of sleep?",
+        "options": [
+          "It is a useful average, but needs vary.",
+          "It is the magic number for everyone.",
+          "It is too much for most people.",
+          "It is only important for children."
+        ],
+        "correctAnswer": "It is a useful average, but needs vary.",
+        "explanation": "Врач говорит: «Eight hours is a useful average, but sleep needs vary».",
+        "points": 1
+      },
+      {
+        "id": "q2",
+        "type": "MULTIPLE_CHOICE",
+        "prompt": "Why is alcohol a bad sleep aid?",
+        "options": [
+          "It reduces deep sleep.",
+          "It keeps you awake all night.",
+          "It makes you sleep too early.",
+          "It causes headaches in the morning."
+        ],
+        "correctAnswer": "It reduces deep sleep.",
+        "explanation": "Алкоголь может помочь быстрее заснуть, но сокращает глубокий сон: «reduces deep sleep».",
+        "points": 1
+      },
+      {
+        "id": "q3",
+        "type": "TRUE_FALSE",
+        "prompt": "Sleeping until noon on Sunday helps the body clock.",
+        "options": [
+          "True",
+          "False"
+        ],
+        "correctAnswer": "False",
+        "explanation": "По словам врача, это может нарушить биологические часы: «can disturb your body clock».",
+        "points": 1
+      },
+      {
+        "id": "q4",
+        "type": "TRUE_FALSE",
+        "prompt": "Morning daylight helps set the internal clock.",
+        "options": [
+          "True",
+          "False"
+        ],
+        "correctAnswer": "True",
+        "explanation": "В конце доктор советует выходить утром на улицу: «Daylight helps set your internal clock».",
+        "points": 1
+      },
+      {
+        "id": "q5",
+        "type": "FILL_BLANKS",
+        "prompt": "If you cannot sleep, do something calming in _____ light.",
+        "correctAnswer": "dim",
+        "explanation": "Доктор советует: «do something calming in dim light».",
+        "points": 1
+      }
+    ],
+    "durationSec": 83
+  },
+  {
+    "slug": "the-remote-village",
+    "title": "The Remote Village",
+    "description": "Репортаж о деревне, ставшей популярной из-за соцсетей: туризм, жильё и будущее школы.",
+    "source": "English Platform (original)",
+    "sourceUrl": null,
+    "audioUrl": "/audio/listening/the-remote-village.mp3",
+    "level": "B1",
+    "category": "society",
+    "transcript": "The village of Ardmoor has only three hundred residents, but last summer it received more than ten thousand visitors. The reason was a social media video showing its narrow streets and empty beach. Local businesses have benefited: the cafe now employs five people, and the guesthouse is fully booked until autumn. However, not everyone is happy. House prices have risen sharply, and young families can no longer afford to stay. The primary school, which had only twelve pupils last year, may close in 2027. Since then, the number of visitors has doubled, and the village has begun to feel like a theme park. The local council is considering a limit on holiday rentals and a tax on visitors. Some residents argue that tourism is the only thing keeping the village alive. Others believe that without affordable housing, the community will disappear even if the shops survive. A public meeting will be held next month to discuss the proposals. The debate reflects a wider problem facing many rural areas: how to welcome visitors without losing the people who make a place a community. The council says no decision will be made before residents have had a chance to speak.",
+    "vocabulary": [
+      {
+        "word": "resident",
+        "translation": "житель"
+      },
+      {
+        "word": "benefit",
+        "translation": "получать выгоду"
+      },
+      {
+        "word": "guesthouse",
+        "translation": "гостевой дом"
+      },
+      {
+        "word": "affordable",
+        "translation": "доступный по цене"
+      },
+      {
+        "word": "rental",
+        "translation": "аренда, сдаваемое жильё"
+      },
+      {
+        "word": "rural",
+        "translation": "сельский"
+      },
+      {
+        "word": "proposal",
+        "translation": "предложение"
+      }
+    ],
+    "questions": [
+      {
+        "id": "q1",
+        "type": "MULTIPLE_CHOICE",
+        "prompt": "What caused the rise in visitors?",
+        "options": [
+          "a social media video",
+          "a new railway station",
+          "a television documentary",
+          "a music festival"
+        ],
+        "correctAnswer": "a social media video",
+        "explanation": "Причиной стал вирусный ролик в соцсетях о деревне.",
+        "points": 1
+      },
+      {
+        "id": "q2",
+        "type": "MULTIPLE_CHOICE",
+        "prompt": "What is the main worry of some residents?",
+        "options": [
+          "Young families cannot afford to stay.",
+          "The cafe has too many customers.",
+          "The beach is becoming dirty.",
+          "The village has no internet."
+        ],
+        "correctAnswer": "Young families cannot afford to stay.",
+        "explanation": "Цены на жильё выросли, и молодые семьи больше не могут позволить себе остаться.",
+        "points": 1
+      },
+      {
+        "id": "q3",
+        "type": "TRUE_FALSE",
+        "prompt": "The primary school may close.",
+        "options": [
+          "True",
+          "False"
+        ],
+        "correctAnswer": "True",
+        "explanation": "В тексте сказано: «may close in 2027».",
+        "points": 1
+      },
+      {
+        "id": "q4",
+        "type": "TRUE_FALSE",
+        "prompt": "All residents support tourism.",
+        "options": [
+          "True",
+          "False"
+        ],
+        "correctAnswer": "False",
+        "explanation": "Мнения разделились: некоторые считают туризм спасением, другие видят угрозу для сообщества.",
+        "points": 1
+      },
+      {
+        "id": "q5",
+        "type": "FILL_BLANKS",
+        "prompt": "A public meeting will be held next _____.",
+        "correctAnswer": "month",
+        "explanation": "В тексте сказано: «A public meeting will be held next month».",
+        "points": 1
+      }
+    ],
+    "durationSec": 86
+  },
+  {
+    "slug": "starting-a-side-business",
+    "title": "Starting a Side Business",
+    "description": "Керамика как хобби, ставшее бизнесом: ошибка в цене, мастерская и планы на мастер-класс.",
+    "source": "English Platform (original)",
+    "sourceUrl": null,
+    "audioUrl": "/audio/listening/starting-a-side-business.mp3",
+    "level": "B1",
+    "category": "work",
+    "transcript": "Two years ago, I started making ceramic cups in my kitchen. At first, it was just a hobby. I gave cups to friends, and they encouraged me to sell them. I opened an online shop without knowing much about business. My biggest mistake was pricing my work too low. I thought customers would only buy cheap products, but I was not covering the cost of materials or my time. I raised my prices, and surprisingly, sales increased. People seemed to value the cups more. Now I sell about forty pieces a month, and I have a small studio behind my house. I still have a full-time job, so I make pots in the evenings and at weekends. It can be exhausting, but I like having a project that is completely mine. I also learned to photograph my products properly, because online customers cannot touch them. And I stopped trying to make everything perfect; sometimes a small irregularity makes a cup more interesting. My next goal is to teach a workshop for beginners. The extra income is useful, but the main reward is seeing someone use something I made.",
+    "vocabulary": [
+      {
+        "word": "ceramic",
+        "translation": "керамический"
+      },
+      {
+        "word": "encourage",
+        "translation": "подбадривать, побуждать"
+      },
+      {
+        "word": "cover",
+        "translation": "покрывать (расходы)"
+      },
+      {
+        "word": "value",
+        "translation": "ценить"
+      },
+      {
+        "word": "workshop",
+        "translation": "мастер-класс"
+      },
+      {
+        "word": "irregularity",
+        "translation": "неровность, неправильность"
+      },
+      {
+        "word": "income",
+        "translation": "доход"
+      }
+    ],
+    "questions": [
+      {
+        "id": "q1",
+        "type": "MULTIPLE_CHOICE",
+        "prompt": "What was the speaker's biggest mistake?",
+        "options": [
+          "pricing her work too low",
+          "opening an online shop",
+          "buying too much clay",
+          "working from her kitchen"
+        ],
+        "correctAnswer": "pricing her work too low",
+        "explanation": "Она называет главной ошибкой слишком низкую цену: «pricing my work too low».",
+        "points": 1
+      },
+      {
+        "id": "q2",
+        "type": "MULTIPLE_CHOICE",
+        "prompt": "What happened after she raised her prices?",
+        "options": [
+          "Sales increased.",
+          "Customers stopped buying.",
+          "She lost her full-time job.",
+          "She closed the online shop."
+        ],
+        "correctAnswer": "Sales increased.",
+        "explanation": "К её удивлению, продажи выросли: «surprisingly, sales increased».",
+        "points": 1
+      },
+      {
+        "id": "q3",
+        "type": "TRUE_FALSE",
+        "prompt": "The speaker still has a full-time job.",
+        "options": [
+          "True",
+          "False"
+        ],
+        "correctAnswer": "True",
+        "explanation": "Она говорит: «I still have a full-time job».",
+        "points": 1
+      },
+      {
+        "id": "q4",
+        "type": "TRUE_FALSE",
+        "prompt": "She sells about forty pieces a week.",
+        "options": [
+          "True",
+          "False"
+        ],
+        "correctAnswer": "False",
+        "explanation": "Она продаёт около сорока изделий в месяц, а не в неделю: «forty pieces a month».",
+        "points": 1
+      },
+      {
+        "id": "q5",
+        "type": "FILL_BLANKS",
+        "prompt": "Her next goal is to teach a _____ for beginners.",
+        "correctAnswer": "workshop",
+        "explanation": "В конце она говорит: «My next goal is to teach a workshop for beginners».",
+        "points": 1
+      }
+    ],
+    "durationSec": 82
+  },
+  {
+    "slug": "artificial-intelligence-in-schools",
+    "title": "Artificial Intelligence in Schools",
+    "description": "Ученик и учитель обсуждают границы использования ИИ, школьные правила и критическое мышление.",
+    "source": "English Platform (original)",
+    "sourceUrl": null,
+    "audioUrl": "/audio/listening/artificial-intelligence-in-schools.mp3",
+    "level": "B1",
+    "category": "technology",
+    "transcript": "Student: Mr. Adams, is it cheating to use an AI program for my essay?\nTeacher: That depends on how you use it. If you ask it to write the whole essay, that is cheating. If you use it to explain a difficult idea or check your grammar, it can be a useful tool.\nStudent: But the school rules are not clear. Some teachers allow it, and others don't.\nTeacher: I agree. We need a shared policy. The problem is that AI can produce convincing text that sounds like a student, so we can't always tell what is original.\nStudent: Will we have to write essays in class instead?\nTeacher: Some exams may return to handwriting for that reason. But I don't think we should ban AI completely. Students need to learn how to use it responsibly.\nStudent: What about privacy? I don't want my personal data used to train the system.\nTeacher: That's an important point. We should teach students what they are sharing and how to protect their information.\nStudent: So the real lesson is critical thinking?\nTeacher: Exactly. Technology changes quickly, but the ability to question it does not. We are planning a workshop for parents and students next term. The aim is to agree on simple rules rather than pretend the technology will disappear.\nStudent: That sounds more useful than another lecture.",
+    "vocabulary": [
+      {
+        "word": "cheating",
+        "translation": "обман, списывание"
+      },
+      {
+        "word": "policy",
+        "translation": "правила, политика"
+      },
+      {
+        "word": "convincing",
+        "translation": "убедительный"
+      },
+      {
+        "word": "responsibly",
+        "translation": "ответственно"
+      },
+      {
+        "word": "privacy",
+        "translation": "конфиденциальность"
+      },
+      {
+        "word": "critical thinking",
+        "translation": "критическое мышление"
+      },
+      {
+        "word": "workshop",
+        "translation": "мастер-класс, семинар"
+      }
+    ],
+    "questions": [
+      {
+        "id": "q1",
+        "type": "MULTIPLE_CHOICE",
+        "prompt": "When is using AI acceptable according to Mr. Adams?",
+        "options": [
+          "when explaining ideas or checking grammar",
+          "when writing a whole essay",
+          "only during exams",
+          "never, under any circumstances"
+        ],
+        "correctAnswer": "when explaining ideas or checking grammar",
+        "explanation": "Учитель говорит, что ИИ можно использовать, чтобы объяснить сложную идею или проверить грамматику.",
+        "points": 1
+      },
+      {
+        "id": "q2",
+        "type": "MULTIPLE_CHOICE",
+        "prompt": "Why are school rules a problem?",
+        "options": [
+          "Teachers disagree, and AI text is hard to detect.",
+          "No students have access to AI.",
+          "The school has no computers.",
+          "Parents write the essays instead."
+        ],
+        "correctAnswer": "Teachers disagree, and AI text is hard to detect.",
+        "explanation": "Правила нечёткие: одни учителя разрешают ИИ, другие нет, а сгенерированный текст трудно отличить от ученического.",
+        "points": 1
+      },
+      {
+        "id": "q3",
+        "type": "TRUE_FALSE",
+        "prompt": "The school already has a clear AI policy.",
+        "options": [
+          "True",
+          "False"
+        ],
+        "correctAnswer": "False",
+        "explanation": "Ученик говорит: «the school rules are not clear», и учитель соглашается.",
+        "points": 1
+      },
+      {
+        "id": "q4",
+        "type": "TRUE_FALSE",
+        "prompt": "Mr. Adams wants to ban AI completely.",
+        "options": [
+          "True",
+          "False"
+        ],
+        "correctAnswer": "False",
+        "explanation": "Он говорит: «I don't think we should ban AI completely».",
+        "points": 1
+      },
+      {
+        "id": "q5",
+        "type": "FILL_BLANKS",
+        "prompt": "A workshop for parents and students is planned next _____.",
+        "correctAnswer": "term",
+        "explanation": "Учитель говорит: «a workshop for parents and students next term».",
+        "points": 1
+      }
+    ],
+    "durationSec": 98
+  },
+  {
+    "slug": "a-changing-neighbourhood",
+    "title": "A Changing Neighbourhood",
+    "description": "Как изменился район за пятнадцать лет: исчезнувшие магазины, новые квартиры и рынок.",
+    "source": "English Platform (original)",
+    "sourceUrl": null,
+    "audioUrl": "/audio/listening/a-changing-neighbourhood.mp3",
+    "level": "B1",
+    "category": "housing",
+    "transcript": "When I moved to this neighbourhood fifteen years ago, there was a family-run bakery on the corner, a hardware shop and a small cinema. Over the years, most of them closed. The bakery became a coffee chain, the hardware shop is now a phone repair store, and the cinema was demolished to make space for luxury flats. At first, I was angry. The area felt less friendly, and I missed knowing the shopkeepers by name. Rents have risen, and several of my older neighbours have moved away. But I have to admit that the new flats brought more people, and some of the new cafes are excellent. The council has also created a small park where children play after school. Last month, a community group started a monthly market in the square. It is not the same neighbourhood I knew, but it is not dead either. The market is my favourite example: people of all ages meet there, and the square feels alive again. That is a small victory. Cities change, and perhaps the challenge is to shape that change rather than stop it.",
+    "vocabulary": [
+      {
+        "word": "family-run",
+        "translation": "семейный (об управлении)"
+      },
+      {
+        "word": "demolish",
+        "translation": "сносить"
+      },
+      {
+        "word": "luxury",
+        "translation": "роскошный"
+      },
+      {
+        "word": "rent",
+        "translation": "арендная плата"
+      },
+      {
+        "word": "shape",
+        "translation": "формировать"
+      },
+      {
+        "word": "hardware shop",
+        "translation": "магазин хозяйственных товаров"
+      },
+      {
+        "word": "victory",
+        "translation": "победа"
+      }
+    ],
+    "questions": [
+      {
+        "id": "q1",
+        "type": "MULTIPLE_CHOICE",
+        "prompt": "What replaced the old cinema?",
+        "options": [
+          "luxury flats",
+          "a coffee chain",
+          "a phone repair store",
+          "a supermarket"
+        ],
+        "correctAnswer": "luxury flats",
+        "explanation": "Кинотеатр снесли, чтобы построить роскошные квартиры: «demolished to make space for luxury flats».",
+        "points": 1
+      },
+      {
+        "id": "q2",
+        "type": "MULTIPLE_CHOICE",
+        "prompt": "What is the speaker's overall attitude to the changes?",
+        "options": [
+          "She accepts them while missing parts of the past.",
+          "She wants to move away immediately.",
+          "She believes every change is an improvement.",
+          "She refuses to visit the new cafes."
+        ],
+        "correctAnswer": "She accepts them while missing parts of the past.",
+        "explanation": "Спикер сожалеет об исчезнувших магазинах и выросшей аренде, но признаёт положительные перемены.",
+        "points": 1
+      },
+      {
+        "id": "q3",
+        "type": "TRUE_FALSE",
+        "prompt": "The speaker is completely negative about the changes.",
+        "options": [
+          "True",
+          "False"
+        ],
+        "correctAnswer": "False",
+        "explanation": "Спикер признаёт и положительные стороны: новые люди, кафе, парк и рынок.",
+        "points": 1
+      },
+      {
+        "id": "q4",
+        "type": "TRUE_FALSE",
+        "prompt": "The council created a small park.",
+        "options": [
+          "True",
+          "False"
+        ],
+        "correctAnswer": "True",
+        "explanation": "В тексте сказано: «The council has also created a small park».",
+        "points": 1
+      },
+      {
+        "id": "q5",
+        "type": "FILL_BLANKS",
+        "prompt": "A community group started a monthly _____ in the square.",
+        "correctAnswer": "market",
+        "explanation": "В тексте сказано: «a monthly market in the square».",
+        "points": 1
+      }
+    ],
+    "durationSec": 80
+  },
+  {
+    "slug": "the-food-waste-project",
+    "title": "The Food Waste Project",
+    "description": "Проект FoodShare спасает непроданные продукты и готовит бесплатные обеды для нуждающихся.",
+    "source": "English Platform (original)",
+    "sourceUrl": null,
+    "audioUrl": "/audio/listening/the-food-waste-project.mp3",
+    "level": "B1",
+    "category": "environment",
+    "transcript": "Every year, around a third of the food produced in the world is wasted. In my city, a charity called FoodShare is trying to change that. Volunteers collect unsold fruit, vegetables and bread from supermarkets and restaurants at the end of the day. The food is still safe to eat, but shops cannot sell it after a certain date. FoodShare takes it to community kitchens, where it is used to prepare free meals. Last year, the project saved eighty tonnes of food and provided more than twenty thousand meals. The organisation also runs cooking classes that show people how to use leftovers. One volunteer told me that the most surprising thing was how much good food is thrown away simply because it looks imperfect. Reducing waste is not only about helping people; it also saves water, energy and land used to grow food that nobody eats. Critics say that food banks cannot solve the underlying problem, and they are right. But while supermarkets continue to overstock, collecting surplus is better than sending it to landfill. The next step is to persuade companies to order less in the first place.",
+    "vocabulary": [
+      {
+        "word": "unsold",
+        "translation": "непроданный"
+      },
+      {
+        "word": "surplus",
+        "translation": "излишек"
+      },
+      {
+        "word": "leftovers",
+        "translation": "остатки еды"
+      },
+      {
+        "word": "imperfect",
+        "translation": "неидеальный"
+      },
+      {
+        "word": "landfill",
+        "translation": "свалка"
+      },
+      {
+        "word": "overstock",
+        "translation": "делать слишком большие запасы"
+      }
+    ],
+    "questions": [
+      {
+        "id": "q1",
+        "type": "MULTIPLE_CHOICE",
+        "prompt": "Where does FoodShare get most of its food?",
+        "options": [
+          "from supermarkets and restaurants",
+          "from local farms only",
+          "from private donations",
+          "from school kitchens"
+        ],
+        "correctAnswer": "from supermarkets and restaurants",
+        "explanation": "Волонтёры собирают непроданные продукты в супермаркетах и ресторанах.",
+        "points": 1
+      },
+      {
+        "id": "q2",
+        "type": "MULTIPLE_CHOICE",
+        "prompt": "What is the next step according to the speaker?",
+        "options": [
+          "persuading companies to order less",
+          "opening more free kitchens",
+          "building a new landfill",
+          "stopping cooking classes"
+        ],
+        "correctAnswer": "persuading companies to order less",
+        "explanation": "В конце спикер говорит: «The next step is to persuade companies to order less in the first place».",
+        "points": 1
+      },
+      {
+        "id": "q3",
+        "type": "TRUE_FALSE",
+        "prompt": "The saved food is not safe to eat.",
+        "options": [
+          "True",
+          "False"
+        ],
+        "correctAnswer": "False",
+        "explanation": "В тексте сказано: «The food is still safe to eat».",
+        "points": 1
+      },
+      {
+        "id": "q4",
+        "type": "TRUE_FALSE",
+        "prompt": "FoodShare runs cooking classes.",
+        "options": [
+          "True",
+          "False"
+        ],
+        "correctAnswer": "True",
+        "explanation": "Организация проводит занятия, где учат использовать остатки еды.",
+        "points": 1
+      },
+      {
+        "id": "q5",
+        "type": "FILL_BLANKS",
+        "prompt": "Last year, the project saved _____ tonnes of food.",
+        "correctAnswer": "eighty",
+        "explanation": "В тексте сказано: «saved eighty tonnes of food».",
+        "points": 1
+      }
+    ],
+    "durationSec": 82
+  },
+  {
+    "slug": "an-interview-with-a-nurse",
+    "title": "An Interview with a Nurse",
+    "description": "Медсестра о выборе профессии, нехватке персонала, стрессе и маленьких радостях работы.",
+    "source": "English Platform (original)",
+    "sourceUrl": null,
+    "audioUrl": "/audio/listening/an-interview-with-a-nurse.mp3",
+    "level": "B1",
+    "category": "health",
+    "transcript": "Interviewer: You have been a nurse for twelve years. What made you choose this career?\nNurse: My mother was ill for a long time when I was a teenager. The nurses who cared for her treated our whole family with respect. I wanted to understand medicine, but more than that, I wanted to be useful in the way they were.\nInterviewer: What is the hardest part of the job?\nNurse: Staff shortages. We often have more patients than we can properly care for. That is emotionally difficult because you know what each person needs, but you cannot always give it.\nInterviewer: How do you manage stress?\nNurse: I talk to colleagues. We have a habit of checking in with each other after a difficult shift. I also walk home instead of taking the bus when I finish early enough.\nInterviewer: What advice would you give to someone starting today?\nNurse: Ask questions. New nurses sometimes pretend to know everything because they are afraid of looking weak. In fact, admitting that you need help is safer for patients.\nInterviewer: What keeps you in the profession?\nNurse: Small moments. A patient who remembers your name, a family who says thank you. Those moments do not pay the bills, but they remind me why I stay.",
+    "vocabulary": [
+      {
+        "word": "career",
+        "translation": "карьера, профессия"
+      },
+      {
+        "word": "respect",
+        "translation": "уважение"
+      },
+      {
+        "word": "shortage",
+        "translation": "нехватка"
+      },
+      {
+        "word": "shift",
+        "translation": "смена"
+      },
+      {
+        "word": "admit",
+        "translation": "признавать"
+      },
+      {
+        "word": "profession",
+        "translation": "профессия"
+      }
+    ],
+    "questions": [
+      {
+        "id": "q1",
+        "type": "MULTIPLE_CHOICE",
+        "prompt": "Why did the nurse choose her career?",
+        "options": [
+          "Nurses cared for her family with respect.",
+          "She wanted a high salary.",
+          "Her mother was a nurse.",
+          "She wanted to travel."
+        ],
+        "correctAnswer": "Nurses cared for her family with respect.",
+        "explanation": "Медсёстры, ухаживавшие за её больной матерью, относились к семье с уважением.",
+        "points": 1
+      },
+      {
+        "id": "q2",
+        "type": "MULTIPLE_CHOICE",
+        "prompt": "What is the hardest part of the job?",
+        "options": [
+          "staff shortages",
+          "working at night",
+          "talking to families",
+          "learning new equipment"
+        ],
+        "correctAnswer": "staff shortages",
+        "explanation": "Медсестра называет самой трудной частью нехватку персонала: «Staff shortages».",
+        "points": 1
+      },
+      {
+        "id": "q3",
+        "type": "TRUE_FALSE",
+        "prompt": "She advises new nurses to pretend they know everything.",
+        "options": [
+          "True",
+          "False"
+        ],
+        "correctAnswer": "False",
+        "explanation": "Она советует задавать вопросы, а не делать вид, что всё знаешь.",
+        "points": 1
+      },
+      {
+        "id": "q4",
+        "type": "TRUE_FALSE",
+        "prompt": "She walks home to manage stress.",
+        "options": [
+          "True",
+          "False"
+        ],
+        "correctAnswer": "True",
+        "explanation": "Она говорит: «I also walk home instead of taking the bus».",
+        "points": 1
+      },
+      {
+        "id": "q5",
+        "type": "FILL_BLANKS",
+        "prompt": "She has been a nurse for _____ years.",
+        "correctAnswer": "twelve",
+        "explanation": "Первый вопрос интервьюера: «You have been a nurse for twelve years».",
+        "points": 1
+      }
+    ],
+    "durationSec": 93
+  },
+  {
+    "slug": "slow-travel",
+    "title": "Slow Travel",
+    "description": "Путешествие поездом из Лондона в Италию: ночёвки в Париже и Милане, пейзажи и люди.",
+    "source": "English Platform (original)",
+    "sourceUrl": null,
+    "audioUrl": "/audio/listening/slow-travel.mp3",
+    "level": "B1",
+    "category": "travel",
+    "transcript": "For years, I flew whenever I travelled abroad. It was fast, and I collected air miles. Then, two summers ago, a friend persuaded me to take a train from London to southern Italy. The journey took two days and involved four changes. I was nervous about delays, but everything went smoothly. I spent the first night in Paris and the second in Milan. I saw landscapes I had never noticed from a plane: vineyards, mountain villages and long stretches of coast. I also met people in the dining car who gave me advice about places to visit. The trip cost less than flying and paying for two hotel nights, although it did take much more time. Since then, I have taken the train for most journeys under a thousand kilometres. I am not against flying completely; sometimes it is the only practical option. But I have learned that speed is not always the most important thing. There is a particular pleasure in watching a country change slowly outside the window. You arrive with a sense of the distance you have covered, rather than feeling as if you have been transported.",
+    "vocabulary": [
+      {
+        "word": "involve",
+        "translation": "включать в себя"
+      },
+      {
+        "word": "delay",
+        "translation": "задержка"
+      },
+      {
+        "word": "landscape",
+        "translation": "пейзаж"
+      },
+      {
+        "word": "stretch",
+        "translation": "участок, отрезок"
+      },
+      {
+        "word": "practical",
+        "translation": "практичный"
+      },
+      {
+        "word": "pleasure",
+        "translation": "удовольствие"
+      }
+    ],
+    "questions": [
+      {
+        "id": "q1",
+        "type": "MULTIPLE_CHOICE",
+        "prompt": "What is the speaker's main message?",
+        "options": [
+          "Slow travel can be more rewarding than flying.",
+          "Flying is always the cheapest option.",
+          "Trains are never delayed in Europe.",
+          "Everyone should stop travelling by plane."
+        ],
+        "correctAnswer": "Slow travel can be more rewarding than flying.",
+        "explanation": "Спикер говорит, что скорость не всегда главное, и описывает удовольствие от поездки поездом.",
+        "points": 1
+      },
+      {
+        "id": "q2",
+        "type": "MULTIPLE_CHOICE",
+        "prompt": "How did the trip compare with flying?",
+        "options": [
+          "It cost less than a flight and two hotel nights.",
+          "It was more expensive than flying.",
+          "It was faster than flying.",
+          "It included free hotels."
+        ],
+        "correctAnswer": "It cost less than a flight and two hotel nights.",
+        "explanation": "Спикер говорит: «The trip cost less than a flight and two hotel nights».",
+        "points": 1
+      },
+      {
+        "id": "q3",
+        "type": "TRUE_FALSE",
+        "prompt": "The speaker now refuses to fly.",
+        "options": [
+          "True",
+          "False"
+        ],
+        "correctAnswer": "False",
+        "explanation": "Он говорит: «I am not against flying completely» и признаёт, что иногда самолёт — единственный практичный вариант.",
+        "points": 1
+      },
+      {
+        "id": "q4",
+        "type": "TRUE_FALSE",
+        "prompt": "He met people in the dining car.",
+        "options": [
+          "True",
+          "False"
+        ],
+        "correctAnswer": "True",
+        "explanation": "В тексте сказано: «I also met people in the dining car».",
+        "points": 1
+      },
+      {
+        "id": "q5",
+        "type": "FILL_BLANKS",
+        "prompt": "The journey involved _____ changes.",
+        "correctAnswer": "four",
+        "explanation": "Спикер говорит: «involved four changes».",
+        "points": 1
+      }
+    ],
+    "durationSec": 83
+  },
+  {
+    "slug": "the-library-renovation",
+    "title": "The Library Renovation",
+    "description": "Городская библиотека закрывается на ремонт: временное помещение, каталог и сроки.",
+    "source": "English Platform (original)",
+    "sourceUrl": null,
+    "audioUrl": "/audio/listening/the-library-renovation.mp3",
+    "level": "B1",
+    "category": "news",
+    "transcript": "The city library will close for major repairs at the end of this month. The building, which opened in 1968, needs a new roof and a modern heating system. The work is expected to take eight months and will cost around four million pounds. During the closure, a temporary library will operate in the old town hall on King Street. It will have a smaller collection of books, but visitors will be able to order items from the main catalogue and collect them within two days. The children's reading room and the free computer area will remain available. Council officials say the renovation will also create a quiet study floor and a cafe. Some residents have complained about the loss of parking near the town hall. Others are concerned that the temporary space will be too small during exam periods. The library director has promised to review opening hours after the first month. Books borrowed before the closure will not be due until the building reopens. A series of public tours will be offered before the doors close, and residents can share memories of the building on the council website. The aim is to make the closure feel like a beginning rather than an ending.",
+    "vocabulary": [
+      {
+        "word": "renovation",
+        "translation": "ремонт, реставрация"
+      },
+      {
+        "word": "temporary",
+        "translation": "временный"
+      },
+      {
+        "word": "catalogue",
+        "translation": "каталог"
+      },
+      {
+        "word": "resident",
+        "translation": "житель"
+      },
+      {
+        "word": "closure",
+        "translation": "закрытие"
+      },
+      {
+        "word": "due",
+        "translation": "подлежащий возврату, срок"
+      },
+      {
+        "word": "review",
+        "translation": "пересматривать"
+      }
+    ],
+    "questions": [
+      {
+        "id": "q1",
+        "type": "MULTIPLE_CHOICE",
+        "prompt": "Why will the library close?",
+        "options": [
+          "for major repairs",
+          "because it is moving to a new building",
+          "because of a lack of staff",
+          "for a public holiday"
+        ],
+        "correctAnswer": "for major repairs",
+        "explanation": "Первая фраза: «The city library will close for major repairs».",
+        "points": 1
+      },
+      {
+        "id": "q2",
+        "type": "MULTIPLE_CHOICE",
+        "prompt": "Where will the temporary library be?",
+        "options": [
+          "in the old town hall",
+          "in the city school",
+          "in a shopping centre",
+          "in the main library building"
+        ],
+        "correctAnswer": "in the old town hall",
+        "explanation": "Временная библиотека разместится в старом здании мэрии на Кинг-стрит.",
+        "points": 1
+      },
+      {
+        "id": "q3",
+        "type": "TRUE_FALSE",
+        "prompt": "The work will take eight months.",
+        "options": [
+          "True",
+          "False"
+        ],
+        "correctAnswer": "True",
+        "explanation": "В тексте сказано: «The work is expected to take eight months».",
+        "points": 1
+      },
+      {
+        "id": "q4",
+        "type": "TRUE_FALSE",
+        "prompt": "Books borrowed before the closure are due immediately.",
+        "options": [
+          "True",
+          "False"
+        ],
+        "correctAnswer": "False",
+        "explanation": "Их не нужно возвращать до открытия здания: «will not be due until the building reopens».",
+        "points": 1
+      },
+      {
+        "id": "q5",
+        "type": "FILL_BLANKS",
+        "prompt": "The repairs will cost around _____ million pounds.",
+        "correctAnswer": "four",
+        "explanation": "В тексте сказано: «around four million pounds».",
+        "points": 1
+      }
+    ],
+    "durationSec": 89
+  },
+  {
+    "slug": "friendship-across-distances",
+    "title": "Friendship Across Distances",
+    "description": "История дружбы после переезда подруги в Канаду: честный разговор и еженедельные голосовые сообщения.",
+    "source": "English Platform (original)",
+    "sourceUrl": null,
+    "audioUrl": "/audio/listening/friendship-across-distances.mp3",
+    "level": "B1",
+    "category": "relationships",
+    "transcript": "My closest friend, Maya, moved to Canada three years ago. At first, we promised to speak every week, and for a few months we did. Then work became busy, and our calls turned into messages, and the messages became shorter. I started to feel that we were growing apart. One evening, I told her honestly that I missed her and that I was afraid our friendship would disappear. She admitted that she felt the same but did not want to complain because she was the one who had left. We decided to change one thing: instead of trying to have long conversations, we would send a voice message every Sunday, whatever was happening. That small routine has kept us close. We still misunderstand each other sometimes, and we sometimes miss a Sunday. But the friendship no longer depends on perfect timing. Last month, she visited, and we spent a weekend doing nothing special. It was one of the happiest weekends I can remember. Distance has taught me that friendship is not measured by how often you meet. It is measured by whether you can be honest when it feels difficult. I am grateful that we were brave enough to say what we needed.",
+    "vocabulary": [
+      {
+        "word": "distance",
+        "translation": "расстояние"
+      },
+      {
+        "word": "grow apart",
+        "translation": "отдаляться друг от друга"
+      },
+      {
+        "word": "admit",
+        "translation": "признавать"
+      },
+      {
+        "word": "complain",
+        "translation": "жаловаться"
+      },
+      {
+        "word": "routine",
+        "translation": "привычный порядок, рутина"
+      },
+      {
+        "word": "grateful",
+        "translation": "благодарный"
+      }
+    ],
+    "questions": [
+      {
+        "id": "q1",
+        "type": "MULTIPLE_CHOICE",
+        "prompt": "What did the speaker learn about friendship?",
+        "options": [
+          "It depends on honesty more than constant contact.",
+          "It ends when friends live in different countries.",
+          "It requires daily phone calls.",
+          "It is easier to keep than to make."
+        ],
+        "correctAnswer": "It depends on honesty more than constant contact.",
+        "explanation": "В конце она говорит, что дружба измеряется честностью, а не частотой встреч.",
+        "points": 1
+      },
+      {
+        "id": "q2",
+        "type": "MULTIPLE_CHOICE",
+        "prompt": "What did they decide to do?",
+        "options": [
+          "send a weekly voice message",
+          "meet every month",
+          "stop calling for a year",
+          "write long letters"
+        ],
+        "correctAnswer": "send a weekly voice message",
+        "explanation": "Они договорились каждое воскресенье отправлять голосовое сообщение.",
+        "points": 1
+      },
+      {
+        "id": "q3",
+        "type": "TRUE_FALSE",
+        "prompt": "Maya moved to Canada.",
+        "options": [
+          "True",
+          "False"
+        ],
+        "correctAnswer": "True",
+        "explanation": "В начале сказано: «Maya, moved to Canada three years ago».",
+        "points": 1
+      },
+      {
+        "id": "q4",
+        "type": "TRUE_FALSE",
+        "prompt": "Their friendship now depends on perfect timing.",
+        "options": [
+          "True",
+          "False"
+        ],
+        "correctAnswer": "False",
+        "explanation": "Спикер говорит: «the friendship no longer depends on perfect timing».",
+        "points": 1
+      },
+      {
+        "id": "q5",
+        "type": "FILL_BLANKS",
+        "prompt": "Maya has lived in Canada for _____ years.",
+        "correctAnswer": "three",
+        "explanation": "В тексте сказано: «moved to Canada three years ago».",
+        "points": 1
+      }
+    ],
+    "durationSec": 88
+  },
+  {
+    "slug": "the-museum-volunteer",
+    "title": "The Museum Volunteer",
+    "description": "Пенсионерка-экскурсовод о любимом экспонате, посетителях и новой жизни после работы.",
+    "source": "English Platform (original)",
+    "sourceUrl": null,
+    "audioUrl": "/audio/listening/the-museum-volunteer.mp3",
+    "level": "B1",
+    "category": "culture",
+    "transcript": "Every Thursday morning, I volunteer as a guide at the city museum. I started three years ago after I retired from teaching. The training lasted six weeks and covered the history of the collection, but the most useful lesson was how to talk to different visitors. A group of schoolchildren needs a very different approach from a group of tourists who have travelled specially to see one painting. My favourite object is a small wooden box from the eighteenth century. It looks ordinary, but it was used by a doctor to carry medicines. Visitors often walk past it until I explain its story. I enjoy watching their expressions change. The museum is free, so we welcome people from all backgrounds. Some come just to escape the rain, and that is fine. Sometimes they stay for an hour. Volunteering keeps my mind active and reminds me that history belongs to everyone, not only to experts. I have also made friends with other guides, and we meet for coffee after our shifts. Retirement could have been lonely, but the museum gave me a reason to leave the house and a new community.",
+    "vocabulary": [
+      {
+        "word": "guide",
+        "translation": "экскурсовод"
+      },
+      {
+        "word": "retire",
+        "translation": "выходить на пенсию"
+      },
+      {
+        "word": "collection",
+        "translation": "коллекция"
+      },
+      {
+        "word": "ordinary",
+        "translation": "обычный"
+      },
+      {
+        "word": "background",
+        "translation": "происхождение, социальная среда"
+      },
+      {
+        "word": "expert",
+        "translation": "эксперт"
+      },
+      {
+        "word": "shift",
+        "translation": "смена"
+      }
+    ],
+    "questions": [
+      {
+        "id": "q1",
+        "type": "MULTIPLE_CHOICE",
+        "prompt": "What does the speaker value most about volunteering?",
+        "options": [
+          "It keeps her mind active and gives her a community.",
+          "It helps her earn extra money.",
+          "It allows her to travel for free.",
+          "It gives her a quiet place to read."
+        ],
+        "correctAnswer": "It keeps her mind active and gives her a community.",
+        "explanation": "В конце она говорит, что музей дал ей занятие для ума, причину выходить из дома и новых друзей.",
+        "points": 1
+      },
+      {
+        "id": "q2",
+        "type": "MULTIPLE_CHOICE",
+        "prompt": "Why is the wooden box special?",
+        "options": [
+          "A doctor used it to carry medicines.",
+          "It belonged to a famous artist.",
+          "It was made for the museum.",
+          "It contains a hidden letter."
+        ],
+        "correctAnswer": "A doctor used it to carry medicines.",
+        "explanation": "В тексте сказано: «it was used by a doctor to carry medicines».",
+        "points": 1
+      },
+      {
+        "id": "q3",
+        "type": "TRUE_FALSE",
+        "prompt": "The museum charges for entry.",
+        "options": [
+          "True",
+          "False"
+        ],
+        "correctAnswer": "False",
+        "explanation": "Спикер говорит: «The museum is free».",
+        "points": 1
+      },
+      {
+        "id": "q4",
+        "type": "TRUE_FALSE",
+        "prompt": "Volunteering has helped the speaker make friends.",
+        "options": [
+          "True",
+          "False"
+        ],
+        "correctAnswer": "True",
+        "explanation": "Она говорит: «I have also made friends with other guides».",
+        "points": 1
+      },
+      {
+        "id": "q5",
+        "type": "FILL_BLANKS",
+        "prompt": "The training lasted _____ weeks.",
+        "correctAnswer": "six",
+        "explanation": "В тексте сказано: «The training lasted six weeks».",
+        "points": 1
+      }
+    ],
+    "durationSec": 83
+  }
+]

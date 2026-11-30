@@ -1,0 +1,308 @@
+{
+  "categories": [
+    {
+      "slug": "personal-information",
+      "title": "Personal Information",
+      "titleRu": "Личная информация",
+      "description": "Имя, возраст, контакты, документы и базовые данные о себе.",
+      "icon": "user",
+      "words": ["name", "first name", "last name", "surname", "middle name", "full name", "nickname", "age", "date of birth", "place of birth", "initials", "country", "nationality", "region", "hometown", "address", "apartment number", "postcode", "phone number", "email address", "job", "qualification", "occupation", "gender", "male", "female", "married", "single", "divorced", "marital status", "native language", "signature", "passport", "identity card", "appearance", "height", "weight", "eye color", "hair color", "adult", "child", "teenager", "residence", "form", "birth certificate", "emergency contact", "complete", "spell", "personal", "contact details"]
+    },
+    {
+      "slug": "family",
+      "title": "Family",
+      "titleRu": "Семья",
+      "description": "Члены семьи, родственные связи и семейные события.",
+      "icon": "users",
+      "words": ["mother", "father", "parent", "parents", "son", "daughter", "child", "children", "brother", "sister", "sibling", "baby", "grandmother", "grandfather", "grandparents", "grandson", "granddaughter", "uncle", "aunt", "cousin", "nephew", "niece", "husband", "wife", "spouse", "stepmother", "stepfather", "half-brother", "half-sister", "mother-in-law", "father-in-law", "son-in-law", "daughter-in-law", "relative", "family", "family tree", "only child", "twin", "elder brother", "younger sister", "married couple", "single parent", "generation", "adoption", "adopted child", "guardian", "godparent", "anniversary", "family member", "family reunion"]
+    },
+    {
+      "slug": "relationships",
+      "title": "Relationships",
+      "titleRu": "Отношения",
+      "description": "Дружба, любовь, знакомство и то, как люди ладят друг с другом.",
+      "icon": "heart",
+      "words": ["friend", "best friend", "close friend", "pen friend", "flatmate", "roommate", "acquaintance", "boyfriend", "girlfriend", "soulmate", "couple", "relationship", "love", "fall in love", "be in love", "blind date", "first date", "propose", "get divorced", "split up", "make up", "argue", "argument", "trust", "respect", "support", "care about", "spend time together", "be close to", "get on well", "fall out", "reunite", "get to know", "accept", "visit", "stay in contact", "miss someone", "hug", "kiss", "hold hands", "promise", "apology", "forgive", "caring", "trustworthy", "faithful", "warm", "romantic", "bond", "engagement"]
+    },
+    {
+      "slug": "daily-routine",
+      "title": "Daily Routine",
+      "titleRu": "Распорядок дня",
+      "description": "Регулярные действия, время суток и организация дня.",
+      "icon": "alarm-clock",
+      "words": ["wake up", "stay up late", "brush teeth", "have a bath", "wash face", "get dressed", "skip breakfast", "have lunch", "have dinner", "have a snack", "drink coffee", "go to work", "go to school", "start work", "finish work", "come home", "cook dinner", "make the bed", "do housework", "clean the room", "wash the dishes", "walk the dog", "feed the pet", "take a nap", "rest", "unwind", "watch TV", "listen to music", "read a book", "check email", "go to bed", "go to sleep", "fall asleep", "set an alarm", "alarm clock", "morning", "afternoon", "evening", "night", "early", "late", "on time", "daily", "routine", "plan the day", "busy", "leisure time", "weekday", "weekend", "at noon"]
+    },
+    {
+      "slug": "house",
+      "title": "House",
+      "titleRu": "Дом",
+      "description": "Жильё, комнаты, мебель и предметы домашнего быта.",
+      "icon": "home",
+      "words": ["house", "flat", "apartment", "room", "bedroom", "living room", "kitchen", "bathroom", "toilet", "hallway", "balcony", "yard", "garage", "floor", "wall", "ceiling", "roof", "door", "window", "stairs", "furniture", "table", "chair", "sofa", "armchair", "bed", "wardrobe", "cupboard", "shelf", "mirror", "lamp", "carpet", "curtain", "pillow", "blanket", "sheet", "towel", "fridge", "oven", "stove", "sink", "tap", "bath", "washing machine", "heating", "key", "lock", "rent", "move house", "landlord"]
+    },
+    {
+      "slug": "food",
+      "title": "Food",
+      "titleRu": "Еда",
+      "description": "Продукты, блюда, напитки и вкусовые качества.",
+      "icon": "utensils",
+      "words": ["food", "meal", "breakfast", "lunch", "dinner", "snack", "bread", "butter", "cheese", "milk", "egg", "meat", "beef", "chicken", "rice", "pasta", "soup", "salad", "sandwich", "pizza", "potato", "tomato", "onion", "carrot", "apple", "banana", "orange", "lemon", "strawberry", "grape", "sugar", "salt", "pepper", "vinegar", "sauce", "cake", "chocolate", "ice cream", "biscuit", "juice", "sparkling water", "tea", "milkshake", "hungry", "thirsty", "delicious", "sweet", "salty", "fresh", "cook"]
+    },
+    {
+      "slug": "shopping",
+      "title": "Shopping",
+      "titleRu": "Покупки",
+      "description": "Магазины, цены, оплата и возврат товаров.",
+      "icon": "shopping-bag",
+      "words": ["shop", "store", "supermarket", "market", "mall", "shopping centre", "buyer", "shop assistant", "cashier", "basket", "trolley", "price", "total", "cheap", "expensive", "discount", "sale", "bargain", "coupon", "receipt", "purchase", "cash", "voucher", "pay", "buy", "sell", "instalment", "save", "worth", "order", "delivery", "return", "refund", "shop window", "try on", "fitting room", "measure", "pattern", "label", "quality", "goods", "item", "list", "shopping list", "queue", "checkout", "open", "closed", "in stock", "out of stock"]
+    },
+    {
+      "slug": "clothes",
+      "title": "Clothes",
+      "titleRu": "Одежда",
+      "description": "Одежда, обувь, аксессуары и действия с ними.",
+      "icon": "shirt",
+      "words": ["clothes", "clothing", "shirt", "t-shirt", "blouse", "sweater", "jumper", "hoodie", "denim", "cardigan", "vest", "blazer", "dress", "skirt", "trousers", "jeans", "shorts", "leggings", "socks", "shoes", "trainers", "boots", "sandals", "slippers", "flip-flops", "hat", "cap", "scarf", "gloves", "belt", "tie", "watch", "ring", "earrings", "necklace", "bracelet", "handbag", "backpack", "wallet", "sunglasses", "pyjamas", "swimsuit", "uniform", "pocket", "collar", "zip", "waistcoat", "wear", "dress up", "undress"]
+    },
+    {
+      "slug": "work",
+      "title": "Work",
+      "titleRu": "Работа",
+      "description": "Профессии, офис, условия труда и карьера.",
+      "icon": "briefcase",
+      "words": ["work", "job", "career", "profession", "office", "company", "boss", "manager", "employee", "employer", "worker", "staff", "team", "supervisor", "internship", "freelancer", "payslip", "wage", "bonus", "notice period", "workload", "apply", "reference", "CV", "experience", "skill", "training", "meeting", "project", "task", "deadline", "report", "inbox", "work from home", "shift", "overtime", "part-time", "full-time", "unemployed", "retire", "promotion", "resign", "quit", "hire", "dismiss", "start a business", "workplace", "working hours", "day off", "business trip"]
+    },
+    {
+      "slug": "education",
+      "title": "Education",
+      "titleRu": "Образование",
+      "description": "Учёба, школа, университет и учебные действия.",
+      "icon": "graduation-cap",
+      "words": ["education", "school", "university", "college", "student", "pupil", "teacher", "professor", "lesson", "class", "classroom", "subject", "course", "homework", "exam", "test", "grade", "mark", "degree", "diploma", "certificate", "library", "book", "notebook", "pen", "pencil", "dictionary", "grammar", "vocabulary", "worksheet", "essay", "quiz", "learn", "study", "teach", "read", "write", "listen", "pronounce", "repeat", "describe", "memorize", "remember", "forget", "pass", "fail", "revise", "knowledge", "semester", "term"]
+    },
+    {
+      "slug": "technology",
+      "title": "Technology",
+      "titleRu": "Технологии",
+      "description": "Устройства, гаджеты и общие технические понятия.",
+      "icon": "cpu",
+      "words": ["technology", "device", "gadget", "machine", "robot", "computer", "laptop", "smartphone", "drone", "display", "keyboard", "mouse", "smartwatch", "camera", "speaker", "headphones", "charger", "power bank", "adapter", "software", "hardware", "app", "notification", "system", "storage", "file", "attachment", "download", "back up", "compatible", "update", "sync", "delete", "touchscreen", "type", "scan", "high-tech", "connect", "charge", "switch on", "switch off", "digital", "smart", "automatic", "wireless", "portable", "invention", "artificial intelligence", "virtual reality", "screen time"]
+    },
+    {
+      "slug": "internet",
+      "title": "Internet",
+      "titleRu": "Интернет",
+      "description": "Сайты, аккаунты, онлайн-сервисы и безопасность в сети.",
+      "icon": "wifi",
+      "words": ["internet", "website", "web page", "browser", "search engine", "link", "click", "download", "upload", "online", "offline", "connection", "network", "wifi", "password", "username", "profile", "login", "logout", "sign up", "sign in", "email", "message", "direct message", "post", "comment", "share", "like", "follow", "subscribe", "block", "report", "spam", "virus", "security", "privacy", "data", "database", "server", "domain", "forum", "vlog", "podcast", "social media", "stream", "video call", "search", "browse", "website address", "hashtag"]
+    },
+    {
+      "slug": "computers",
+      "title": "Computers",
+      "titleRu": "Компьютеры",
+      "description": "Устройство компьютера, файлы, программы и основные команды.",
+      "icon": "monitor",
+      "words": ["computer", "desktop", "touchpad", "monitor", "screen", "keyboard", "mouse", "mouse pad", "webcam", "power supply", "cable", "headphone jack", "USB", "hard drive", "motherboard", "processor", "graphics card", "software", "program", "spreadsheet", "operating system", "file", "folder", "document", "tab", "wallpaper", "menu", "toolbar", "cursor", "shortcut", "copy", "paste", "cut", "undo", "recover", "delete", "install", "uninstall", "update", "restart", "shut down", "log in", "log out", "error", "bug", "backup", "password", "firewall", "printer", "scanner"]
+    },
+    {
+      "slug": "travel",
+      "title": "Travel",
+      "titleRu": "Путешествия",
+      "description": "Поездки, аэропорт, отель и туристические действия.",
+      "icon": "plane",
+      "words": ["travel", "trip", "journey", "tour", "holiday", "vacation", "tourist", "traveller", "passport", "visa", "ticket", "booking", "reservation", "hotel", "hostel", "suite", "luggage", "suitcase", "carry-on", "boarding pass", "map", "guidebook", "destination", "airport", "flight", "departure", "arrival", "delay", "gate", "customs", "border", "souvenir", "sightseeing", "adventure", "abroad", "foreign", "local", "explore", "guide", "pack", "departure lounge", "excursion", "board", "land", "take off", "travel agency", "travel insurance", "one-way ticket", "return ticket", "reserve"]
+    },
+    {
+      "slug": "transport",
+      "title": "Transport",
+      "titleRu": "Транспорт",
+      "description": "Виды транспорта, дорожное движение и поездки по городу.",
+      "icon": "bus",
+      "words": ["transport", "car", "bus", "train", "tram", "underground", "metro", "taxi", "bike", "bicycle", "motorbike", "plane", "ship", "boat", "ferry", "lorry", "truck", "van", "driver", "passenger", "ticket", "fare", "station", "stop", "platform", "coach", "timetable", "route", "road", "motorway", "traffic", "traffic light", "crossing", "roundabout", "tunnel", "parking", "petrol", "petrol station", "seat", "seat belt", "speed", "drive", "ride", "brake", "commute", "arrive", "leave", "catch", "miss", "shuttle"]
+    },
+    {
+      "slug": "weather",
+      "title": "Weather",
+      "titleRu": "Погода",
+      "description": "Погодные явления, температура, времена года и прогноз.",
+      "icon": "cloud-sun",
+      "words": ["weather", "forecast", "temperature", "thermometer", "sun", "sunny", "rain", "rainy", "snow", "snowy", "wind", "windy", "cloud", "cloudy", "storm", "thunder", "lightning", "fog", "foggy", "ice", "frost", "hail", "rainbow", "heat", "cold", "warm", "cool", "hot", "wet", "dry", "humid", "climate", "season", "spring", "summer", "autumn", "winter", "snowstorm", "drizzle", "chilly", "heatwave", "sky", "sunshine", "shadow", "breeze", "puddle", "downpour", "freeze", "melt", "weather report"]
+    },
+    {
+      "slug": "nature",
+      "title": "Nature",
+      "titleRu": "Природа",
+      "description": "Живая и неживая природа, ландшафты и природные объекты.",
+      "icon": "leaf",
+      "words": ["nature", "animal", "plant", "tree", "flower", "grass", "forest", "wood", "field", "hill", "mountain", "valley", "river", "lake", "sea", "ocean", "beach", "coast", "island", "desert", "jungle", "cave", "rock", "stone", "sand", "soil", "earth", "cliff", "moon", "star", "meadow", "pond", "stream", "bush", "fire", "water", "air", "leaf", "trunk", "root", "seed", "fruit", "insect", "bird", "fish", "wild", "natural", "dune", "wildlife", "landscape"]
+    },
+    {
+      "slug": "health",
+      "title": "Health",
+      "titleRu": "Здоровье",
+      "description": "Самочувствие, болезни, лечение и медицинская помощь.",
+      "icon": "heart-pulse",
+      "words": ["health", "illness", "disease", "dizzy", "flu", "fever", "cough", "headache", "stomachache", "toothache", "pain", "hurt", "sore throat", "sneeze", "medicine", "pill", "tablet", "doctor", "nurse", "hospital", "clinic", "pharmacy", "patient", "appointment", "check-up", "treatment", "cure", "recover", "healthy", "unhealthy", "recovery", "weak", "stressed", "sleep", "diet", "bandage", "vitamin", "blood", "heart", "breathing", "injury", "broken arm", "wound", "allergy", "injection", "vaccine", "emergency", "ambulance", "first aid", "symptom"]
+    },
+    {
+      "slug": "sports",
+      "title": "Sports",
+      "titleRu": "Спорт",
+      "description": "Виды спорта, соревнования, тренировки и спортивная лексика.",
+      "icon": "dumbbell",
+      "words": ["sport", "team", "player", "coach", "match", "tournament", "competition", "championship", "score", "goal", "point", "win", "lose", "draw", "referee", "stadium", "track", "ice rink", "pitch", "gym", "training", "practice", "warm up", "run", "jog", "walk", "swim", "cycle", "jump", "throw", "catch", "kick", "hit", "serve", "dribble", "ski", "skate", "climb", "stretch", "fitness", "strength", "endurance", "energy", "medal", "trophy", "captain", "amateur", "professional", "workout", "league"]
+    },
+    {
+      "slug": "hobbies",
+      "title": "Hobbies",
+      "titleRu": "Хобби",
+      "description": "Свободное время, увлечения и творческие занятия.",
+      "icon": "palette",
+      "words": ["hobby", "interest", "free time", "activity", "collect", "collection", "stamp", "scrapbook", "postcard", "model", "puzzle", "board game", "card game", "chess", "drawing", "painting", "sketch", "photography", "photo", "gardening", "cooking", "baking", "knitting", "sewing", "woodwork", "fishing", "camping", "hiking", "climbing", "singing", "dancing", "playing guitar", "piano", "reading", "writing", "poetry", "blogging", "gaming", "video game", "origami", "pottery", "birdwatching", "travelling", "DIY", "craft", "handmade", "relax", "enjoy", "spare time", "pastime"]
+    },
+    {
+      "slug": "entertainment",
+      "title": "Entertainment",
+      "titleRu": "Развлечения",
+      "description": "Кино, театр, музыка, шоу и впечатления от досуга.",
+      "icon": "film",
+      "words": ["entertainment", "film", "movie", "cinema", "theatre", "play", "actor", "actress", "script", "scene", "cast", "plot", "sequel", "series", "episode", "show", "TV", "television", "subtitle", "program", "concert", "band", "singer", "song", "music", "album", "festival", "karaoke", "dance", "venue", "game", "popcorn", "seat", "audience", "stage", "ticket office", "comedy", "drama", "horror", "thriller", "cartoon", "animation", "celebrity", "award", "fun", "boring", "exciting", "enjoyable", "recommend", "performance"]
+    },
+    {
+      "slug": "emotions",
+      "title": "Emotions",
+      "titleRu": "Эмоции",
+      "description": "Чувства, настроение и способы их выразить.",
+      "icon": "smile",
+      "words": ["emotion", "feeling", "happy", "happiness", "sad", "sadness", "angry", "anger", "afraid", "fear", "scared", "worried", "worry", "nervous", "anxious", "relieved", "relaxed", "surprised", "surprise", "excited", "excitement", "bored", "boredom", "exhausted", "confused", "proud", "pride", "ashamed", "embarrassed", "jealous", "lonely", "disappointed", "frustration", "upset", "annoyed", "grateful", "hope", "hopeful", "hopeless", "affection", "hate", "dislike", "cry", "laugh", "smile", "tears", "mood", "stress", "feel", "express"]
+    },
+    {
+      "slug": "personality",
+      "title": "Personality",
+      "titleRu": "Характер",
+      "description": "Черты характера, темперамент и качества человека.",
+      "icon": "sparkles",
+      "words": ["personality", "character", "trait", "friendly", "kind", "generous", "honest", "loyal", "reliable", "responsible", "hardworking", "lazy", "clever", "bright", "funny", "serious", "quiet", "talkative", "shy", "confident", "polite", "impolite", "tolerant", "impatient", "calm", "moody", "optimistic", "pessimistic", "creative", "ambitious", "brave", "careful", "careless", "sensitive", "stubborn", "selfish", "modest", "curious", "sociable", "independent", "outgoing", "easy-going", "strict", "flexible", "helpful", "thoughtful", "cheerful", "reserved", "aggressive", "sense of humour"]
+    },
+    {
+      "slug": "city",
+      "title": "City",
+      "titleRu": "Город",
+      "description": "Городские объекты, районы, инфраструктура и атмосфера города.",
+      "icon": "building",
+      "words": ["city", "town", "village", "street", "avenue", "square", "park", "garden", "building", "skyscraper", "block of flats", "cottage", "bakery", "restaurant", "cafe", "town hall", "post office", "police station", "fire station", "hospital", "school", "university", "concert hall", "museum", "art gallery", "cinema", "stadium", "bus station", "laundry", "pharmacy", "church", "bridge", "monument", "fountain", "high street", "crossroads", "pavement", "bus stop", "underground station", "car park", "district", "centre", "suburb", "neighbourhood", "outskirts", "citizen", "public transport", "noisy", "crowded", "lively"]
+    },
+    {
+      "slug": "money",
+      "title": "Money",
+      "titleRu": "Деньги",
+      "description": "Деньги, банки, платежи, доходы и расходы.",
+      "icon": "wallet",
+      "words": ["money", "cash", "coin", "note", "banknote", "card", "credit card", "bank", "statement", "balance", "salary", "earnings", "savings", "debt", "loan", "mortgage", "tax", "amount", "expense", "value", "allowance", "cheque", "withdraw", "spend", "earn", "borrow", "lend", "owe", "afford", "fee", "valuable", "costly", "rich", "poor", "turnover", "bankrupt", "asset", "insurance", "pension", "bill", "invoice", "change", "currency", "rate", "transfer", "payment", "pocket money", "cash machine", "online banking", "financial"]
+    },
+    {
+      "slug": "communication",
+      "title": "Communication",
+      "titleRu": "Общение",
+      "description": "Как люди говорят, слушают, спрашивают и передают информацию.",
+      "icon": "message-circle",
+      "words": ["communication", "conversation", "talk", "speak", "say", "tell", "ask", "answer", "reply", "nod", "hear", "understand", "explain", "clarify", "translate", "language", "word", "sentence", "question", "memo", "voicemail", "letter", "phone call", "call", "text", "dialogue", "discuss", "discussion", "view", "idea", "information", "signal", "advice", "suggestion", "request", "offer", "agree", "disagree", "interrupt", "whisper", "shout", "silence", "voice", "gesture", "body language", "clear", "frank", "rude", "misunderstand", "meaning"]
+    },
+    {
+      "slug": "social-life",
+      "title": "Social Life",
+      "titleRu": "Социальная жизнь",
+      "description": "Встречи, праздники, компании и правила общения с людьми.",
+      "icon": "users-round",
+      "words": ["social life", "companion", "friendship", "costume party", "gathering", "invitation", "invite", "guest", "host", "meet", "reunion", "date", "club", "circle of friends", "crowd", "neighbour", "colleague", "classmate", "group", "crew", "member", "join", "belong", "occasion", "celebration", "farewell", "housewarming", "engagement party", "barbecue", "picnic", "dinner party", "coffee", "drink", "evening out", "night out", "chat", "gossip", "hang out", "catch up", "stay in touch", "get together", "mingle", "celebrate", "shake hands", "welcome", "thank", "greet", "manners", "respectful", "welcoming"]
+    },
+    {
+      "slug": "environment",
+      "title": "Environment",
+      "titleRu": "Окружающая среда",
+      "description": "Экология, загрязнение, ресурсы и защита природы.",
+      "icon": "recycle",
+      "words": ["environment", "planet", "pollution", "air pollution", "water pollution", "waste", "rubbish", "garbage", "litter", "recycle", "recycling", "bin", "plastic", "paper", "glass", "metal", "power", "renewable", "solar", "wind power", "electricity", "fuel", "coal", "oil", "gas", "climate change", "global warming", "greenhouse", "emission", "carbon", "footprint", "rainforest", "deforestation", "endangered", "extinct", "species", "biodiversity", "habitat", "ecosystem", "protect", "protection", "preserve", "save water", "plant trees", "clean up", "green", "eco-friendly", "sustainable", "harm", "natural resource"]
+    },
+    {
+      "slug": "society",
+      "title": "Society",
+      "titleRu": "Общество",
+      "description": "Люди, культура, государство, права и социальные явления.",
+      "icon": "landmark",
+      "words": ["society", "people", "person", "community", "population", "culture", "tradition", "custom", "religion", "government", "law", "rule", "right", "duty", "freedom", "equality", "justice", "democracy", "election", "vote", "president", "prime minister", "parliament", "politician", "policy", "resident", "immigration", "immigrant", "refugee", "poverty", "wealth", "schooling", "healthcare", "offence", "criminal", "police", "prison", "court", "judge", "lawyer", "punishment", "fine", "welfare", "civic", "individual", "volunteer", "charity", "human rights", "standard of living", "social problem"]
+    },
+    {
+      "slug": "news",
+      "title": "News",
+      "titleRu": "Новости",
+      "description": "Новостные материалы, журналистика и освещение событий.",
+      "icon": "newspaper",
+      "words": ["news", "tabloid", "article", "headline", "report", "reporter", "journalist", "editor", "story", "interview", "witness", "press", "journalism", "news agency", "correspondent", "newsreader", "bulletin", "exclusive", "breaking news", "front page", "column", "issue", "edition", "publish", "print", "cover", "editorial", "opinion", "fact", "truth", "rumour", "scandal", "event", "incident", "accident", "crime", "politics", "economy", "sport news", "crossword", "local news", "world news", "monthly", "weekly", "newsletter", "subscription", "announcement", "press conference", "objective", "reliable"]
+    },
+    {
+      "slug": "media",
+      "title": "Media",
+      "titleRu": "Медиа",
+      "description": "Средства массовой информации, реклама и медиаконтент.",
+      "icon": "radio",
+      "words": ["media", "press release", "radio", "newspaper", "magazine", "internet", "portal", "social media", "blog", "documentary", "video", "channel", "sitcom", "prime time", "advertisement", "advertising", "commercial", "poster", "billboard", "campaign", "logo", "audience", "viewer", "listener", "reader", "subscriber", "follower", "influencer", "public figure", "content", "binge-watch", "broadcast", "live", "record", "edit", "repost", "newsfeed", "spread", "reaction", "caption", "review", "rating", "trending", "viral", "clickbait", "source", "target", "coverage", "media outlet", "feedback"]
+    },
+    {
+      "slug": "business",
+      "title": "Business",
+      "titleRu": "Бизнес",
+      "description": "Компании, рынок, деньги бизнеса и деловые процессы.",
+      "icon": "trending-up",
+      "words": ["business", "enterprise", "firm", "corporation", "start-up", "entrepreneur", "owner", "founder", "associate", "shareholder", "executive", "chairman", "workforce", "personnel", "department", "headquarters", "branch", "factory", "product", "service", "consumer", "client", "supplier", "demand", "rivalry", "competitor", "profit", "loss", "revenue", "cost", "margin", "budget", "investment", "investor", "funding", "contract", "deal", "negotiation", "agreement", "partnership", "conference", "presentation", "strategy", "plan", "target", "growth", "sales", "marketing", "brand", "e-commerce"]
+    },
+    {
+      "slug": "phrasal-verbs",
+      "title": "Phrasal Verbs",
+      "titleRu": "Фразовые глаголы",
+      "description": "Самые частотные фразовые глаголы для повседневной речи.",
+      "icon": "repeat",
+      "words": ["look after", "look for", "look up", "look forward to", "get up", "get on", "get off", "get along", "get over", "get back", "turn on", "turn off", "turn up", "turn down", "turn into", "put on", "put off", "put away", "put up with", "take off", "take up", "take after", "take care of", "give up", "give back", "give away", "come back", "come in", "come over", "come across", "go on", "go out", "go back", "go up", "go down", "find out", "figure out", "point out", "work out", "check out", "check in", "fill in", "fill out", "set up", "set off", "break down", "break up", "bring up", "carry on", "run out of"]
+    },
+    {
+      "slug": "collocations",
+      "title": "Collocations",
+      "titleRu": "Коллокации",
+      "description": "Устойчивые сочетания слов, которые звучат естественно по-английски.",
+      "icon": "puzzle",
+      "words": ["make a decision", "make a mistake", "make a phone call", "make an effort", "make progress", "make friends", "make money", "make sure", "make breakfast", "take a break", "take a shower", "take a photo", "take a risk", "take notes", "take part", "take turns", "take place", "take time", "do homework", "do the shopping", "do the dishes", "do exercise", "do business", "do a favour", "have breakfast", "have a look", "have fun", "have a rest", "have a shower", "have a conversation", "get ready", "get married", "get lost", "get better", "get permission", "keep a promise", "keep in touch", "keep calm", "pay attention", "pay a visit", "pay the bill", "catch a bus", "catch a cold", "break the rules", "save time", "spend money", "miss a chance", "give advice", "ask a question", "tell the truth"]
+    },
+    {
+      "slug": "everyday-expressions",
+      "title": "Everyday Expressions",
+      "titleRu": "Повседневные выражения",
+      "description": "Готовые фразы для приветствий, вежливости и бытовых ситуаций.",
+      "icon": "message-square",
+      "words": ["how are you", "nice to meet you", "good morning", "good afternoon", "good evening", "good night", "thank you", "you're welcome", "excuse me", "I'm sorry", "no problem", "see you later", "see you soon", "take care", "have a nice day", "how much is it", "what's up", "long time no see", "by the way", "of course", "I don't know", "I think so", "I agree", "I disagree", "never mind", "it doesn't matter", "that's great", "sounds good", "good luck", "well done", "congratulations", "happy birthday", "have a good trip", "welcome back", "cheers", "bless you", "please", "thank you very much", "here you are", "can I help you", "how old are you", "where are you from", "what do you do", "I'd like", "let's go", "hurry up", "calm down", "look out", "help yourself", "enjoy your meal"]
+    },
+    {
+      "slug": "common-phrases",
+      "title": "Common Phrases",
+      "titleRu": "Частые фразы",
+      "description": "Фразы для просьб, уточнений, поездок и типичных ситуаций.",
+      "icon": "quote",
+      "words": ["could you help me", "can you repeat that", "I don't understand", "how do you say", "what does it mean", "how do you spell", "speak more slowly", "I'm not sure", "in my opinion", "it depends", "that's a good idea", "I'm afraid so", "I hope so", "as far as I know", "let me see", "for example", "in fact", "to be honest", "I'd rather", "it's up to you", "what about you", "the thing is", "on the one hand", "as a result", "in other words", "what do you mean", "could you say that again", "I have no idea", "that sounds interesting", "it's worth it", "there is no time", "I'm looking for", "how far is it", "how long does it take", "where is the toilet", "can I pay by card", "is this seat free", "could I have the bill", "I'd like to book", "do you have a room", "what time does it open", "it doesn't work", "I need help", "call a doctor", "I feel sick", "I lost my bag", "keep the change", "have a safe journey", "thanks for your help", "please wait a moment"]
+    },
+    {
+      "slug": "linking-words",
+      "title": "Linking Words",
+      "titleRu": "Слова-связки",
+      "description": "Союзы и связки для построения логичной и связной речи.",
+      "icon": "link",
+      "words": ["and", "but", "or", "so", "because", "although", "though", "however", "therefore", "thus", "moreover", "furthermore", "besides", "also", "in addition", "as well as", "not only", "but also", "first", "firstly", "second", "secondly", "finally", "then", "next", "after that", "before", "while", "when", "as soon as", "until", "since", "as", "if", "unless", "otherwise", "in case", "so that", "in order to", "despite", "in spite of", "whereas", "on the other hand", "in contrast", "similarly", "such as", "instead", "anyway", "actually", "in conclusion"]
+    },
+    {
+      "slug": "confusing-words",
+      "title": "Confusing Words",
+      "titleRu": "Похожие слова",
+      "description": "Пары слов, которые легко перепутать по форме или значению.",
+      "icon": "alert-circle",
+      "words": ["borrow / lend", "make / do", "say / tell", "speak / talk", "bring / take", "come / go", "hear / listen", "see / look", "watch / see", "learn / teach", "meet / know", "lose / loose", "affect / effect", "advice / advise", "practice / practise", "rise / raise", "lay / lie", "sit / set", "few / little", "much / many", "some / any", "other / another", "every / each", "all / whole", "fun / funny", "interesting / interested", "boring / bored", "exciting / excited", "tired / tiring", "alive / living", "alone / lonely", "beside / besides", "between / among", "during / while", "for / since", "still / yet", "already / just", "so / such", "too / enough", "very / too", "high / tall", "big / large", "small / little", "house / home", "job / work", "trip / journey", "on time / in time", "price / cost", "check / control", "remember / remind"]
+    }
+  ]
+}

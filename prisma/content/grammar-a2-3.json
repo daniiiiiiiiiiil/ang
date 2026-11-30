@@ -1,0 +1,728 @@
+[
+  {
+    "slug": "zero-conditional",
+    "title": "Zero Conditional",
+    "titleRu": "Нулевое условное",
+    "level": "A2",
+    "order": 15,
+    "summary": "Говорим о всеобщих истинах и правилах: if + Present Simple, Present Simple, без will и с возможной заменой if на when.",
+    "theoryMd": "## Что это\n\nZero Conditional описывает то, что верно всегда: законы природы, правила, привычные следствия. **If you heat water to 100 °C, it boils.** — Если нагреть воду до 100 градусов, она кипит. Здесь нет будущего и нет единичного случая — это общее правило.\n\n## Образование\n\n**If + Present Simple, Present Simple.** В обеих частях настоящее время. **If you mix blue and yellow, you get green.** — Если смешать синий и жёлтый, получится зелёный. **If I drink coffee late, I can't sleep.** — Если я пью кофе поздно, я не могу уснуть.\n\nПорядок частей можно менять: **Plants die if you don't water them.** Если придаточное с if стоит первым, после него ставится запятая.\n\n## Когда используем\n\n1. Научные факты: **If you freeze water, it becomes ice.** — Если заморозить воду, она превращается в лёд.\n2. Правила и инструкции: **If you press this button, the machine stops.** — Если нажать эту кнопку, машина останавливается.\n3. Личные привычки: **If I eat too much, I feel sleepy.**\n4. Общие истины о людях: **If you don't practise, you don't improve.**\n5. Совет-инструкция с императивом во второй части: **If you feel tired, go to bed.**\n\n## If или when\n\nВ нулевом условном **if** и **when** часто взаимозаменяемы, потому что ситуация повторяется: **When you heat ice, it melts.** = **If you heat ice, it melts.** Разница лишь в оттенке: when звучит более уверенно.\n\n## Zero или First Conditional\n\nZero — всегда, при любых обстоятельствах: **If it rains, the roads get slippery.** First — один конкретный возможный случай в будущем: **If it rains tomorrow, we'll cancel the picnic.** Если можно вставить «обычно, всегда» — это zero.\n\n## Сравнение с русским\n\nРусское «если..., то...» с настоящим временем и обобщением переводится именно так. Главное — не тащить в английское придаточное будущее время: после if в нулевом условном стоит Present Simple.\n\n## Алгоритм\n\n1. Ситуация повторяется всегда или это общее правило? Zero Conditional.\n2. Обе части — Present Simple.\n3. Можно заменить if на when без потери смысла? Да.\n4. Запятая нужна, если if-часть первая.\n5. Никакого will после if.\n\n## Типичные ошибки\n\n- *If you will heat ice, it melts* → **If you heat ice, it melts.**\n- *If you heat water, it will boils* → **If you heat water, it boils.**\n- *When you press the button, the machine stop* → **the machine stops.**\n- *If you mix red and blue, you will get purple* → **you get purple.** (общее правило)\n- *If I will be late, my boss gets angry* → **If I'm late, my boss gets angry.**",
+    "tables": [
+      {
+        "title": "Формула Zero Conditional",
+        "headers": ["Часть", "Время", "Пример"],
+        "rows": [
+          ["if-часть", "Present Simple", "If you heat ice,"],
+          ["главная часть", "Present Simple", "it melts."],
+          ["обратный порядок", "Present Simple + if + Present Simple", "Water boils if you heat it."],
+          ["с императивом", "Present Simple + императив", "If you feel ill, call a doctor."]
+        ]
+      },
+      {
+        "title": "Zero или First Conditional",
+        "headers": ["Признак", "Zero Conditional", "First Conditional"],
+        "rows": [
+          ["когда", "всегда, повторяется", "один раз в будущем"],
+          ["if-часть", "Present Simple", "Present Simple"],
+          ["главная часть", "Present Simple", "will + V1"],
+          ["пример", "If it snows, schools close.", "If it snows tomorrow, we'll stay home."]
+        ]
+      }
+    ],
+    "commonMistakes": [
+      {
+        "wrong": "If you will heat ice, it melts.",
+        "correct": "If you heat ice, it melts.",
+        "ru": "После if в условном придаточном будущее время не употребляется."
+      },
+      {
+        "wrong": "If you heat water, it will boils.",
+        "correct": "If you heat water, it boils.",
+        "ru": "Для общего правила нужен Present Simple, а не will + глагол с -s."
+      },
+      {
+        "wrong": "When you press this button, the machine stop.",
+        "correct": "When you press this button, the machine stops.",
+        "ru": "В главной части Present Simple получает окончание -s в 3-м лице."
+      },
+      {
+        "wrong": "If you mix red and blue, you will get purple.",
+        "correct": "If you mix red and blue, you get purple.",
+        "ru": "Всеобщий закон передаётся нулевым условным, без will."
+      },
+      {
+        "wrong": "If I will be late, my boss gets angry.",
+        "correct": "If I'm late, my boss gets angry.",
+        "ru": "Привычная ситуация требует Present Simple в обеих частях."
+      },
+      {
+        "wrong": "If you heat water to 100 °C, it does boil.",
+        "correct": "If you heat water to 100 °C, it boils.",
+        "ru": "В главной части нулевого условного не нужен вспомогательный does — только смысловой глагол в Present Simple."
+      }
+    ],
+    "examples": [
+      {
+        "en": "If you heat water to 100 °C, it boils.",
+        "ru": "Если нагреть воду до 100 градусов, она кипит.",
+        "note": "закон природы"
+      },
+      {
+        "en": "If you press this button, the door opens.",
+        "ru": "Если нажать эту кнопку, дверь открывается.",
+        "note": "правило работы устройства"
+      },
+      {
+        "en": "Plants die if you don't water them.",
+        "ru": "Растения погибают, если их не поливать.",
+        "note": "if-часть в конце, без запятой"
+      },
+      {
+        "en": "If I eat too much, I feel sleepy.",
+        "ru": "Если я много ем, меня клонит в сон.",
+        "note": "личная привычка"
+      },
+      {
+        "en": "If you don't practise, you don't improve.",
+        "ru": "Если не практиковаться, не становишься лучше.",
+        "note": "общая истина"
+      },
+      {
+        "en": "If you feel ill, call a doctor.",
+        "ru": "Если ты чувствуешь себя плохо, вызови врача.",
+        "note": "императив в главной части"
+      },
+      {
+        "en": "When you mix blue and yellow, you get green.",
+        "ru": "Когда смешиваешь синий и жёлтый, получается зелёный.",
+        "note": "when вместо if"
+      }
+    ]
+  },
+  {
+    "slug": "first-conditional",
+    "title": "First Conditional",
+    "titleRu": "Первое условное",
+    "level": "A2",
+    "order": 16,
+    "summary": "Говорим о реальных возможностях в будущем: if + Present Simple, will + V1, а также unless, can, may и императив.",
+    "theoryMd": "## Что это\n\nFirst Conditional — условное предложение о реальной, возможной ситуации в будущем. **If it rains tomorrow, we'll stay at home.** — Если завтра пойдёт дождь, мы останемся дома. Мы не знаем, пойдёт ли дождь, но это вполне возможно.\n\n## Образование\n\n**If + Present Simple, will + V1.** В придаточном с if — настоящее время, в главной части — будущее с will: **If you study hard, you will pass the exam.** — Если будешь усердно заниматься, сдашь экзамен. Порядок частей свободный: **We'll stay at home if it rains tomorrow.** Запятая нужна, только если if-часть стоит первой.\n\n## Запрет will после if\n\nНельзя *if it will rain*. После **if, when, unless, as soon as, before, after** будущее заменяется на Present Simple: **When you finish, call me.** — Когда закончишь, позвони мне.\n\n## Что может стоять в главной части\n\nНе только will: **If you finish early, we can go out.** — Если закончишь рано, мы можем пойти гулять. Также may, might, must, should и императив: **If you see him, tell him the news.**\n\n## When используем\n\n1. Реальная возможность: **If I find your keys, I'll call you.**\n2. Обещание: **If you help me, I'll buy you lunch.**\n3. Предупреждение: **If you touch the stove, you'll burn yourself.**\n4. Угроза: **If you don't hurry, we'll miss the train.**\n5. Просьба или совет в главной части: **If you have time, call your mother.**\n\n## Unless\n\n**Unless** = **if not**: **Unless you hurry, we'll be late.** — Если ты не поторопишься, мы опоздаем. После unless глагол стоит в утвердительной форме: *unless you don't hurry* — двойное отрицание, ошибка.\n\n## Сравнение с русским\n\nРусское «если будет дождь, мы останемся» переводится без будущего после if: **If it rains, we'll stay.** Русское «если не» часто передаётся через unless, но можно и через if ... not — оба варианта верны.\n\n## Алгоритм\n\n1. Ситуация возможна в будущем? First Conditional.\n2. В if-части — Present Simple, без will.\n3. В главной — will + V1, can/may или императив.\n4. «Если не» — unless.\n5. Проверьте запятую и порядок частей.\n\n## Типичные ошибки\n\n- *If it will rain, we will stay home* → **If it rains, we will stay home.**\n- *If I will have time, I'll call you* → **If I have time, I'll call you.**\n- *When I will see him, I'll tell him* → **When I see him, I'll tell him.**\n- *If you study hard, you would pass* → **you will pass.**\n- *Unless you don't hurry, we'll be late* → **Unless you hurry, we'll be late.**\n- *If it rains, we stay home tomorrow* → **we'll stay home tomorrow.**",
+    "tables": [
+      {
+        "title": "Формула First Conditional",
+        "headers": ["Часть", "Форма", "Пример"],
+        "rows": [
+          ["if-часть", "Present Simple", "If you hurry,"],
+          ["главная часть", "will + V1", "we'll catch the bus."],
+          ["главная с can", "can + V1", "we can catch the bus."],
+          ["главная с императивом", "V1", "call me."],
+          ["unless", "unless + утвердительная форма", "Unless you hurry, we'll be late."]
+        ]
+      },
+      {
+        "title": "Zero или First Conditional",
+        "headers": ["Вопрос", "Zero", "First"],
+        "rows": [
+          ["когда происходит", "всегда", "один раз в будущем"],
+          ["главная часть", "Present Simple", "will + V1"],
+          ["пример", "If I drink coffee, I can't sleep.", "If I drink this coffee, I won't sleep tonight."],
+          ["перевод", "Если я пью кофе, я не могу уснуть.", "Если я выпью этот кофе, сегодня не усну."]
+        ]
+      }
+    ],
+    "commonMistakes": [
+      {
+        "wrong": "If it will rain, we will stay home.",
+        "correct": "If it rains, we will stay home.",
+        "ru": "После if в условном придаточном не ставится will."
+      },
+      {
+        "wrong": "If I will have time, I'll call you.",
+        "correct": "If I have time, I'll call you.",
+        "ru": "В придаточном с if используется Present Simple."
+      },
+      {
+        "wrong": "When I will see him, I'll tell him.",
+        "correct": "When I see him, I'll tell him.",
+        "ru": "После when в придаточном времени будущее тоже заменяется настоящим."
+      },
+      {
+        "wrong": "If you study hard, you would pass the exam.",
+        "correct": "If you study hard, you will pass the exam.",
+        "ru": "Would — для нереального, второго условного; здесь реальная возможность, нужен will."
+      },
+      {
+        "wrong": "Unless you don't hurry, we'll be late.",
+        "correct": "Unless you hurry, we'll be late.",
+        "ru": "Unless уже означает «если не», двойное отрицание недопустимо."
+      },
+      {
+        "wrong": "If it rains, we stay home tomorrow.",
+        "correct": "If it rains, we'll stay home tomorrow.",
+        "ru": "Конкретное будущее требует will в главной части."
+      }
+    ],
+    "examples": [
+      {
+        "en": "If it rains tomorrow, we'll stay at home.",
+        "ru": "Если завтра пойдёт дождь, мы останемся дома.",
+        "note": "реальная возможность в будущем"
+      },
+      {
+        "en": "I'll call you if I need help.",
+        "ru": "Я позвоню тебе, если мне нужна будет помощь.",
+        "note": "if-часть в конце, без запятой"
+      },
+      {
+        "en": "If you finish early, we can go to the cinema.",
+        "ru": "Если закончишь рано, мы можем сходить в кино.",
+        "note": "can в главной части"
+      },
+      {
+        "en": "Unless you leave now, you'll miss the train.",
+        "ru": "Если ты не уйдёшь сейчас, опоздаешь на поезд.",
+        "note": "unless = if not"
+      },
+      {
+        "en": "If you see Anna, tell her about the party.",
+        "ru": "Если увидишь Анну, расскажи ей о вечеринке.",
+        "note": "императив в главной части"
+      },
+      {
+        "en": "We'll miss the bus if we don't hurry.",
+        "ru": "Мы опоздаем на автобус, если не поторопимся.",
+        "note": "if not в придаточной части"
+      },
+      {
+        "en": "If you touch that pan, you'll burn your hand.",
+        "ru": "Если тронешь эту сковородку, обожжёшь руку.",
+        "note": "предупреждение"
+      }
+    ]
+  },
+  {
+    "slug": "gerund-infinitive",
+    "title": "Gerund and Infinitive",
+    "titleRu": "Герундий и инфинитив",
+    "level": "A2",
+    "order": 17,
+    "summary": "Выбираем между -ing и to + V1 после глаголов, предлогов и прилагательных: enjoy reading, want to go, good at cooking.",
+    "theoryMd": "## Что это\n\nПосле английского глагола не всегда можно поставить любую форму. Одни глаголы требуют **-ing** (герундий), другие — **to + V1** (инфинитив): **I enjoy reading.** — Я люблю читать. **I want to read.** — Я хочу читать. Смысл похож, но форма зависит от первого глагола.\n\n## Герундий (-ing)\n\nСтавится после глаголов **enjoy, finish, mind, avoid, suggest, keep, practise, miss, risk**: **She finished writing the report.** Также после предлогов: **good at cooking, interested in learning, think about moving, look forward to seeing, instead of waiting, without saying**. И как подлежащее: **Swimming is good for you.**\n\n## Инфинитив (to + V1)\n\nСтавится после глаголов **want, need, decide, hope, plan, promise, agree, learn, try, forget, remember, would like, would love**: **We decided to stay.** После прилагательных: **happy to help, easy to understand, glad to see you**. Для выражения цели: **I came to help you.**\n\n## Глаголы с двумя формами\n\nLike, love, hate, prefer допускают обе формы почти без разницы: **I like swimming. = I like to swim.** Но **would like/love** требуют to: **I'd like to swim now.**\n\nНекоторые глаголы меняют смысл. **Stop doing** — перестать делать: **He stopped smoking.** **Stop to do** — остановиться, чтобы сделать: **He stopped to smoke.** **Remember doing** — помнить, что делал; **remember to do** — не забыть сделать.\n\n## Сравнение с русским\n\nВ русском инфинитив один — «читать», поэтому выбор формы кажется произвольным. На самом деле он привязан к глаголу или предлогу, и это нужно запоминать группами, а не переводить.\n\n## Алгоритм\n\n1. Посмотрите на слово перед формой: глагол, предлог или прилагательное.\n2. Глагол из списка -ing — ставьте -ing.\n3. Глагол из списка to — ставьте to + V1.\n4. После предлога всегда -ing.\n5. После прилагательного — to + V1.\n6. Would like/love — только to.\n\n## Типичные ошибки\n\n- *I enjoy to read* → **I enjoy reading.**\n- *I want going home* → **I want to go home.**\n- *I decided going* → **I decided to go.**\n- *I'm good at cook* → **I'm good at cooking.**\n- *I look forward to see you* → **I look forward to seeing you.**\n- *I'd like swimming now* → **I'd like to swim now.**",
+    "tables": [
+      {
+        "title": "Глагол + -ing",
+        "headers": ["Глагол", "Пример", "Перевод"],
+        "rows": [
+          ["enjoy", "I enjoy cooking.", "Мне нравится готовить."],
+          ["finish", "She finished reading.", "Она закончила читать."],
+          ["mind", "Do you mind waiting?", "Ты не против подождать?"],
+          ["avoid", "He avoids driving at night.", "Он избегает ездить ночью."],
+          ["suggest", "They suggested going out.", "Они предложили пойти гулять."]
+        ]
+      },
+      {
+        "title": "Глагол + to + V1",
+        "headers": ["Глагол", "Пример", "Перевод"],
+        "rows": [
+          ["want", "I want to travel.", "Я хочу путешествовать."],
+          ["decide", "We decided to move.", "Мы решили переехать."],
+          ["hope", "I hope to see you soon.", "Надеюсь скоро тебя увидеть."],
+          ["promise", "He promised to help.", "Он обещал помочь."],
+          ["would like", "I'd like to order.", "Я хотел бы сделать заказ."]
+        ]
+      },
+      {
+        "title": "После предлогов и прилагательных",
+        "headers": ["Конструкция", "Форма", "Пример"],
+        "rows": [
+          ["good at", "-ing", "She is good at drawing."],
+          ["interested in", "-ing", "I'm interested in learning Spanish."],
+          ["look forward to", "-ing", "We look forward to hearing from you."],
+          ["happy", "to + V1", "I'm happy to help."],
+          ["easy", "to + V1", "This book is easy to read."]
+        ]
+      }
+    ],
+    "commonMistakes": [
+      {
+        "wrong": "I enjoy to read books.",
+        "correct": "I enjoy reading books.",
+        "ru": "Enjoy требует герундия, а не инфинитива."
+      },
+      {
+        "wrong": "I want going home.",
+        "correct": "I want to go home.",
+        "ru": "Want требует to + V1."
+      },
+      {
+        "wrong": "She decided going to Italy.",
+        "correct": "She decided to go to Italy.",
+        "ru": "Decide относится к группе глаголов с инфинитивом."
+      },
+      {
+        "wrong": "I'm good at cook.",
+        "correct": "I'm good at cooking.",
+        "ru": "После предлога at используется форма -ing."
+      },
+      {
+        "wrong": "I look forward to see you.",
+        "correct": "I look forward to seeing you.",
+        "ru": "Look forward to — это предлог to, поэтому дальше -ing."
+      },
+      {
+        "wrong": "I'd like swimming now.",
+        "correct": "I'd like to swim now.",
+        "ru": "Would like всегда требует to + V1."
+      }
+    ],
+    "examples": [
+      {
+        "en": "I enjoy listening to music.",
+        "ru": "Мне нравится слушать музыку.",
+        "note": "enjoy + -ing"
+      },
+      {
+        "en": "She wants to become a doctor.",
+        "ru": "Она хочет стать врачом.",
+        "note": "want + to V1"
+      },
+      {
+        "en": "Thank you for helping me.",
+        "ru": "Спасибо, что помогаешь мне.",
+        "note": "после предлога for — -ing"
+      },
+      {
+        "en": "He stopped smoking two years ago.",
+        "ru": "Он бросил курить два года назад.",
+        "note": "stop doing = перестать"
+      },
+      {
+        "en": "We decided to book the tickets online.",
+        "ru": "Мы решили забронировать билеты онлайн.",
+        "note": "decide + to V1"
+      },
+      {
+        "en": "I'm happy to meet you.",
+        "ru": "Я рад с тобой познакомиться.",
+        "note": "прилагательное + to V1"
+      },
+      {
+        "en": "I'm looking forward to hearing from you.",
+        "ru": "С нетерпением жду ответа от вас.",
+        "note": "look forward to + -ing"
+      }
+    ]
+  },
+  {
+    "slug": "too-enough",
+    "title": "Too / Enough",
+    "titleRu": "Too и enough",
+    "level": "A2",
+    "order": 18,
+    "summary": "Говорим о чрезмерности и достаточности: too + прилагательное, прилагательное + enough, too much/many и конструкции с to.",
+    "theoryMd": "## Что это\n\n**Too** значит «слишком» — больше, чем нужно. **Enough** значит «достаточно». **The coffee is too hot.** — Кофе слишком горячий. **The coffee is warm enough.** — Кофе достаточно тёплый. Эти слова помогают оценивать количество и качество.\n\n## Too\n\n**Too + прилагательное или наречие**: too hot, too expensive, too late, too fast. **This jacket is too big for me.** — Эта куртка мне слишком велика. С существительными: **too much + неисчисляемое** (too much water, too much noise), **too many + исчисляемое** (too many people, too many mistakes).\n\nКонструкция с инфинитивом: **too + прилагательное + to + V1**. **I'm too tired to walk.** — Я слишком устал, чтобы идти. **The box is too heavy to lift.** — Ящик слишком тяжёлый, чтобы его поднять.\n\n## Enough\n\nПорядок зависит от части речи. **Прилагательное или наречие + enough**: warm enough, fast enough, old enough. **Enough + существительное**: enough money, enough time, enough chairs. Конструкция: **enough + to + V1**: **He is old enough to drive.** — Он достаточно взрослый, чтобы водить.\n\n## Not ... enough\n\nОтрицание ставится перед прилагательным: **not + прилагательное + enough**. **He isn't tall enough to reach the shelf.** — Он недостаточно высок, чтобы достать до полки. Это значит «слишком мал», а не «слишком высок».\n\n## Сравнение с русским\n\nРусское «слишком» = too, «достаточно» = enough, «недостаточно» = not ... enough. Обратите внимание на порядок: по-русски «достаточно взрослый», по-английски old enough — прилагательное впереди. А «слишком много денег» — too much money, не *too money. Запомните общий смысл: too — оценка «чересчур», enough — «хватает», и оба слова тянутся к прилагательному.\n\n## Алгоритм\n\n1. Слишком? Ставьте too перед прилагательным.\n2. Достаточно? Ставьте enough после прилагательного.\n3. С существительным: enough перед ним, too much/many — тоже перед ним.\n4. Не хватает качества? not + прилагательное + enough.\n5. Добавьте to + V1, если указано следствие.\n\n## Типичные ошибки\n\n- *The coffee is too much hot* → **too hot**\n- *He is enough tall* → **tall enough**\n- *I have too money* → **too much money**\n- *too many water* → **too much water**\n- *The soup is too hot for eat* → **too hot to eat**\n- *She isn't enough old* → **She isn't old enough.**",
+    "tables": [
+      {
+        "title": "Порядок слов",
+        "headers": ["Конструкция", "Пример", "Перевод"],
+        "rows": [
+          ["too + прилагательное", "too cold", "слишком холодно"],
+          ["too much + неисчисляемое", "too much sugar", "слишком много сахара"],
+          ["too many + исчисляемое", "too many cars", "слишком много машин"],
+          ["прилагательное + enough", "warm enough", "достаточно тепло"],
+          ["enough + существительное", "enough time", "достаточно времени"],
+          ["not + прилагательное + enough", "not fast enough", "недостаточно быстро"]
+        ]
+      },
+      {
+        "title": "Конструкции с инфинитивом",
+        "headers": ["Конструкция", "Пример", "Перевод"],
+        "rows": [
+          ["too + adj + to + V1", "too tired to work", "слишком устал, чтобы работать"],
+          ["adj + enough + to + V1", "strong enough to lift it", "достаточно силён, чтобы поднять"],
+          ["enough + noun + to + V1", "enough money to buy it", "достаточно денег, чтобы купить"],
+          ["too much + noun + to + V1", "too much work to finish", "слишком много работы, чтобы закончить"]
+        ]
+      }
+    ],
+    "commonMistakes": [
+      {
+        "wrong": "This coffee is too much hot.",
+        "correct": "This coffee is too hot.",
+        "ru": "Too ставится прямо перед прилагательным, без much."
+      },
+      {
+        "wrong": "He is enough tall to play basketball.",
+        "correct": "He is tall enough to play basketball.",
+        "ru": "Enough стоит после прилагательного."
+      },
+      {
+        "wrong": "I don't have too money.",
+        "correct": "I don't have enough money.",
+        "ru": "«Достаточно денег» — enough money; too money не существует."
+      },
+      {
+        "wrong": "There is too many water in the glass.",
+        "correct": "There is too much water in the glass.",
+        "ru": "Water неисчисляемое, поэтому too much, а не too many."
+      },
+      {
+        "wrong": "The soup is too hot for eat.",
+        "correct": "The soup is too hot to eat.",
+        "ru": "После too + прилагательное используется to + V1, а не for + V1."
+      },
+      {
+        "wrong": "She isn't enough old to drive.",
+        "correct": "She isn't old enough to drive.",
+        "ru": "В отрицании enough тоже стоит после прилагательного."
+      }
+    ],
+    "examples": [
+      {
+        "en": "This bag is too heavy for me.",
+        "ru": "Эта сумка слишком тяжёлая для меня.",
+        "note": "too + прилагательное"
+      },
+      {
+        "en": "I'm too tired to go out tonight.",
+        "ru": "Я слишком устал, чтобы идти куда-то сегодня.",
+        "note": "too ... to + V1"
+      },
+      {
+        "en": "There are too many people in the room.",
+        "ru": "В комнате слишком много людей.",
+        "note": "too many + исчисляемое"
+      },
+      {
+        "en": "The water is warm enough for swimming.",
+        "ru": "Вода достаточно тёплая для купания.",
+        "note": "прилагательное + enough"
+      },
+      {
+        "en": "We don't have enough time to finish.",
+        "ru": "У нас недостаточно времени, чтобы закончить.",
+        "note": "not ... enough + to"
+      },
+      {
+        "en": "He is old enough to make his own decisions.",
+        "ru": "Он достаточно взрослый, чтобы принимать свои решения.",
+        "note": "enough + to + V1"
+      },
+      {
+        "en": "There is too much salt in the soup.",
+        "ru": "В супе слишком много соли.",
+        "note": "too much + неисчисляемое"
+      }
+    ]
+  },
+  {
+    "slug": "relative-clauses",
+    "title": "Relative Clauses",
+    "titleRu": "Относительные придаточные (who, which, that, where)",
+    "level": "A2",
+    "order": 19,
+    "summary": "Соединяем предложения и уточняем существительное: who для людей, which для предметов, that для обоих, where для мест, whose для принадлежности.",
+    "theoryMd": "## Что это\n\nОтносительные придаточные (relative clauses) уточняют существительное и заменяют повторяющееся местоимение: **The man who lives next door is a doctor.** — Мужчина, который живёт по соседству, врач. Без придаточного пришлось бы говорить двумя короткими предложениями.\n\n## Какое слово выбрать\n\n- **who** — для людей: **the woman who called you**.\n- **which** — для предметов и животных: **the book which I bought**.\n- **that** — для людей и предметов в определительных придаточных: **the film that we watched**.\n- **where** — для мест: **the café where we met**.\n- **whose** — для принадлежности: **the boy whose father is a doctor**.\n- **when** — для времени: **the day when we met**.\n\n## Подлежащее или дополнение\n\nЕсли слово выполняет роль подлежащего, оно обязательно: **The woman who called you is my aunt.** Если роль дополнения — можно опустить: **The man (who/that) I met yesterday was friendly.**\n\n## Where и which\n\n**Where** заменяет **in/at which**: **the city where I live** = **the city in which I live**. Если после глагола нужен предлог, с where он не ставится. Но с which предлог возможен: **the house which I bought**.\n\n## Запятые\n\nНа уровне A2 мы используем определительные придаточные без запятых: они необходимы для смысла. **The students who passed the exam got certificates.** Если убрать придаточное, смысл изменится.\n\n## Сравнение с русским\n\nВ русском одно слово «который» обслуживает все случаи. В английском выбор зависит от существительного: человек — who, предмет — which, место — where. Русское «где» подсказывает where, «чей» — whose.\n\n## Алгоритм\n\n1. Найдите существительное, которое уточняем.\n2. Человек — who или that; предмет — which или that.\n3. Место — where; принадлежность — whose.\n4. Проверьте, не дублируется ли подлежащее в придаточном.\n5. Запятые не нужны.\n\n## Типичные ошибки\n\n- *the man which lives here* → **the man who lives here**\n- *the book who I read* → **the book which I read**\n- *the city which I live* → **the city where I live**\n- *the girl who she called me* → **the girl who called me**\n- *the man who I met him* → **the man who I met**\n- *the house where I bought* → **the house which I bought**",
+    "tables": [
+      {
+        "title": "Выбор относительного слова",
+        "headers": ["Слово", "Для чего", "Пример"],
+        "rows": [
+          ["who", "люди", "the teacher who helped me"],
+          ["which", "предметы, животные", "the phone which broke"],
+          ["that", "люди и предметы", "the song that I like"],
+          ["where", "места", "the shop where I work"],
+          ["whose", "принадлежность", "the girl whose bag was stolen"],
+          ["when", "время", "the day when we met"]
+        ]
+      },
+      {
+        "title": "Подлежащее и дополнение",
+        "headers": ["Роль", "Можно ли опустить", "Пример"],
+        "rows": [
+          ["подлежащее", "нет", "The man who called is my uncle."],
+          ["дополнение", "да", "The man (who) I called is my uncle."],
+          ["предмет-подлежащее", "нет", "The car which crashed was red."],
+          ["предмет-дополнение", "да", "The car (which) I bought was red."]
+        ]
+      }
+    ],
+    "commonMistakes": [
+      {
+        "wrong": "The man which lives next door is a doctor.",
+        "correct": "The man who lives next door is a doctor.",
+        "ru": "Для людей используется who (или that), но не which."
+      },
+      {
+        "wrong": "The book who I read was boring.",
+        "correct": "The book which I read was boring.",
+        "ru": "Для предметов нужно which или that."
+      },
+      {
+        "wrong": "This is the city which I live.",
+        "correct": "This is the city where I live.",
+        "ru": "Для места используется where; which потребовал бы предлога in which."
+      },
+      {
+        "wrong": "The girl who she called me is my sister.",
+        "correct": "The girl who called me is my sister.",
+        "ru": "Who уже является подлежащим, местоимение she не нужно."
+      },
+      {
+        "wrong": "The man who I met him yesterday was kind.",
+        "correct": "The man who I met yesterday was kind.",
+        "ru": "Дополнение him не дублируется: who уже заменяет его."
+      },
+      {
+        "wrong": "The house where I bought last year is big.",
+        "correct": "The house which I bought last year is big.",
+        "ru": "Where не может быть дополнением глагола buy — нужно which/that."
+      }
+    ],
+    "examples": [
+      {
+        "en": "The woman who works at the bakery is my neighbour.",
+        "ru": "Женщина, которая работает в пекарне, — моя соседка.",
+        "note": "who как подлежащее"
+      },
+      {
+        "en": "This is the phone which I bought yesterday.",
+        "ru": "Это телефон, который я купил вчера.",
+        "note": "which для предмета"
+      },
+      {
+        "en": "The film that we watched was really funny.",
+        "ru": "Фильм, который мы смотрели, был очень смешным.",
+        "note": "that для предмета"
+      },
+      {
+        "en": "That's the café where we first met.",
+        "ru": "Это то кафе, где мы впервые встретились.",
+        "note": "where для места"
+      },
+      {
+        "en": "I have a friend whose mother is a pilot.",
+        "ru": "У меня есть друг, чья мама — пилот.",
+        "note": "whose для принадлежности"
+      },
+      {
+        "en": "The man who I spoke to was very polite.",
+        "ru": "Мужчина, с которым я говорил, был очень вежлив.",
+        "note": "who как дополнение"
+      },
+      {
+        "en": "Do you remember the day when we moved here?",
+        "ru": "Ты помнишь день, когда мы сюда переехали?",
+        "note": "when для времени"
+      }
+    ]
+  },
+  {
+    "slug": "phrasal-verbs",
+    "title": "Phrasal Verbs",
+    "titleRu": "Фразовые глаголы",
+    "level": "A2",
+    "order": 20,
+    "summary": "Разбираем глагол + частицу: типы фразовых глаголов, место дополнения и местоимения, список частых глаголов с переводом.",
+    "theoryMd": "## Что это\n\nФразовый глагол (phrasal verb) — это глагол плюс частица (on, off, up, out, after, for), которая меняет или уточняет значение. Часто смысл нельзя вывести из частей: **give up** — бросить, **look after** — заботиться, **find out** — выяснить. Учить их нужно целиком, как новые слова.\n\n## Три типа\n\n1. **Непереходные** — без дополнения: **get up, wake up, come back, go on, break down.** **I get up at seven.**\n2. **Переходные неразделяемые** — дополнение стоит после частицы: **look after the baby, look for my keys, wait for the bus, run out of money.** Нельзя разрывать: *look the baby after* — ошибка.\n3. **Переходные разделяемые** — дополнение может стоять до или после частицы: **turn on the light = turn the light on**. Но если дополнение — местоимение, оно обязательно в середине: **turn it off**, не *turn off it*.\n\n## Частые глаголы\n\nget up — вставать, wake up — просыпаться, look for — искать, look after — заботиться, look forward to — ждать с нетерпением, find out — выяснять, come back — возвращаться, go on — продолжать, turn on/off — включать/выключать, put on — надевать, take off — снимать, give up — бросать, run out of — заканчиваться, get on/off — садиться/выходить (транспорт), turn up — появляться.\n\n## Место дополнения\n\nС существительным допустимы оба порядка: **put on your coat / put your coat on**. С местоимением — только середина: **put it on**. Это правило касается разделяемых глаголов; у неразделяемых порядок фиксирован.\n\n## Значение\n\nОдна частица может давать разные оттенки: **up** часто означает завершённость или увеличение (eat up, give up, speak up), **out** — наружу или завершение (find out, go out, run out). Но полагаться только на частицу нельзя: проверяйте значение в словаре и запоминайте пример.\n\n## Сравнение с русским\n\nРусские приставочные глаголы (включить, выключить, зайти, выйти) тоже цельные, поэтому идея не нова. Но английская частица может полностью менять смысл: **look for** — искать, **look after** — заботиться, **look forward to** — ждать с нетерпением.\n\n## Алгоритм\n\n1. Воспринимайте глагол и частицу как одно слово.\n2. Проверьте, нужен ли предлог после глагола.\n3. Если дополнение — местоимение, ставьте его между глаголом и частицей.\n4. После look forward to используйте -ing.\n5. Уточните значение в словаре.\n\n## Типичные ошибки\n\n- *Can you turn off it?* → **Can you turn it off?**\n- *She looks after to her sister.* → **She looks after her sister.**\n- *I gave up to smoke.* → **I gave up smoking.**\n- *I'm looking forward to see you.* → **I'm looking forward to seeing you.**\n- *He put on it.* → **He put it on.**\n- *I get up me at seven.* → **I get up at seven.**",
+    "tables": [
+      {
+        "title": "Типы фразовых глаголов",
+        "headers": ["Тип", "Особенность", "Примеры"],
+        "rows": [
+          ["непереходный", "без дополнения", "get up, come back, break down"],
+          ["неразделяемый", "дополнение после частицы", "look after, look for, wait for"],
+          ["разделяемый", "дополнение до или после частицы", "turn on, put on, take off"],
+          ["с местоимением", "только в середине", "turn it off, put it on"]
+        ]
+      },
+      {
+        "title": "Частые фразовые глаголы",
+        "headers": ["Глагол", "Перевод", "Пример"],
+        "rows": [
+          ["get up", "вставать", "I get up at six."],
+          ["look for", "искать", "I'm looking for my keys."],
+          ["look after", "заботиться", "She looks after her grandmother."],
+          ["find out", "выяснить", "We found out the truth."],
+          ["give up", "бросать", "He gave up smoking."],
+          ["run out of", "закончиться", "We ran out of milk."],
+          ["turn on", "включать", "Turn on the TV."],
+          ["take off", "снимать, взлетать", "Take off your shoes."]
+        ]
+      }
+    ],
+    "commonMistakes": [
+      {
+        "wrong": "Can you turn off it, please?",
+        "correct": "Can you turn it off, please?",
+        "ru": "Местоимение ставится между глаголом и частицей."
+      },
+      {
+        "wrong": "She looks after to her little sister.",
+        "correct": "She looks after her little sister.",
+        "ru": "Look after — неразделяемый глагол, дополнение идёт сразу после after, без to."
+      },
+      {
+        "wrong": "I gave up to smoke last year.",
+        "correct": "I gave up smoking last year.",
+        "ru": "После give up нужен герундий, а не инфинитив."
+      },
+      {
+        "wrong": "I'm looking forward to see you.",
+        "correct": "I'm looking forward to seeing you.",
+        "ru": "To здесь предлог, поэтому дальше -ing."
+      },
+      {
+        "wrong": "He put on it and left.",
+        "correct": "He put it on and left.",
+        "ru": "С местоимением разделяемый глагол не разрывается иначе."
+      },
+      {
+        "wrong": "I get up me at seven every day.",
+        "correct": "I get up at seven every day.",
+        "ru": "Get up — непереходный глагол, возвратное местоимение не нужно."
+      }
+    ],
+    "examples": [
+      {
+        "en": "I get up at seven on weekdays.",
+        "ru": "По будням я встаю в семь.",
+        "note": "непереходный глагол"
+      },
+      {
+        "en": "She is looking for her glasses.",
+        "ru": "Она ищет свои очки.",
+        "note": "look for — искать"
+      },
+      {
+        "en": "Could you turn the music down?",
+        "ru": "Не мог бы ты сделать музыку тише?",
+        "note": "разделяемый глагол с существительным"
+      },
+      {
+        "en": "Please turn it off before you leave.",
+        "ru": "Пожалуйста, выключи это перед уходом.",
+        "note": "местоимение в середине"
+      },
+      {
+        "en": "We ran out of petrol on the motorway.",
+        "ru": "У нас закончился бензин на шоссе.",
+        "note": "run out of + дополнение"
+      },
+      {
+        "en": "He gave up fast food last month.",
+        "ru": "В прошлом месяце он отказался от фастфуда.",
+        "note": "give up + существительное"
+      },
+      {
+        "en": "I'm looking forward to your visit.",
+        "ru": "С нетерпением жду твоего визита.",
+        "note": "look forward to + существительное"
+      }
+    ]
+  },
+  {
+    "slug": "question-forms",
+    "title": "Question Forms",
+    "titleRu": "Типы вопросов и порядок слов",
+    "level": "A2",
+    "order": 21,
+    "summary": "Строим общие и специальные вопросы: вспомогательный глагол перед подлежащим, do/does/did, вопросы к подлежащему и предлоги в конце.",
+    "theoryMd": "## Общий принцип\n\nВ английском вопросе вспомогательный глагол выходит вперёд, перед подлежащим: **Aux + S + V.** **Are you ready?** **Can she swim?** **Have you eaten?** Если вспомогательного глагола нет, его вызывает **do/does/did**: **Do you like tea?**\n\n## Общие вопросы (Yes/No)\n\n- С **be**: **Are you tired? — Yes, I am.** **Was it cold?**\n- С модальными: **Can you help me? Will he come? Should I call?**\n- С **have** в Present Perfect: **Have you seen it?**\n- С остальными глаголами: **Do you work here? Does she live in London? Did they arrive?** После do/does/did смысловой глагол стоит в начальной форме.\n\n## Специальные вопросы (Wh-)\n\n**What, Where, When, Why, Who, Whose, Which, How** (а также how much, how many, how often, how long, how far). Схема: **Wh + aux + S + V.** **Where do you live? What did you buy? Why is she crying?**\n\n## Вопрос к подлежащему\n\nЕсли who или what заменяют подлежащее, do не нужен: **Who called you?** — Кто тебе звонил? **What happened?** — Что случилось? Сравните: **Who did you call?** — Кому ты звонил? (вопрос к дополнению).\n\n## Предлоги\n\nВ разговорной речи предлог остаётся в конце: **Where are you from? What are you looking at? Who did you talk to?**\n\n## Вежливые и косвенные вопросы\n\n**Could you tell me where the station is?** — порядок слов прямой, без do, потому что это не прямой вопрос. **Do you know what time it is?**\n\n## Сравнение с русским\n\nВ русском вопрос часто достаточно выделить интонацией: «Ты живёшь здесь?». В английском обязательна перестановка и вспомогательный глагол, иначе получится утверждение с вопросительной интонацией — ошибка.\n\n## Алгоритм\n\n1. Найдите в предложении be, модальный глагол или have.\n2. Если они есть — поставьте перед подлежащим.\n3. Если нет — добавьте do/does/did и оставьте глагол в V1.\n4. Wh-слово поставьте в начало.\n5. Who/what — подлежащее? Тогда без do.\n6. В косвенном вопросе — прямой порядок слов.\n\n## Типичные ошибки\n\n- *Where you are from?* → **Where are you from?**\n- *What did you did?* → **What did you do?**\n- *Who did call you?* → **Who called you?**\n- *Do you can swim?* → **Can you swim?**\n- *How much it costs?* → **How much does it cost?**\n- *Why you didn't come?* → **Why didn't you come?**",
+    "tables": [
+      {
+        "title": "Порядок слов в вопросах",
+        "headers": ["Тип", "Схема", "Пример"],
+        "rows": [
+          ["с be", "Be + S + ...?", "Are you ready?"],
+          ["с модальным", "Modal + S + V1?", "Can you swim?"],
+          ["с do/does/did", "Do/Does/Did + S + V1?", "Did you call him?"],
+          ["специальный", "Wh + aux + S + V?", "Where do you live?"],
+          ["к подлежащему", "Who/What + V?", "Who called you?"]
+        ]
+      },
+      {
+        "title": "Вопросительные слова",
+        "headers": ["Слово", "Значение", "Пример"],
+        "rows": [
+          ["What", "что, какой", "What do you want?"],
+          ["Where", "где, куда", "Where does she work?"],
+          ["When", "когда", "When did they leave?"],
+          ["Why", "почему", "Why are you late?"],
+          ["Who", "кто", "Who is that man?"],
+          ["How much / How many", "сколько", "How much does it cost?"],
+          ["How often", "как часто", "How often do you play tennis?"]
+        ]
+      }
+    ],
+    "commonMistakes": [
+      {
+        "wrong": "Where you are from?",
+        "correct": "Where are you from?",
+        "ru": "Глагол be должен стоять перед подлежащим."
+      },
+      {
+        "wrong": "What did you did yesterday?",
+        "correct": "What did you do yesterday?",
+        "ru": "После did смысловой глагол ставится в начальной форме."
+      },
+      {
+        "wrong": "Who did call you?",
+        "correct": "Who called you?",
+        "ru": "Если who — подлежащее, вспомогательный do не нужен."
+      },
+      {
+        "wrong": "Do you can swim?",
+        "correct": "Can you swim?",
+        "ru": "С модальными глаголами do не используется."
+      },
+      {
+        "wrong": "How much it costs?",
+        "correct": "How much does it cost?",
+        "ru": "В специальном вопросе нужен вспомогательный does, а глагол — в V1."
+      },
+      {
+        "wrong": "Why you didn't come?",
+        "correct": "Why didn't you come?",
+        "ru": "Отрицательный вопрос строится с aux + not + подлежащее."
+      }
+    ],
+    "examples": [
+      {
+        "en": "Do you live near here?",
+        "ru": "Ты живёшь недалеко отсюда?",
+        "note": "общий вопрос с do"
+      },
+      {
+        "en": "Where does your sister work?",
+        "ru": "Где работает твоя сестра?",
+        "note": "специальный вопрос с does"
+      },
+      {
+        "en": "Who wrote this letter?",
+        "ru": "Кто написал это письмо?",
+        "note": "who — подлежащее, без did"
+      },
+      {
+        "en": "What time did the film start?",
+        "ru": "Во сколько начался фильм?",
+        "note": "wh + did + подлежащее + V1"
+      },
+      {
+        "en": "Could you tell me where the bank is?",
+        "ru": "Не могли бы вы подсказать, где банк?",
+        "note": "косвенный вопрос: прямой порядок слов"
+      },
+      {
+        "en": "Why didn't you call me?",
+        "ru": "Почему ты мне не позвонил?",
+        "note": "отрицательный вопрос"
+      },
+      {
+        "en": "What are you looking at?",
+        "ru": "На что ты смотришь?",
+        "note": "предлог в конце вопроса"
+      }
+    ]
+  }
+]

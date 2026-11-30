@@ -1,0 +1,19 @@
+.stats-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; margin-bottom: 22px; }
+.chart-card { min-height: 320px; }
+.chart-wrap { position: relative; height: 250px; }
+.skill-list { display: grid; gap: 13px; }
+.skill-row { display: grid; gap: 5px; }
+.skill-row-top { display: flex; justify-content: space-between; gap: 10px; font-size: 0.82rem; }
+.skill-row-top span { color: var(--muted); font-size: 0.74rem; }
+.level-stats { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; }
+.level-stat { background: var(--surface-2); border-radius: 11px; padding: 14px; }
+.level-stat strong { display: block; font-size: 1.3rem; }
+.level-stat span { font-size: 0.7rem; color: var(--muted); }
+.activity-map { display: grid; grid-template-columns: repeat(18, 1fr); gap: 4px; margin-top: 8px; }
+.activity-cell { aspect-ratio: 1; border-radius: 3px; background: var(--surface-3); }
+.activity-cell.l1 { background: color-mix(in srgb, var(--primary) 28%, var(--surface-3)); }
+.activity-cell.l2 { background: color-mix(in srgb, var(--primary) 55%, var(--surface-3)); }
+.activity-cell.l3 { background: var(--primary); }
+.history-table { font-size: 0.82rem; }
+@media (max-width: 1050px) { .stats-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 650px) { .activity-map { grid-template-columns: repeat(12, 1fr); } .level-stats { grid-template-columns: 1fr; } }

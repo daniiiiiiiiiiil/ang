@@ -1,0 +1,1587 @@
+[
+  {
+    "word": "interest",
+    "example": "Anna has a strong interest in old films.",
+    "exampleRu": "У Анны большой интерес к старым фильмам."
+  },
+  {
+    "word": "free time",
+    "example": "I read and draw in my free time.",
+    "exampleRu": "В свободное время я читаю и рисую."
+  },
+  {
+    "word": "activity",
+    "example": "Chess is my favourite weekend activity.",
+    "exampleRu": "Шахматы — моё любимое занятие на выходных."
+  },
+  {
+    "word": "collect",
+    "example": "My brother collects old stamps.",
+    "exampleRu": "Мой брат коллекционирует старые марки."
+  },
+  {
+    "word": "collection",
+    "example": "His stamp collection is very big.",
+    "exampleRu": "Его коллекция марок очень большая."
+  },
+  {
+    "word": "stamp",
+    "example": "She put a stamp on the envelope.",
+    "exampleRu": "Она наклеила марку на конверт."
+  },
+  {
+    "word": "scrapbook",
+    "example": "Maria keeps photos of her trips in a scrapbook.",
+    "exampleRu": "Мария хранит фотографии своих поездок в альбоме для вырезок."
+  },
+  {
+    "word": "postcard",
+    "example": "Alex sent me a postcard from his holiday in Spain.",
+    "exampleRu": "Алекс прислал мне открытку из своего отпуска в Испании."
+  },
+  {
+    "word": "model",
+    "example": "He built a small model of a ship.",
+    "exampleRu": "Он построил маленькую модель корабля."
+  },
+  {
+    "word": "puzzle",
+    "example": "We spent the whole evening working on a jigsaw puzzle.",
+    "exampleRu": "Мы провели весь вечер за сборкой пазла."
+  },
+  {
+    "word": "board game",
+    "example": "On rainy days we play a board game together.",
+    "exampleRu": "В дождливые дни мы вместе играем в настольную игру."
+  },
+  {
+    "word": "card game",
+    "example": "My grandparents taught me a simple card game.",
+    "exampleRu": "Бабушка с дедушкой научили меня простой карточной игре."
+  },
+  {
+    "word": "chess",
+    "example": "Alex plays chess with his father every Sunday.",
+    "exampleRu": "Алекс играет в шахматы с отцом каждое воскресенье."
+  },
+  {
+    "word": "drawing",
+    "example": "Her drawing of the old bridge won a prize.",
+    "exampleRu": "Её рисунок старого моста получил приз."
+  },
+  {
+    "word": "painting",
+    "example": "This painting shows a quiet summer garden.",
+    "exampleRu": "На этой картине изображён тихий летний сад."
+  },
+  {
+    "word": "sketch",
+    "example": "Before painting, she sketched the shape of the trees.",
+    "exampleRu": "Перед тем как писать картину, она набросала форму деревьев."
+  },
+  {
+    "word": "photography",
+    "example": "Photography is a popular hobby among young people.",
+    "exampleRu": "Фотография — популярное увлечение среди молодёжи."
+  },
+  {
+    "word": "photo",
+    "example": "I took a photo of my cat.",
+    "exampleRu": "Я сфотографировал свою кошку."
+  },
+  {
+    "word": "gardening",
+    "example": "Gardening keeps my father busy on warm weekends.",
+    "exampleRu": "Садоводство занимает моего отца в тёплые выходные."
+  },
+  {
+    "word": "cooking",
+    "example": "Cooking dinner with friends is great fun.",
+    "exampleRu": "Готовить ужин с друзьями — большое удовольствие."
+  },
+  {
+    "word": "baking",
+    "example": "Maria is baking a cake for her sister.",
+    "exampleRu": "Мария печёт торт для своей сестры."
+  },
+  {
+    "word": "knitting",
+    "example": "My grandmother enjoys knitting warm socks in winter.",
+    "exampleRu": "Бабушка любит вязать тёплые носки зимой."
+  },
+  {
+    "word": "sewing",
+    "example": "Anna learned sewing from her grandmother last year.",
+    "exampleRu": "Анна научилась шитью у бабушки в прошлом году."
+  },
+  {
+    "word": "woodwork",
+    "example": "In woodwork class, the boys made a small shelf.",
+    "exampleRu": "На уроке столярного дела мальчики сделали маленькую полку."
+  },
+  {
+    "word": "fishing",
+    "example": "We go fishing every summer.",
+    "exampleRu": "Каждое лето мы ходим на рыбалку."
+  },
+  {
+    "word": "camping",
+    "example": "We went camping in the mountains last July.",
+    "exampleRu": "В июле мы ходили в поход с палатками в горы."
+  },
+  {
+    "word": "hiking",
+    "example": "Hiking in the hills makes me feel happy.",
+    "exampleRu": "Пешие походы по холмам приносят мне радость."
+  },
+  {
+    "word": "climbing",
+    "example": "Alex goes climbing at the gym twice a week.",
+    "exampleRu": "Алекс занимается скалолазанием в зале два раза в неделю."
+  },
+  {
+    "word": "singing",
+    "example": "Her singing made the whole room quiet.",
+    "exampleRu": "От её пения вся комната затихла."
+  },
+  {
+    "word": "dancing",
+    "example": "We love dancing at birthday parties.",
+    "exampleRu": "Мы любим танцевать на днях рождения."
+  },
+  {
+    "word": "playing guitar",
+    "example": "He spends his evenings playing guitar in his room.",
+    "exampleRu": "Он проводит вечера, играя на гитаре в своей комнате."
+  },
+  {
+    "word": "piano",
+    "example": "My sister plays the piano very well.",
+    "exampleRu": "Моя сестра очень хорошо играет на пианино."
+  },
+  {
+    "word": "reading",
+    "example": "Reading before bed helps me relax.",
+    "exampleRu": "Чтение перед сном помогает мне расслабиться."
+  },
+  {
+    "word": "writing",
+    "example": "She spends hours writing letters to her friends.",
+    "exampleRu": "Она часами пишет письма своим друзьям."
+  },
+  {
+    "word": "poetry",
+    "example": "He reads poetry every evening before going to bed.",
+    "exampleRu": "Каждый вечер перед сном он читает стихи."
+  },
+  {
+    "word": "blogging",
+    "example": "Blogging about food became her favourite hobby.",
+    "exampleRu": "Ведение блога о еде стало её любимым занятием."
+  },
+  {
+    "word": "gaming",
+    "example": "Gaming with friends is always fun.",
+    "exampleRu": "Играть в компьютерные игры с друзьями всегда весело."
+  },
+  {
+    "word": "video game",
+    "example": "My cousin gave me a new video game.",
+    "exampleRu": "Мой двоюродный брат подарил мне новую видеоигру."
+  },
+  {
+    "word": "origami",
+    "example": "She folded a paper bird in her origami class.",
+    "exampleRu": "Она сложила бумажную птицу на занятии по оригами."
+  },
+  {
+    "word": "pottery",
+    "example": "On Saturdays he takes pottery lessons in the town centre.",
+    "exampleRu": "По субботам он берёт уроки гончарного дела в центре города."
+  },
+  {
+    "word": "birdwatching",
+    "example": "My uncle goes birdwatching in the park every morning.",
+    "exampleRu": "Мой дядя каждое утро наблюдает за птицами в парке."
+  },
+  {
+    "word": "travelling",
+    "example": "Travelling by train across Europe takes several days.",
+    "exampleRu": "Путешествие поездом по Европе занимает несколько дней."
+  },
+  {
+    "word": "DIY",
+    "example": "She learned DIY from her father and fixed the shelf.",
+    "exampleRu": "Она научилась всему «сделай сам» у отца и починила полку."
+  },
+  {
+    "word": "craft",
+    "example": "The children learn a new craft every month at school.",
+    "exampleRu": "Дети каждый месяц осваивают в школе новое ремесло."
+  },
+  {
+    "word": "handmade",
+    "example": "She sells handmade toys at the local weekend market.",
+    "exampleRu": "Она продаёт игрушки ручной работы на местном субботнем рынке."
+  },
+  {
+    "word": "relax",
+    "example": "I relax with music after a long day.",
+    "exampleRu": "Я расслабляюсь под музыку после долгого дня."
+  },
+  {
+    "word": "enjoy",
+    "example": "We enjoy long walks in the park.",
+    "exampleRu": "Нам нравятся долгие прогулки в парке."
+  },
+  {
+    "word": "spare time",
+    "example": "In my spare time I paint small pictures.",
+    "exampleRu": "В свободное время я пишу маленькие картины."
+  },
+  {
+    "word": "pastime",
+    "example": "Reading is a quiet pastime for rainy evenings.",
+    "exampleRu": "Чтение — тихое занятие для дождливых вечеров."
+  },
+  {
+    "word": "entertainment",
+    "example": "The festival offers music, food and entertainment for everyone.",
+    "exampleRu": "На фестивале есть музыка, еда и развлечения для всех."
+  },
+  {
+    "word": "film",
+    "example": "We watched a funny film about a talking dog.",
+    "exampleRu": "Мы посмотрели смешной фильм о говорящей собаке."
+  },
+  {
+    "word": "movie",
+    "example": "This movie is very funny.",
+    "exampleRu": "Этот фильм очень смешной."
+  },
+  {
+    "word": "cinema",
+    "example": "We go to the cinema on Fridays.",
+    "exampleRu": "По пятницам мы ходим в кино."
+  },
+  {
+    "word": "theatre",
+    "example": "My parents love the theatre.",
+    "exampleRu": "Мои родители любят театр."
+  },
+  {
+    "word": "play",
+    "example": "We saw a play about a king.",
+    "exampleRu": "Мы посмотрели пьесу о короле."
+  },
+  {
+    "word": "actor",
+    "example": "My uncle is a famous actor.",
+    "exampleRu": "Мой дядя — известный актёр."
+  },
+  {
+    "word": "actress",
+    "example": "The actress who played the mother was wonderful.",
+    "exampleRu": "Актриса, которая играла мать, была великолепна."
+  },
+  {
+    "word": "script",
+    "example": "The actor read the script before the first scene.",
+    "exampleRu": "Актёр прочитал сценарий перед первой сценой."
+  },
+  {
+    "word": "scene",
+    "example": "My favourite scene is the last one.",
+    "exampleRu": "Моя любимая сцена — последняя."
+  },
+  {
+    "word": "cast",
+    "example": "The whole cast came onto the stage at the end.",
+    "exampleRu": "В конце весь актёрский состав вышел на сцену."
+  },
+  {
+    "word": "plot",
+    "example": "The plot of this film is difficult to follow.",
+    "exampleRu": "Сюжет этого фильма трудно понять."
+  },
+  {
+    "word": "sequel",
+    "example": "The sequel was much better than the first film.",
+    "exampleRu": "Продолжение оказалось намного лучше первого фильма."
+  },
+  {
+    "word": "series",
+    "example": "We watch one episode of this series every evening.",
+    "exampleRu": "Мы смотрим по одной серии этого сериала каждый вечер."
+  },
+  {
+    "word": "episode",
+    "example": "The last episode was sad and surprising.",
+    "exampleRu": "Последний эпизод был грустным и неожиданным."
+  },
+  {
+    "word": "show",
+    "example": "Please show me your new photos.",
+    "exampleRu": "Пожалуйста, покажи мне свои новые фотографии."
+  },
+  {
+    "word": "TV",
+    "example": "We watch TV after dinner.",
+    "exampleRu": "После ужина мы смотрим телевизор."
+  },
+  {
+    "word": "television",
+    "example": "The television is in the living room.",
+    "exampleRu": "Телевизор стоит в гостиной."
+  },
+  {
+    "word": "subtitle",
+    "example": "The English subtitle helped me understand the film.",
+    "exampleRu": "Английский субтитр помог мне понять фильм."
+  },
+  {
+    "word": "program",
+    "example": "This TV program is about animals.",
+    "exampleRu": "Эта телепрограмма о животных."
+  },
+  {
+    "word": "concert",
+    "example": "We went to a concert yesterday.",
+    "exampleRu": "Вчера мы ходили на концерт."
+  },
+  {
+    "word": "band",
+    "example": "My friend plays in a band.",
+    "exampleRu": "Мой друг играет в группе."
+  },
+  {
+    "word": "singer",
+    "example": "The singer has a beautiful voice.",
+    "exampleRu": "У певицы красивый голос."
+  },
+  {
+    "word": "song",
+    "example": "This song makes me smile.",
+    "exampleRu": "Эта песня вызывает у меня улыбку."
+  },
+  {
+    "word": "music",
+    "example": "I listen to music every day.",
+    "exampleRu": "Я слушаю музыку каждый день."
+  },
+  {
+    "word": "album",
+    "example": "Their new album is really good.",
+    "exampleRu": "Их новый альбом действительно хорош."
+  },
+  {
+    "word": "festival",
+    "example": "The music festival starts on Saturday.",
+    "exampleRu": "Музыкальный фестиваль начинается в субботу."
+  },
+  {
+    "word": "karaoke",
+    "example": "At the party, everyone sang karaoke until midnight.",
+    "exampleRu": "На вечеринке все пели караоке до полуночи."
+  },
+  {
+    "word": "dance",
+    "example": "We had a dance after dinner.",
+    "exampleRu": "После ужина у нас были танцы."
+  },
+  {
+    "word": "venue",
+    "example": "The concert venue is close to the station.",
+    "exampleRu": "Место проведения концерта находится рядом с вокзалом."
+  },
+  {
+    "word": "game",
+    "example": "This game is easy and fun.",
+    "exampleRu": "Эта игра простая и весёлая."
+  },
+  {
+    "word": "popcorn",
+    "example": "We bought popcorn and drinks before the film started.",
+    "exampleRu": "Мы купили попкорн и напитки до начала фильма."
+  },
+  {
+    "word": "seat",
+    "example": "My seat is near the window.",
+    "exampleRu": "Моё место рядом с окном."
+  },
+  {
+    "word": "audience",
+    "example": "The audience laughed at every joke in the show.",
+    "exampleRu": "Публика смеялась над каждой шуткой в шоу."
+  },
+  {
+    "word": "stage",
+    "example": "The singer walked onto the stage.",
+    "exampleRu": "Певица вышла на сцену."
+  },
+  {
+    "word": "ticket office",
+    "example": "Tickets are sold at the ticket office.",
+    "exampleRu": "Билеты продаются в билетной кассе."
+  },
+  {
+    "word": "comedy",
+    "example": "We watched a comedy and laughed all evening.",
+    "exampleRu": "Мы посмотрели комедию и смеялись весь вечер."
+  },
+  {
+    "word": "drama",
+    "example": "This drama is about a large family.",
+    "exampleRu": "Эта драма о большой семье."
+  },
+  {
+    "word": "horror",
+    "example": "I never watch horror films before sleep.",
+    "exampleRu": "Я никогда не смотрю фильмы ужасов перед сном."
+  },
+  {
+    "word": "thriller",
+    "example": "This thriller kept me awake until three in the morning.",
+    "exampleRu": "Этот триллер не давал мне спать до трёх ночи."
+  },
+  {
+    "word": "cartoon",
+    "example": "This cartoon is funny and short.",
+    "exampleRu": "Этот мультфильм смешной и короткий."
+  },
+  {
+    "word": "animation",
+    "example": "The animation in this cartoon looks very real.",
+    "exampleRu": "Анимация в этом мультфильме выглядит очень реалистично."
+  },
+  {
+    "word": "celebrity",
+    "example": "A famous celebrity visited our small town last summer.",
+    "exampleRu": "Прошлым летом наш маленький город посетила известная знаменитость."
+  },
+  {
+    "word": "award",
+    "example": "Her first film won a big award.",
+    "exampleRu": "Её первый фильм получил большую награду."
+  },
+  {
+    "word": "fun",
+    "example": "The game was really fun.",
+    "exampleRu": "Игра была действительно весёлой."
+  },
+  {
+    "word": "boring",
+    "example": "This program is long and boring.",
+    "exampleRu": "Эта передача длинная и скучная."
+  },
+  {
+    "word": "exciting",
+    "example": "The film ending was very exciting.",
+    "exampleRu": "Концовка фильма была очень захватывающей."
+  },
+  {
+    "word": "enjoyable",
+    "example": "The evening was enjoyable from start to finish.",
+    "exampleRu": "Вечер был приятным от начала до конца."
+  },
+  {
+    "word": "recommend",
+    "example": "I recommend this comedy to all my friends.",
+    "exampleRu": "Я рекомендую эту комедию всем своим друзьям."
+  },
+  {
+    "word": "performance",
+    "example": "Her performance in the play was excellent.",
+    "exampleRu": "Её игра в спектакле была превосходной."
+  },
+  {
+    "word": "emotion",
+    "example": "His face showed no emotion during the whole scene.",
+    "exampleRu": "Во время всей сцены его лицо не выражало эмоций."
+  },
+  {
+    "word": "feeling",
+    "example": "I have a strange feeling today.",
+    "exampleRu": "Сегодня у меня странное чувство."
+  },
+  {
+    "word": "happy",
+    "example": "Maria looks happy this morning.",
+    "exampleRu": "Мария выглядит счастливой сегодня утром."
+  },
+  {
+    "word": "happiness",
+    "example": "Her happiness was easy to see.",
+    "exampleRu": "Её счастье было легко заметить."
+  },
+  {
+    "word": "sad",
+    "example": "The story has a sad ending.",
+    "exampleRu": "У этой истории грустный конец."
+  },
+  {
+    "word": "sadness",
+    "example": "There was a quiet sadness in his voice.",
+    "exampleRu": "В его голосе была тихая печаль."
+  },
+  {
+    "word": "angry",
+    "example": "My father was angry about the noise.",
+    "exampleRu": "Мой отец сердился из-за шума."
+  },
+  {
+    "word": "anger",
+    "example": "He could not hide his anger any longer.",
+    "exampleRu": "Он больше не мог скрывать свой гнев."
+  },
+  {
+    "word": "afraid",
+    "example": "I am afraid of big dogs.",
+    "exampleRu": "Я боюсь больших собак."
+  },
+  {
+    "word": "fear",
+    "example": "She has a great fear of deep water.",
+    "exampleRu": "Она очень боится глубокой воды."
+  },
+  {
+    "word": "scared",
+    "example": "The child was scared of the dark room.",
+    "exampleRu": "Ребёнок испугался тёмной комнаты."
+  },
+  {
+    "word": "worried",
+    "example": "My mother was worried about my exam.",
+    "exampleRu": "Мама беспокоилась о моём экзамене."
+  },
+  {
+    "word": "worry",
+    "example": "Please do not worry about me.",
+    "exampleRu": "Пожалуйста, не беспокойся обо мне."
+  },
+  {
+    "word": "nervous",
+    "example": "I always feel nervous before a concert.",
+    "exampleRu": "Я всегда нервничаю перед концертом."
+  },
+  {
+    "word": "anxious",
+    "example": "She felt anxious about the long journey.",
+    "exampleRu": "Она тревожилась из-за долгой поездки."
+  },
+  {
+    "word": "relieved",
+    "example": "We were relieved when the test results came.",
+    "exampleRu": "Мы почувствовали облегчение, когда пришли результаты теста."
+  },
+  {
+    "word": "relaxed",
+    "example": "Everyone looked relaxed after the long holiday.",
+    "exampleRu": "После долгого отпуска все выглядели спокойными."
+  },
+  {
+    "word": "surprised",
+    "example": "I was surprised to see Alex at the party.",
+    "exampleRu": "Я удивился, увидев Алекса на вечеринке."
+  },
+  {
+    "word": "surprise",
+    "example": "The party was a big surprise.",
+    "exampleRu": "Вечеринка стала большим сюрпризом."
+  },
+  {
+    "word": "excited",
+    "example": "The children are excited about the trip.",
+    "exampleRu": "Дети взволнованы из-за поездки."
+  },
+  {
+    "word": "excitement",
+    "example": "There was great excitement before the concert began.",
+    "exampleRu": "Перед началом концерта царило большое волнение."
+  },
+  {
+    "word": "bored",
+    "example": "The students were bored during the long film.",
+    "exampleRu": "Ученикам было скучно во время длинного фильма."
+  },
+  {
+    "word": "boredom",
+    "example": "He read three books to escape the boredom of winter.",
+    "exampleRu": "Он прочитал три книги, чтобы спастись от зимней скуки."
+  },
+  {
+    "word": "exhausted",
+    "example": "After the long walk we felt completely exhausted.",
+    "exampleRu": "После долгой прогулки мы чувствовали себя совершенно измотанными."
+  },
+  {
+    "word": "confused",
+    "example": "I was confused by his strange answer.",
+    "exampleRu": "Я смутился от его странного ответа."
+  },
+  {
+    "word": "proud",
+    "example": "Her parents were proud of her first painting.",
+    "exampleRu": "Её родители гордились её первой картиной."
+  },
+  {
+    "word": "pride",
+    "example": "He spoke about his work with real pride.",
+    "exampleRu": "Он говорил о своей работе с настоящей гордостью."
+  },
+  {
+    "word": "ashamed",
+    "example": "She felt ashamed of her loud words later.",
+    "exampleRu": "Позже ей было стыдно за свои громкие слова."
+  },
+  {
+    "word": "embarrassed",
+    "example": "He was embarrassed when he forgot her name.",
+    "exampleRu": "Он смутился, когда забыл её имя."
+  },
+  {
+    "word": "jealous",
+    "example": "My little sister is jealous of my new bike.",
+    "exampleRu": "Моя младшая сестра завидует моему новому велосипеду."
+  },
+  {
+    "word": "lonely",
+    "example": "The old man feels lonely sometimes.",
+    "exampleRu": "Иногда старик чувствует себя одиноким."
+  },
+  {
+    "word": "disappointed",
+    "example": "Maria was disappointed with the film ending.",
+    "exampleRu": "Мария была разочарована концовкой фильма."
+  },
+  {
+    "word": "frustration",
+    "example": "He showed his frustration by leaving the room.",
+    "exampleRu": "Он выразил свою досаду, выйдя из комнаты."
+  },
+  {
+    "word": "upset",
+    "example": "Anna looked upset after the phone call.",
+    "exampleRu": "После телефонного звонка Анна выглядела расстроенной."
+  },
+  {
+    "word": "annoyed",
+    "example": "My neighbour was annoyed by the loud music.",
+    "exampleRu": "Сосед раздражался из-за громкой музыки."
+  },
+  {
+    "word": "grateful",
+    "example": "I am grateful for your kind help.",
+    "exampleRu": "Я благодарен за твою добрую помощь."
+  },
+  {
+    "word": "hope",
+    "example": "We have hope for good weather tomorrow.",
+    "exampleRu": "У нас есть надежда на хорошую погоду завтра."
+  },
+  {
+    "word": "hopeful",
+    "example": "Everybody felt hopeful about the new school year.",
+    "exampleRu": "Все были полны надежд в начале учебного года."
+  },
+  {
+    "word": "hopeless",
+    "example": "The situation looked hopeless, but the team kept working.",
+    "exampleRu": "Ситуация казалась безнадёжной, но команда продолжала работать."
+  },
+  {
+    "word": "affection",
+    "example": "She looked at the old photos with great affection.",
+    "exampleRu": "Она смотрела на старые фотографии с большой нежностью."
+  },
+  {
+    "word": "hate",
+    "example": "I hate washing dishes after dinner.",
+    "exampleRu": "Я ненавижу мыть посуду после ужина."
+  },
+  {
+    "word": "dislike",
+    "example": "He has a strong dislike of cold weather.",
+    "exampleRu": "Он очень не любит холодную погоду."
+  },
+  {
+    "word": "cry",
+    "example": "The baby began to cry loudly.",
+    "exampleRu": "Малыш громко заплакал."
+  },
+  {
+    "word": "laugh",
+    "example": "We laugh at his funny stories.",
+    "exampleRu": "Мы смеёмся над его смешными историями."
+  },
+  {
+    "word": "smile",
+    "example": "She has a warm smile.",
+    "exampleRu": "У неё тёплая улыбка."
+  },
+  {
+    "word": "tears",
+    "example": "Tears filled her eyes at the end of the film.",
+    "exampleRu": "В конце фильма её глаза наполнились слезами."
+  },
+  {
+    "word": "mood",
+    "example": "His mood improved after a short walk.",
+    "exampleRu": "Его настроение улучшилось после короткой прогулки."
+  },
+  {
+    "word": "stress",
+    "example": "Too much stress at work can make people ill.",
+    "exampleRu": "Слишком сильный стресс на работе может довести людей до болезни."
+  },
+  {
+    "word": "feel",
+    "example": "I feel tired today.",
+    "exampleRu": "Сегодня я чувствую себя усталым."
+  },
+  {
+    "word": "express",
+    "example": "Music helps people express difficult feelings.",
+    "exampleRu": "Музыка помогает людям выражать сложные чувства."
+  },
+  {
+    "word": "personality",
+    "example": "Her friendly personality makes people smile.",
+    "exampleRu": "Её дружелюбный характер заставляет людей улыбаться."
+  },
+  {
+    "word": "character",
+    "example": "My best friend has a kind character.",
+    "exampleRu": "У моей лучшей подруги добрый характер."
+  },
+  {
+    "word": "trait",
+    "example": "Patience is a useful trait in a teacher.",
+    "exampleRu": "Терпение — полезная черта для учителя."
+  },
+  {
+    "word": "friendly",
+    "example": "Our new neighbours are very friendly to everyone.",
+    "exampleRu": "Наши новые соседи очень дружелюбны ко всем."
+  },
+  {
+    "word": "kind",
+    "example": "My aunt is a kind woman.",
+    "exampleRu": "Моя тётя — добрая женщина."
+  },
+  {
+    "word": "generous",
+    "example": "Maria is generous with her time and money.",
+    "exampleRu": "Мария щедра и временем, и деньгами."
+  },
+  {
+    "word": "honest",
+    "example": "An honest answer is always better than a lie.",
+    "exampleRu": "Честный ответ всегда лучше лжи."
+  },
+  {
+    "word": "loyal",
+    "example": "My dog is loyal to the whole family.",
+    "exampleRu": "Мой пёс предан всей семье."
+  },
+  {
+    "word": "reliable",
+    "example": "Alex is a reliable friend in difficult times.",
+    "exampleRu": "Алекс — надёжный друг в трудные времена."
+  },
+  {
+    "word": "responsible",
+    "example": "She is responsible for the school music program.",
+    "exampleRu": "Она отвечает за школьную музыкальную программу."
+  },
+  {
+    "word": "hardworking",
+    "example": "My cousin is a hardworking student at university.",
+    "exampleRu": "Мой двоюродный брат — трудолюбивый студент университета."
+  },
+  {
+    "word": "lazy",
+    "example": "Our cat is lazy and fat.",
+    "exampleRu": "Наш кот ленивый и толстый."
+  },
+  {
+    "word": "clever",
+    "example": "My sister is very clever.",
+    "exampleRu": "Моя сестра очень умная."
+  },
+  {
+    "word": "bright",
+    "example": "The kitchen is bright and warm.",
+    "exampleRu": "Кухня светлая и тёплая."
+  },
+  {
+    "word": "funny",
+    "example": "He tells very funny jokes.",
+    "exampleRu": "Он рассказывает очень смешные шутки."
+  },
+  {
+    "word": "serious",
+    "example": "His face became serious when he heard the news.",
+    "exampleRu": "Его лицо стало серьёзным, когда он услышал новость."
+  },
+  {
+    "word": "quiet",
+    "example": "The library is very quiet today.",
+    "exampleRu": "Сегодня в библиотеке очень тихо."
+  },
+  {
+    "word": "talkative",
+    "example": "My little brother is talkative with everyone he meets.",
+    "exampleRu": "Мой младший брат разговорчив со всеми, кого встречает."
+  },
+  {
+    "word": "shy",
+    "example": "The new boy is very shy.",
+    "exampleRu": "Новый мальчик очень застенчивый."
+  },
+  {
+    "word": "confident",
+    "example": "She feels confident when she speaks English.",
+    "exampleRu": "Она чувствует себя уверенно, когда говорит по-английски."
+  },
+  {
+    "word": "polite",
+    "example": "The waiter was polite and friendly.",
+    "exampleRu": "Официант был вежливым и дружелюбным."
+  },
+  {
+    "word": "impolite",
+    "example": "It is impolite to talk during a performance.",
+    "exampleRu": "Невежливо разговаривать во время спектакля."
+  },
+  {
+    "word": "tolerant",
+    "example": "My grandmother is very tolerant of noisy children.",
+    "exampleRu": "Моя бабушка очень терпима к шумным детям."
+  },
+  {
+    "word": "impatient",
+    "example": "My father gets impatient in long queues.",
+    "exampleRu": "Мой отец теряет терпение в длинных очередях."
+  },
+  {
+    "word": "calm",
+    "example": "She stayed calm when the train was late.",
+    "exampleRu": "Она оставалась спокойной, когда поезд опаздывал."
+  },
+  {
+    "word": "moody",
+    "example": "My brother is moody in the early morning.",
+    "exampleRu": "Мой брат угрюм по утрам."
+  },
+  {
+    "word": "optimistic",
+    "example": "Alex is optimistic about his exams next month.",
+    "exampleRu": "Алекс с оптимизмом думает о своих экзаменах в следующем месяце."
+  },
+  {
+    "word": "pessimistic",
+    "example": "My uncle is pessimistic about the weather this weekend.",
+    "exampleRu": "Мой дядя пессимистично настроен насчёт погоды на этих выходных."
+  },
+  {
+    "word": "creative",
+    "example": "She is creative and loves making things.",
+    "exampleRu": "Она творческий человек и любит что-то мастерить."
+  },
+  {
+    "word": "ambitious",
+    "example": "Maria is ambitious and wants to become a writer.",
+    "exampleRu": "Мария честолюбива и хочет стать писательницей."
+  },
+  {
+    "word": "brave",
+    "example": "The brave boy saved a small cat.",
+    "exampleRu": "Смелый мальчик спас маленького котёнка."
+  },
+  {
+    "word": "careful",
+    "example": "Be careful with that hot pan.",
+    "exampleRu": "Осторожно с этой горячей сковородой."
+  },
+  {
+    "word": "careless",
+    "example": "A careless driver nearly hit the old woman.",
+    "exampleRu": "Неосторожный водитель чуть не сбил пожилую женщину."
+  },
+  {
+    "word": "sensitive",
+    "example": "My best friend is sensitive to loud noises.",
+    "exampleRu": "Моя лучшая подруга чувствительна к громким звукам."
+  },
+  {
+    "word": "stubborn",
+    "example": "He is too stubborn to change his mind.",
+    "exampleRu": "Он слишком упрям, чтобы изменить своё мнение."
+  },
+  {
+    "word": "selfish",
+    "example": "He is selfish and never shares his food.",
+    "exampleRu": "Он эгоистичный и никогда не делится своей едой."
+  },
+  {
+    "word": "modest",
+    "example": "She is very modest about her many awards.",
+    "exampleRu": "Она очень скромно говорит о своих многочисленных наградах."
+  },
+  {
+    "word": "curious",
+    "example": "Young children are curious about everything around them.",
+    "exampleRu": "Маленькие дети любознательны ко всему вокруг них."
+  },
+  {
+    "word": "sociable",
+    "example": "My sister is sociable and makes friends easily.",
+    "exampleRu": "Моя сестра общительна и легко заводит друзей."
+  },
+  {
+    "word": "independent",
+    "example": "She became independent after moving to her own flat.",
+    "exampleRu": "Она стала независимой, переехав в собственную квартиру."
+  },
+  {
+    "word": "outgoing",
+    "example": "My outgoing cousin talks to everybody at parties.",
+    "exampleRu": "Мой общительный двоюродный брат разговаривает со всеми на вечеринках."
+  },
+  {
+    "word": "easy-going",
+    "example": "My landlord is easy-going about small things.",
+    "exampleRu": "Мой хозяин квартиры очень покладист в мелочах."
+  },
+  {
+    "word": "strict",
+    "example": "Our teacher is strict but fair.",
+    "exampleRu": "Наш учитель строгий, но справедливый."
+  },
+  {
+    "word": "flexible",
+    "example": "My working hours are quite flexible in summer.",
+    "exampleRu": "Летом у меня довольно гибкий график работы."
+  },
+  {
+    "word": "helpful",
+    "example": "Your advice was very helpful to me.",
+    "exampleRu": "Твой совет был для меня очень полезным."
+  },
+  {
+    "word": "thoughtful",
+    "example": "She gave me a thoughtful gift for my birthday.",
+    "exampleRu": "Она подарила мне продуманный подарок на день рождения."
+  },
+  {
+    "word": "cheerful",
+    "example": "Maria is cheerful even on cold, dark mornings.",
+    "exampleRu": "Мария жизнерадостна даже в холодные тёмные утра."
+  },
+  {
+    "word": "reserved",
+    "example": "He is quiet and reserved with new people.",
+    "exampleRu": "Он тихий и сдержанный с новыми людьми."
+  },
+  {
+    "word": "aggressive",
+    "example": "The aggressive dog kept barking at the gate.",
+    "exampleRu": "Злая собака всё время лаяла у ворот."
+  },
+  {
+    "word": "sense of humour",
+    "example": "My father has a great sense of humour.",
+    "exampleRu": "У моего отца отличное чувство юмора."
+  },
+  {
+    "word": "city",
+    "example": "This city is big and noisy.",
+    "exampleRu": "Этот город большой и шумный."
+  },
+  {
+    "word": "town",
+    "example": "My town has one small cinema.",
+    "exampleRu": "В моём городе есть один маленький кинотеатр."
+  },
+  {
+    "word": "village",
+    "example": "My grandmother lives in a quiet village.",
+    "exampleRu": "Моя бабушка живёт в тихой деревне."
+  },
+  {
+    "word": "street",
+    "example": "Our street is short and narrow.",
+    "exampleRu": "Наша улица короткая и узкая."
+  },
+  {
+    "word": "avenue",
+    "example": "Tall old trees grow along the wide avenue.",
+    "exampleRu": "Вдоль широкого проспекта растут высокие старые деревья."
+  },
+  {
+    "word": "square",
+    "example": "The market square is full of people.",
+    "exampleRu": "Рыночная площадь полна людей."
+  },
+  {
+    "word": "park",
+    "example": "We walk in the park daily.",
+    "exampleRu": "Мы гуляем в парке каждый день."
+  },
+  {
+    "word": "garden",
+    "example": "My parents garden every weekend.",
+    "exampleRu": "Мои родители занимаются садом каждые выходные."
+  },
+  {
+    "word": "building",
+    "example": "That building is very tall.",
+    "exampleRu": "То здание очень высокое."
+  },
+  {
+    "word": "skyscraper",
+    "example": "A new skyscraper now stands near the river.",
+    "exampleRu": "Возле реки теперь стоит новый небоскрёб."
+  },
+  {
+    "word": "block of flats",
+    "example": "They live in a new block of flats.",
+    "exampleRu": "Они живут в новом многоквартирном доме."
+  },
+  {
+    "word": "cottage",
+    "example": "My aunt rents a small cottage near the sea.",
+    "exampleRu": "Моя тётя снимает маленький коттедж у моря."
+  },
+  {
+    "word": "bakery",
+    "example": "The bakery on our street sells fresh bread.",
+    "exampleRu": "Пекарня на нашей улице продаёт свежий хлеб."
+  },
+  {
+    "word": "restaurant",
+    "example": "We ate dinner at a restaurant.",
+    "exampleRu": "Мы поужинали в ресторане."
+  },
+  {
+    "word": "cafe",
+    "example": "Let's meet at the cafe.",
+    "exampleRu": "Давай встретимся в кафе."
+  },
+  {
+    "word": "town hall",
+    "example": "The town hall is in the city centre.",
+    "exampleRu": "Ратуша находится в центре города."
+  },
+  {
+    "word": "post office",
+    "example": "The post office closes at six today.",
+    "exampleRu": "Почта сегодня закрывается в шесть."
+  },
+  {
+    "word": "police station",
+    "example": "The police station is next to the bank.",
+    "exampleRu": "Полицейский участок находится рядом с банком."
+  },
+  {
+    "word": "fire station",
+    "example": "A big fire station stands near our school.",
+    "exampleRu": "Большая пожарная часть стоит рядом с нашей школой."
+  },
+  {
+    "word": "hospital",
+    "example": "My aunt works in a hospital.",
+    "exampleRu": "Моя тётя работает в больнице."
+  },
+  {
+    "word": "school",
+    "example": "The school is near my house.",
+    "exampleRu": "Школа рядом с моим домом."
+  },
+  {
+    "word": "university",
+    "example": "My brother studies history at university.",
+    "exampleRu": "Мой брат изучает историю в университете."
+  },
+  {
+    "word": "concert hall",
+    "example": "The concert hall was full last night.",
+    "exampleRu": "Вчера вечером концертный зал был полон."
+  },
+  {
+    "word": "museum",
+    "example": "This museum shows old maps and coins.",
+    "exampleRu": "В этом музее выставлены старые карты и монеты."
+  },
+  {
+    "word": "art gallery",
+    "example": "We visited an art gallery on Sunday.",
+    "exampleRu": "В воскресенье мы посетили художественную галерею."
+  },
+  {
+    "word": "cinema",
+    "example": "The cinema near my house is closed.",
+    "exampleRu": "Кинотеатр рядом с моим домом закрыт."
+  },
+  {
+    "word": "stadium",
+    "example": "The new stadium holds fifty thousand people.",
+    "exampleRu": "Новый стадион вмещает пятьдесят тысяч человек."
+  },
+  {
+    "word": "bus station",
+    "example": "We waited at the bus station for an hour.",
+    "exampleRu": "Мы ждали на автовокзале целый час."
+  },
+  {
+    "word": "laundry",
+    "example": "He takes his shirts to the laundry every Friday.",
+    "exampleRu": "Каждую пятницу он относит свои рубашки в прачечную."
+  },
+  {
+    "word": "pharmacy",
+    "example": "The pharmacy near the hospital is open late.",
+    "exampleRu": "Аптека рядом с больницей работает допоздна."
+  },
+  {
+    "word": "church",
+    "example": "The old church stands near the river.",
+    "exampleRu": "Старая церковь стоит у реки."
+  },
+  {
+    "word": "bridge",
+    "example": "We walked across the long bridge.",
+    "exampleRu": "Мы прошли по длинному мосту."
+  },
+  {
+    "word": "monument",
+    "example": "A stone monument stands in the middle of the square.",
+    "exampleRu": "В центре площади стоит каменный памятник."
+  },
+  {
+    "word": "fountain",
+    "example": "Children love playing near the fountain in summer.",
+    "exampleRu": "Летом дети любят играть у фонтана."
+  },
+  {
+    "word": "high street",
+    "example": "The high street is full of small shops.",
+    "exampleRu": "Главная улица полна маленьких магазинов."
+  },
+  {
+    "word": "crossroads",
+    "example": "Turn left at the crossroads after the bridge.",
+    "exampleRu": "Поверните налево на перекрёстке после моста."
+  },
+  {
+    "word": "pavement",
+    "example": "Please walk on the pavement, not the road.",
+    "exampleRu": "Пожалуйста, идите по тротуару, а не по дороге."
+  },
+  {
+    "word": "bus stop",
+    "example": "The bus stop is in front of the bakery.",
+    "exampleRu": "Автобусная остановка находится перед пекарней."
+  },
+  {
+    "word": "underground station",
+    "example": "The underground station is five minutes away.",
+    "exampleRu": "Станция метро в пяти минутах отсюда."
+  },
+  {
+    "word": "car park",
+    "example": "The car park behind the museum is free.",
+    "exampleRu": "Стоянка за музеем бесплатная."
+  },
+  {
+    "word": "district",
+    "example": "This quiet district is popular with young families.",
+    "exampleRu": "Этот тихий район популярен у молодых семей."
+  },
+  {
+    "word": "centre",
+    "example": "The shop is in the town centre.",
+    "exampleRu": "Магазин находится в центре города."
+  },
+  {
+    "word": "suburb",
+    "example": "They moved to a quiet suburb last spring.",
+    "exampleRu": "Прошлой весной они переехали в тихий пригород."
+  },
+  {
+    "word": "neighbourhood",
+    "example": "Our neighbourhood has a park and two schools.",
+    "exampleRu": "В нашем районе есть парк и две школы."
+  },
+  {
+    "word": "outskirts",
+    "example": "Their house stands on the outskirts of town.",
+    "exampleRu": "Их дом стоит на окраине города."
+  },
+  {
+    "word": "citizen",
+    "example": "Every citizen can use the public library.",
+    "exampleRu": "Каждый гражданин может пользоваться публичной библиотекой."
+  },
+  {
+    "word": "public transport",
+    "example": "Public transport in this city is cheap.",
+    "exampleRu": "Общественный транспорт в этом городе дешёвый."
+  },
+  {
+    "word": "noisy",
+    "example": "The street outside my window is very noisy.",
+    "exampleRu": "Улица за моим окном очень шумная."
+  },
+  {
+    "word": "crowded",
+    "example": "The bus was crowded this morning.",
+    "exampleRu": "Сегодня утром автобус был переполнен."
+  },
+  {
+    "word": "lively",
+    "example": "This street is lively on Saturday evenings.",
+    "exampleRu": "Эта улица оживлённая по субботам вечером."
+  },
+  {
+    "word": "money",
+    "example": "I need money for the bus.",
+    "exampleRu": "Мне нужны деньги на автобус."
+  },
+  {
+    "word": "cash",
+    "example": "I paid for the tickets in cash.",
+    "exampleRu": "Я заплатил за билеты наличными."
+  },
+  {
+    "word": "coin",
+    "example": "He found an old coin in the garden.",
+    "exampleRu": "Он нашёл в саду старую монету."
+  },
+  {
+    "word": "note",
+    "example": "She left a note on the table.",
+    "exampleRu": "Она оставила записку на столе."
+  },
+  {
+    "word": "banknote",
+    "example": "He gave the shop assistant a clean banknote.",
+    "exampleRu": "Он дал продавцу чистую банкноту."
+  },
+  {
+    "word": "card",
+    "example": "Can I pay by card here?",
+    "exampleRu": "Здесь можно заплатить картой?"
+  },
+  {
+    "word": "credit card",
+    "example": "She paid for the dress with her credit card.",
+    "exampleRu": "Она заплатила за платье кредитной картой."
+  },
+  {
+    "word": "bank",
+    "example": "The bank opens at nine.",
+    "exampleRu": "Банк открывается в девять."
+  },
+  {
+    "word": "statement",
+    "example": "The bank sends a statement every month.",
+    "exampleRu": "Банк присылает выписку каждый месяц."
+  },
+  {
+    "word": "balance",
+    "example": "I check my bank balance every Monday morning.",
+    "exampleRu": "Каждое утро понедельника я проверяю баланс в банке."
+  },
+  {
+    "word": "salary",
+    "example": "Her new salary is much higher than before.",
+    "exampleRu": "Её новая зарплата намного выше, чем раньше."
+  },
+  {
+    "word": "earnings",
+    "example": "His monthly earnings grew after he changed jobs.",
+    "exampleRu": "Его месячный заработок вырос после смены работы."
+  },
+  {
+    "word": "savings",
+    "example": "She used her savings to buy a small car.",
+    "exampleRu": "Она потратила свои сбережения на маленькую машину."
+  },
+  {
+    "word": "debt",
+    "example": "He paid off his debt in two years.",
+    "exampleRu": "Он выплатил свой долг за два года."
+  },
+  {
+    "word": "loan",
+    "example": "They took a loan to repair the roof.",
+    "exampleRu": "Они взяли кредит, чтобы починить крышу."
+  },
+  {
+    "word": "mortgage",
+    "example": "They pay their mortgage on the first of each month.",
+    "exampleRu": "Они платят по ипотеке первого числа каждого месяца."
+  },
+  {
+    "word": "tax",
+    "example": "Everyone must pay tax on their monthly earnings.",
+    "exampleRu": "Каждый должен платить налог со своего месячного заработка."
+  },
+  {
+    "word": "amount",
+    "example": "A large amount of money was spent on repairs.",
+    "exampleRu": "На ремонт была потрачена большая сумма денег."
+  },
+  {
+    "word": "expense",
+    "example": "The trip was a big expense for our family.",
+    "exampleRu": "Поездка стала большим расходом для нашей семьи."
+  },
+  {
+    "word": "value",
+    "example": "This painting has great value for our family.",
+    "exampleRu": "Эта картина имеет большую ценность для нашей семьи."
+  },
+  {
+    "word": "allowance",
+    "example": "My parents give me a small monthly allowance.",
+    "exampleRu": "Родители дают мне небольшое ежемесячное содержание."
+  },
+  {
+    "word": "cheque",
+    "example": "He paid the builder by cheque.",
+    "exampleRu": "Он заплатил строителю чеком."
+  },
+  {
+    "word": "withdraw",
+    "example": "I need to withdraw some money before shopping.",
+    "exampleRu": "Мне нужно снять немного денег перед покупками."
+  },
+  {
+    "word": "spend",
+    "example": "We spend too much money.",
+    "exampleRu": "Мы тратим слишком много денег."
+  },
+  {
+    "word": "earn",
+    "example": "Alex earns money by teaching guitar.",
+    "exampleRu": "Алекс зарабатывает деньги, преподавая гитару."
+  },
+  {
+    "word": "borrow",
+    "example": "Can I borrow your pen?",
+    "exampleRu": "Можно мне взять твою ручку?"
+  },
+  {
+    "word": "lend",
+    "example": "Could you lend me ten pounds?",
+    "exampleRu": "Можешь одолжить мне десять фунтов?"
+  },
+  {
+    "word": "owe",
+    "example": "I still owe my older brother fifty pounds.",
+    "exampleRu": "Я всё ещё должен старшему брату пятьдесят фунтов."
+  },
+  {
+    "word": "afford",
+    "example": "We cannot afford a long holiday this year.",
+    "exampleRu": "В этом году мы не можем позволить себе долгий отпуск."
+  },
+  {
+    "word": "fee",
+    "example": "The entrance fee is five pounds.",
+    "exampleRu": "Входная плата — пять фунтов."
+  },
+  {
+    "word": "valuable",
+    "example": "This old ring is very valuable to me.",
+    "exampleRu": "Это старое кольцо очень ценно для меня."
+  },
+  {
+    "word": "costly",
+    "example": "The repairs to the roof were very costly.",
+    "exampleRu": "Ремонт крыши оказался очень дорогим."
+  },
+  {
+    "word": "rich",
+    "example": "My uncle is a rich man.",
+    "exampleRu": "Мой дядя — богатый человек."
+  },
+  {
+    "word": "poor",
+    "example": "The family was poor but happy.",
+    "exampleRu": "Семья была бедной, но счастливой."
+  },
+  {
+    "word": "turnover",
+    "example": "Their company turnover grew by ten percent last year.",
+    "exampleRu": "В прошлом году оборот их компании вырос на десять процентов."
+  },
+  {
+    "word": "bankrupt",
+    "example": "The old factory went bankrupt two years ago.",
+    "exampleRu": "Старая фабрика обанкротилась два года назад."
+  },
+  {
+    "word": "asset",
+    "example": "Their small house is their most valuable asset.",
+    "exampleRu": "Их маленький дом — самое ценное имущество."
+  },
+  {
+    "word": "insurance",
+    "example": "We pay insurance for our car every year.",
+    "exampleRu": "Мы каждый год платим страховку за машину."
+  },
+  {
+    "word": "pension",
+    "example": "My grandfather lives on a very small pension.",
+    "exampleRu": "Мой дедушка живёт на очень маленькую пенсию."
+  },
+  {
+    "word": "bill",
+    "example": "Could we have the bill, please?",
+    "exampleRu": "Можно нам счёт, пожалуйста?"
+  },
+  {
+    "word": "invoice",
+    "example": "The company sent an invoice for the new windows.",
+    "exampleRu": "Компания прислала счёт за новые окна."
+  },
+  {
+    "word": "change",
+    "example": "Do you have any change for the bus?",
+    "exampleRu": "У тебя есть мелочь на автобус?"
+  },
+  {
+    "word": "currency",
+    "example": "We changed our money into the local currency.",
+    "exampleRu": "Мы обменяли деньги на местную валюту."
+  },
+  {
+    "word": "rate",
+    "example": "The hotel has a good daily rate.",
+    "exampleRu": "У отеля хорошая цена за сутки."
+  },
+  {
+    "word": "transfer",
+    "example": "Please transfer the money to my new account.",
+    "exampleRu": "Пожалуйста, переведите деньги на мой новый счёт."
+  },
+  {
+    "word": "payment",
+    "example": "We accept payment by card or in cash.",
+    "exampleRu": "Мы принимаем оплату картой или наличными."
+  },
+  {
+    "word": "pocket money",
+    "example": "He saves his pocket money for games.",
+    "exampleRu": "Он копит карманные деньги на игры."
+  },
+  {
+    "word": "cash machine",
+    "example": "There is a cash machine near the bakery.",
+    "exampleRu": "Рядом с пекарней есть банкомат."
+  },
+  {
+    "word": "online banking",
+    "example": "Online banking saves me a lot of time.",
+    "exampleRu": "Онлайн-банкинг экономит мне много времени."
+  },
+  {
+    "word": "financial",
+    "example": "The family has serious financial problems this year.",
+    "exampleRu": "В этом году у семьи серьёзные финансовые проблемы."
+  },
+  {
+    "word": "communication",
+    "example": "Good communication makes group work much easier.",
+    "exampleRu": "Хорошее общение намного облегчает работу в группе."
+  },
+  {
+    "word": "conversation",
+    "example": "We had a long conversation.",
+    "exampleRu": "У нас был долгий разговор."
+  },
+  {
+    "word": "talk",
+    "example": "Let's talk after lunch.",
+    "exampleRu": "Давай поговорим после обеда."
+  },
+  {
+    "word": "speak",
+    "example": "I speak a little Spanish.",
+    "exampleRu": "Я немного говорю по-испански."
+  },
+  {
+    "word": "say",
+    "example": "What did she say to you?",
+    "exampleRu": "Что она тебе сказала?"
+  },
+  {
+    "word": "tell",
+    "example": "Tell me about your holiday.",
+    "exampleRu": "Расскажи мне о своём отпуске."
+  },
+  {
+    "word": "ask",
+    "example": "May I ask you a question?",
+    "exampleRu": "Можно задать тебе вопрос?"
+  },
+  {
+    "word": "answer",
+    "example": "I don't know the answer.",
+    "exampleRu": "Я не знаю ответа."
+  },
+  {
+    "word": "reply",
+    "example": "She sent a short reply to my letter.",
+    "exampleRu": "Она прислала короткий ответ на моё письмо."
+  },
+  {
+    "word": "nod",
+    "example": "He answered my question with a quiet nod.",
+    "exampleRu": "Он ответил на мой вопрос тихим кивком."
+  },
+  {
+    "word": "hear",
+    "example": "Can you hear the music?",
+    "exampleRu": "Ты слышишь музыку?"
+  },
+  {
+    "word": "understand",
+    "example": "I understand every word in this song.",
+    "exampleRu": "Я понимаю каждое слово в этой песне."
+  },
+  {
+    "word": "explain",
+    "example": "Can you explain this rule to me?",
+    "exampleRu": "Можешь объяснить мне это правило?"
+  },
+  {
+    "word": "clarify",
+    "example": "Could you clarify the last point for me, please?",
+    "exampleRu": "Не могли бы вы уточнить последний пункт?"
+  },
+  {
+    "word": "translate",
+    "example": "My friend can translate this letter from English.",
+    "exampleRu": "Мой друг может перевести это письмо с английского."
+  },
+  {
+    "word": "language",
+    "example": "English is a useful language.",
+    "exampleRu": "Английский — полезный язык."
+  },
+  {
+    "word": "word",
+    "example": "This word is hard to spell.",
+    "exampleRu": "Это слово трудно написать без ошибки."
+  },
+  {
+    "word": "sentence",
+    "example": "Write a sentence with this word.",
+    "exampleRu": "Напиши предложение с этим словом."
+  }
+]

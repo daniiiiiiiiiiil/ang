@@ -1,0 +1,787 @@
+[
+  {
+    "slug": "quantifiers",
+    "title": "Quantifiers",
+    "titleRu": "Квантификаторы",
+    "level": "B1",
+    "order": 15,
+    "summary": "Сколько именно: some/any, much/many, a lot of, a few/few, a little/little, each/every, both/neither, enough и too — с исчисляемыми и неисчисляемыми.",
+    "theoryMd": "## Два мира: исчисляемое и неисчисляемое\n\nВыбор квантификатора почти всегда зависит от существительного. Исчисляемые можно посчитать: books, chairs, mistakes. Неисчисляемые нельзя: water, time, money, advice, information, furniture. Ошибка в этой классификации тянет за собой ошибку в квантификаторе, поэтому начните с неё.\n\n## some и any\n\nSome используется в утверждениях: I need some help. Any — в вопросах и отрицаниях: Do you have any questions? We do not have any milk. Есть исключения: any в утверждении означает «любой» (Take any seat), а some в вопросе звучит как предложение или просьба (Would you like some tea?).\n\n## much, many, a lot of\n\nMuch — с неисчисляемыми, many — с исчисляемыми. В утверждениях оба звучат формально, поэтому чаще говорят a lot of: a lot of time, a lot of books. Much и many естественны в вопросах и отрицаниях: How much time do we have? How many people came?\n\n## a few и few, a little и little\n\na few означает «несколько, достаточно»: I have a few friends here, so I am not lonely. few означает «мало, почти нет» и несёт негативный оттенок: Few people came to the meeting, so we cancelled it. Аналогично a little — «немного, достаточно», little — «мало, почти нет»: There is a little milk left, we can make coffee. There is little hope of changing his mind.\n\n## each, every, both, neither, either\n\nEach говорит о каждом по отдельности и сочетается с единственным числом: Each student received a certificate. Every — обо всех как о группе: Every student must attend. Both — оба: Both answers are correct. Neither — ни один из двух: Neither answer is correct. Either — любой из двух: Either answer will do.\n\n## enough и too\n\nEnough ставится после прилагательного и перед существительным: He is old enough to drive. We have enough time. Too — перед прилагательным и наречием: It is too late. Too much и too many: too much noise, too many people.\n\n## Квантификаторы с of\n\nMost of, some of, none of, both of, all of, each of требуют определённого артикля, местоимения или указателя после of: most of the students, both of them, none of my friends. Без of: most students, both answers.\n\n## a lot of и lots of\n\nОба варианта разговорные и работают с любыми существительными: a lot of water, a lot of people. Lots of звучит ещё более неформально.\n\n## Алгоритм\n\n1. Определите, исчисляемое существительное или нет.\n2. Утверждение, вопрос или отрицание? some или any, much или many.\n3. Нужен положительный или отрицательный оттенок? a few/a little или few/little.\n4. Речь о двух объектах? both, neither, either.\n5. После квантификатора стоит of? Тогда нужно the, my, these или местоимение.\n\n## Типичные ошибки\n\nУченики говорят many money, few time, a lot of peoples, ставят every с множественным числом и забывают артикль после most of.",
+    "tables": [
+      {
+        "title": "Квантификаторы и тип существительного",
+        "headers": [
+          "Квантификатор",
+          "С исчисляемыми",
+          "С неисчисляемыми"
+        ],
+        "rows": [
+          [
+            "many / much",
+            "many books",
+            "much time"
+          ],
+          [
+            "a few / a little",
+            "a few books",
+            "a little time"
+          ],
+          [
+            "few / little",
+            "few books",
+            "little time"
+          ],
+          [
+            "a lot of",
+            "a lot of books",
+            "a lot of time"
+          ],
+          [
+            "some / any",
+            "some books",
+            "some water"
+          ],
+          [
+            "enough",
+            "enough chairs",
+            "enough water"
+          ]
+        ]
+      },
+      {
+        "title": "Оттенок значения",
+        "headers": [
+          "Пара",
+          "Положительный смысл",
+          "Отрицательный смысл"
+        ],
+        "rows": [
+          [
+            "a few / few",
+            "a few friends — несколько друзей",
+            "few friends — мало друзей"
+          ],
+          [
+            "a little / little",
+            "a little money — немного денег",
+            "little money — мало денег"
+          ],
+          [
+            "both / neither",
+            "both answers — оба ответа",
+            "neither answer — ни один из двух"
+          ]
+        ]
+      }
+    ],
+    "commonMistakes": [
+      {
+        "wrong": "I do not have many money.",
+        "correct": "I do not have much money.",
+        "ru": "money неисчисляемое, поэтому нужен much, а не many."
+      },
+      {
+        "wrong": "Every students have a book.",
+        "correct": "Every student has a book.",
+        "ru": "every требует единственного числа и глагола в единственном числе."
+      },
+      {
+        "wrong": "There is few time before the train.",
+        "correct": "There is little time before the train.",
+        "ru": "time неисчисляемое, поэтому используется little, а не few."
+      },
+      {
+        "wrong": "Most of students passed the test.",
+        "correct": "Most of the students passed the test.",
+        "ru": "После most of нужен определённый артикль, местоимение или указатель."
+      },
+      {
+        "wrong": "I have a lot of furnitures.",
+        "correct": "I have a lot of furniture.",
+        "ru": "furniture неисчисляемое и не имеет формы множественного числа."
+      }
+    ],
+    "examples": [
+      {
+        "en": "We still have a little time, so let us check the answers again.",
+        "ru": "У нас ещё есть немного времени, давайте проверим ответы ещё раз.",
+        "note": "a little с неисчисляемым в положительном смысле."
+      },
+      {
+        "en": "Few people understood the joke, so nobody laughed.",
+        "ru": "Мало кто понял шутку, поэтому никто не засмеялся.",
+        "note": "few без артикля даёт оттенок «почти нет»."
+      },
+      {
+        "en": "How many participants have registered for the workshop?",
+        "ru": "Сколько участников записалось на мастер-класс?",
+        "note": "many с исчисляемым в вопросе."
+      },
+      {
+        "en": "Both of my sisters live abroad, so we meet only twice a year.",
+        "ru": "Обе мои сестры живут за границей, поэтому мы видимся только дважды в год.",
+        "note": "both of + притяжательное местоимение."
+      },
+      {
+        "en": "There is too much noise in the street to concentrate.",
+        "ru": "На улице слишком много шума, чтобы сосредоточиться.",
+        "note": "too much с неисчисляемым."
+      },
+      {
+        "en": "Each applicant must bring two photographs.",
+        "ru": "Каждый заявитель должен принести две фотографии.",
+        "note": "each + единственное число, акцент на каждом по отдельности."
+      }
+    ]
+  },
+  {
+    "slug": "question-tags",
+    "title": "Question Tags",
+    "titleRu": "Разделительные вопросы",
+    "level": "B1",
+    "order": 16,
+    "summary": "Хвостики в конце предложения: как построить tag, выбрать местоимение, ответить на него и передать интонацией уверенность или вопрос.",
+    "theoryMd": "## Что такое question tag\n\nКороткий вопрос в конце утверждения называется question tag: You are tired, aren't you? Он нужен, чтобы подтвердить информацию, вовлечь собеседника в разговор или смягчить утверждение.\n\n## Золотое правило полярности\n\nЕсли основное предложение утвердительное, хвостик отрицательный. Если основное отрицательное, хвостик утвердительный. It is cold, isn't it? It isn't cold, is it? Двойное отрицание в хвостике запрещено.\n\n## Как построить\n\nПовторяем вспомогательный глагол из основного предложения и заменяем подлежащее местоимением: She has finished, hasn't she? They will come, won't they? Если вспомогательного глагола нет (Present Simple, Past Simple), используем do, does или did: You like coffee, don't you? He called you, didn't he?\n\nОбратите внимание: am I превращается в aren't I. I am late, aren't I? Это исключение нужно запомнить.\n\n## Особые случаи\n\nLet's: Let's go, shall we? I am: I am right, aren't I? Imperative: Open the window, will you? или won't you? Отрицательный приказ: Don't be late, will you?\n\nСлова never, hardly, seldom, no one, nothing, nobody считаются отрицательными, поэтому хвостик будет утвердительным: She never calls, does she? Nothing happened, did it?\n\nМодальные глаголы сохраняются в хвостике: He can swim, can't he? You mustn't smoke here, must you?\n\n## Интонация и смысл\n\nЕсли интонация падает, говорящий уверен и ждёт согласия: Nice day, isn't it? Если интонация повышается, это настоящий вопрос, и говорящий не знает ответа: You are coming tonight, aren't you?\n\n## Как отвечать\n\nОтвет строится по факту, а не по форме хвостика. На вопрос You are not angry, are you? отвечаем No, I am not, если не злимся, и Yes, I am, если злимся. Русское «да, не злюсь» соответствует английскому No, I am not — здесь легко ошибиться.\n\n## Вежливость и small talk\n\nQuestion tags — основа светской беседы в Британии. Фразы It is a lovely day, isn't it? или You are new here, aren't you? помогают начать разговор мягко. В формальной письменной речи хвостики почти не используются.\n\nЕсть ещё один тонкий момент: после I think, I suppose и I believe хвостик согласуется с придаточной частью, а не с главной. Сравните: I think he is right, isn't he? и I don't think he is right, is he? В русском языке такой логики нет, поэтому конструкция требует отдельной тренировки.\n\n## Алгоритм\n\n1. Определите, утвердительное предложение или отрицательное.\n2. Найдите вспомогательный глагол. Если его нет, возьмите do/does/did.\n3. Замените подлежащее местоимением.\n4. Поставьте противоположную полярность.\n5. Проверьте исключения: aren't I, shall we, will you.\n\n## Типичные ошибки\n\nУченики говорят You are tired, no? или You are tired, is it?, ставят утвердительный хвостик после утверждения и путают ответы Yes/No при отрицательном вопросе.",
+    "tables": [
+      {
+        "title": "Построение хвостика",
+        "headers": [
+          "Основное предложение",
+          "Хвостик",
+          "Готовый пример"
+        ],
+        "rows": [
+          [
+            "be в Present",
+            "aren't / isn't / aren't",
+            "She is a doctor, isn't she?"
+          ],
+          [
+            "Present Simple",
+            "don't / doesn't",
+            "You work here, don't you?"
+          ],
+          [
+            "Past Simple",
+            "didn't",
+            "They arrived late, didn't they?"
+          ],
+          [
+            "Present Perfect",
+            "haven't / hasn't",
+            "He has left, hasn't he?"
+          ],
+          [
+            "will",
+            "won't",
+            "You will help, won't you?"
+          ],
+          [
+            "can",
+            "can't",
+            "She can drive, can't she?"
+          ]
+        ]
+      },
+      {
+        "title": "Особые случаи",
+        "headers": [
+          "Случай",
+          "Пример",
+          "Хвостик"
+        ],
+        "rows": [
+          [
+            "Let's",
+            "Let's start",
+            "shall we?"
+          ],
+          [
+            "I am",
+            "I am late",
+            "aren't I?"
+          ],
+          [
+            "Императив",
+            "Close the door",
+            "will you?"
+          ],
+          [
+            "Отрицательные слова",
+            "She never calls",
+            "does she?"
+          ],
+          [
+            "Nothing",
+            "Nothing happened",
+            "did it?"
+          ]
+        ]
+      }
+    ],
+    "commonMistakes": [
+      {
+        "wrong": "You are tired, no?",
+        "correct": "You are tired, aren't you?",
+        "ru": "Хвостик строится по правилу полярности, а не через no."
+      },
+      {
+        "wrong": "She likes coffee, isn't she?",
+        "correct": "She likes coffee, doesn't she?",
+        "ru": "В Present Simple без вспомогательного глагола используется does."
+      },
+      {
+        "wrong": "He never calls, doesn't he?",
+        "correct": "He never calls, does he?",
+        "ru": "never делает предложение отрицательным, поэтому хвостик утвердительный."
+      },
+      {
+        "wrong": "I am right, am not I?",
+        "correct": "I am right, aren't I?",
+        "ru": "Устойчивая форма хвостика для I am — aren't I."
+      },
+      {
+        "wrong": "Let's go, don't we?",
+        "correct": "Let's go, shall we?",
+        "ru": "После let's используется хвостик shall we."
+      }
+    ],
+    "examples": [
+      {
+        "en": "You have been to Lisbon before, haven't you?",
+        "ru": "Ты ведь уже был в Лиссабоне, правда?",
+        "note": "Present Perfect, хвостик haven't."
+      },
+      {
+        "en": "She does not eat meat, does she?",
+        "ru": "Она ведь не ест мясо, верно?",
+        "note": "Отрицание в основной части, утвердительный хвостик."
+      },
+      {
+        "en": "It is a beautiful evening, isn't it?",
+        "ru": "Прекрасный вечер, не так ли?",
+        "note": "Классический small talk с падающей интонацией."
+      },
+      {
+        "en": "Nobody told you about the change, did they?",
+        "ru": "Тебе ведь никто не сказал об изменении, правда?",
+        "note": "nobody считается отрицанием, хвостик утвердительный."
+      },
+      {
+        "en": "Let's meet at six, shall we?",
+        "ru": "Давай встретимся в шесть, хорошо?",
+        "note": "let's + shall we."
+      },
+      {
+        "en": "You did not forget the keys, did you?",
+        "ru": "Ты ведь не забыл ключи, а?",
+        "note": "Вопрос с оттенком надежды; ответ строится по факту."
+      }
+    ]
+  },
+  {
+    "slug": "linking-words",
+    "title": "Linking Words",
+    "titleRu": "Слова-связки",
+    "level": "B1",
+    "order": 17,
+    "summary": "Причина, следствие, контраст, цель и последовательность: however, although, despite, so that, therefore и их место в предложении.",
+    "theoryMd": "## Зачем нужны связки\n\nБез связок речь рассыпается на короткие фразы. Связки показывают логику: причина, следствие, противопоставление, уступка, цель, последовательность. На уровне B1 важно не только знать слова, но и правильно строить с ними предложения.\n\n## Причина\n\nBecause, since, as — перед придаточным: We stayed at home because it was raining. Since и as звучат менее прямолинейно и чаще стоят в начале: As it was late, we took a taxi. Because of + существительное: We stayed at home because of the rain. Нельзя because of + придаточное.\n\n## Следствие\n\nSo, therefore, as a result, consequently. So — разговорное и соединяет части внутри предложения: It was late, so we left. Therefore, as a result и consequently — формальные и обычно начинают новое предложение: The flight was delayed. As a result, we missed the connection.\n\n## Контраст\n\nBut — внутри предложения. However — в начале предложения или после точки с запятой и всегда с запятой: The hotel was cheap. However, the service was excellent. Although, though, even though вводят уступку: Although it was raining, we went for a walk. Despite и in spite of требуют существительного или -ing: Despite the rain, we went out. Despite being tired, she finished the report.\n\nКлючевая ошибка: although + придаточное, despite + существительное. Смешивать нельзя.\n\n## Цель\n\nSo that + придаточное с модальным глаголом: I left early so that I would not miss the train. To + инфинитив — более простой вариант: I left early to catch the train. In order to — формальнее.\n\n## Последовательность и добавление\n\nFirst, then, after that, finally — для рассказов и инструкций. Moreover, furthermore, in addition — формальное добавление. Also чаще стоит в середине: She also speaks German.\n\n## Условие и пример\n\nUnless, in case, provided that. For example, for instance, such as. In case означает «на случай»: Take an umbrella in case it rains. Это не то же самое, что if.\n\n## Пунктуация\n\nСоюзы but, so, because, although соединяют части внутри одного предложения и обычно не требуют запятой перед собой, если части короткие. Наречия however, therefore, as a result, moreover стоят отдельно и выделяются запятой. Это различие влияет на оценку письменной работы.\n\nПолезно помнить, что в одном предложении обычно достаточно одной связки. Нагромождение however, moreover и therefore подряд делает текст тяжёлым: экзаменаторы считают это признаком механического заучивания, а не свободной речи.\n\n## Алгоритм\n\n1. Определите логическую связь: причина, следствие, контраст, цель.\n2. Решите, что идёт дальше: придаточное или существительное.\n3. Выберите союз или наречие.\n4. Проверьте пунктуацию: наречие-связка требует запятой.\n5. Проверьте регистр: however для формального текста, but для разговорного.\n\n## Типичные ошибки\n\nУченики пишут despite of, although the rain, because of + придаточное и ставят however без запятой. Ещё одна ошибка — so that без модального глагола в значении цели.",
+    "tables": [
+      {
+        "title": "Функции связок",
+        "headers": [
+          "Функция",
+          "Связки",
+          "Пример"
+        ],
+        "rows": [
+          [
+            "Причина",
+            "because, since, as, because of",
+            "We cancelled because of the storm."
+          ],
+          [
+            "Следствие",
+            "so, therefore, as a result",
+            "It rained, so we stayed in."
+          ],
+          [
+            "Контраст",
+            "but, however, although, despite",
+            "Although it rained, we went out."
+          ],
+          [
+            "Цель",
+            "to, in order to, so that",
+            "She spoke slowly so that everyone could understand."
+          ],
+          [
+            "Добавление",
+            "also, moreover, in addition",
+            "Moreover, the price includes breakfast."
+          ]
+        ]
+      },
+      {
+        "title": "although и despite",
+        "headers": [
+          "Связка",
+          "Что после неё",
+          "Пример"
+        ],
+        "rows": [
+          [
+            "although / though / even though",
+            "Придаточное предложение",
+            "Although he was tired, he kept working."
+          ],
+          [
+            "despite / in spite of",
+            "Существительное или -ing",
+            "Despite being tired, he kept working."
+          ]
+        ]
+      }
+    ],
+    "commonMistakes": [
+      {
+        "wrong": "Despite of the rain, we went out.",
+        "correct": "Despite the rain, we went out.",
+        "ru": "despite употребляется без of; in spite of — с of."
+      },
+      {
+        "wrong": "Although the bad weather, we enjoyed the trip.",
+        "correct": "Although the weather was bad, we enjoyed the trip.",
+        "ru": "После although нужно придаточное с подлежащим и глаголом."
+      },
+      {
+        "wrong": "We stayed at home because of it was raining.",
+        "correct": "We stayed at home because it was raining.",
+        "ru": "because of требует существительного, перед придаточным используется because."
+      },
+      {
+        "wrong": "The service was slow however the food was good.",
+        "correct": "The service was slow. However, the food was good.",
+        "ru": "however — наречие, оно выделяется запятой и не соединяет части так, как but."
+      },
+      {
+        "wrong": "I left early so that catch the train.",
+        "correct": "I left early so that I could catch the train.",
+        "ru": "После so that нужно полноценное придаточное с подлежащим и модальным глаголом."
+      }
+    ],
+    "examples": [
+      {
+        "en": "Although the tickets were expensive, the concert was worth every euro.",
+        "ru": "Хотя билеты были дорогими, концерт стоил каждого евро.",
+        "note": "although + придаточное в начале предложения, запятая перед главной частью."
+      },
+      {
+        "en": "Despite the heavy traffic, we arrived on time.",
+        "ru": "Несмотря на плотное движение, мы приехали вовремя.",
+        "note": "despite + существительное."
+      },
+      {
+        "en": "The company reduced its costs. As a result, profits grew by ten percent.",
+        "ru": "Компания сократила расходы. В результате прибыль выросла на десять процентов.",
+        "note": "as a result — формальная связка следствия в начале предложения."
+      },
+      {
+        "en": "She set two alarms so that she would not oversleep.",
+        "ru": "Она поставила два будильника, чтобы не проспать.",
+        "note": "so that + придаточное с would."
+      },
+      {
+        "en": "He is a good manager. Moreover, he is respected by the whole team.",
+        "ru": "Он хороший руководитель. Более того, его уважает вся команда.",
+        "note": "Moreover добавляет аргумент и выделяется запятой."
+      },
+      {
+        "en": "Take a power bank in case your phone dies during the trip.",
+        "ru": "Возьми пауэрбанк на случай, если телефон разрядится в поездке.",
+        "note": "in case — «на случай», а не «если»."
+      }
+    ]
+  },
+  {
+    "slug": "complex-sentences",
+    "title": "Complex Sentences",
+    "titleRu": "Сложные предложения",
+    "level": "B1",
+    "order": 18,
+    "summary": "Как соединять идеи в длинные предложения: сложносочинённые и сложноподчинённые структуры, придаточные разных типов и порядок частей.",
+    "theoryMd": "## Три типа предложений\n\nПростое предложение содержит одну грамматическую основу: I called my sister. Сложносочинённое соединяет равноправные части союзами and, but, or, so, yet: I called my sister, but she did not answer. Сложноподчинённое включает главную часть и придаточную со словами because, when, although, which: I called my sister because I needed help.\n\n## Сложносочинённые конструкции\n\nСоюзы and, but, or, so, yet, for соединяют независимые части. Перед союзом ставится запятая, если части достаточно длинные: The train was late, so we missed the beginning of the film. Союз so показывает следствие, but и yet — контраст, or — альтернативу.\n\nПунктуация важна: запятая перед but и so встречается чаще, перед and — реже, если части короткие.\n\n## Придаточные времени и условия\n\nWhen, while, before, after, as soon as, until, if, unless. В таких придаточных не используется will, даже если речь о будущем: When you arrive, call me (не when you will arrive). If it rains, we will stay at home.\n\nПридаточное может стоять в начале или в конце. Если придаточное впереди, после него ставится запятая: As soon as we got home, it started to rain.\n\n## Придаточные причины и уступки\n\nBecause, since, as — причина. Although, though, even though — уступка. Despite и in spite of — после них только существительное или -ing. While может означать и время, и контраст: While I understand your point, I disagree.\n\n## Относительные придаточные\n\nWho, which, that, whose, where определяют существительное и встраиваются в главную часть: The book that you recommended was excellent. Неопределяющие придаточные отделяются запятыми: My neighbour, who works at the hospital, offered to help.\n\n## Придаточные-дополнения\n\nThat, if, whether и вопросительные слова вводят придаточные, которые играют роль дополнения: I know that he is right. I wonder whether she will come. I do not know what he wants. В таких придаточных прямой порядок слов, без инверсии.\n\n## Инфинитив и герундий вместо придаточных\n\nИногда сложное предложение можно сократить: I was surprised when I heard the news → I was surprised to hear the news. После предлогов употребляется -ing: After finishing the report, she went home вместо After she had finished the report.\n\n## Как строить длинное предложение\n\nСначала определите главную мысль. Затем добавьте одну-две придаточные части. Не пытайтесь втиснуть в одно предложение три и четыре идеи: лучше разбить на два предложения. Для письма B1 достаточно главной части и одной-двух придаточных с ясной связкой.\n\n## Алгоритм\n\n1. Выделите главную мысль.\n2. Решите, равноправны части или одна зависит от другой.\n3. Подберите союз по смыслу: время, причина, уступка, условие.\n4. Поставьте запятую, если придаточное стоит перед главной частью.\n5. Проверьте порядок слов в придаточном: без will и без инверсии.\n\n## Типичные ошибки\n\nУченики ставят will после when и if, забывают запятую перед придаточным в начале предложения, используют двойные союзы (although и but одновременно) и сохраняют инверсию в косвенных вопросах.",
+    "tables": [
+      {
+        "title": "Типы придаточных",
+        "headers": [
+          "Тип",
+          "Союзы",
+          "Пример"
+        ],
+        "rows": [
+          [
+            "Время",
+            "when, while, before, after, as soon as, until",
+            "Call me when you arrive."
+          ],
+          [
+            "Условие",
+            "if, unless, in case",
+            "If it rains, we will stay in."
+          ],
+          [
+            "Причина",
+            "because, since, as",
+            "We left because it was late."
+          ],
+          [
+            "Уступка",
+            "although, though, even though",
+            "Although she was tired, she kept working."
+          ],
+          [
+            "Цель",
+            "so that, in order to",
+            "He whispered so that nobody would hear."
+          ]
+        ]
+      },
+      {
+        "title": "Сочинение и подчинение",
+        "headers": [
+          "Тип",
+          "Структура",
+          "Пример"
+        ],
+        "rows": [
+          [
+            "Сложносочинённое",
+            "Независимая часть + союз + независимая часть",
+            "I wanted to go, but I had no time."
+          ],
+          [
+            "Сложноподчинённое",
+            "Главная часть + придаточная",
+            "I stayed at home because I felt ill."
+          ],
+          [
+            "С придаточным-дополнением",
+            "Глагол + that / if / what + придаточное",
+            "I think that he is right."
+          ]
+        ]
+      }
+    ],
+    "commonMistakes": [
+      {
+        "wrong": "When you will come home, call me.",
+        "correct": "When you come home, call me.",
+        "ru": "В придаточных времени и условия будущее передаётся Present Simple, без will."
+      },
+      {
+        "wrong": "Although it was raining, but we went out.",
+        "correct": "Although it was raining, we went out.",
+        "ru": "Нельзя использовать although и but в одном предложении."
+      },
+      {
+        "wrong": "I do not know where does he live.",
+        "correct": "I do not know where he lives.",
+        "ru": "В придаточном-дополнении прямой порядок слов, без инверсии."
+      },
+      {
+        "wrong": "If you will finish early, we can go for a walk.",
+        "correct": "If you finish early, we can go for a walk.",
+        "ru": "После if не ставится will, даже когда речь о будущем."
+      },
+      {
+        "wrong": "Because I was tired, so I went to bed.",
+        "correct": "Because I was tired, I went to bed.",
+        "ru": "because и so не употребляются в одном предложении одновременно."
+      }
+    ],
+    "examples": [
+      {
+        "en": "As soon as the meeting finished, we went for lunch.",
+        "ru": "Как только встреча закончилась, мы пошли на обед.",
+        "note": "Придаточное времени в начале, запятая перед главной частью."
+      },
+      {
+        "en": "She kept working although she had a terrible headache.",
+        "ru": "Она продолжала работать, хотя у неё ужасно болела голова.",
+        "note": "although в середине предложения без запятой."
+      },
+      {
+        "en": "I wonder whether they have received our application.",
+        "ru": "Интересно, получили ли они наше заявление.",
+        "note": "whether вводит придаточное-дополнение, порядок слов прямой."
+      },
+      {
+        "en": "The café, which opened last month, is already very popular.",
+        "ru": "Кафе, открывшееся в прошлом месяце, уже очень популярно.",
+        "note": "Неопределяющее относительное придаточное с запятыми."
+      },
+      {
+        "en": "If you finish the report today, we can send it tomorrow morning.",
+        "ru": "Если ты закончишь отчёт сегодня, мы сможем отправить его завтра утром.",
+        "note": "Условное придаточное в Present Simple, главная часть с can."
+      },
+      {
+        "en": "He spoke slowly so that everyone in the room could understand him.",
+        "ru": "Он говорил медленно, чтобы все в комнате могли его понять.",
+        "note": "so that + придаточное с модальным глаголом."
+      }
+    ]
+  },
+  {
+    "slug": "wish-if-only",
+    "title": "Wish / If Only",
+    "titleRu": "Сожаление и желание",
+    "level": "B1",
+    "order": 19,
+    "summary": "Желания и сожаления: wish + Past Simple о настоящем, wish + Past Perfect о прошлом, wish + would о раздражающих привычках.",
+    "theoryMd": "## Три конструкции, три времени\n\nWish и if only выражают сожаление или желание, что что-то было иначе. Форма глагола после wish показывает, к какому времени относится желание: Past Simple — о настоящем, Past Perfect — о прошлом, would — о будущем или чужом поведении.\n\n## Желание о настоящем: wish + Past Simple\n\nI wish I had more free time. — Жаль, что у меня мало свободного времени. I wish I spoke French. — Жаль, что я не говорю по-французски. Форма Past Simple здесь не означает прошлое: она показывает нереальность, как во втором условном.\n\nС глаголом be используется were для всех лиц: I wish I were taller. В разговорной речи возможно was, но were предпочтительнее.\n\n## Сожаление о прошлом: wish + Past Perfect\n\nI wish I had studied harder at school. — Жаль, что я не учился усерднее в школе. She wishes she had not said that. — Она сожалеет, что сказала это. Здесь речь о том, что уже нельзя изменить.\n\n## Раздражение и просьба: wish + would\n\nI wish you would stop interrupting me. — Хотел бы я, чтобы ты перестал перебивать. Конструкция выражает раздражение по поводу чужого поведения или просьбу изменить его. Она не используется о самом себе: нельзя I wish I would work harder.\n\n## If only\n\nIf only звучит эмоциональнее, чем wish, но грамматика та же: If only I had more time! If only we had left earlier! Восклицательный знак и интонация подчёркивают силу чувства.\n\n## Wish и hope\n\nHope выражает реальную надежду и сочетается с Present или Future: I hope you feel better. I hope she will come. Wish — нереальное желание: I wish you felt better (но тебе не лучше). Это различие — одна из самых частых ошибок на B1.\n\n## Устойчивые выражения\n\nI wish you good luck — пожелание удачи, здесь wish употреблён в другом значении и без сдвига формы. Wish somebody something: We wish you a merry Christmas. Это не сожаление, а доброе пожелание.\n\nОбратите внимание на разницу интонации: с wish мы часто вздыхаем о невозможном, а с hope спокойно ждём хорошего. Поэтому фраза I wish you a nice day звучит как формальное пожелание, а I hope you have a nice day — как искренняя надежда.\n\n## Алгоритм\n\n1. Желание относится к настоящему? Past Simple после wish.\n2. К прошлому? Past Perfect после wish.\n3. К чужому поведению или будущему? would после wish.\n4. Это реальная надежда? Тогда hope, а не wish.\n5. Проверьте, что после wish нет will и нет инфинитива с to.\n\n## Типичные ошибки\n\nУченики говорят I wish I have more time, ставят will после wish, используют would о себе и путают wish с hope. Ещё одна ошибка — забыть were в конструкции I wish I were.",
+    "tables": [
+      {
+        "title": "Три конструкции с wish",
+        "headers": [
+          "Конструкция",
+          "О чём",
+          "Пример"
+        ],
+        "rows": [
+          [
+            "wish + Past Simple",
+            "Настоящее, нереальное",
+            "I wish I knew the answer."
+          ],
+          [
+            "wish + Past Perfect",
+            "Прошлое, сожаление",
+            "I wish I had known the answer."
+          ],
+          [
+            "wish + would",
+            "Чужое поведение, будущее",
+            "I wish he would answer my calls."
+          ]
+        ]
+      },
+      {
+        "title": "wish и hope",
+        "headers": [
+          "Глагол",
+          "Реальность",
+          "Пример"
+        ],
+        "rows": [
+          [
+            "wish",
+            "Нереально или маловероятно",
+            "I wish I could fly."
+          ],
+          [
+            "hope",
+            "Реально и возможно",
+            "I hope you can come to the party."
+          ]
+        ]
+      }
+    ],
+    "commonMistakes": [
+      {
+        "wrong": "I wish I have more free time.",
+        "correct": "I wish I had more free time.",
+        "ru": "О нереальном настоящем после wish говорим через Past Simple."
+      },
+      {
+        "wrong": "I wish I will pass the exam.",
+        "correct": "I wish I would pass the exam.",
+        "ru": "После wish не используется will; для будущего нужен would."
+      },
+      {
+        "wrong": "I wish I would speak Spanish.",
+        "correct": "I wish I spoke Spanish.",
+        "ru": "wish + would не употребляется о самом себе."
+      },
+      {
+        "wrong": "I hope I had more money.",
+        "correct": "I wish I had more money.",
+        "ru": "hope — о реальном будущем, для нереального желания нужно wish."
+      },
+      {
+        "wrong": "I wish I was not so shy when I was a child.",
+        "correct": "I wish I had not been so shy when I was a child.",
+        "ru": "Сожаление о прошлом требует Past Perfect после wish."
+      }
+    ],
+    "examples": [
+      {
+        "en": "I wish I had more time to read, but work takes all my energy.",
+        "ru": "Жаль, что у меня мало времени на чтение, но работа забирает все силы.",
+        "note": "Нереальное настоящее: wish + Past Simple."
+      },
+      {
+        "en": "She wishes she had accepted that job offer in Berlin.",
+        "ru": "Она сожалеет, что не приняла то предложение о работе в Берлине.",
+        "note": "Сожаление о прошлом: wish + Past Perfect."
+      },
+      {
+        "en": "I wish you would turn the music down a little.",
+        "ru": "Хотел бы я, чтобы ты сделал музыку чуть тише.",
+        "note": "Раздражение и просьба: wish + would."
+      },
+      {
+        "en": "If only I were a bit taller, I could reach the top shelf.",
+        "ru": "Если бы я был чуть выше, я бы достал до верхней полки.",
+        "note": "If only + were: эмоциональнее, чем wish."
+      },
+      {
+        "en": "If only we had checked the address before leaving.",
+        "ru": "Если бы мы проверили адрес перед выходом.",
+        "note": "Сожаление о прошлом с If only и Past Perfect."
+      },
+      {
+        "en": "I hope the weather improves by the weekend.",
+        "ru": "Надеюсь, к выходным погода улучшится.",
+        "note": "hope о реальной возможности, а не wish."
+      }
+    ]
+  },
+  {
+    "slug": "causative",
+    "title": "Causative Have / Get",
+    "titleRu": "Каузативная конструкция have/get something done",
+    "level": "B1",
+    "order": 20,
+    "summary": "Когда действие выполняет кто-то другой: have/get + объект + третья форма глагола, с временами, вопросами и разговорным get.",
+    "theoryMd": "## Идея конструкции\n\nКаузативная конструкция показывает, что действие совершает не подлежащее, а кто-то другой по его просьбе, заказу или за деньги. Схема: **have + объект + V3**. I had my hair cut yesterday. — Меня вчера подстригли. Подлежащее I не стригло волосы само: это сделал парикмахер.\n\n## Форма и времена\n\nHave меняется по временам, а смысловой глагол всегда остаётся в третьей форме: I have my car serviced every year. I had my car serviced last week. I will have my car serviced soon. I am having my flat painted at the moment. I have had my computer repaired twice this year.\n\nВопрос: Did you have your hair cut? Вопрос о времени: When did you have your car serviced?\n\n## Get-passive в каузативе\n\nВ разговорной речи have часто заменяется на get: I got my hair cut. She got her nails done. Get звучит неформальнее и эмоциональнее, have — нейтральнее и формальнее. Смысл тот же.\n\n## Зачем нужна конструкция\n\nПервое: услуги и заказы. I had the kitchen redecorated. Второе: неприятности, которые случились с человеком. He had his wallet stolen on the bus. — У него украли кошелёк в автобусе. Здесь нет просьбы, но конструкция та же: действие произошло с подлежащим.\n\n## Have something done и have somebody do\n\nДве разные конструкции: I had the plumber fix the tap (я попросил сантехника починить кран, активная форма с инфинитивом без to) и I had the tap fixed (кран починили, пассивная форма). Первая упоминает исполнителя, вторая — нет.\n\n## Отрицание и модальные глаголы\n\nОтрицание через don't/didn't/won't + have + объект + V3: I did not have my hair cut. С модальными: You should have your eyes tested. I must get my passport renewed.\n\n## Трудности для русскоязычных\n\nПо-русски мы часто говорим «я покрасил стену», даже если красил мастер. По-английски I painted the wall означает, что я делал это сам. Если работу выполнил кто-то другой, нужна каузативная конструкция: I had the wall painted. Это различие важно в бытовых разговорах и на работе.\n\n## Маркеры контекста\n\nКонструкция естественна со словами service, repair, paint, cut, clean, check, deliver, install, renew: have the car repaired, get the windows cleaned, have the documents translated.\n\n## Алгоритм\n\n1. Действие выполняет кто-то другой? Если да, каузатив вероятен.\n2. Есть ли объект, над которым совершается действие? Он ставится между have и V3.\n3. Поставьте have в нужное время.\n4. Добавьте третью форму смыслового глагола.\n5. Выберите have для формального стиля и get для разговорного.\n6. Проверьте, не имеете ли вы в виду, что делали это сами: тогда нужен обычный актив.\n\n## Типичные ошибки\n\nУченики пишут have my hair cutted, ставят инфинитив вместо V3, забывают объект и путают каузатив с активом, когда исполнитель указан.",
+    "tables": [
+      {
+        "title": "Каузатив по временам",
+        "headers": [
+          "Время",
+          "Формула",
+          "Пример"
+        ],
+        "rows": [
+          [
+            "Present Simple",
+            "have / has + объект + V3",
+            "She has her nails done every month."
+          ],
+          [
+            "Past Simple",
+            "had + объект + V3",
+            "We had the roof repaired last summer."
+          ],
+          [
+            "Present Continuous",
+            "am / is / are having + объект + V3",
+            "He is having his suit cleaned."
+          ],
+          [
+            "Present Perfect",
+            "have / has had + объект + V3",
+            "I have had my eyes tested."
+          ],
+          [
+            "Future",
+            "will have + объект + V3",
+            "They will have the house painted."
+          ],
+          [
+            "Modal",
+            "modal + have + объект + V3",
+            "You should have your brakes checked."
+          ]
+        ]
+      },
+      {
+        "title": "have something done и have somebody do",
+        "headers": [
+          "Конструкция",
+          "Смысл",
+          "Пример"
+        ],
+        "rows": [
+          [
+            "have + объект + V3",
+            "Действие выполнено для нас, исполнитель не назван",
+            "I had the tap fixed."
+          ],
+          [
+            "have + человек + инфинитив",
+            "Мы поручили конкретному человеку",
+            "I had the plumber fix the tap."
+          ],
+          [
+            "get + объект + V3",
+            "Разговорный вариант",
+            "I got my bike repaired."
+          ]
+        ]
+      }
+    ],
+    "commonMistakes": [
+      {
+        "wrong": "I had my hair cutted yesterday.",
+        "correct": "I had my hair cut yesterday.",
+        "ru": "cut — неправильный глагол, третья форма совпадает с первой."
+      },
+      {
+        "wrong": "I had repaired my car by a mechanic.",
+        "correct": "I had my car repaired.",
+        "ru": "Объект ставится между have и V3: have + объект + V3."
+      },
+      {
+        "wrong": "She have her hair done every Friday.",
+        "correct": "She has her hair done every Friday.",
+        "ru": "Have согласуется с подлежащим: she has."
+      },
+      {
+        "wrong": "I had my phone to repair.",
+        "correct": "I had my phone repaired.",
+        "ru": "В каузативе используется третья форма глагола, а не инфинитив с to."
+      },
+      {
+        "wrong": "I painted my flat last week, so it looks fresh now.",
+        "correct": "I had my flat painted last week, so it looks fresh now.",
+        "ru": "Если красил мастер, нужен каузатив; иначе получится, что вы делали это сами."
+      }
+    ],
+    "examples": [
+      {
+        "en": "I have my car serviced twice a year to keep it reliable.",
+        "ru": "Я обслуживаю машину дважды в год, чтобы она была надёжной.",
+        "note": "Регулярная услуга: have + объект + V3 в Present Simple."
+      },
+      {
+        "en": "We had the whole flat repainted before we moved in.",
+        "ru": "Перед переездом мы покрасили всю квартиру (не сами).",
+        "note": "Past Simple каузатива."
+      },
+      {
+        "en": "He had his wallet stolen on the bus yesterday.",
+        "ru": "Вчера в автобусе у него украли кошелёк.",
+        "note": "Неприятное событие без просьбы — та же конструкция."
+      },
+      {
+        "en": "You should have your eyes tested if you cannot read the board.",
+        "ru": "Тебе стоит проверить зрение, если не видишь доску.",
+        "note": "Модальный глагол + have + объект + V3."
+      },
+      {
+        "en": "I am getting my suit cleaned for the wedding.",
+        "ru": "Я отдаю костюм в чистку к свадьбе.",
+        "note": "Разговорный get в Present Continuous."
+      },
+      {
+        "en": "She had the plumber fix the leak in the bathroom.",
+        "ru": "Она вызвала сантехника, чтобы он починил протечку в ванной.",
+        "note": "Другой шаблон: have + человек + инфинитив без to."
+      }
+    ]
+  }
+]

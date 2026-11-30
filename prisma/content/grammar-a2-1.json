@@ -1,0 +1,736 @@
+[
+  {
+    "slug": "past-simple",
+    "title": "Past Simple",
+    "titleRu": "Простое прошедшее время",
+    "level": "A2",
+    "order": 1,
+    "summary": "Говорим о законченных действиях в прошлом: вторая форма глагола, did для вопросов и отрицаний, маркеры yesterday, ago, last week.",
+    "theoryMd": "## Что такое Past Simple\n\nPast Simple — простое прошедшее время. Оно называет действие, которое закончилось в прошлом, и обычно мы знаем или подразумеваем, когда это было. Главное здесь — факт, а не процесс: **I watched a film yesterday.** — Я посмотрел фильм вчера.\n\n## Как образуется\n\nУтверждение: подлежащее + вторая форма глагола (V2). У правильных глаголов это инфинитив + **-ed**: work → worked, play → played, study → studied. Неправильные формы запоминают: go → went, see → saw, have → had, make → made. Глагол **be** особый: I/he/she/it **was**, you/we/they **were**.\n\nОтрицание: **did not (didn't) + V1**. **I didn't watch TV.** — Я не смотрел телевизор. Вопрос: **Did + подлежащее + V1?** **Did you watch TV?** Краткий ответ: **Yes, I did. / No, I didn't.**\n\nКак только появился **did**, смысловой глагол возвращается в первую форму. *Did you went* — ошибка.\n\n## Когда используем\n\n1. Завершённое действие с указанием времени: **We met in 2020.** — Мы познакомились в 2020 году.\n2. Цепочка событий: **He came home, made tea and sat down.** — Он пришёл домой, сделал чай и сел.\n3. Привычка или состояние в прошлом: **I played football when I was ten.** — Я играл в футбол, когда мне было десять.\n4. Короткое действие, прервавшее другое: **When you called, I was cooking.** — Когда ты позвонил, я готовил.\n\n## Маркеры\n\nyesterday, the day before yesterday, last night/week/month/year, two hours ago, in 2010, then, after that, when I was a child.\n\n## Сравнение с русским\n\nВ русском одно прошедшее время, но два вида: «я читал» и «я прочитал». Past Simple покрывает оба, если действие в прошлом: **I read a book yesterday.** — Я читал (прочитал) книгу вчера. Если важно подчеркнуть процесс или фон, нужен Past Continuous. А русское «я уже сделал» с результатом сейчас — это Present Perfect.\n\n## Алгоритм\n\n1. Действие в прошлом и закончилось? Тогда Past Simple.\n2. Утверждение — поставьте V2.\n3. Отрицание и вопрос — **did + V1**.\n4. Проверьте маркер: yesterday, ago, last week.\n\n## Типичные ошибки\n\n- *I did went* → **I went.**\n- *Did you went?* → **Did you go?**\n- *I didn't liked it* → **I didn't like it.**\n- *I have seen him yesterday* → **I saw him yesterday.**\n- *I was go* → **I went.**",
+    "tables": [
+      {
+        "title": "Образование Past Simple",
+        "headers": ["Тип предложения", "Формула", "Пример"],
+        "rows": [
+          ["Утверждение", "S + V2", "She worked late."],
+          ["Отрицание", "S + didn't + V1", "She didn't work late."],
+          ["Вопрос", "Did + S + V1?", "Did she work late?"],
+          ["Краткий ответ", "Yes, S did. / No, S didn't.", "Yes, she did."],
+          ["С глаголом be", "was / were", "They were at home."]
+        ]
+      },
+      {
+        "title": "Маркеры времени в Past Simple",
+        "headers": ["Маркер", "Перевод", "Пример"],
+        "rows": [
+          ["yesterday", "вчера", "I saw him yesterday."],
+          ["two days ago", "два дня назад", "She left two days ago."],
+          ["last week", "на прошлой неделе", "We met last week."],
+          ["in 2019", "в 2019 году", "They moved here in 2019."],
+          ["when I was a child", "когда я был ребёнком", "When I was a child, I liked sweets."]
+        ]
+      }
+    ],
+    "commonMistakes": [
+      {
+        "wrong": "I did went to the cinema.",
+        "correct": "I went to the cinema.",
+        "ru": "В утверждении did не нужен вовсе: смысловой глагол сразу ставится в V2."
+      },
+      {
+        "wrong": "Did you went home?",
+        "correct": "Did you go home?",
+        "ru": "После did смысловой глагол всегда в начальной форме (V1)."
+      },
+      {
+        "wrong": "She didn't liked the film.",
+        "correct": "She didn't like the film.",
+        "ru": "Если уже есть didn't, окончание -ed не добавляется."
+      },
+      {
+        "wrong": "I have seen him yesterday.",
+        "correct": "I saw him yesterday.",
+        "ru": "Слово yesterday требует Past Simple, а не Present Perfect."
+      },
+      {
+        "wrong": "He didn't was at home.",
+        "correct": "He wasn't at home.",
+        "ru": "Глагол be строит отрицание без did: wasn't / weren't."
+      }
+    ],
+    "examples": [
+      {
+        "en": "I visited my grandmother last weekend.",
+        "ru": "Я навещал бабушку в прошлые выходные.",
+        "note": "законченное действие и маркер last weekend"
+      },
+      {
+        "en": "We didn't watch the match because we were tired.",
+        "ru": "Мы не смотрели матч, потому что устали.",
+        "note": "отрицание с didn't + V1"
+      },
+      {
+        "en": "Did you finish your homework?",
+        "ru": "Ты сделал домашнюю работу?",
+        "note": "вопрос с did"
+      },
+      {
+        "en": "She got up, had breakfast and left for work.",
+        "ru": "Она встала, позавтракала и ушла на работу.",
+        "note": "цепочка последовательных событий"
+      },
+      {
+        "en": "When I was a child, I played chess every day.",
+        "ru": "Когда я был ребёнком, я играл в шахматы каждый день.",
+        "note": "привычка в прошлом"
+      },
+      {
+        "en": "He bought a new phone two days ago.",
+        "ru": "Он купил новый телефон два дня назад.",
+        "note": "ago указывает на точку в прошлом"
+      },
+      {
+        "en": "Was she at the party? — No, she wasn't.",
+        "ru": "Она была на вечеринке? — Нет, не была.",
+        "note": "be в Past Simple: was / were"
+      }
+    ]
+  },
+  {
+    "slug": "regular-irregular-verbs",
+    "title": "Regular and Irregular Verbs",
+    "titleRu": "Правильные и неправильные глаголы",
+    "level": "A2",
+    "order": 2,
+    "summary": "Учимся образовывать вторую и третью формы: правила -ed, три способа произношения окончания и группы неправильных глаголов.",
+    "theoryMd": "## Две группы глаголов\n\nПравильные глаголы (regular) образуют вторую и третью формы окончанием **-ed**. Неправильные (irregular) меняют форму по-своему, и их приходится запоминать. Форма V2 нужна в Past Simple, форма V3 — в Present Perfect. У правильных глаголов V2 и V3 совпадают (work → worked → worked), у неправильных они часто разные (write → wrote → written).\n\n## Правильные глаголы: написание\n\n- Обычный случай: work → worked, open → opened.\n- Глагол на **-e**: live → lived, like → liked, dance → danced.\n- Согласная + **y**: y меняется на i — study → studied, carry → carried.\n- Гласная + **y**: окончание не меняется — play → played, stay → stayed.\n- Удвоение конечной согласной в коротком ударном слоге: stop → stopped, plan → planned, travel → travelled.\n\n## Произношение -ed\n\nОкончание читается по-разному, и это важно для речи:\n\n- **/ɪd/** после t и d: wanted, needed, decided.\n- **/t/** после глухих: worked, stopped, watched, washed.\n- **/d/** после звонких и гласных: played, lived, opened, loved.\n\n## Неправильные глаголы: группы\n\nИх не обязательно учить как хаос, у них есть модели:\n\n- Все три формы одинаковы: put — put — put, cut — cut — cut, cost — cost — cost.\n- V2 и V3 совпадают: buy — bought — bought, bring — brought — brought, teach — taught — taught, think — thought — thought, catch — caught — caught.\n- V1 и V3 совпадают: come — came — come, become — became — become, run — ran — run.\n- Три разные формы: go — went — gone, see — saw — seen, write — wrote — written, take — took — taken, speak — spoke — spoken, drink — drank — drunk, eat — ate — eaten, give — gave — given.\n- Особые: be — was/were — been, have — had — had, do — did — done.\n\n## Сравнение с русским\n\nВ русском тоже есть неправильные глаголы, но их немного. В английском список длиннее, зато самые частые глаголы короткие и встречаются постоянно, поэтому таблица запоминается быстро. Начинайте с двадцати самых нужных: go, get, take, make, see, come, have, do, say, know, think, give, find, tell, feel, leave, put, keep, eat, drink.\n\n## Алгоритм\n\n1. Глагол правильный или неправильный? Если сомневаетесь — проверьте по таблице.\n2. Правильный — примените правило написания и добавьте **-ed**.\n3. Неправильный — возьмите готовую форму V2.\n4. Проверьте, не нужна ли V3: в Present Perfect после have/has.\n\n## Типичные ошибки\n\n- *I goed* → **I went.**\n- *She studyed* → **She studied.**\n- *He stoped* → **He stopped.**\n- *I have went* → **I have gone.**\n- *Did you bought?* → **Did you buy?**",
+    "tables": [
+      {
+        "title": "Правила добавления -ed",
+        "headers": ["Правило", "Пример", "Ошибка"],
+        "rows": [
+          ["обычно + ed", "work → worked", "*workd"],
+          ["после -e только + d", "live → lived", "*liveed"],
+          ["согласная + y → ied", "study → studied", "*studyed"],
+          ["гласная + y → +ed", "play → played", "*plaied"],
+          ["CVC: удвоить согласную", "stop → stopped", "*stoped"]
+        ]
+      },
+      {
+        "title": "Произношение окончания -ed",
+        "headers": ["Звук", "Когда", "Примеры"],
+        "rows": [
+          ["/ɪd/", "после t, d", "wanted, needed, started"],
+          ["/t/", "после глухих (p, k, s, sh, ch, f)", "worked, stopped, watched"],
+          ["/d/", "после звонких и гласных", "played, lived, called"]
+        ]
+      },
+      {
+        "title": "20 частых неправильных глаголов",
+        "headers": ["V1", "V2", "V3", "Перевод"],
+        "rows": [
+          ["go", "went", "gone", "идти"],
+          ["get", "got", "got", "получать"],
+          ["take", "took", "taken", "брать"],
+          ["make", "made", "made", "делать"],
+          ["see", "saw", "seen", "видеть"],
+          ["come", "came", "come", "приходить"],
+          ["have", "had", "had", "иметь"],
+          ["do", "did", "done", "делать"],
+          ["say", "said", "said", "говорить"],
+          ["know", "knew", "known", "знать"],
+          ["think", "thought", "thought", "думать"],
+          ["give", "gave", "given", "давать"],
+          ["find", "found", "found", "находить"],
+          ["tell", "told", "told", "рассказывать"],
+          ["eat", "ate", "eaten", "есть"],
+          ["drink", "drank", "drunk", "пить"],
+          ["write", "wrote", "written", "писать"],
+          ["speak", "spoke", "spoken", "говорить"],
+          ["buy", "bought", "bought", "покупать"],
+          ["put", "put", "put", "класть"]
+        ]
+      }
+    ],
+    "commonMistakes": [
+      {
+        "wrong": "I goed to the park.",
+        "correct": "I went to the park.",
+        "ru": "go — неправильный глагол, форма V2 — went, окончание -ed не добавляется."
+      },
+      {
+        "wrong": "She studyed all evening.",
+        "correct": "She studied all evening.",
+        "ru": "После согласной y меняется на i: study → studied."
+      },
+      {
+        "wrong": "He stoped the car.",
+        "correct": "He stopped the car.",
+        "ru": "В коротком ударном слоге конечная согласная удваивается."
+      },
+      {
+        "wrong": "I have went there before.",
+        "correct": "I have gone there before.",
+        "ru": "В Present Perfect нужна третья форма, а не вторая."
+      },
+      {
+        "wrong": "Did you bought the tickets?",
+        "correct": "Did you buy the tickets?",
+        "ru": "После did используется начальная форма, даже если глагол неправильный."
+      },
+      {
+        "wrong": "He writed a letter to his friend.",
+        "correct": "He wrote a letter to his friend.",
+        "ru": "Write — неправильный глагол: write — wrote — written, формы writed не существует."
+      }
+    ],
+    "examples": [
+      {
+        "en": "We played tennis for two hours.",
+        "ru": "Мы играли в теннис два часа.",
+        "note": "правильный глагол: play + ed"
+      },
+      {
+        "en": "She studied French at university.",
+        "ru": "Она изучала французский в университете.",
+        "note": "study → studied: y меняется на i"
+      },
+      {
+        "en": "They stopped at a small café.",
+        "ru": "Они остановились у маленького кафе.",
+        "note": "stop → stopped: удвоение согласной"
+      },
+      {
+        "en": "He bought a present for his mother.",
+        "ru": "Он купил подарок для мамы.",
+        "note": "buy → bought, неправильный глагол"
+      },
+      {
+        "en": "I have written three emails today.",
+        "ru": "Я написал три письма сегодня.",
+        "note": "write → written: третья форма в Present Perfect"
+      },
+      {
+        "en": "Did you see the new film?",
+        "ru": "Ты видел новый фильм?",
+        "note": "после did — начальная форма see"
+      },
+      {
+        "en": "The lesson started at nine.",
+        "ru": "Урок начался в девять.",
+        "note": "started: окончание читается /ɪd/"
+      }
+    ]
+  },
+  {
+    "slug": "past-continuous",
+    "title": "Past Continuous",
+    "titleRu": "Прошедшее длительное время",
+    "level": "A2",
+    "order": 3,
+    "summary": "Описываем действие, которое шло в определённый момент прошлого: was/were + V-ing, фон и прерванные действия, when и while.",
+    "theoryMd": "## Что это\n\nPast Continuous — прошедшее длительное время. Оно показывает, что действие продолжалось в какой-то момент в прошлом: **At eight o'clock I was doing my homework.** — В восемь часов я делал домашнюю работу. Важен не результат, а процесс.\n\n## Образование\n\n**was/were + V-ing.** I/he/she/it **was**; you/we/they **were**. Отрицание: **wasn't / weren't + V-ing**. Вопрос: **Was/Were + S + V-ing?** — **Were you sleeping?** — Yes, I was.\n\nПри добавлении -ing: write → writing (убираем -e), sit → sitting (удваиваем согласную), lie → lying, see → seeing, play → playing.\n\n## Когда используем\n\n1. Действие в конкретный момент прошлого: **At ten o'clock yesterday I was sleeping.** — Вчера в десять я спал.\n2. Фон, который прервало короткое действие: **I was walking home when it started to rain.** — Я шёл домой, когда начался дождь.\n3. Два одновременных процесса: **While I was cooking, she was cleaning.** — Пока я готовил, она убирала.\n4. Атмосфера и описание: **The sun was shining, birds were singing.** — Светило солнце, пели птицы.\n5. Повторяющееся раздражающее действие с always: **He was always losing his keys.** — Он вечно терял ключи.\n\n## Маркеры\n\nat five o'clock yesterday, at that moment, while, when, all evening, the whole morning, at this time last week.\n\n## Past Simple или Past Continuous\n\nКороткое законченное действие — Past Simple, длительное — Past Continuous. С **when** обычно идёт короткое действие, с **while** — длинное: **When she called, I was having a shower.** — Когда она позвонила, я принимал душ. **While I was waiting, I read a magazine.**\n\n## Стативные глаголы\n\nГлаголы состояния обычно не ставят в Continuous: know, like, want, need, understand, believe, have (владеть). *I was knowing* → **I knew**.\n\n## Сравнение с русским\n\nРусское «читал» может означать и факт, и процесс. Если есть точка отсчёта и подчёркнут процесс, английский выбирает Past Continuous: «Я читал, когда он вошёл» → **I was reading when he came in.**\n\n## Алгоритм\n\n1. Действие длилось в момент прошлого? Да — Past Continuous.\n2. Поставьте was/were + V-ing.\n3. Проверьте, не стативный ли глагол.\n4. Короткое действие-помеху оставьте в Past Simple.\n\n## Типичные ошибки\n\n- *I was went* → **I was going.**\n- *I was knowing him* → **I knew him.**\n- *When you called, I cooked* → **I was cooking.**\n- *While I cooked, he called* → **While I was cooking, he called.**\n- *They was playing* → **They were playing.**",
+    "tables": [
+      {
+        "title": "Образование Past Continuous",
+        "headers": ["Тип", "Формула", "Пример"],
+        "rows": [
+          ["Утверждение", "S + was/were + V-ing", "I was reading."],
+          ["Отрицание", "S + wasn't/weren't + V-ing", "They weren't working."],
+          ["Вопрос", "Was/Were + S + V-ing?", "Was he sleeping?"],
+          ["Краткий ответ", "Yes, S was. / No, S wasn't.", "Yes, he was."]
+        ]
+      },
+      {
+        "title": "Past Simple и Past Continuous вместе",
+        "headers": ["Связка", "Что происходит", "Пример"],
+        "rows": [
+          ["when", "короткое действие прерывает длинное", "I was cooking when he came."],
+          ["while", "два длинных действия параллельно", "She was reading while I was cooking."],
+          ["at that moment", "точка отсчёта для процесса", "At that moment I was waiting."],
+          ["always + -ing", "раздражение, повтор", "He was always complaining."]
+        ]
+      }
+    ],
+    "commonMistakes": [
+      {
+        "wrong": "I was went to the shop.",
+        "correct": "I was going to the shop.",
+        "ru": "После was/were нужна форма -ing, а не вторая форма глагола."
+      },
+      {
+        "wrong": "I was knowing the answer.",
+        "correct": "I knew the answer.",
+        "ru": "Стативные глаголы (know, like, want) обычно не употребляются в Continuous."
+      },
+      {
+        "wrong": "When you called, I cooked dinner.",
+        "correct": "When you called, I was cooking dinner.",
+        "ru": "Действие, которое уже шло в момент звонка, ставится в Past Continuous."
+      },
+      {
+        "wrong": "While I cooked, he called.",
+        "correct": "While I was cooking, he called.",
+        "ru": "После while длительное действие-фон требует Past Continuous."
+      },
+      {
+        "wrong": "They was playing football.",
+        "correct": "They were playing football.",
+        "ru": "С they/we/you используется were, а не was."
+      },
+      {
+        "wrong": "Yesterday I was watching three films.",
+        "correct": "Yesterday I watched three films.",
+        "ru": "Количество завершённых действий передаётся Past Simple."
+      }
+    ],
+    "examples": [
+      {
+        "en": "At seven o'clock I was having breakfast.",
+        "ru": "В семь часов я завтракал.",
+        "note": "процесс в конкретный момент прошлого"
+      },
+      {
+        "en": "I was walking home when it started to rain.",
+        "ru": "Я шёл домой, когда начался дождь.",
+        "note": "фон + короткое действие"
+      },
+      {
+        "en": "While I was cooking, she was cleaning the rooms.",
+        "ru": "Пока я готовил, она убирала комнаты.",
+        "note": "два одновременных процесса с while"
+      },
+      {
+        "en": "They weren't listening to the teacher.",
+        "ru": "Они не слушали учителя.",
+        "note": "отрицание weren't + V-ing"
+      },
+      {
+        "en": "What were you doing at nine yesterday?",
+        "ru": "Что ты делал вчера в девять?",
+        "note": "вопрос с were"
+      },
+      {
+        "en": "He was always leaving his cup on the table.",
+        "ru": "Он вечно оставлял свою чашку на столе.",
+        "note": "always + Past Continuous: раздражение"
+      },
+      {
+        "en": "The sun was shining and people were walking in the park.",
+        "ru": "Светило солнце, и люди гуляли в парке.",
+        "note": "описание атмосферы"
+      }
+    ]
+  },
+  {
+    "slug": "will",
+    "title": "Will",
+    "titleRu": "Будущее с will",
+    "level": "A2",
+    "order": 4,
+    "summary": "Будущее для спонтанных решений, обещаний, предложений и прогнозов: will + V1, won't, вопросы и запрет will после if/when.",
+    "theoryMd": "## Что это\n\n**Will + V1** — самый простой способ говорить о будущем. Он нужен, когда решение принимается в момент речи, когда мы обещаем, предлагаем, предупреждаем или высказываем прогноз: **I'll help you.** — Я помогу тебе. **I think it will rain.** — Думаю, будет дождь.\n\n## Образование\n\n**will + V1** для всех лиц и чисел, форма не меняется: I will, he will, they will. В речи используется сокращение **'ll**: I'll, she'll, we'll. Отрицание — **will not / won't**: **He won't come.** Вопрос — **Will + S + V1?**: **Will you help me?** Краткие ответы: **Yes, I will. / No, I won't.**\n\nПосле will всегда начальная форма без to: *I will to go* — ошибка.\n\n## Когда используем\n\n1. Решение в момент речи: **The phone is ringing. I'll answer it.** — Телефон звонит. Я отвечу.\n2. Обещание, предложение, просьба: **I'll call you tonight.** — Я позвоню тебе вечером. **Will you open the window?** — Откроешь окно?\n3. Прогноз, основанный на мнении: **I think she'll be late.** — Думаю, она опоздает.\n4. Факт о будущем: **He will be thirty next year.** — В следующем году ему будет тридцать.\n5. Предупреждение: **Be careful, you'll fall!** — Осторожно, ты упадёшь!\n\n## Маркеры\n\ntomorrow, next week/month/year, soon, in 2050, I think, probably, I promise, I'm sure.\n\n## Важно: не после if и when\n\nВ придаточных времени и условия будущее заменяется на Present Simple: **When you come, we'll have dinner.** — Когда ты придёшь, мы поужинаем. **If it rains, we'll stay at home.** — Если пойдёт дождь, мы останемся дома. Нельзя сказать *when you will come*.\n\n## will или going to\n\n**Will** — решение сейчас или мнение. **Going to** — план, придуманный заранее, или прогноз по видимым признакам. Сравните: **I'll buy some bread.** (увидел, что хлеба нет) и **I'm going to buy a new car.** (решил давно).\n\n## Сравнение с русским\n\nВ русском будущее чаще всего одна форма: «сделаю». В английском выбор между will, going to и Present Continuous зависит от того, откуда взялось будущее: спонтанное решение, план или договорённость.\n\n## Алгоритм\n\n1. Решение возникло только что? Тогда will.\n2. Это обещание, предложение или просьба? Тоже will.\n3. Прогноз-мнение (I think, probably)? will.\n4. Внутри придаточного с if/when — Present Simple.\n\n## Типичные ошибки\n\n- *I will to go* → **I will go.**\n- *She will likes it* → **She will like it.**\n- *I will can help* → **I will be able to help.**\n- *When I will come* → **When I come.**\n- *He wills come* → **He will come.**",
+    "tables": [
+      {
+        "title": "Образование будущего с will",
+        "headers": ["Тип", "Формула", "Пример"],
+        "rows": [
+          ["Утверждение", "S + will + V1", "They will arrive soon."],
+          ["Сокращение", "S + 'll + V1", "She'll call you."],
+          ["Отрицание", "S + won't + V1", "I won't forget."],
+          ["Вопрос", "Will + S + V1?", "Will you come?"],
+          ["Краткий ответ", "Yes, S will. / No, S won't.", "Yes, I will."]
+        ]
+      },
+      {
+        "title": "Will или going to",
+        "headers": ["Ситуация", "Will", "Going to"],
+        "rows": [
+          ["решение в момент речи", "I'll take a taxi.", "—"],
+          ["план, принятый заранее", "—", "I'm going to take a taxi."],
+          ["прогноз-мнение", "I think it will snow.", "—"],
+          ["прогноз по признакам", "—", "Look! It's going to snow."],
+          ["обещание", "I'll help you.", "—"]
+        ]
+      }
+    ],
+    "commonMistakes": [
+      {
+        "wrong": "I will to call you.",
+        "correct": "I will call you.",
+        "ru": "После will инфинитив без to."
+      },
+      {
+        "wrong": "She will likes the present.",
+        "correct": "She will like the present.",
+        "ru": "Will не требует окончания -s у смыслового глагола."
+      },
+      {
+        "wrong": "I will can swim well.",
+        "correct": "I will be able to swim well.",
+        "ru": "Два модальных глагола рядом невозможны: will + be able to."
+      },
+      {
+        "wrong": "When I will come home, I'll call you.",
+        "correct": "When I come home, I'll call you.",
+        "ru": "В придаточном времени после when будущее не употребляется."
+      },
+      {
+        "wrong": "He wills come tomorrow.",
+        "correct": "He will come tomorrow.",
+        "ru": "Will — модальный глагол, он не изменяется по лицам."
+      },
+      {
+        "wrong": "I will going to the cinema.",
+        "correct": "I will go to the cinema.",
+        "ru": "Нельзя смешивать will и going to в одной конструкции."
+      }
+    ],
+    "examples": [
+      {
+        "en": "I'll answer the phone.",
+        "ru": "Я отвечу на звонок.",
+        "note": "решение в момент речи"
+      },
+      {
+        "en": "I promise I won't be late again.",
+        "ru": "Обещаю, я больше не опоздаю.",
+        "note": "обещание с won't"
+      },
+      {
+        "en": "Will you close the door, please?",
+        "ru": "Закроешь дверь, пожалуйста?",
+        "note": "вежливая просьба"
+      },
+      {
+        "en": "I think our team will win.",
+        "ru": "Думаю, наша команда победит.",
+        "note": "прогноз на основе мнения"
+      },
+      {
+        "en": "When you finish, we'll go for a walk.",
+        "ru": "Когда закончишь, мы пойдём гулять.",
+        "note": "после when — Present Simple"
+      },
+      {
+        "en": "He will be twenty next month.",
+        "ru": "В следующем месяце ему будет двадцать.",
+        "note": "факт о будущем"
+      },
+      {
+        "en": "Don't worry, I'll help you with the bags.",
+        "ru": "Не волнуйся, я помогу тебе с сумками.",
+        "note": "предложение помощи"
+      }
+    ]
+  },
+  {
+    "slug": "going-to",
+    "title": "Going To",
+    "titleRu": "Планы и прогнозы с going to",
+    "level": "A2",
+    "order": 5,
+    "summary": "Говорим о заранее принятых планах и прогнозах по видимым признакам: am/is/are going to + V1, отличие от will.",
+    "theoryMd": "## Что это\n\nКонструкция **going to + V1** нужна для двух вещей: заранее принятого плана и прогноза, основанного на том, что мы видим прямо сейчас. **I'm going to visit my aunt on Sunday.** — Я собираюсь навестить тётю в воскресенье. **Look at those clouds! It's going to rain.** — Посмотри на тучи! Сейчас пойдёт дождь.\n\n## Образование\n\n**am/is/are + going to + V1.** I am ('m) going to; he/she/it is ('s) going to; you/we/they are ('re) going to. Отрицание: **am not / isn't / aren't going to**. Вопрос: **Are you going to...?** — **Yes, I am. / No, I'm not.**\n\nВ быстрой речи Americans говорят **gonna**, но на письме и на экзамене пишите полную форму going to.\n\n## Когда используем\n\n1. План или намерение, принятое до разговора: **We're going to move house next month.** — В следующем месяце мы собираемся переезжать.\n2. Прогноз по видимым признакам: **She's going to have a baby.** — У неё будет ребёнок. **Careful! You're going to fall!**\n3. Решение уже принято, и мы его сообщаем: **I'm not going to argue with him.** — Я не собираюсь с ним спорить.\n4. Вопрос о планах: **What are you going to do this weekend?** — Что ты собираешься делать на выходных?\n\n## Маркеры\n\ntonight, tomorrow, next week, this weekend, next summer, look!, I'm planning to.\n\n## going to или will\n\nСпросите себя, когда появилось решение. Если до разговора — **going to**: **I'm going to study medicine.** Если прямо сейчас — **will**: **I'll have the soup, please.** Если прогноз опирается на мнение (I think, probably) — **will**: **I think he'll pass.** Если на доказательство (вижу, слышу) — **going to**.\n\n## going to или Present Continuous\n\n**Going to** — намерение, план в голове. **Present Continuous** — договорённость с конкретным временем и человеком: **I'm meeting Ann at seven.** Разница тонкая; на уровне A2 достаточно правила: план — going to, встреча по договорённости — Continuous.\n\n## Сравнение с русским\n\nРусское «собираюсь сделать» почти всегда переводится через going to. Русское «сделаю» может быть и will, и going to — всё зависит от того, когда решение возникло и на чём основан прогноз.\n\n## Алгоритм\n\n1. План был придуман раньше? Тогда going to.\n2. Видите доказательство прямо сейчас? Тоже going to.\n3. Решили только что или это мнение? will.\n4. Не забудьте нужную форму be: am/is/are.\n\n## Типичные ошибки\n\n- *I going to travel* → **I'm going to travel.**\n- *She is going to went* → **She is going to go.**\n- *He going to study* → **He's going to study.**\n- *Look! It will rain* → **Look! It's going to rain.**\n- *I am going to home* → **I'm going home.**",
+    "tables": [
+      {
+        "title": "Образование going to",
+        "headers": ["Тип", "Формула", "Пример"],
+        "rows": [
+          ["Утверждение", "S + am/is/are + going to + V1", "They are going to move."],
+          ["Отрицание", "S + isn't/aren't + going to + V1", "He isn't going to come."],
+          ["Вопрос", "Are/Is + S + going to + V1?", "Are you going to help?"],
+          ["Краткий ответ", "Yes, S is. / No, S isn't.", "Yes, I am."]
+        ]
+      },
+      {
+        "title": "План или прогноз: going to и will",
+        "headers": ["Ситуация", "Форма", "Пример"],
+        "rows": [
+          ["план принят заранее", "going to", "I'm going to start a course."],
+          ["решение в момент речи", "will", "I'll take this one."],
+          ["прогноз по признакам", "going to", "The glass is going to fall!"],
+          ["прогноз-мнение", "will", "I think it will be fun."],
+          ["обещание", "will", "I'll be there at six."]
+        ]
+      }
+    ],
+    "commonMistakes": [
+      {
+        "wrong": "I going to visit my parents.",
+        "correct": "I'm going to visit my parents.",
+        "ru": "В конструкции обязательно нужна форма be: am/is/are."
+      },
+      {
+        "wrong": "She is going to went to Italy.",
+        "correct": "She is going to go to Italy.",
+        "ru": "После going to всегда начальная форма глагола."
+      },
+      {
+        "wrong": "Look at the sky! It will rain.",
+        "correct": "Look at the sky! It's going to rain.",
+        "ru": "Прогноз по видимым признакам передаётся через going to."
+      },
+      {
+        "wrong": "He going to buy a car.",
+        "correct": "He's going to buy a car.",
+        "ru": "Для he/she/it нужна форма is (he's)."
+      },
+      {
+        "wrong": "We are going to home now.",
+        "correct": "We're going home now.",
+        "ru": "Home — наречие, поэтому предлог to перед ним не нужен: go home, come home, get home."
+      },
+      {
+        "wrong": "I am going to not study today.",
+        "correct": "I'm not going to study today.",
+        "ru": "Отрицание ставится перед going to: am not going to."
+      }
+    ],
+    "examples": [
+      {
+        "en": "I'm going to clean the flat this afternoon.",
+        "ru": "Я собираюсь убрать квартиру сегодня днём.",
+        "note": "заранее принятый план"
+      },
+      {
+        "en": "They're going to get married in June.",
+        "ru": "Они собираются пожениться в июне.",
+        "note": "намерение на будущее"
+      },
+      {
+        "en": "Look at the traffic! We're going to be late.",
+        "ru": "Посмотри на пробки! Мы опоздаем.",
+        "note": "прогноз по видимым признакам"
+      },
+      {
+        "en": "What are you going to order?",
+        "ru": "Что ты собираешься заказать?",
+        "note": "вопрос о планах"
+      },
+      {
+        "en": "I'm not going to watch that film again.",
+        "ru": "Я не собираюсь смотреть этот фильм снова.",
+        "note": "отрицание с am not going to"
+      },
+      {
+        "en": "She's going to open her own café.",
+        "ru": "Она собирается открыть своё кафе.",
+        "note": "долгосрочный план"
+      }
+    ]
+  },
+  {
+    "slug": "present-continuous-future",
+    "title": "Present Continuous for Future",
+    "titleRu": "Present Continuous для будущих договорённостей",
+    "level": "A2",
+    "order": 6,
+    "summary": "Используем am/is/are + V-ing для договорённостей на будущее, когда известны время и место, и сравниваем с will и going to.",
+    "theoryMd": "## Что это\n\nPresent Continuous обычно описывает действие сейчас, но он же говорит о будущем, если есть твёрдая договорённость: время, место и участники уже согласованы. **I'm meeting Anna at six.** — Я встречаюсь с Анной в шесть. Это не план в голове, а уже назначенная встреча.\n\n## Образование\n\nКак обычный Present Continuous: **am/is/are + V-ing**. I'm seeing the doctor; she's flying to Rome; we're having lunch. Отрицание: **isn't/aren't + V-ing** — **I'm not working tomorrow.** Вопрос: **Are you meeting him?** Будущее значение понятно из маркера времени или из ситуации: **tomorrow, tonight, at seven, next Friday**.\n\n## Когда используем\n\n1. Личная договорённость: **We're having dinner with my parents tomorrow.** — Завтра мы ужинаем с моими родителями.\n2. Билеты, поездки, расписание личных дел: **I'm flying to Berlin on Monday.**\n3. Визиты и приёмы: **She's seeing the doctor at ten.**\n4. Отмена или изменение: **I'm not coming to the party — I'm working.**\n5. Вопросы о планах: **What are you doing tonight?**\n\n## Три способа говорить о будущем\n\n**Will** — решение прямо сейчас, обещание, прогноз-мнение. **Going to** — намерение, план, придуманный заранее, или прогноз по признакам. **Present Continuous** — договорённость, у которой есть время и место. **Present Simple** — расписание, график: **The train leaves at seven.**\n\n## Сравнение с русским\n\nВ русском «завтра встречаюсь с другом» — тоже настоящее время о будущем. Совпадение почти полное: если есть договорённость и точное время, английский тоже использует Continuous. Но без времени и договорённости — «завтра буду читать» — лучше going to или will.\n\n## Алгоритм\n\n1. Есть точное время и договорённость с человеком? Present Continuous.\n2. Это только намерение? going to.\n3. Решение только что? will.\n4. Это расписание транспорта или учреждения? Present Simple.\n5. Проверьте форму be и окончание -ing.\n\n## Типичные ошибки\n\n- *I meeting him tomorrow* → **I'm meeting him tomorrow.**\n- *I am meet him* → **I'm meeting him.**\n- *We are have a party* → **We're having a party.**\n- *Tomorrow I go to the cinema with Ann* (если уже договорились) → **I'm going to the cinema with Ann tomorrow.**\n- *She is meeting to the doctor* → **She's seeing the doctor.**\n- *Are you meet Ann?* → **Are you meeting Ann?**",
+    "tables": [
+      {
+        "title": "Формы Present Continuous для будущего",
+        "headers": ["Тип", "Формула", "Пример"],
+        "rows": [
+          ["Утверждение", "S + am/is/are + V-ing", "I'm meeting Tom at six."],
+          ["Отрицание", "S + isn't/aren't + V-ing", "We aren't coming tomorrow."],
+          ["Вопрос", "Am/Is/Are + S + V-ing?", "Are you working on Friday?"],
+          ["Краткий ответ", "Yes, S is. / No, S isn't.", "Yes, I am."]
+        ]
+      },
+      {
+        "title": "Четыре формы будущего",
+        "headers": ["Форма", "Смысл", "Пример"],
+        "rows": [
+          ["will + V1", "решение сейчас, обещание, мнение", "I'll call you."],
+          ["going to + V1", "план, намерение, прогноз по признакам", "I'm going to call you later."],
+          ["am/is/are + V-ing", "договорённость с временем и местом", "I'm calling him at seven."],
+          ["Present Simple", "расписание, график", "The lesson starts at nine."]
+        ]
+      }
+    ],
+    "commonMistakes": [
+      {
+        "wrong": "I meeting him tomorrow at six.",
+        "correct": "I'm meeting him tomorrow at six.",
+        "ru": "В Present Continuous обязательна форма be: am/is/are."
+      },
+      {
+        "wrong": "We are have a party on Saturday.",
+        "correct": "We're having a party on Saturday.",
+        "ru": "После be нужен глагол с окончанием -ing, а не начальная форма."
+      },
+      {
+        "wrong": "She is meet the doctor at ten.",
+        "correct": "She's meeting the doctor at ten.",
+        "ru": "Форма meet встречается только после be, но в Continuous — meeting."
+      },
+      {
+        "wrong": "Are you meet Anna tonight?",
+        "correct": "Are you meeting Anna tonight?",
+        "ru": "В вопросе тоже требуется V-ing."
+      },
+      {
+        "wrong": "I will meet him at seven, we agreed yesterday.",
+        "correct": "I'm meeting him at seven — we agreed yesterday.",
+        "ru": "Для уже согласованной встречи естественнее Present Continuous, а не will."
+      },
+      {
+        "wrong": "I'm knowing the answer tomorrow.",
+        "correct": "I'll know the answer tomorrow.",
+        "ru": "Стативные глаголы (know, want, like) не употребляются в Continuous даже о будущем."
+      }
+    ],
+    "examples": [
+      {
+        "en": "I'm having lunch with my boss on Friday.",
+        "ru": "В пятницу я обедаю с начальником.",
+        "note": "договорённость с конкретным днём"
+      },
+      {
+        "en": "We're flying to London on Monday morning.",
+        "ru": "В понедельник утром мы летим в Лондон.",
+        "note": "поездка с билетами"
+      },
+      {
+        "en": "She's meeting her friends at the café tonight.",
+        "ru": "Сегодня вечером она встречается с друзьями в кафе.",
+        "note": "известны место и время"
+      },
+      {
+        "en": "I'm not coming to work tomorrow — I'm ill.",
+        "ru": "Завтра я не приду на работу — я болею.",
+        "note": "отрицание isn't/aren't"
+      },
+      {
+        "en": "What are you doing this weekend?",
+        "ru": "Что ты делаешь на этих выходных?",
+        "note": "вопрос о договорённостях"
+      },
+      {
+        "en": "They're getting married next month.",
+        "ru": "В следующем месяце они женятся.",
+        "note": "запланированное событие"
+      },
+      {
+        "en": "The train leaves at seven, so I'm getting up at six.",
+        "ru": "Поезд уходит в семь, так что я встаю в шесть.",
+        "note": "расписание + личная договорённость"
+      }
+    ]
+  },
+  {
+    "slug": "comparatives-superlatives",
+    "title": "Comparatives and Superlatives",
+    "titleRu": "Сравнительная и превосходная степени",
+    "level": "A2",
+    "order": 7,
+    "summary": "Сравниваем предметы и людей: -er/-est для коротких слов, more/most для длинных, неправильные формы и конструкция as ... as.",
+    "theoryMd": "## Что это\n\nСтепени сравнения нужны, чтобы сравнивать: **My car is faster than yours.** — Моя машина быстрее твоей. **This is the best film of the year.** — Это лучший фильм года. Сравнительная степень (comparative) работает с **than**, превосходная (superlative) — с артиклем **the**.\n\n## Образование\n\nКороткие прилагательные (один слог, а также два слога на -y, -er, -ow) получают **-er / -est**: fast → faster → the fastest; big → bigger → the biggest (удвоение согласной); happy → happier → the happiest (y → i); narrow → narrower → the narrowest.\n\nДлинные прилагательные (два и более слогов): **more / the most**: interesting → more interesting → the most interesting; expensive → more expensive → the most expensive.\n\nНаречия тоже сравниваются: carefully → more carefully; early → earlier.\n\n## Неправильные формы\n\ngood → better → the best; bad → worse → the worst; far → further → the furthest; little → less → the least; many/much → more → the most.\n\n## Когда используем\n\n1. **than** — сравнение двух предметов: **She is taller than me.** — Она выше меня.\n2. **the + превосходная степень** — один из всех: **He is the tallest boy in the class.** — Он самый высокий мальчик в классе.\n3. **as ... as** — одинаковые качества: **I'm as tall as my brother.** — Я такой же высокий, как брат.\n4. **not as ... as** — качество меньше: **This film isn't as interesting as that one.**\n5. **one of the + превосходная + множественное число**: **She is one of the best students.**\n6. **less / the least** — менее: **This option is less expensive.**\n\n## Сравнение с русским\n\nРусские «более красивая» и «самая красивая» совпадают с more beautiful и the most beautiful. Но русское «лучше» — это отдельная форма; в английском тоже есть неправильные better и the best, которые нельзя заменять на *more good.\n\n## Алгоритм\n\n1. Посчитайте слоги: один (или два на -y/-er/-ow) — короткая форма.\n2. Короткое: -er / the -est. Длинное: more / the most.\n3. Проверьте список неправильных: good, bad, far, little, many.\n4. После сравнительной степени — than, после превосходной — the и in/of.\n5. Никогда не ставьте more рядом с -er.\n\n## Типичные ошибки\n\n- *more better* → **better**\n- *the most big* → **the biggest**\n- *more fast* → **faster**\n- *She is taller that me* → **She is taller than me.**\n- *the bestest* → **the best**\n- *as taller as* → **as tall as**",
+    "tables": [
+      {
+        "title": "Степени сравнения прилагательных",
+        "headers": ["Тип", "Сравнительная", "Превосходная", "Пример"],
+        "rows": [
+          ["1 слог", "tall → taller", "the tallest", "taller than me"],
+          ["1 слог, CVC", "big → bigger", "the biggest", "the biggest city"],
+          ["2 слога на -y", "happy → happier", "the happiest", "the happiest day"],
+          ["2+ слога", "more modern", "the most modern", "the most modern phone"],
+          ["наречие", "more carefully", "the most carefully", "more carefully than before"]
+        ]
+      },
+      {
+        "title": "Неправильные формы",
+        "headers": ["Положительная", "Сравнительная", "Превосходная"],
+        "rows": [
+          ["good", "better", "the best"],
+          ["bad", "worse", "the worst"],
+          ["far", "further", "the furthest"],
+          ["little", "less", "the least"],
+          ["many / much", "more", "the most"]
+        ]
+      },
+      {
+        "title": "Полезные конструкции",
+        "headers": ["Конструкция", "Смысл", "Пример"],
+        "rows": [
+          ["A + -er/more + than B", "A больше, чем B", "He is stronger than me."],
+          ["the + -est/most", "самый", "the most beautiful place"],
+          ["as + прилагательное + as", "такой же, как", "as busy as a bee"],
+          ["not as ... as", "не такой, как", "not as easy as it looks"],
+          ["the least", "наименее", "the least expensive option"]
+        ]
+      }
+    ],
+    "commonMistakes": [
+      {
+        "wrong": "This film is more better than the last one.",
+        "correct": "This film is better than the last one.",
+        "ru": "better — уже сравнительная степень, more с ним не употребляется."
+      },
+      {
+        "wrong": "It is the most big building in the city.",
+        "correct": "It is the biggest building in the city.",
+        "ru": "Односложные прилагательные образуют превосходную степень через -est."
+      },
+      {
+        "wrong": "My bike is more fast than yours.",
+        "correct": "My bike is faster than yours.",
+        "ru": "Для коротких прилагательных нужен суффикс -er, а не more."
+      },
+      {
+        "wrong": "She is taller that her sister.",
+        "correct": "She is taller than her sister.",
+        "ru": "Сравнение оформляется словом than, а не that."
+      },
+      {
+        "wrong": "He is the bestest player in the team.",
+        "correct": "He is the best player in the team.",
+        "ru": "У best нет дополнительной степени; -est не добавляется к превосходной форме."
+      },
+      {
+        "wrong": "I am as taller as my dad.",
+        "correct": "I am as tall as my dad.",
+        "ru": "В конструкции as ... as прилагательное стоит в начальной форме."
+      }
+    ],
+    "examples": [
+      {
+        "en": "My brother is older than me.",
+        "ru": "Мой брат старше меня.",
+        "note": "сравнительная степень + than"
+      },
+      {
+        "en": "This is the most beautiful beach in the country.",
+        "ru": "Это самый красивый пляж в стране.",
+        "note": "the most + длинное прилагательное"
+      },
+      {
+        "en": "Today is hotter than yesterday.",
+        "ru": "Сегодня жарче, чем вчера.",
+        "note": "hot → hotter: удвоение согласной"
+      },
+      {
+        "en": "She is the best cook in our family.",
+        "ru": "Она лучший повар в нашей семье.",
+        "note": "неправильная форма best"
+      },
+      {
+        "en": "This task isn't as difficult as the previous one.",
+        "ru": "Это задание не такое сложное, как предыдущее.",
+        "note": "not as ... as"
+      },
+      {
+        "en": "London is one of the most expensive cities in the world.",
+        "ru": "Лондон — один из самых дорогих городов мира.",
+        "note": "one of the + превосходная степень"
+      },
+      {
+        "en": "I get up earlier than my sister.",
+        "ru": "Я встаю раньше сестры.",
+        "note": "early → earlier: наречие"
+      }
+    ]
+  }
+]

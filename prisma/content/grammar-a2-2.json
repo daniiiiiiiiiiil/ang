@@ -1,0 +1,730 @@
+[
+  {
+    "slug": "adverbs-manner",
+    "title": "Adverbs of Manner",
+    "titleRu": "Наречия образа действия",
+    "level": "A2",
+    "order": 8,
+    "summary": "Отвечаем на вопрос «как?»: образуем наречия от прилагательных, запоминаем исключения fast, hard, late, good и ставим их в правильное место.",
+    "theoryMd": "## Что это\n\nНаречия образа действия (adverbs of manner) говорят, **как** совершается действие: **She speaks English fluently.** — Она бегло говорит по-английски. **He drives carefully.** — Он водит осторожно. Они отвечают на вопрос **How?** — Как?\n\n## Образование\n\nОбычно прилагательное + **-ly**: quick → quickly, careful → carefully, bad → badly, slow → slowly. При этом действуют правила написания:\n\n- Согласная + **y** → **-ily**: happy → happily, easy → easily, angry → angrily.\n- Немая **-e** уходит: true → truly, whole → wholly.\n- После **-ic** добавляется **-ally**: basic → basically, dramatic → dramatically.\n- **-ll** перед -ly: full → fully, careful → carefully.\n\n## Исключения\n\nНекоторые формы совпадают с прилагательными: **fast → fast**, **hard → hard**, **late → late**, **early → early**, **high → high**. Отдельные слова с -ly имеют другой смысл: **hardly** — едва, **lately** — в последнее время, **nearly** — почти, **highly** — очень.\n\nОсобое слово — **good**. Наречие от него — **well**: **She sings well.** — Она хорошо поёт. **Good** остаётся прилагательным: **a good singer**.\n\n## Место в предложении\n\nОбычно наречие стоит после глагола или после дополнения: **He speaks English fluently.** **She closed the door quietly.** Если дополнение длинное, наречие может стоять перед глаголом, но не между глаголом и дополнением: нельзя *She speaks fluently English*.\n\n## Сравнение наречий\n\nКороткие наречия получают **-er / -est**: fast → faster → the fastest, hard → harder. Длинные — **more / the most**: more carefully, the most carefully. Конструкция равенства: **as carefully as**.\n\n## Сравнение с русским\n\nРусское «быстро» — наречие, «быстрый» — прилагательное; в английском эта разница оформляется суффиксом. Сравните: **He is quick.** (какой?) и **He works quickly.** (как?). В русском «он хорошо поёт» слово «хорошо» — наречие, поэтому по-английски **well**, а не good.\n\n## Алгоритм\n\n1. Слово описывает действие? Значит, нужно наречие.\n2. Прилагательное + ly по правилам написания.\n3. Проверьте исключения: fast, hard, late, early, good.\n4. Поставьте наречие после глагола или дополнения.\n5. Для сравнения используйте more или -er.\n\n## Типичные ошибки\n\n- *He speaks English good* → **He speaks English well.**\n- *He works hardly* → **He works hard.**\n- *She runs fastly* → **She runs fast.**\n- *She is a well singer* → **She is a good singer.**\n- *I like very much this song* → **I like this song very much.**",
+    "tables": [
+      {
+        "title": "Прилагательное → наречие",
+        "headers": ["Прилагательное", "Наречие", "Правило"],
+        "rows": [
+          ["quick", "quickly", "+ ly"],
+          ["happy", "happily", "y → ily"],
+          ["true", "truly", "убираем -e"],
+          ["basic", "basically", "-ic + ally"],
+          ["careful", "carefully", "полная форма + ly"],
+          ["good", "well", "неправильно"]
+        ]
+      },
+      {
+        "title": "Формы без -ly и ложные друзья",
+        "headers": ["Слово", "Значение", "Пример"],
+        "rows": [
+          ["fast", "быстро", "He runs fast."],
+          ["hard", "усердно, тяжело", "She works hard."],
+          ["hardly", "едва", "I can hardly hear you."],
+          ["late", "поздно", "He came late."],
+          ["lately", "в последнее время", "I haven't seen him lately."],
+          ["well", "хорошо", "She sings well."]
+        ]
+      }
+    ],
+    "commonMistakes": [
+      {
+        "wrong": "He speaks English very good.",
+        "correct": "He speaks English very well.",
+        "ru": "Глагол описывает наречие well, а good — прилагательное."
+      },
+      {
+        "wrong": "She works hardly every day.",
+        "correct": "She works hard every day.",
+        "ru": "Hardly значит «едва», а «усердно» — это hard."
+      },
+      {
+        "wrong": "He runs very fastly.",
+        "correct": "He runs very fast.",
+        "ru": "Fast — наречие без -ly; формы fastly не существует."
+      },
+      {
+        "wrong": "She is a well singer.",
+        "correct": "She is a good singer.",
+        "ru": "Перед существительным нужно прилагательное good."
+      },
+      {
+        "wrong": "I like very much this song.",
+        "correct": "I like this song very much.",
+        "ru": "Very much не разрывает глагол и дополнение, а стоит после него."
+      },
+      {
+        "wrong": "He drives very careful.",
+        "correct": "He drives very carefully.",
+        "ru": "С глаголом действия используется наречие с -ly."
+      }
+    ],
+    "examples": [
+      {
+        "en": "She sings beautifully.",
+        "ru": "Она красиво поёт.",
+        "note": "beautiful → beautifully"
+      },
+      {
+        "en": "He speaks English fluently.",
+        "ru": "Он бегло говорит по-английски.",
+        "note": "наречие после дополнения"
+      },
+      {
+        "en": "Please drive carefully.",
+        "ru": "Пожалуйста, веди машину осторожно.",
+        "note": "наречие после глагола"
+      },
+      {
+        "en": "I can hardly hear you.",
+        "ru": "Я едва тебя слышу.",
+        "note": "hardly = едва, не «усердно»"
+      },
+      {
+        "en": "They finished the test quickly.",
+        "ru": "Они быстро закончили тест.",
+        "note": "quick + ly"
+      },
+      {
+        "en": "She works harder than her brother.",
+        "ru": "Она работает усерднее брата.",
+        "note": "сравнительная степень hard → harder"
+      },
+      {
+        "en": "He answered the question correctly.",
+        "ru": "Он правильно ответил на вопрос.",
+        "note": "correct → correctly"
+      }
+    ]
+  },
+  {
+    "slug": "must-have-to-should",
+    "title": "Must / Have To / Should",
+    "titleRu": "Долженствование и совет",
+    "level": "A2",
+    "order": 9,
+    "summary": "Различаем обязанность по правилу, вынужденность из-за обстоятельств и совет: must, have to, should, запрет mustn't и отсутствие необходимости don't have to.",
+    "theoryMd": "## Три разных «должен»\n\nВ русском одно слово «должен» покрывает несколько ситуаций. Английский различает источник обязанности: **must** — моё убеждение или строгое правило, **have to** — обстоятельства и внешние требования, **should** — совет и рекомендация: **You must wear a seatbelt.** — Ты должен пристёгиваться. **I have to work on Saturday.** — Мне приходится работать в субботу. **You should see a doctor.** — Тебе следует показаться врачу.\n\n## Must\n\n**Must + V1**, форма одинакова для всех лиц: I must, he must, they must. Отрицание — **mustn't** (нельзя, запрещено): **You mustn't smoke here.** — Здесь нельзя курить. У must нет прошедшего и будущего, поэтому в других временах используется have to: **I had to leave early.**\n\n## Have to\n\n**have/has to + V1**. Прошедшее — **had to**, будущее — **will have to**. Отрицание **don't/doesn't have to** означает «не нужно, не обязан»: **You don't have to come.** — Тебе не обязательно приходить. Это совсем не то же самое, что запрет.\n\n## Should\n\n**Should + V1** для совета, мнения и рекомендации: **You should eat more vegetables.** — Тебе стоит есть больше овощей. Отрицание — **shouldn't**: **You shouldn't work so much.** Вопрос — **Should I...?** В более формальной речи встречается **ought to**, но на A2 достаточно should.\n\n## Запрет или отсутствие необходимости\n\n**Mustn't** = нельзя, запрещено: **You mustn't park here.** — Здесь нельзя парковаться. **Don't have to** = не обязательно: **You don't have to park here — there's a free car park.** — Тебе не обязательно парковаться здесь. Сравните: **You mustn't pay.** (платить нельзя) и **You don't have to pay.** (можно не платить).\n\n## Сравнение с русским\n\nРусское «мне нужно» часто переводится have to, «мне нельзя» — mustn't, «мне не нужно» — don't have to. «Тебе следует» — should. Если сомневаетесь, подумайте, откуда идёт требование: от вас самих, от обстоятельств или это просто совет.\n\n## Алгоритм\n\n1. Правило или моё твёрдое мнение? must.\n2. Обстоятельства, работа, закон? have to.\n3. Совет? should.\n4. Запрет? mustn't. Отсутствие необходимости? don't have to.\n5. Прошедшее время? had to.\n\n## Типичные ошибки\n\n- *I must to go* → **I must go.**\n- *He musts study* → **He must study.**\n- *I don't must work* → **I mustn't work / I don't have to work.**\n- *She should to rest* → **She should rest.**\n- *I had to went* → **I had to go.**\n- *You mustn't come if you're busy* → **You don't have to come if you're busy.**",
+    "tables": [
+      {
+        "title": "Формы и значения",
+        "headers": ["Модальный", "Значение", "Пример"],
+        "rows": [
+          ["must", "личная обязанность, правило", "I must call my mother."],
+          ["mustn't", "запрет: нельзя", "You mustn't touch it."],
+          ["have to", "вынужденность, обстоятельства", "I have to wear a uniform."],
+          ["don't have to", "не обязательно", "You don't have to wait."],
+          ["should", "совет, рекомендация", "You should rest."],
+          ["had to", "должен был (прошлое)", "I had to work late."]
+        ]
+      },
+      {
+        "title": "Must или have to",
+        "headers": ["Ситуация", "Форма", "Пример"],
+        "rows": [
+          ["сам решил, что важно", "must", "I must finish this today."],
+          ["правило в школе/на работе", "have to", "Students have to wear badges."],
+          ["закон", "have to", "You have to pay tax."],
+          ["прошедшее время", "had to", "I had to wait an hour."],
+          ["будущее время", "will have to", "You'll have to try again."]
+        ]
+      }
+    ],
+    "commonMistakes": [
+      {
+        "wrong": "I must to go now.",
+        "correct": "I must go now.",
+        "ru": "После must инфинитив без to."
+      },
+      {
+        "wrong": "He musts study more.",
+        "correct": "He must study more.",
+        "ru": "Модальный must не получает окончания -s."
+      },
+      {
+        "wrong": "I don't must work tomorrow.",
+        "correct": "I don't have to work tomorrow.",
+        "ru": "Отрицание от must — mustn't (нельзя), а «не обязан» — don't have to."
+      },
+      {
+        "wrong": "She should to see a doctor.",
+        "correct": "She should see a doctor.",
+        "ru": "После should глагол стоит без to."
+      },
+      {
+        "wrong": "I had to went home early.",
+        "correct": "I had to go home early.",
+        "ru": "После had to используется начальная форма глагола."
+      },
+      {
+        "wrong": "You mustn't come if you are tired.",
+        "correct": "You don't have to come if you are tired.",
+        "ru": "«Не обязательно» — don't have to; mustn't означало бы «нельзя приходить»."
+      }
+    ],
+    "examples": [
+      {
+        "en": "You must wear a helmet on the building site.",
+        "ru": "На стройке ты должен носить каску.",
+        "note": "строгое правило"
+      },
+      {
+        "en": "I have to get up at six on weekdays.",
+        "ru": "По будням мне приходится вставать в шесть.",
+        "note": "вынужденность из-за обстоятельств"
+      },
+      {
+        "en": "You should drink more water.",
+        "ru": "Тебе следует пить больше воды.",
+        "note": "совет"
+      },
+      {
+        "en": "You mustn't use your phone during the exam.",
+        "ru": "На экзамене нельзя пользоваться телефоном.",
+        "note": "запрет"
+      },
+      {
+        "en": "You don't have to book a table — the café is empty.",
+        "ru": "Тебе не обязательно бронировать столик — кафе пустое.",
+        "note": "отсутствие необходимости"
+      },
+      {
+        "en": "We had to cancel the trip because of the storm.",
+        "ru": "Нам пришлось отменить поездку из-за шторма.",
+        "note": "had to в прошедшем"
+      },
+      {
+        "en": "Should I call him now?",
+        "ru": "Мне стоит позвонить ему сейчас?",
+        "note": "вопрос-совет"
+      }
+    ]
+  },
+  {
+    "slug": "could-couldnt",
+    "title": "Could / Couldn't",
+    "titleRu": "Прошлые возможности и вежливые просьбы",
+    "level": "A2",
+    "order": 10,
+    "summary": "Говорим о способностях в прошлом, вежливых просьбах и вероятности: could + V1, couldn't, отличие от was able to.",
+    "theoryMd": "## Что это\n\n**Could** — модальный глагол с несколькими значениями: способность в прошлом, вежливая просьба, предложение и небольшая вероятность. **I could swim when I was five.** — Я умел плавать, когда мне было пять. **Could you help me, please?** — Не могли бы вы мне помочь?\n\n## Формы\n\n**Could + V1** для всех лиц: I could, he could, they could. Отрицание — **couldn't** (could not). Вопрос — **Could you...?** Краткий ответ: **Yes, I could. / No, I couldn't.** После could глагол стоит без to и без окончаний.\n\n## Когда используем\n\n1. Общая способность в прошлом: **She could read at the age of four.** — Она умела читать в четыре года.\n2. Вежливая просьба: **Could you open the window?** — звучит мягче, чем Can you.\n3. Предложение: **We could go to the cinema tonight.** — Мы могли бы сходить в кино.\n4. Вероятность: **It could rain later.** — Позже может пойти дождь.\n5. Невозможность: **I couldn't open the door.** — Я не мог открыть дверь.\n\n## Could или was/were able to\n\nДля общей способности в прошлом годится could: **I could swim well as a child.** Но если речь об одном конкретном успешном действии, лучше **was/were able to** или **managed to**: **The exam was hard, but I was able to pass it.** — Экзамен был сложным, но я смог его сдать. Форма *I could pass it* здесь звучит странно.\n\n## Could или can\n\n**Can** говорит о настоящем: **I can swim.** **Could** — о прошлом или о более вежливой просьбе. Нельзя использовать could для нынешней способности: *I could swim now* — ошибка.\n\n## Сравнение с русским\n\nРусское «я мог» переводится could, «я смог» — was able to. Русское «не могли бы вы» — идеальное соответствие для Could you...? Вежливость в английском часто выражается именно через could, а не через отдельное слово «пожалуйста».\n\n## Алгоритм\n\n1. Способность вообще в прошлом? could.\n2. Один раз получилось? was/were able to.\n3. Просьба? Could you + V1?\n4. Предложение? We could + V1.\n5. Запрет или невозможность в прошлом? couldn't.\n\n## Типичные ошибки\n\n- *I could to swim* → **I could swim.**\n- *I could swam well* → **I could swim well.**\n- *He coulds help us* → **He could help us.**\n- *Could you to help me?* → **Could you help me?**\n- *I couldn't opened the door* → **I couldn't open the door.**\n- *I could pass the exam yesterday* → **I was able to pass the exam yesterday.**",
+    "tables": [
+      {
+        "title": "Формы could",
+        "headers": ["Тип", "Формула", "Пример"],
+        "rows": [
+          ["Утверждение", "S + could + V1", "She could dance well."],
+          ["Отрицание", "S + couldn't + V1", "I couldn't sleep."],
+          ["Вопрос", "Could + S + V1?", "Could you repeat that?"],
+          ["Краткий ответ", "Yes, S could. / No, S couldn't.", "Yes, I could."]
+        ]
+      },
+      {
+        "title": "Значения could",
+        "headers": ["Значение", "Пример", "Перевод"],
+        "rows": [
+          ["способность в прошлом", "I could ride a bike at six.", "Я умел кататься на велосипеде в шесть."],
+          ["вежливая просьба", "Could you wait a moment?", "Не могли бы вы подождать?"],
+          ["предложение", "We could take a taxi.", "Мы могли бы взять такси."],
+          ["вероятность", "It could be true.", "Это может быть правдой."],
+          ["прошлая невозможность", "I couldn't find my keys.", "Я не мог найти ключи."]
+        ]
+      }
+    ],
+    "commonMistakes": [
+      {
+        "wrong": "I could to swim when I was five.",
+        "correct": "I could swim when I was five.",
+        "ru": "После could инфинитив без to."
+      },
+      {
+        "wrong": "She coulds speak French.",
+        "correct": "She could speak French.",
+        "ru": "Модальный could не изменяется по лицам."
+      },
+      {
+        "wrong": "Could you to help me, please?",
+        "correct": "Could you help me, please?",
+        "ru": "В вопросе после could тоже нет to."
+      },
+      {
+        "wrong": "I couldn't opened the window.",
+        "correct": "I couldn't open the window.",
+        "ru": "После couldn't глагол стоит в начальной форме."
+      },
+      {
+        "wrong": "I could pass the exam yesterday.",
+        "correct": "I was able to pass the exam yesterday.",
+        "ru": "Об одном успешном действии говорят was/were able to, а не could."
+      },
+      {
+        "wrong": "I could swim very well now.",
+        "correct": "I can swim very well now.",
+        "ru": "Для нынешней способности используется can, а не could."
+      }
+    ],
+    "examples": [
+      {
+        "en": "I could read when I was four.",
+        "ru": "Я умел читать, когда мне было четыре.",
+        "note": "общая способность в прошлом"
+      },
+      {
+        "en": "Could you speak more slowly, please?",
+        "ru": "Не могли бы вы говорить помедленнее?",
+        "note": "вежливая просьба"
+      },
+      {
+        "en": "We could meet at the park at five.",
+        "ru": "Мы могли бы встретиться в парке в пять.",
+        "note": "предложение"
+      },
+      {
+        "en": "I couldn't answer the last question.",
+        "ru": "Я не смог ответить на последний вопрос.",
+        "note": "отрицание couldn't"
+      },
+      {
+        "en": "It could be colder tomorrow.",
+        "ru": "Завтра может быть холоднее.",
+        "note": "вероятность"
+      },
+      {
+        "en": "The film was long, but we were able to watch it to the end.",
+        "ru": "Фильм был длинный, но мы смогли досмотреть его до конца.",
+        "note": "разовое успешное действие: was able to"
+      },
+      {
+        "en": "Could I use your phone for a minute?",
+        "ru": "Можно мне на минуту воспользоваться твоим телефоном?",
+        "note": "вежливая просьба о разрешении"
+      }
+    ]
+  },
+  {
+    "slug": "present-perfect",
+    "title": "Present Perfect",
+    "titleRu": "Настоящее совершённое время",
+    "level": "A2",
+    "order": 11,
+    "summary": "Связываем прошлое с настоящим: have/has + V3, результат сейчас, опыт и незаконченный период, маркеры already, just, yet, for, since.",
+    "theoryMd": "## Что это\n\nPresent Perfect — настоящее совершённое время. Оно не просто сообщает о прошлом, а связывает его с настоящим: действие было раньше, но важен результат сейчас, опыт или период, который ещё не закончился. **I've lost my keys.** — Я потерял ключи (и сейчас не могу войти). **I've been to Paris.** — Я был в Париже (когда — неважно).\n\n## Образование\n\n**have/has + V3** (третья форма). I/you/we/they **have**; he/she/it **has**. Отрицание: **haven't / hasn't + V3**. Вопрос: **Have you...? / Has she...?** Краткие ответы: **Yes, I have. / No, she hasn't.**\n\nТретья форма у правильных глаголов совпадает со второй: work → worked → worked. У неправильных её надо помнить: see → saw → **seen**, go → went → **gone**, do → did → **done**, write → wrote → **written**, take → took → **taken**.\n\n## Когда используем\n\n1. Результат важен сейчас: **She has broken her leg.** — Она сломала ногу (сейчас в гипсе).\n2. Жизненный опыт без указания времени: **I have never eaten sushi.**\n3. Период ещё не закончился: **I've read three books this month.**\n4. С for и since: **I have lived here for five years.**\n5. Новость: **The train has arrived.** — Поезд прибыл.\n\n## Маркеры\n\nalready, just, yet, ever, never, for, since, so far, recently, lately, this week, today.\n\n## Когда нельзя\n\nЕсли названо конкретное время в прошлом, нужен Past Simple: **I saw him yesterday.** Нельзя *I have seen him yesterday*. Слова yesterday, last week, in 2019, two days ago — сигналы Past Simple.\n\n## Сравнение с русским\n\nРусское «я сделал» (совершенный вид) часто соответствует Present Perfect, если результат важен сейчас. Но если в предложении есть «вчера» или «в 2019 году», английский обязан перейти в Past Simple. Русский вид сам по себе не подсказывает форму — смотрите на время и связь с настоящим.\n\n## Алгоритм\n\n1. Есть связь с настоящим или период не закончен? Present Perfect.\n2. Есть точное прошлое время? Past Simple.\n3. Поставьте have или has по лицу.\n4. Добавьте V3, а не V2.\n5. Проверьте наречия: already, just, yet, ever, never.\n\n## Типичные ошибки\n\n- *I have saw this film* → **I have seen this film.**\n- *She have done her homework* → **She has done her homework.**\n- *I have seen him yesterday* → **I saw him yesterday.**\n- *I have went home* → **I have gone home.**\n- *I am lived here for ten years* → **I have lived here for ten years.**",
+    "tables": [
+      {
+        "title": "Образование Present Perfect",
+        "headers": ["Тип", "Формула", "Пример"],
+        "rows": [
+          ["Утверждение", "S + have/has + V3", "They have finished."],
+          ["Отрицание", "S + haven't/hasn't + V3", "She hasn't called."],
+          ["Вопрос", "Have/Has + S + V3?", "Have you eaten?"],
+          ["Краткий ответ", "Yes, S have. / No, S hasn't.", "Yes, I have."]
+        ]
+      },
+      {
+        "title": "Три формы частых глаголов",
+        "headers": ["V1", "V2", "V3", "Перевод"],
+        "rows": [
+          ["see", "saw", "seen", "видеть"],
+          ["go", "went", "gone", "идти"],
+          ["do", "did", "done", "делать"],
+          ["write", "wrote", "written", "писать"],
+          ["take", "took", "taken", "брать"],
+          ["be", "was/were", "been", "быть"]
+        ]
+      },
+      {
+        "title": "Значения Present Perfect",
+        "headers": ["Значение", "Пример", "Перевод"],
+        "rows": [
+          ["результат сейчас", "I've broken my phone.", "Я разбил телефон."],
+          ["опыт", "She has visited Rome.", "Она бывала в Риме."],
+          ["незаконченный период", "We've had two tests this week.", "У нас было два теста на этой неделе."],
+          ["новость", "The bus has stopped.", "Автобус остановился."],
+          ["длительность с for/since", "He has worked here since 2020.", "Он работает здесь с 2020 года."]
+        ]
+      }
+    ],
+    "commonMistakes": [
+      {
+        "wrong": "I have saw this film.",
+        "correct": "I have seen this film.",
+        "ru": "В Present Perfect нужна третья форма глагола (V3), а не вторая."
+      },
+      {
+        "wrong": "She have finished her work.",
+        "correct": "She has finished her work.",
+        "ru": "С he/she/it используется has."
+      },
+      {
+        "wrong": "I have seen him yesterday.",
+        "correct": "I saw him yesterday.",
+        "ru": "Yesterday — конкретное прошедшее время, поэтому нужен Past Simple."
+      },
+      {
+        "wrong": "I have went to the shop.",
+        "correct": "I have gone to the shop.",
+        "ru": "Go — went — gone: в Present Perfect нужна форма gone."
+      },
+      {
+        "wrong": "I am lived here for ten years.",
+        "correct": "I have lived here for ten years.",
+        "ru": "Длительность до настоящего момента передаётся через Present Perfect, а не через be."
+      },
+      {
+        "wrong": "Did you have finished?",
+        "correct": "Have you finished?",
+        "ru": "Вопрос в Present Perfect строится через have/has, без did."
+      }
+    ],
+    "examples": [
+      {
+        "en": "I've lost my wallet and I can't pay.",
+        "ru": "Я потерял кошелёк и не могу заплатить.",
+        "note": "результат важен сейчас"
+      },
+      {
+        "en": "She has never been to Japan.",
+        "ru": "Она никогда не была в Японии.",
+        "note": "опыт с never"
+      },
+      {
+        "en": "We have already seen this film.",
+        "ru": "Мы уже видели этот фильм.",
+        "note": "already между have и V3"
+      },
+      {
+        "en": "Have you finished your homework yet?",
+        "ru": "Ты уже сделал домашнюю работу?",
+        "note": "вопрос с yet в конце"
+      },
+      {
+        "en": "He has lived in Moscow since 2018.",
+        "ru": "Он живёт в Москве с 2018 года.",
+        "note": "since + точка отсчёта"
+      },
+      {
+        "en": "I've just called your mother.",
+        "ru": "Я только что позвонил твоей маме.",
+        "note": "just = только что"
+      },
+      {
+        "en": "They have bought a new flat this month.",
+        "ru": "В этом месяце они купили новую квартиру.",
+        "note": "период ещё не закончился"
+      }
+    ]
+  },
+  {
+    "slug": "present-perfect-vs-past-simple",
+    "title": "Present Perfect vs Past Simple",
+    "titleRu": "Сравнение Present Perfect и Past Simple",
+    "level": "A2",
+    "order": 12,
+    "summary": "Выбираем между Present Perfect и Past Simple: закрытое прошлое с точным временем против результата и незаконченного периода.",
+    "theoryMd": "## Главный вопрос — когда?\n\nОба времени говорят о прошлом, но по-разному. **Past Simple** сообщает о законченном действии в закрытом прошлом, время обычно известно: **I saw him yesterday.** **Present Perfect** связывает прошлое с настоящим: **I have seen him today.** Разница не в «важности», а во времени и связи с моментом речи.\n\n## Past Simple\n\nНужен, когда есть точка в прошлом: **yesterday, last week, in 2019, two hours ago, when I was a child**. Также для биографии, истории и последовательности событий: **She was born in 1990. She moved to Moscow in 2010.** Вопрос о конкретном времени — тоже Past Simple: **When did you arrive?**\n\n## Present Perfect\n\nНужен, когда время не названо или период ещё продолжается: **I have lost my keys.** (не важно когда, важно, что их нет). **We have had three lessons this week.** (неделя не закончилась). Также для опыта: **Have you ever been to London?** И для новостей: **The president has resigned.**\n\n## Сравните пары\n\n- **I saw him yesterday.** — Я видел его вчера (закрытое прошлое).\n- **I have seen him today.** — Я видел его сегодня (день ещё идёт).\n- **She left at five.** — Она ушла в пять.\n- **She has left.** — Она ушла (и сейчас её нет).\n- **Did you go to London last year?** — Ты ездил в Лондон в прошлом году?\n- **Have you ever been to London?** — Ты когда-нибудь был в Лондоне?\n\n## Слова-подсказки\n\nPast Simple: yesterday, ago, last night/week/month/year, in 2010, then, later, when?, what time?\nPresent Perfect: ever, never, just, already, yet, since, for, so far, recently, lately, this week, today.\n\n## Сравнение с русским\n\nРусский совершенный вид «сделал» подсказывает результат, но не время. Если в предложении есть «вчера», английский требует Past Simple, даже если результат важен. Если периода нет и результат ощущается сейчас — Present Perfect. Не переводите вид механически: решайте по маркерам времени.\n\n## Алгоритм\n\n1. Есть конкретное прошедшее время? Past Simple.\n2. Период ещё не закончился (today, this week)? Present Perfect.\n3. Вопрос начинается с When? Past Simple.\n4. Важен результат сейчас, а время неважно? Present Perfect.\n5. Сомневаетесь — ищите маркер в предложении.\n\n## Типичные ошибки\n\n- *When have you arrived?* → **When did you arrive?**\n- *I have finished school in 2019* → **I finished school in 2019.**\n- *I saw him since Monday* → **I have seen him since Monday.**\n- *Did you ever been to Paris?* → **Have you ever been to Paris?**\n- *I have called him two hours ago* → **I called him two hours ago.**",
+    "tables": [
+      {
+        "title": "Past Simple и Present Perfect",
+        "headers": ["Критерий", "Past Simple", "Present Perfect"],
+        "rows": [
+          ["время", "конкретное, закрытое", "не названо или не закончилось"],
+          ["связь с сейчас", "нет", "есть результат сейчас"],
+          ["пример", "I watched that film yesterday.", "I have watched that film."],
+          ["маркеры", "yesterday, ago, last week, in 2019", "ever, never, just, already, yet, since"],
+          ["вопрос о времени", "When did you come?", "—"],
+          ["опыт", "Did you visit Rome in 2020?", "Have you ever visited Rome?"]
+        ]
+      },
+      {
+        "title": "Пары предложений",
+        "headers": ["Past Simple", "Present Perfect"],
+        "rows": [
+          ["I saw her yesterday.", "I have seen her today."],
+          ["She left at five.", "She has left."],
+          ["Did you go to London last year?", "Have you ever been to London?"],
+          ["He wrote three letters last week.", "He has written three letters this week."],
+          ["We watched that film on Sunday.", "We have already watched that film."]
+        ]
+      }
+    ],
+    "commonMistakes": [
+      {
+        "wrong": "When have you arrived?",
+        "correct": "When did you arrive?",
+        "ru": "Вопрос When...? требует Past Simple, а не Present Perfect."
+      },
+      {
+        "wrong": "I have finished school in 2019.",
+        "correct": "I finished school in 2019.",
+        "ru": "Указание конкретного года исключает Present Perfect."
+      },
+      {
+        "wrong": "I saw him since Monday.",
+        "correct": "I have seen him since Monday.",
+        "ru": "Since связывает момент в прошлом с настоящим, поэтому нужен Present Perfect."
+      },
+      {
+        "wrong": "Did you ever been to Paris?",
+        "correct": "Have you ever been to Paris?",
+        "ru": "Вопрос об опыте строится через Present Perfect, а не через did + been."
+      },
+      {
+        "wrong": "I have called him two hours ago.",
+        "correct": "I called him two hours ago.",
+        "ru": "Ago указывает на закрытое прошлое — только Past Simple."
+      },
+      {
+        "wrong": "I have seen that film last night.",
+        "correct": "I saw that film last night.",
+        "ru": "Last night — конкретный завершённый период, Present Perfect неуместен."
+      }
+    ],
+    "examples": [
+      {
+        "en": "I have lost my passport — I can't fly.",
+        "ru": "Я потерял паспорт — не могу лететь.",
+        "note": "результат важен сейчас"
+      },
+      {
+        "en": "I lost my passport at the airport yesterday.",
+        "ru": "Я потерял паспорт в аэропорту вчера.",
+        "note": "конкретное время в прошлом"
+      },
+      {
+        "en": "Have you ever tried Thai food?",
+        "ru": "Ты когда-нибудь пробовал тайскую еду?",
+        "note": "вопрос об опыте"
+      },
+      {
+        "en": "We had two meetings last week.",
+        "ru": "На прошлой неделе у нас было две встречи.",
+        "note": "last week → Past Simple"
+      },
+      {
+        "en": "She has just sent the report.",
+        "ru": "Она только что отправила отчёт.",
+        "note": "just → Present Perfect"
+      },
+      {
+        "en": "He wrote to me two days ago.",
+        "ru": "Он написал мне два дня назад.",
+        "note": "ago → Past Simple"
+      },
+      {
+        "en": "I have read three books this month.",
+        "ru": "В этом месяце я прочитал три книги.",
+        "note": "период не закончился"
+      }
+    ]
+  },
+  {
+    "slug": "for-since",
+    "title": "For / Since",
+    "titleRu": "For и since с Present Perfect",
+    "level": "A2",
+    "order": 13,
+    "summary": "Указываем длительность и точку отсчёта: for + отрезок времени, since + начало, вопросы How long ...? и типичные ошибки.",
+    "theoryMd": "## Что это\n\n**For** и **since** отвечают на вопрос **How long...?** — «как долго?». **For** называет длительность, **since** — момент, с которого всё началось: **I have lived here for five years.** — Я живу здесь пять лет. **I have lived here since 2019.** — Я живу здесь с 2019 года. Оба слова работают с Present Perfect.\n\n## For\n\nПосле **for** стоит отрезок времени: for two hours, for three days, for a week, for a month, for ten years, for a long time, for ages. **She has studied English for three years.** — Она изучает английский три года.\n\n## Since\n\nПосле **since** стоит точка отсчёта: since 2019, since Monday, since eight o'clock, since last summer, since my childhood, since I was a child, since we met. **He has worked here since Monday.** — Он работает здесь с понедельника. После since может стоять целое придаточное: **I have known her since we were at school.**\n\n## Вопрос и ответ\n\n**How long have you lived in this city?** — For ten years. / Since 2014. Вопрос задаётся в Present Perfect, потому что ситуация продолжается до сих пор.\n\n## For или since\n\nСпросите себя: это **сколько времени** или **с какого момента**? «Два часа» — отрезок, значит for. «С двух часов» — точка, значит since. «Три года» — for, «с 2020 года» — since.\n\n## Since в другом значении\n\nУ **since** есть второе значение — «поскольку, так как»: **Since you are here, let's start.** — Раз ты здесь, давайте начнём. Не путайте эту связку с предлогом времени.\n\n## Сравнение с русским\n\nРусское «в течение» обычно переводится for, «с» — since. Но русское настоящее время «я живу здесь с 2019» в английском требует Present Perfect: **I have lived here since 2019.** Нельзя сказать *I live here since 2019*.\n\n## Алгоритм\n\n1. После предлога отрезок времени (two hours)? for.\n2. Точка отсчёта (2019, Monday, childhood)? since.\n3. Глагол — в Present Perfect: have/has + V3.\n4. Вопрос начинается с How long.\n5. Проверьте, что перед since нет for.\n\n## Типичные ошибки\n\n- *I have lived here since three years* → **for three years**\n- *I have worked here for 2019* → **since 2019**\n- *I live here since 2015* → **I have lived here since 2015.**\n- *I have known him for I was a child* → **since I was a child**\n- *She has waited since two hours* → **for two hours**\n- *I am working here since Monday* → **I have worked here since Monday.**",
+    "tables": [
+      {
+        "title": "For и since",
+        "headers": ["Предлог", "Что после него", "Примеры"],
+        "rows": [
+          ["for", "отрезок времени", "for two hours, for a week, for ten years"],
+          ["since", "точка отсчёта", "since 2019, since Monday, since 8 o'clock"],
+          ["since", "придаточное предложение", "since I was a child, since we met"],
+          ["for", "длительный срок", "for a long time, for ages"]
+        ]
+      },
+      {
+        "title": "Готовые сочетания",
+        "headers": ["Фраза", "Перевод", "Пример"],
+        "rows": [
+          ["for three years", "три года", "I have studied English for three years."],
+          ["since 2020", "с 2020 года", "They have lived here since 2020."],
+          ["since Monday", "с понедельника", "She has been ill since Monday."],
+          ["for two hours", "два часа", "We have waited for two hours."],
+          ["since I was ten", "с десяти лет", "I have played the piano since I was ten."]
+        ]
+      }
+    ],
+    "commonMistakes": [
+      {
+        "wrong": "I have lived here since three years.",
+        "correct": "I have lived here for three years.",
+        "ru": "Three years — отрезок времени, поэтому нужен for."
+      },
+      {
+        "wrong": "She has worked here for 2019.",
+        "correct": "She has worked here since 2019.",
+        "ru": "2019 — точка отсчёта, поэтому нужен since."
+      },
+      {
+        "wrong": "I live here since 2015.",
+        "correct": "I have lived here since 2015.",
+        "ru": "Ситуация продолжается до настоящего момента, значит Present Perfect."
+      },
+      {
+        "wrong": "I have known him for I was a child.",
+        "correct": "I have known him since I was a child.",
+        "ru": "Перед придаточным с точкой отсчёта используется since."
+      },
+      {
+        "wrong": "We have waited since two hours.",
+        "correct": "We have waited for two hours.",
+        "ru": "Длительность «два часа» требует for."
+      },
+      {
+        "wrong": "How long do you know her?",
+        "correct": "How long have you known her?",
+        "ru": "Вопрос о продолжающемся до сих пор знакомстве задаётся в Present Perfect."
+      }
+    ],
+    "examples": [
+      {
+        "en": "I have lived in this city for ten years.",
+        "ru": "Я живу в этом городе десять лет.",
+        "note": "for + длительность"
+      },
+      {
+        "en": "She has worked at the hospital since 2017.",
+        "ru": "Она работает в больнице с 2017 года.",
+        "note": "since + год"
+      },
+      {
+        "en": "We have known each other since we were children.",
+        "ru": "Мы знакомы с детства.",
+        "note": "since + придаточное"
+      },
+      {
+        "en": "He has been ill for three days.",
+        "ru": "Он болеет три дня.",
+        "note": "for + период"
+      },
+      {
+        "en": "How long have you had this car?",
+        "ru": "Как долго у тебя эта машина?",
+        "note": "вопрос How long + Present Perfect"
+      },
+      {
+        "en": "They have waited for the bus for twenty minutes.",
+        "ru": "Они ждут автобус двадцать минут.",
+        "note": "for перед отрезком времени"
+      },
+      {
+        "en": "I haven't seen him since Monday.",
+        "ru": "Я не видел его с понедельника.",
+        "note": "отрицание + since"
+      }
+    ]
+  },
+  {
+    "slug": "ever-never-already-yet-just",
+    "title": "Ever / Never / Already / Yet / Just",
+    "titleRu": "Наречия с Present Perfect",
+    "level": "A2",
+    "order": 14,
+    "summary": "Уточняем опыт и время через ever, never, already, yet, just: значения, место в предложении и запрет двойного отрицания.",
+    "theoryMd": "## Зачем они нужны\n\nЭти пять наречий почти всегда сопровождают Present Perfect: они уточняют, был ли опыт, когда всё произошло и закончилось ли дело. **Have you ever been to Rome?** — Ты когда-нибудь был в Риме? **She has just left.** — Она только что ушла. **I haven't finished yet.** — Я ещё не закончил.\n\n## Ever\n\n**Ever** значит «когда-либо» и чаще всего стоит в вопросах: **Have you ever eaten octopus?** — Ты когда-нибудь ел осьминога? Также после превосходной степени: **the best film I have ever seen** — лучший фильм, который я когда-либо видел. В утверждениях ever обычно не употребляется.\n\n## Never\n\n**Never** — «никогда». Оно само по себе отрицательное, поэтому глагол остаётся утвердительным: **I have never been to Japan.** Нельзя *I haven't never been*. Место — между have/has и V3.\n\n## Already\n\n**Already** — «уже». В утверждениях стоит между have/has и V3: **We have already eaten.** В вопросах already выражает удивление: **Have you already finished?** — Неужели ты уже закончил?\n\n## Yet\n\n**Yet** — «ещё, уже» и ставится в конце предложения. В отрицаниях: **I haven't finished yet.** В вопросах: **Have you finished yet?** В утверждениях yet почти не встречается.\n\n## Just\n\n**Just** — «только что», между have/has и V3: **He has just gone out.** В американском английском с just часто используют Past Simple: **He just went out.** На A2 достаточно британской модели.\n\n## Порядок слов\n\nСхема: **have/has + ever/never/already/just + V3**, а **yet** — в конце. Сравните: **I have just seen him.** и **I haven't seen him yet.**\n\n## Сравнение с русским\n\nРусское «уже» переводится already в утверждении и yet в вопросе: «Я уже поел» — I have already eaten; «Ты уже поел?» — Have you eaten yet? Русское «ещё не» — haven't ... yet. «Только что» — just.\n\n## Алгоритм\n\n1. Вопрос об опыте — ever после have/has.\n2. Отрицательный опыт — never без not.\n3. «Уже» в утверждении — already в середине.\n4. «Ещё не» и вопросы — yet в конце.\n5. «Только что» — just в середине.\n6. Глагол всегда в V3.\n\n## Типичные ошибки\n\n- *I have ever been to Paris* → **I have been to Paris.** / **Have you ever been...?**\n- *I haven't never seen it* → **I have never seen it.**\n- *I have already ate* → **I have already eaten.**\n- *I didn't finish yet* → **I haven't finished yet.**\n- *I have seen just him* → **I have just seen him.**\n- *I have never went there* → **I have never gone there.**",
+    "tables": [
+      {
+        "title": "Значение и место наречий",
+        "headers": ["Наречие", "Значение", "Место", "Пример"],
+        "rows": [
+          ["ever", "когда-либо", "после have/has", "Have you ever tried it?"],
+          ["never", "никогда", "после have/has", "I have never tried it."],
+          ["already", "уже", "после have/has", "She has already left."],
+          ["yet", "ещё / уже", "в конце", "He hasn't come yet."],
+          ["just", "только что", "после have/has", "We have just arrived."]
+        ]
+      },
+      {
+        "title": "Тип предложения и наречие",
+        "headers": ["Тип", "Наречие", "Пример"],
+        "rows": [
+          ["вопрос об опыте", "ever", "Have you ever been there?"],
+          ["отрицательный опыт", "never", "I have never been there."],
+          ["утверждение", "already", "They have already gone."],
+          ["вопрос с удивлением", "already", "Have you already finished?"],
+          ["отрицание", "yet", "I haven't finished yet."],
+          ["недавнее действие", "just", "He has just called."]
+        ]
+      }
+    ],
+    "commonMistakes": [
+      {
+        "wrong": "I have ever been to Paris.",
+        "correct": "I have been to Paris.",
+        "ru": "Ever употребляется в вопросах и после превосходной степени, но не в обычном утверждении."
+      },
+      {
+        "wrong": "I haven't never seen this film.",
+        "correct": "I have never seen this film.",
+        "ru": "Never уже содержит отрицание, поэтому not не нужен."
+      },
+      {
+        "wrong": "I have already ate.",
+        "correct": "I have already eaten.",
+        "ru": "После have нужна третья форма глагола: eat — ate — eaten."
+      },
+      {
+        "wrong": "I didn't finish my work yet.",
+        "correct": "I haven't finished my work yet.",
+        "ru": "Yet требует Present Perfect, а не Past Simple."
+      },
+      {
+        "wrong": "I have seen just him.",
+        "correct": "I have just seen him.",
+        "ru": "Just стоит между have и V3, а не после глагола."
+      },
+      {
+        "wrong": "I have never went there.",
+        "correct": "I have never gone there.",
+        "ru": "После never в Present Perfect нужна форма V3, а не V2."
+      }
+    ],
+    "examples": [
+      {
+        "en": "Have you ever ridden a horse?",
+        "ru": "Ты когда-нибудь катался на лошади?",
+        "note": "ever в вопросе об опыте"
+      },
+      {
+        "en": "I have never eaten sushi.",
+        "ru": "Я никогда не ел суши.",
+        "note": "never без вспомогательного not"
+      },
+      {
+        "en": "She has already packed her suitcase.",
+        "ru": "Она уже собрала чемодан.",
+        "note": "already между has и V3"
+      },
+      {
+        "en": "They haven't arrived yet.",
+        "ru": "Они ещё не приехали.",
+        "note": "yet в конце отрицания"
+      },
+      {
+        "en": "We have just heard the news.",
+        "ru": "Мы только что услышали новость.",
+        "note": "just = только что"
+      },
+      {
+        "en": "It's the best book I have ever read.",
+        "ru": "Это лучшая книга, которую я когда-либо читал.",
+        "note": "ever после превосходной степени"
+      },
+      {
+        "en": "Has the postman come yet?",
+        "ru": "Почтальон уже приходил?",
+        "note": "yet в вопросе"
+      }
+    ]
+  }
+]

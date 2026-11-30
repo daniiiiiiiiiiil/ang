@@ -1,0 +1,2956 @@
+[
+  {
+    "slug": "introduce-yourself",
+    "title": "Introduce Yourself",
+    "titleRu": "Расскажи о себе",
+    "description": "Простое знакомство: имя, возраст, город, занятие и хобби.",
+    "level": "A1",
+    "category": "personal",
+    "questions": [
+      "What is your name?",
+      "Where are you from?",
+      "How old are you?",
+      "What do you do?",
+      "What do you like doing in your free time?"
+    ],
+    "sampleAnswers": [
+      "My name is Anna.",
+      "I'm from Russia.",
+      "I'm twenty-five years old.",
+      "I'm a student.",
+      "I like reading and walking."
+    ],
+    "usefulPhrases": [
+      "My name is...",
+      "I'm from...",
+      "I live in...",
+      "I'm ... years old.",
+      "I work as...",
+      "In my free time I like...",
+      "Nice to meet you!"
+    ],
+    "dialogue": [
+      {
+        "speaker": "Alex",
+        "line": "Hi! I'm Alex. What's your name?"
+      },
+      {
+        "speaker": "You",
+        "line": "Hi, Alex! My name is Anna."
+      },
+      {
+        "speaker": "Alex",
+        "line": "Nice to meet you, Anna. Where are you from?"
+      },
+      {
+        "speaker": "You",
+        "line": "I'm from Russia, but I live in Moscow now."
+      }
+    ],
+    "task": "Запиши 60–90 секунд речи. Ответь на все пять вопросов: назови имя, город, возраст, занятие и хобби. Используй не меньше 3 фраз из списка и говори полными предложениями.",
+    "minSeconds": 60
+  },
+  {
+    "slug": "my-family",
+    "title": "My Family",
+    "titleRu": "Моя семья",
+    "description": "Рассказ о семье: кто живёт с тобой, возраст и занятия родных.",
+    "level": "A1",
+    "category": "family",
+    "questions": [
+      "How many people are there in your family?",
+      "Who do you live with?",
+      "Do you have brothers or sisters?",
+      "What does your mother do?",
+      "What do you like doing together?"
+    ],
+    "sampleAnswers": [
+      "There are four people in my family.",
+      "I live with my parents and my sister.",
+      "Yes, I have one younger brother.",
+      "My mother is a teacher.",
+      "We like cooking and watching films together."
+    ],
+    "usefulPhrases": [
+      "There are ... people in my family.",
+      "I live with...",
+      "I have a brother / a sister.",
+      "My mother is a...",
+      "We often ... together.",
+      "My family is important to me."
+    ],
+    "dialogue": [
+      {
+        "speaker": "Mia",
+        "line": "Who do you live with?"
+      },
+      {
+        "speaker": "You",
+        "line": "I live with my parents and my little brother."
+      },
+      {
+        "speaker": "Mia",
+        "line": "Do you have any sisters?"
+      },
+      {
+        "speaker": "You",
+        "line": "No, I don't. I have only one brother."
+      },
+      {
+        "speaker": "Mia",
+        "line": "What do you like doing together?"
+      },
+      {
+        "speaker": "You",
+        "line": "We like playing games and cooking on Sundays."
+      }
+    ],
+    "task": "Запиши 60–90 секунд речи. Расскажи, сколько человек в твоей семье, с кем ты живёшь, есть ли у тебя братья или сёстры, чем занимаются родители и что вы делаете вместе. Используй 3 фразы из списка.",
+    "minSeconds": 60
+  },
+  {
+    "slug": "my-room",
+    "title": "My Room",
+    "titleRu": "Моя комната",
+    "description": "Описание комнаты: мебель, вещи и то, что тебе в ней нравится.",
+    "level": "A1",
+    "category": "home",
+    "questions": [
+      "Is your room big or small?",
+      "What colour are the walls?",
+      "What furniture is in your room?",
+      "What is your favourite thing in your room?",
+      "What do you do in your room?"
+    ],
+    "sampleAnswers": [
+      "My room is small but very comfortable.",
+      "The walls are light blue.",
+      "There is a bed, a desk, and a wardrobe in my room.",
+      "My favourite thing is my old armchair.",
+      "I sleep, study, and listen to music there."
+    ],
+    "usefulPhrases": [
+      "My room is...",
+      "There is / There are...",
+      "The walls are...",
+      "Next to the window there is...",
+      "My favourite thing is...",
+      "I usually ... in my room.",
+      "It feels cosy."
+    ],
+    "dialogue": [
+      {
+        "speaker": "Ben",
+        "line": "Is your room big?"
+      },
+      {
+        "speaker": "You",
+        "line": "No, it's quite small, but I like it."
+      },
+      {
+        "speaker": "Ben",
+        "line": "What is your favourite thing in your room?"
+      },
+      {
+        "speaker": "You",
+        "line": "My desk. I study and draw there every day."
+      },
+      {
+        "speaker": "Ben",
+        "line": "It sounds nice and cosy."
+      }
+    ],
+    "task": "Запиши 60–90 секунд речи. Опиши свою комнату: размер, цвет стен, мебель, любимую вещь и занятия в ней. Используй не меньше 3 фраз и предлоги места (next to, near, on).",
+    "minSeconds": 60
+  },
+  {
+    "slug": "my-daily-routine",
+    "title": "My Daily Routine",
+    "titleRu": "Мой распорядок дня",
+    "description": "Обычный день: подъём, завтрак, работа или учёба и вечер.",
+    "level": "A1",
+    "category": "routine",
+    "questions": [
+      "What time do you get up?",
+      "What do you have for breakfast?",
+      "What do you do in the morning?",
+      "What time do you go to work or school?",
+      "What do you do in the evening?"
+    ],
+    "sampleAnswers": [
+      "I get up at seven o'clock.",
+      "I usually have eggs and tea for breakfast.",
+      "I wash, get dressed, and check my phone.",
+      "I leave home at half past eight.",
+      "In the evening I cook dinner and watch TV."
+    ],
+    "usefulPhrases": [
+      "I get up at...",
+      "First, I...",
+      "Then I...",
+      "After that, I...",
+      "I usually ... in the morning.",
+      "I go to bed at...",
+      "In the evening I like..."
+    ],
+    "dialogue": [
+      {
+        "speaker": "Nina",
+        "line": "What time do you get up?"
+      },
+      {
+        "speaker": "You",
+        "line": "At seven o'clock. I start work at nine."
+      },
+      {
+        "speaker": "Nina",
+        "line": "Do you have breakfast at home?"
+      },
+      {
+        "speaker": "You",
+        "line": "Yes, I have eggs and tea. Then I walk to work."
+      },
+      {
+        "speaker": "Nina",
+        "line": "That sounds like a good morning."
+      }
+    ],
+    "task": "Запиши 60–90 секунд речи. Расскажи о своём обычном дне: подъём, завтрак, утро, работа или учёба и вечер. Используй 3 фразы из списка и слова first, then, after that.",
+    "minSeconds": 60
+  },
+  {
+    "slug": "my-favourite-food",
+    "title": "My Favourite Food",
+    "titleRu": "Моя любимая еда",
+    "description": "Любимые блюда, домашняя кухня и простые навыки готовки.",
+    "level": "A1",
+    "category": "food",
+    "questions": [
+      "What is your favourite food?",
+      "Who cooks in your home?",
+      "Do you like sweet food?",
+      "What do you eat for lunch?",
+      "Can you cook?"
+    ],
+    "sampleAnswers": [
+      "My favourite food is pasta.",
+      "My mother cooks most evenings.",
+      "Yes, I love chocolate and ice cream.",
+      "I usually eat soup and bread for lunch.",
+      "I can make simple pasta and salads."
+    ],
+    "usefulPhrases": [
+      "My favourite food is...",
+      "I love...",
+      "I don't like...",
+      "For lunch I usually have...",
+      "My mother / father cooks...",
+      "It tastes delicious.",
+      "I can cook..."
+    ],
+    "dialogue": [
+      {
+        "speaker": "Tom",
+        "line": "What's your favourite food?"
+      },
+      {
+        "speaker": "You",
+        "line": "Pasta with tomato sauce. I could eat it every day!"
+      },
+      {
+        "speaker": "Tom",
+        "line": "Can you cook it?"
+      },
+      {
+        "speaker": "You",
+        "line": "Yes, a little. My mother taught me."
+      },
+      {
+        "speaker": "Tom",
+        "line": "Lucky you! I can only make toast."
+      }
+    ],
+    "task": "Запиши 60–90 секунд речи. Назови любимое блюдо, скажи, кто готовит дома, любишь ли ты сладкое, что ешь на обед и умеешь ли готовить. Используй 3 фразы.",
+    "minSeconds": 60
+  },
+  {
+    "slug": "at-the-supermarket",
+    "title": "At the Supermarket",
+    "titleRu": "В супермаркете",
+    "description": "Продуктовый магазин: покупки, вопросы продавцу и оплата.",
+    "level": "A1",
+    "category": "shopping",
+    "questions": [
+      "How often do you go to the supermarket?",
+      "What do you usually buy?",
+      "Do you go shopping alone or with someone?",
+      "Do you make a shopping list?",
+      "Do you like shopping for food?"
+    ],
+    "sampleAnswers": [
+      "I go to the supermarket twice a week.",
+      "I usually buy milk, bread, eggs, and fruit.",
+      "I go with my mother.",
+      "Yes, I always write a short list.",
+      "It's okay, but I don't love it."
+    ],
+    "usefulPhrases": [
+      "I usually buy...",
+      "How much is...?",
+      "Where can I find...?",
+      "Do you have...?",
+      "I'd like a kilo of..., please.",
+      "That's all, thank you.",
+      "Can I pay by card?"
+    ],
+    "dialogue": [
+      {
+        "speaker": "Assistant",
+        "line": "Good morning! Can I help you?"
+      },
+      {
+        "speaker": "You",
+        "line": "Yes, where can I find the milk?"
+      },
+      {
+        "speaker": "Assistant",
+        "line": "It's at the back, next to the eggs."
+      },
+      {
+        "speaker": "You",
+        "line": "Thank you. And how much is this bread?"
+      },
+      {
+        "speaker": "Assistant",
+        "line": "It's two pounds fifty."
+      }
+    ],
+    "task": "Запиши 60–90 секунд речи. Расскажи, как часто ты ходишь в супермаркет, что покупаешь, с кем идёшь, пишешь ли список и нравится ли тебе продуктовый шопинг. Используй 3 фразы.",
+    "minSeconds": 60
+  },
+  {
+    "slug": "clothes-i-wear",
+    "title": "Clothes I Wear",
+    "titleRu": "Одежда, которую я ношу",
+    "description": "Одежда для дома, работы и зимы, любимые цвета и покупки.",
+    "level": "A1",
+    "category": "clothes",
+    "questions": [
+      "What do you usually wear at home?",
+      "What do you wear to work or school?",
+      "What is your favourite colour for clothes?",
+      "Do you like shopping for clothes?",
+      "What clothes do you wear in winter?"
+    ],
+    "sampleAnswers": [
+      "At home I wear comfortable trousers and a T-shirt.",
+      "I wear jeans and a shirt to work.",
+      "I like black and dark blue.",
+      "Not really. I prefer buying clothes online.",
+      "In winter I wear a warm coat, a hat, and gloves."
+    ],
+    "usefulPhrases": [
+      "I usually wear...",
+      "My favourite ... is...",
+      "It fits well.",
+      "Can I try this on?",
+      "I'm looking for...",
+      "It's too big / small.",
+      "I prefer..."
+    ],
+    "dialogue": [
+      {
+        "speaker": "Shop assistant",
+        "line": "Can I help you?"
+      },
+      {
+        "speaker": "You",
+        "line": "Yes, I'm looking for a warm jacket."
+      },
+      {
+        "speaker": "Shop assistant",
+        "line": "What size are you?"
+      },
+      {
+        "speaker": "You",
+        "line": "Medium, please. Can I try this one on?"
+      },
+      {
+        "speaker": "Shop assistant",
+        "line": "Of course. The changing room is over there."
+      }
+    ],
+    "task": "Запиши 60–90 секунд речи. Опиши одежду для дома, работы или учёбы и зимы, назови любимый цвет и отношение к покупке одежды. Используй 3 фразы.",
+    "minSeconds": 60
+  },
+  {
+    "slug": "weather-in-my-city",
+    "title": "Weather in My City",
+    "titleRu": "Погода в моём городе",
+    "description": "Погода сегодня, любимый сезон и занятия в разную погоду.",
+    "level": "A1",
+    "category": "weather",
+    "questions": [
+      "What is the weather like today?",
+      "Which season do you like?",
+      "Is it often sunny in your city?",
+      "What do you wear when it rains?",
+      "What do you do on a cold day?"
+    ],
+    "sampleAnswers": [
+      "Today it is cold and cloudy.",
+      "I like spring because it is warm.",
+      "Yes, it is usually sunny in summer.",
+      "I wear a raincoat and take an umbrella.",
+      "I stay at home, drink tea, and read."
+    ],
+    "usefulPhrases": [
+      "Today it is...",
+      "It's sunny / rainy / windy.",
+      "In summer it is usually...",
+      "I like ... because...",
+      "When it rains, I...",
+      "The weather is perfect for..."
+    ],
+    "dialogue": [
+      {
+        "speaker": "Kate",
+        "line": "What's the weather like today?"
+      },
+      {
+        "speaker": "You",
+        "line": "It's cold and windy. I need my coat."
+      },
+      {
+        "speaker": "Kate",
+        "line": "Is it going to rain?"
+      },
+      {
+        "speaker": "You",
+        "line": "I think so. Take an umbrella."
+      },
+      {
+        "speaker": "Kate",
+        "line": "Good idea. Let's walk quickly!"
+      }
+    ],
+    "task": "Запиши 60–90 секунд речи. Опиши сегодняшнюю погоду, любимое время года, скажи, часто ли у вас солнечно, что ты носишь в дождь и чем занимаешься в холодный день. Используй 3 фразы.",
+    "minSeconds": 60
+  },
+  {
+    "slug": "my-hobbies",
+    "title": "My Hobbies",
+    "titleRu": "Мои хобби",
+    "description": "Свободное время, увлечения и занятия, которые помогают расслабиться.",
+    "level": "A1",
+    "category": "hobbies",
+    "questions": [
+      "What do you like doing in your free time?",
+      "When do you do your hobby?",
+      "Do you do it alone or with friends?",
+      "Have you got a new hobby?",
+      "Why do you enjoy it?"
+    ],
+    "sampleAnswers": [
+      "I like drawing and listening to music.",
+      "I usually draw in the evening.",
+      "I often listen to music with my friends.",
+      "Yes, I started cooking last month.",
+      "It helps me relax."
+    ],
+    "usefulPhrases": [
+      "In my free time I like...",
+      "I usually ... after work.",
+      "I do it with...",
+      "I started ... last year.",
+      "It makes me happy.",
+      "I'm interested in...",
+      "I would like to try..."
+    ],
+    "dialogue": [
+      {
+        "speaker": "Sam",
+        "line": "What do you do in your free time?"
+      },
+      {
+        "speaker": "You",
+        "line": "I draw and listen to music. I love it."
+      },
+      {
+        "speaker": "Sam",
+        "line": "When do you draw?"
+      },
+      {
+        "speaker": "You",
+        "line": "Usually after dinner, when my flat is quiet."
+      },
+      {
+        "speaker": "Sam",
+        "line": "Can I see your drawings one day?"
+      },
+      {
+        "speaker": "You",
+        "line": "Sure! I'll show you my notebook."
+      }
+    ],
+    "task": "Запиши 60–90 секунд речи. Расскажи о хобби: чем занимаешься, когда, один или с друзьями, есть ли новое увлечение и почему оно нравится. Используй 3 фразы.",
+    "minSeconds": 60
+  },
+  {
+    "slug": "sports-i-like",
+    "title": "Sports I Like",
+    "titleRu": "Спорт, который мне нравится",
+    "description": "Любимые виды спорта, тренировки и спортивные кумиры.",
+    "level": "A1",
+    "category": "sport",
+    "questions": [
+      "What sport do you like?",
+      "Do you play any sport?",
+      "How often do you do sport?",
+      "Do you watch sport on TV?",
+      "Who is your favourite sports person?"
+    ],
+    "sampleAnswers": [
+      "I like football and swimming.",
+      "I play badminton with my friends.",
+      "I swim twice a week.",
+      "Yes, I watch football matches.",
+      "My favourite sports person is Ronaldo."
+    ],
+    "usefulPhrases": [
+      "I like...",
+      "I play ... twice a week.",
+      "I usually watch...",
+      "My favourite team is...",
+      "It keeps me healthy.",
+      "I'm not very good at..., but I enjoy it."
+    ],
+    "dialogue": [
+      {
+        "speaker": "Leo",
+        "line": "Do you like sport?"
+      },
+      {
+        "speaker": "You",
+        "line": "Yes, I love swimming and football."
+      },
+      {
+        "speaker": "Leo",
+        "line": "How often do you swim?"
+      },
+      {
+        "speaker": "You",
+        "line": "Twice a week, usually on Tuesday and Saturday."
+      },
+      {
+        "speaker": "Leo",
+        "line": "I play football on Sundays. Would you like to join us?"
+      },
+      {
+        "speaker": "You",
+        "line": "I'd love to!"
+      }
+    ],
+    "task": "Запиши 60–90 секунд речи. Назови любимые виды спорта, скажи, играешь ли ты сам, как часто, смотришь ли спорт и кто твой любимый спортсмен. Используй 3 фразы.",
+    "minSeconds": 60
+  },
+  {
+    "slug": "my-job",
+    "title": "My Job",
+    "titleRu": "Моя работа",
+    "description": "Должность, рабочее место, график и планы на будущее.",
+    "level": "A1",
+    "category": "work",
+    "questions": [
+      "What do you do?",
+      "Where do you work?",
+      "What time do you start and finish?",
+      "Do you like your job?",
+      "What do you want to do in the future?"
+    ],
+    "sampleAnswers": [
+      "I'm a shop assistant.",
+      "I work in a small shop near my home.",
+      "I start at nine and finish at six.",
+      "Yes, I like talking to people.",
+      "I want to work in a bigger shop."
+    ],
+    "usefulPhrases": [
+      "I work as...",
+      "I work in...",
+      "I start work at...",
+      "I finish at...",
+      "I like my job because...",
+      "In the future I want to..."
+    ],
+    "dialogue": [
+      {
+        "speaker": "Olga",
+        "line": "What do you do?"
+      },
+      {
+        "speaker": "You",
+        "line": "I'm a nurse. I work in a hospital."
+      },
+      {
+        "speaker": "Olga",
+        "line": "Do you like your job?"
+      },
+      {
+        "speaker": "You",
+        "line": "Yes, I like helping people, but it is hard work."
+      },
+      {
+        "speaker": "Olga",
+        "line": "What hours do you work?"
+      },
+      {
+        "speaker": "You",
+        "line": "I usually work from eight to four."
+      }
+    ],
+    "task": "Запиши 60–90 секунд речи. Расскажи о своей работе: должность, место, часы, отношение к работе и планы на будущее. Используй 3 фразы.",
+    "minSeconds": 60
+  },
+  {
+    "slug": "my-studies",
+    "title": "My Studies",
+    "titleRu": "Моя учёба",
+    "description": "Учебное заведение, предметы, сложности и занятия после уроков.",
+    "level": "A1",
+    "category": "study",
+    "questions": [
+      "What do you study?",
+      "Where do you study?",
+      "What is your favourite subject?",
+      "Is your course difficult?",
+      "What do you do after class?"
+    ],
+    "sampleAnswers": [
+      "I study English and history.",
+      "I study at a college in my city.",
+      "My favourite subject is history.",
+      "Some parts are difficult, but I enjoy it.",
+      "After class I go home and do my homework."
+    ],
+    "usefulPhrases": [
+      "I study...",
+      "I go to ... school / college.",
+      "My favourite subject is...",
+      "I have ... lessons a week.",
+      "After class I...",
+      "I find ... difficult / easy."
+    ],
+    "dialogue": [
+      {
+        "speaker": "Emma",
+        "line": "What do you study?"
+      },
+      {
+        "speaker": "You",
+        "line": "I study English and history at college."
+      },
+      {
+        "speaker": "Emma",
+        "line": "Which subject do you like best?"
+      },
+      {
+        "speaker": "You",
+        "line": "History. I love learning about the past."
+      },
+      {
+        "speaker": "Emma",
+        "line": "Is it difficult?"
+      },
+      {
+        "speaker": "You",
+        "line": "Sometimes, but my teacher explains things well."
+      }
+    ],
+    "task": "Запиши 60–90 секунд речи. Расскажи, что и где ты изучаешь, назови любимый предмет, скажи, трудно ли учиться, и что делаешь после занятий. Используй 3 фразы.",
+    "minSeconds": 60
+  },
+  {
+    "slug": "my-first-trip",
+    "title": "My First Trip",
+    "titleRu": "Моя первая поездка",
+    "description": "Первое путешествие: место, попутчики, дорога и впечатления.",
+    "level": "A1",
+    "category": "travel",
+    "questions": [
+      "Where did you go?",
+      "Who did you go with?",
+      "How did you travel?",
+      "What did you see?",
+      "Did you like the trip?"
+    ],
+    "sampleAnswers": [
+      "I went to St Petersburg.",
+      "I went with my family.",
+      "We travelled by train.",
+      "We saw the Hermitage and many beautiful streets.",
+      "Yes, it was a wonderful trip."
+    ],
+    "usefulPhrases": [
+      "I went to...",
+      "I travelled by...",
+      "I went with...",
+      "We saw...",
+      "The trip was...",
+      "I will never forget..."
+    ],
+    "dialogue": [
+      {
+        "speaker": "Max",
+        "line": "Where did you go on your first trip?"
+      },
+      {
+        "speaker": "You",
+        "line": "I went to St Petersburg with my family."
+      },
+      {
+        "speaker": "Max",
+        "line": "How did you travel?"
+      },
+      {
+        "speaker": "You",
+        "line": "By train. It took eight hours."
+      },
+      {
+        "speaker": "Max",
+        "line": "What did you like most?"
+      },
+      {
+        "speaker": "You",
+        "line": "The old buildings and the museums."
+      }
+    ],
+    "task": "Запиши 60–90 секунд речи. Расскажи о первой поездке: куда, с кем и как ты ездил, что видел и понравилось ли тебе. Используй 3 фразы.",
+    "minSeconds": 60
+  },
+  {
+    "slug": "taking-the-bus",
+    "title": "Taking the Bus",
+    "titleRu": "Поездка на автобусе",
+    "description": "Поездки на автобусе: маршрут, время в пути и выбор транспорта.",
+    "level": "A1",
+    "category": "transport",
+    "questions": [
+      "Do you often take the bus?",
+      "Where do you usually go by bus?",
+      "How long does the journey take?",
+      "What do you do on the bus?",
+      "Do you prefer the bus or the metro?"
+    ],
+    "sampleAnswers": [
+      "Yes, I take the bus every day.",
+      "I go to work and to the shops by bus.",
+      "It takes about twenty minutes.",
+      "I listen to music and look out of the window.",
+      "I prefer the metro because it is faster."
+    ],
+    "usefulPhrases": [
+      "I usually go by...",
+      "It takes ... minutes.",
+      "Which bus goes to...?",
+      "How much is a ticket?",
+      "The next stop is...",
+      "I prefer ... because..."
+    ],
+    "dialogue": [
+      {
+        "speaker": "Anna",
+        "line": "Excuse me, does this bus go to the station?"
+      },
+      {
+        "speaker": "Driver",
+        "line": "Yes, it does. Get on, please."
+      },
+      {
+        "speaker": "Anna",
+        "line": "How much is a ticket?"
+      },
+      {
+        "speaker": "Driver",
+        "line": "Two pounds. The journey takes about fifteen minutes."
+      },
+      {
+        "speaker": "Anna",
+        "line": "Thank you. Could you tell me when to get off?"
+      },
+      {
+        "speaker": "Driver",
+        "line": "Of course. I'll call the station."
+      }
+    ],
+    "task": "Запиши 60–90 секунд речи. Расскажи, как часто пользуешься автобусом, куда ездишь, сколько длится дорога, что делаешь в пути и что предпочитаешь — автобус или метро. Используй 3 фразы.",
+    "minSeconds": 60
+  },
+  {
+    "slug": "feeling-unwell",
+    "title": "Feeling Unwell",
+    "titleRu": "Плохое самочувствие",
+    "description": "Симптомы, визит к врачу и простые способы позаботиться о себе.",
+    "level": "A1",
+    "category": "health",
+    "questions": [
+      "How do you feel today?",
+      "What is the matter?",
+      "Do you have a headache?",
+      "What do you do when you are ill?",
+      "When did you last see a doctor?"
+    ],
+    "sampleAnswers": [
+      "I feel tired and a little ill.",
+      "I have a sore throat and a cough.",
+      "Yes, I have a bad headache.",
+      "I stay in bed, drink water, and rest.",
+      "I saw a doctor last winter."
+    ],
+    "usefulPhrases": [
+      "I don't feel well.",
+      "I have a headache / a sore throat.",
+      "It hurts here.",
+      "I should see a doctor.",
+      "I need some rest.",
+      "Get well soon!",
+      "Take this medicine twice a day."
+    ],
+    "dialogue": [
+      {
+        "speaker": "Doctor",
+        "line": "Good morning. What's the matter?"
+      },
+      {
+        "speaker": "You",
+        "line": "I have a sore throat and a headache."
+      },
+      {
+        "speaker": "Doctor",
+        "line": "Do you have a temperature?"
+      },
+      {
+        "speaker": "You",
+        "line": "Yes, thirty-eight degrees."
+      },
+      {
+        "speaker": "Doctor",
+        "line": "You should rest and drink a lot of water."
+      },
+      {
+        "speaker": "You",
+        "line": "Thank you, doctor."
+      }
+    ],
+    "task": "Запиши 60–90 секунд речи. Опиши самочувствие, назови симптомы, скажи, что делаешь при болезни и когда последний раз был у врача. Используй 3 фразы.",
+    "minSeconds": 60
+  },
+  {
+    "slug": "my-neighbourhood",
+    "title": "My Neighbourhood",
+    "titleRu": "Мой район",
+    "description": "Район, соседние места, атмосфера и идеи для улучшения.",
+    "level": "A1",
+    "category": "city",
+    "questions": [
+      "Where do you live?",
+      "What is near your home?",
+      "Is your neighbourhood quiet or busy?",
+      "What do you like about it?",
+      "Is there anything you want to change?"
+    ],
+    "sampleAnswers": [
+      "I live in a small town near the river.",
+      "There is a park, a school, and two shops near my home.",
+      "It is quiet during the day but busy in the evening.",
+      "I like the park and the friendly people.",
+      "I want more cafés and a better bus stop."
+    ],
+    "usefulPhrases": [
+      "I live in...",
+      "There is / There are... near my home.",
+      "It is quiet / busy.",
+      "I like ... because...",
+      "It takes ... minutes to...",
+      "The best thing about my area is..."
+    ],
+    "dialogue": [
+      {
+        "speaker": "Igor",
+        "line": "Where do you live?"
+      },
+      {
+        "speaker": "You",
+        "line": "I live in a small town near the river."
+      },
+      {
+        "speaker": "Igor",
+        "line": "What is near your home?"
+      },
+      {
+        "speaker": "You",
+        "line": "There is a park and a school. I often walk there."
+      },
+      {
+        "speaker": "Igor",
+        "line": "Do you like your neighbourhood?"
+      },
+      {
+        "speaker": "You",
+        "line": "Yes, it's quiet and the people are friendly."
+      }
+    ],
+    "task": "Запиши 60–90 секунд речи. Опиши свой район: где живёшь, что рядом, тихо или оживлённо, что нравится и что хотелось бы изменить. Используй 3 фразы.",
+    "minSeconds": 60
+  },
+  {
+    "slug": "my-best-friend",
+    "title": "My Best Friend",
+    "titleRu": "Мой лучший друг",
+    "description": "Лучший друг: знакомство, общие занятия и качества характера.",
+    "level": "A1",
+    "category": "friends",
+    "questions": [
+      "Who is your best friend?",
+      "How old is he or she?",
+      "How did you meet?",
+      "What do you do together?",
+      "Why is this person your best friend?"
+    ],
+    "sampleAnswers": [
+      "My best friend is Maria.",
+      "She is twenty-six, like me.",
+      "We met at school when we were children.",
+      "We walk, cook, and watch films together.",
+      "She is kind and always helps me."
+    ],
+    "usefulPhrases": [
+      "My best friend is...",
+      "We met at...",
+      "We have known each other for...",
+      "We often ... together.",
+      "He / She is kind and funny.",
+      "I can always talk to..."
+    ],
+    "dialogue": [
+      {
+        "speaker": "Lena",
+        "line": "Who is your best friend?"
+      },
+      {
+        "speaker": "You",
+        "line": "Her name is Maria. We met at school."
+      },
+      {
+        "speaker": "Lena",
+        "line": "What do you like doing together?"
+      },
+      {
+        "speaker": "You",
+        "line": "We cook and watch films. Sometimes we go hiking."
+      },
+      {
+        "speaker": "Lena",
+        "line": "What is she like?"
+      },
+      {
+        "speaker": "You",
+        "line": "She's very kind and funny. I can tell her anything."
+      }
+    ],
+    "task": "Запиши 60–90 секунд речи. Расскажи о лучшем друге: кто он, сколько ему лет, как вы познакомились, что делаете вместе и почему он лучший. Используй 3 фразы.",
+    "minSeconds": 60
+  },
+  {
+    "slug": "my-birthday",
+    "title": "My Birthday",
+    "titleRu": "Мой день рождения",
+    "description": "Дата рождения, празднование, гости, угощения и подарки.",
+    "level": "A1",
+    "category": "celebrations",
+    "questions": [
+      "When is your birthday?",
+      "How do you usually celebrate?",
+      "Who do you invite?",
+      "What do you eat?",
+      "What present did you like best?"
+    ],
+    "sampleAnswers": [
+      "My birthday is in May.",
+      "I usually have a small party at home.",
+      "I invite my family and a few friends.",
+      "We eat pizza, salad, and cake.",
+      "I liked the book my sister gave me."
+    ],
+    "usefulPhrases": [
+      "My birthday is on...",
+      "I usually celebrate...",
+      "I invite...",
+      "We eat...",
+      "Thank you for the present!",
+      "Happy birthday!",
+      "I got ... as a present."
+    ],
+    "dialogue": [
+      {
+        "speaker": "Paul",
+        "line": "When is your birthday?"
+      },
+      {
+        "speaker": "You",
+        "line": "It's on the twelfth of May."
+      },
+      {
+        "speaker": "Paul",
+        "line": "How do you usually celebrate?"
+      },
+      {
+        "speaker": "You",
+        "line": "I have a small party at home with my family."
+      },
+      {
+        "speaker": "Paul",
+        "line": "What do you eat?"
+      },
+      {
+        "speaker": "You",
+        "line": "Pizza, salad, and a big chocolate cake."
+      },
+      {
+        "speaker": "Paul",
+        "line": "That sounds great! Happy birthday!"
+      }
+    ],
+    "task": "Запиши 60–90 секунд речи. Расскажи о дне рождения: когда, как празднуешь, кого приглашаешь, что едите и какой подарок понравился больше всего. Используй 3 фразы.",
+    "minSeconds": 60
+  },
+  {
+    "slug": "my-phone",
+    "title": "My Phone",
+    "titleRu": "Мой телефон",
+    "description": "Смартфон: использование, любимые функции и желаемые улучшения.",
+    "level": "A1",
+    "category": "technology",
+    "questions": [
+      "What kind of phone have you got?",
+      "When did you get it?",
+      "What do you use it for?",
+      "How often do you use it?",
+      "What do you want to change about it?"
+    ],
+    "sampleAnswers": [
+      "I have got a small black smartphone.",
+      "I got it two years ago.",
+      "I use it for calls, photos, and messages.",
+      "I use it many times every day.",
+      "I want a better battery."
+    ],
+    "usefulPhrases": [
+      "I have got...",
+      "I use my phone for...",
+      "I got it ... ago.",
+      "It is easy to use.",
+      "The battery is good / bad.",
+      "I usually keep it in my bag."
+    ],
+    "dialogue": [
+      {
+        "speaker": "Nora",
+        "line": "Is that a new phone?"
+      },
+      {
+        "speaker": "You",
+        "line": "Yes, I got it last week. It's black and very light."
+      },
+      {
+        "speaker": "Nora",
+        "line": "What do you use it for?"
+      },
+      {
+        "speaker": "You",
+        "line": "Mostly for messages, photos, and music."
+      },
+      {
+        "speaker": "Nora",
+        "line": "How is the battery?"
+      },
+      {
+        "speaker": "You",
+        "line": "It's good. I charge it once a day."
+      }
+    ],
+    "task": "Запиши 60–90 секунд речи. Опиши свой телефон, скажи, сколько он у тебя, для чего и как часто ты его используешь и что хотел бы изменить. Используй 3 фразы.",
+    "minSeconds": 60
+  },
+  {
+    "slug": "using-the-internet",
+    "title": "Using the Internet",
+    "titleRu": "Как я пользуюсь интернетом",
+    "description": "Ежедневные занятия онлайн, любимые сайты и цифровой баланс.",
+    "level": "A1",
+    "category": "internet",
+    "questions": [
+      "How often do you use the internet?",
+      "What do you do online?",
+      "Do you use the internet for study or work?",
+      "What is your favourite website?",
+      "Can you live without the internet?"
+    ],
+    "sampleAnswers": [
+      "I use the internet every day.",
+      "I read news, watch videos, and talk to friends.",
+      "Yes, I use it for work and for learning English.",
+      "My favourite website is YouTube.",
+      "I use it a lot, but I can live without it for a day."
+    ],
+    "usefulPhrases": [
+      "I use the internet for...",
+      "I usually go online...",
+      "I often visit...",
+      "I watch ... online.",
+      "I search for...",
+      "The internet is useful for...",
+      "I try not to spend too much time online."
+    ],
+    "dialogue": [
+      {
+        "speaker": "Alex",
+        "line": "How often do you use the internet?"
+      },
+      {
+        "speaker": "You",
+        "line": "Every day, mostly in the evening."
+      },
+      {
+        "speaker": "Alex",
+        "line": "What do you do online?"
+      },
+      {
+        "speaker": "You",
+        "line": "I watch videos and study English."
+      },
+      {
+        "speaker": "Alex",
+        "line": "Do you use social media?"
+      },
+      {
+        "speaker": "You",
+        "line": "A little. I prefer reading and watching films."
+      }
+    ],
+    "task": "Запиши 60–90 секунд речи. Расскажи, как часто пользуешься интернетом, что делаешь онлайн, используешь ли его для учёбы или работы, назови любимый сайт и можешь ли обойтись без сети. Используй 3 фразы.",
+    "minSeconds": 60
+  },
+  {
+    "slug": "films-i-like",
+    "title": "Films I Like",
+    "titleRu": "Фильмы, которые я люблю",
+    "description": "Любимые жанры и фильмы, совместный просмотр и причины симпатии.",
+    "level": "A1",
+    "category": "movies",
+    "questions": [
+      "What kind of films do you like?",
+      "What is your favourite film?",
+      "Who do you watch films with?",
+      "Do you watch films at home or at the cinema?",
+      "Why do you like this film?"
+    ],
+    "sampleAnswers": [
+      "I like comedies and adventure films.",
+      "My favourite film is Home Alone.",
+      "I usually watch films with my sister.",
+      "We watch films at home on Fridays.",
+      "It is funny and makes me feel happy."
+    ],
+    "usefulPhrases": [
+      "I like ... films.",
+      "My favourite film is...",
+      "It is about...",
+      "I watch films with...",
+      "The film is funny / exciting.",
+      "I recommend it."
+    ],
+    "dialogue": [
+      {
+        "speaker": "Dan",
+        "line": "What kind of films do you like?"
+      },
+      {
+        "speaker": "You",
+        "line": "Comedies and adventure films."
+      },
+      {
+        "speaker": "Dan",
+        "line": "What's your favourite film?"
+      },
+      {
+        "speaker": "You",
+        "line": "Home Alone. It's old, but it's very funny."
+      },
+      {
+        "speaker": "Dan",
+        "line": "Who do you watch it with?"
+      },
+      {
+        "speaker": "You",
+        "line": "My sister. We watch it every winter."
+      }
+    ],
+    "task": "Запиши 60–90 секунд речи. Назови любимые жанры и фильм, скажи, с кем и где смотришь кино и почему этот фильм тебе нравится. Используй 3 фразы.",
+    "minSeconds": 60
+  },
+  {
+    "slug": "books-i-read",
+    "title": "Books I Read",
+    "titleRu": "Книги, которые я читаю",
+    "description": "Чтение, любимые жанры, авторы и книга, которую читаешь сейчас.",
+    "level": "A1",
+    "category": "books",
+    "questions": [
+      "Do you like reading?",
+      "What kind of books do you read?",
+      "When do you usually read?",
+      "Who is your favourite writer?",
+      "What book are you reading now?"
+    ],
+    "sampleAnswers": [
+      "Yes, I love reading before bed.",
+      "I read short stories and detective books.",
+      "I usually read in the evening.",
+      "My favourite writer is Agatha Christie.",
+      "I'm reading a book about life in a small town."
+    ],
+    "usefulPhrases": [
+      "I like reading...",
+      "I usually read...",
+      "My favourite book is...",
+      "It is about...",
+      "I read ... pages a day.",
+      "I can't stop reading it.",
+      "I recommend this book."
+    ],
+    "dialogue": [
+      {
+        "speaker": "Mary",
+        "line": "Do you like reading?"
+      },
+      {
+        "speaker": "You",
+        "line": "Yes, I read every evening before bed."
+      },
+      {
+        "speaker": "Mary",
+        "line": "What do you read?"
+      },
+      {
+        "speaker": "You",
+        "line": "Detective stories. I love a good mystery."
+      },
+      {
+        "speaker": "Mary",
+        "line": "Who is your favourite writer?"
+      },
+      {
+        "speaker": "You",
+        "line": "Agatha Christie. Her books are exciting."
+      }
+    ],
+    "task": "Запиши 60–90 секунд речи. Расскажи, любишь ли читать, какие книги выбираешь, когда читаешь, кто любимый автор и что читаешь сейчас. Используй 3 фразы.",
+    "minSeconds": 60
+  },
+  {
+    "slug": "plans-for-the-weekend",
+    "title": "Plans for the Weekend",
+    "titleRu": "Планы на выходные",
+    "description": "Планы на субботу и воскресенье, встречи и время для отдыха.",
+    "level": "A1",
+    "category": "plans",
+    "questions": [
+      "What are you going to do this weekend?",
+      "Are you going to meet friends?",
+      "What will you do on Saturday?",
+      "What will you do on Sunday?",
+      "Are you going to relax?"
+    ],
+    "sampleAnswers": [
+      "I'm going to visit my grandparents.",
+      "Yes, I'm going to meet my friends on Saturday evening.",
+      "On Saturday morning I'm going to clean my flat.",
+      "On Sunday I'll go for a long walk.",
+      "Yes, I'm going to relax and read."
+    ],
+    "usefulPhrases": [
+      "This weekend I'm going to...",
+      "I'll probably...",
+      "I'm not going to...",
+      "Would you like to...?",
+      "Let's meet at...",
+      "I'm free on..."
+    ],
+    "dialogue": [
+      {
+        "speaker": "Sue",
+        "line": "What are you going to do this weekend?"
+      },
+      {
+        "speaker": "You",
+        "line": "On Saturday I'm going to visit my grandparents."
+      },
+      {
+        "speaker": "Sue",
+        "line": "Are you free on Sunday?"
+      },
+      {
+        "speaker": "You",
+        "line": "Yes, I am. I'll go for a walk in the park."
+      },
+      {
+        "speaker": "Sue",
+        "line": "Great! Let's meet at the café at eleven."
+      },
+      {
+        "speaker": "You",
+        "line": "Perfect. See you there!"
+      }
+    ],
+    "task": "Запиши 60–90 секунд речи. Расскажи о планах на выходные: что собираешься делать в субботу и воскресенье, с кем встретишься и будешь ли отдыхать. Используй 3 фразы.",
+    "minSeconds": 60
+  },
+  {
+    "slug": "last-weekend",
+    "title": "Last Weekend",
+    "titleRu": "Прошлые выходные",
+    "description": "События прошлых выходных, встречи и лучший момент.",
+    "level": "A1",
+    "category": "past",
+    "questions": [
+      "What did you do last weekend?",
+      "Where did you go?",
+      "Who did you see?",
+      "Did you have a good time?",
+      "What was the best part?"
+    ],
+    "sampleAnswers": [
+      "I visited my friend and watched a film.",
+      "We went to a small café in the centre.",
+      "I saw my cousin and her children.",
+      "Yes, I had a really good time.",
+      "The best part was the walk by the river."
+    ],
+    "usefulPhrases": [
+      "Last weekend I...",
+      "I went to...",
+      "I saw...",
+      "We had...",
+      "It was great / boring.",
+      "I didn't ...",
+      "The best part was..."
+    ],
+    "dialogue": [
+      {
+        "speaker": "Nick",
+        "line": "What did you do last weekend?"
+      },
+      {
+        "speaker": "You",
+        "line": "On Saturday I went to a café with my friend."
+      },
+      {
+        "speaker": "Nick",
+        "line": "Did you do anything on Sunday?"
+      },
+      {
+        "speaker": "You",
+        "line": "I stayed at home and read. It was quiet."
+      },
+      {
+        "speaker": "Nick",
+        "line": "Sounds relaxing. I played football on Sunday."
+      }
+    ],
+    "task": "Запиши 60–90 секунд речи. Расскажи, что делал в прошлые выходные, куда ходил, кого видел, хорошо ли провёл время и что понравилось больше всего. Используй 3 фразы.",
+    "minSeconds": 60
+  },
+  {
+    "slug": "ordering-a-coffee",
+    "title": "Ordering a Coffee",
+    "titleRu": "Заказ кофе",
+    "description": "Заказ напитка в кафе: размер, цена и вежливые фразы.",
+    "level": "A1",
+    "category": "cafe",
+    "questions": [
+      "What coffee do you usually order?",
+      "Do you drink coffee at home?",
+      "Do you like tea?",
+      "Where do you buy coffee?",
+      "Do you go to cafés alone or with friends?"
+    ],
+    "sampleAnswers": [
+      "I usually order a small latte.",
+      "Yes, I make coffee every morning.",
+      "I like tea in the evening.",
+      "I buy coffee at a small café near work.",
+      "I usually go with a friend."
+    ],
+    "usefulPhrases": [
+      "Can I have..., please?",
+      "I'd like a..., please.",
+      "Small or large?",
+      "For here or to go?",
+      "How much is it?",
+      "That's all, thanks.",
+      "Have a nice day!"
+    ],
+    "dialogue": [
+      {
+        "speaker": "Barista",
+        "line": "Hi! What can I get you?"
+      },
+      {
+        "speaker": "You",
+        "line": "Can I have a small latte, please?"
+      },
+      {
+        "speaker": "Barista",
+        "line": "Sure. For here or to go?"
+      },
+      {
+        "speaker": "You",
+        "line": "To go, please. How much is it?"
+      },
+      {
+        "speaker": "Barista",
+        "line": "Three pounds twenty."
+      },
+      {
+        "speaker": "You",
+        "line": "Here you are. Thank you!"
+      }
+    ],
+    "task": "Запиши 45–60 секунд речи. Разыграй заказ кофе: назови напиток и размер, спроси цену, скажи, с собой или в кафе, и вежливо попрощайся. Используй 3 фразы.",
+    "minSeconds": 45
+  },
+  {
+    "slug": "a-hotel-problem",
+    "title": "A Hotel Problem",
+    "titleRu": "Проблема в отеле",
+    "description": "Жалоба в отеле: проблема с номером и вежливое решение.",
+    "level": "A2",
+    "category": "hotel",
+    "questions": [
+      "What was wrong with your room?",
+      "When did you notice the problem?",
+      "Who did you speak to?",
+      "What did the hotel staff do?",
+      "Were you satisfied with the solution?"
+    ],
+    "sampleAnswers": [
+      "The air conditioner was not working and the room was very hot.",
+      "I noticed it as soon as I checked in.",
+      "I spoke to the receptionist on duty.",
+      "They sent a technician and offered me another room.",
+      "Yes, they solved the problem quickly."
+    ],
+    "usefulPhrases": [
+      "I'm afraid there is a problem with...",
+      "Could you help me, please?",
+      "The ... isn't working.",
+      "Could you send someone to...?",
+      "I'd like to change rooms.",
+      "I'm sorry for the inconvenience.",
+      "Thank you for your help."
+    ],
+    "dialogue": [
+      {
+        "speaker": "Receptionist",
+        "line": "Good evening. How can I help you?"
+      },
+      {
+        "speaker": "You",
+        "line": "Hello. I'm afraid there's a problem with my room."
+      },
+      {
+        "speaker": "Receptionist",
+        "line": "I'm sorry to hear that. What's wrong?"
+      },
+      {
+        "speaker": "You",
+        "line": "The air conditioner isn't working, and the room is very hot."
+      },
+      {
+        "speaker": "Receptionist",
+        "line": "I'll send someone up immediately. Would you like another room?"
+      },
+      {
+        "speaker": "You",
+        "line": "Yes, please. That would be great."
+      },
+      {
+        "speaker": "Receptionist",
+        "line": "Of course. I'm very sorry for the inconvenience."
+      }
+    ],
+    "task": "Запиши 90–120 секунд речи. Опиши проблему в отеле: что случилось, когда ты это заметил, к кому обратился, что сделали сотрудники и доволен ли ты решением. Используй 3 фразы и вежливые формы просьбы.",
+    "minSeconds": 90
+  },
+  {
+    "slug": "booking-a-trip-online",
+    "title": "Booking a Trip Online",
+    "titleRu": "Бронирование поездки онлайн",
+    "description": "Онлайн-бронирование: даты, цена и важные детали перед оплатой.",
+    "level": "A2",
+    "category": "travel",
+    "questions": [
+      "Where would you like to go?",
+      "How do you usually book your trips?",
+      "What information do you check before you pay?",
+      "Do you prefer booking online or at a travel agency?",
+      "What can go wrong when you book online?"
+    ],
+    "sampleAnswers": [
+      "I'd like to visit Italy next spring.",
+      "I usually book flights and hotels on the internet.",
+      "I check the dates, the price, and the cancellation policy.",
+      "I prefer booking online because it is faster.",
+      "Sometimes the price changes or the website makes a mistake."
+    ],
+    "usefulPhrases": [
+      "I'd like to book...",
+      "How much does it cost?",
+      "Is breakfast included?",
+      "Can I cancel for free?",
+      "I'm looking for a flight to...",
+      "Could you send me the details?",
+      "I'd prefer a morning flight."
+    ],
+    "dialogue": [
+      {
+        "speaker": "Travel agent",
+        "line": "Good morning. How can I help you?"
+      },
+      {
+        "speaker": "You",
+        "line": "I'd like to book a trip to Italy for two people."
+      },
+      {
+        "speaker": "Travel agent",
+        "line": "When would you like to travel?"
+      },
+      {
+        "speaker": "You",
+        "line": "In May, for seven nights. Is breakfast included?"
+      },
+      {
+        "speaker": "Travel agent",
+        "line": "Yes, it is. I'll send you the details by email."
+      },
+      {
+        "speaker": "You",
+        "line": "Great. Can I cancel for free if my plans change?"
+      },
+      {
+        "speaker": "Travel agent",
+        "line": "You can cancel up to ten days before the trip."
+      }
+    ],
+    "task": "Запиши 90–120 секунд речи. Представь, что бронируешь поездку: куда, когда, на сколько дней, что важно проверить до оплаты и что может пойти не так. Используй 3 фразы.",
+    "minSeconds": 90
+  },
+  {
+    "slug": "buying-a-gift",
+    "title": "Buying a Gift",
+    "titleRu": "Выбор подарка",
+    "description": "Подарок для близкого человека: бюджет, интересы и упаковка.",
+    "level": "A2",
+    "category": "shopping",
+    "questions": [
+      "Who do you usually buy gifts for?",
+      "What was the last gift you bought?",
+      "How do you choose a gift?",
+      "Do you prefer giving money or a present?",
+      "What makes a good gift?"
+    ],
+    "sampleAnswers": [
+      "I usually buy gifts for my family and close friends.",
+      "Last month I bought a warm scarf for my mother.",
+      "I think about the person's interests and my budget.",
+      "I prefer a present because it feels more personal.",
+      "A good gift shows that you know the person."
+    ],
+    "usefulPhrases": [
+      "I'm looking for a gift for...",
+      "What would you recommend?",
+      "How much is it?",
+      "It's within my budget.",
+      "I think she would like...",
+      "Could you gift-wrap it?",
+      "It's the thought that counts."
+    ],
+    "dialogue": [
+      {
+        "speaker": "Assistant",
+        "line": "Can I help you find anything?"
+      },
+      {
+        "speaker": "You",
+        "line": "Yes, I'm looking for a gift for my sister. She loves cooking."
+      },
+      {
+        "speaker": "Assistant",
+        "line": "How about this cookbook? It has easy recipes from around the world."
+      },
+      {
+        "speaker": "You",
+        "line": "That's a good idea. How much is it?"
+      },
+      {
+        "speaker": "Assistant",
+        "line": "It's fifteen pounds. Would you like me to gift-wrap it?"
+      },
+      {
+        "speaker": "You",
+        "line": "Yes, please. She'll love it."
+      }
+    ],
+    "task": "Запиши 90–120 секунд речи. Расскажи, кому и какой подарок ты выбирал в последний раз, как выбирал, уложился ли в бюджет и что делает подарок хорошим. Используй 3 фразы.",
+    "minSeconds": 90
+  },
+  {
+    "slug": "dinner-at-a-restaurant",
+    "title": "Dinner at a Restaurant",
+    "titleRu": "Ужин в ресторане",
+    "description": "Заказ блюд, вопросы официанту, счёт и оценка обслуживания.",
+    "level": "A2",
+    "category": "food",
+    "questions": [
+      "How often do you eat in restaurants?",
+      "What do you usually order?",
+      "Do you prefer eating out or cooking at home?",
+      "What makes a restaurant good?",
+      "Have you ever had a problem in a restaurant?"
+    ],
+    "sampleAnswers": [
+      "I eat in restaurants about once a month.",
+      "I usually order pasta or grilled chicken.",
+      "I prefer cooking at home because it is cheaper.",
+      "Good food and friendly service make a restaurant special.",
+      "Once my meal was cold, and the waiter brought a new one."
+    ],
+    "usefulPhrases": [
+      "A table for two, please.",
+      "Could I see the menu?",
+      "What do you recommend?",
+      "I'll have...",
+      "Could we have the bill, please?",
+      "Is service included?",
+      "It was delicious."
+    ],
+    "dialogue": [
+      {
+        "speaker": "Waiter",
+        "line": "Good evening. Are you ready to order?"
+      },
+      {
+        "speaker": "You",
+        "line": "Yes. I'll have the tomato soup and grilled chicken, please."
+      },
+      {
+        "speaker": "Waiter",
+        "line": "Would you like anything to drink?"
+      },
+      {
+        "speaker": "You",
+        "line": "Just water, please. And could I see the dessert menu later?"
+      },
+      {
+        "speaker": "Waiter",
+        "line": "Of course. I'll bring it after your main course."
+      },
+      {
+        "speaker": "You",
+        "line": "Thank you."
+      }
+    ],
+    "task": "Запиши 90–120 секунд речи. Разыграй ужин в ресторане: закажи основное блюдо и напиток, спроси рекомендацию, попроси счёт и оцени обслуживание. Используй 3 фразы.",
+    "minSeconds": 90
+  },
+  {
+    "slug": "living-a-healthy-life",
+    "title": "Living a Healthy Life",
+    "titleRu": "Здоровый образ жизни",
+    "description": "Полезные привычки: движение, сон, питание и маленькие цели.",
+    "level": "A2",
+    "category": "health",
+    "questions": [
+      "What do you do to stay healthy?",
+      "How often do you exercise?",
+      "How many hours do you sleep?",
+      "What food do you try to avoid?",
+      "What healthy habit would you like to start?"
+    ],
+    "sampleAnswers": [
+      "I walk every day and try to eat more vegetables.",
+      "I exercise three times a week.",
+      "I usually sleep about seven hours.",
+      "I try to avoid too much sugar and fast food.",
+      "I would like to start swimming in the morning."
+    ],
+    "usefulPhrases": [
+      "I try to...",
+      "It is important to...",
+      "I usually ... to stay healthy.",
+      "I should eat less...",
+      "I'm going to start...",
+      "I feel better when...",
+      "A healthy habit I have is..."
+    ],
+    "dialogue": [
+      {
+        "speaker": "Jill",
+        "line": "You look well! Do you do anything special?"
+      },
+      {
+        "speaker": "You",
+        "line": "Thanks! I walk to work and go to the gym twice a week."
+      },
+      {
+        "speaker": "Jill",
+        "line": "How do you find the time?"
+      },
+      {
+        "speaker": "You",
+        "line": "I go before work. It's hard, but I feel great afterwards."
+      },
+      {
+        "speaker": "Jill",
+        "line": "I should start exercising too."
+      },
+      {
+        "speaker": "You",
+        "line": "Why don't you come with me on Monday?"
+      }
+    ],
+    "task": "Запиши 90–120 секунд речи. Расскажи о своих привычках для здоровья: спорт, сон, еда, чего избегаешь и какую полезную привычку хочешь начать. Используй 3 фразы.",
+    "minSeconds": 90
+  },
+  {
+    "slug": "my-favourite-app",
+    "title": "My Favourite App",
+    "titleRu": "Моё любимое приложение",
+    "description": "Приложение, которым пользуешься чаще всего: польза и улучшения.",
+    "level": "A2",
+    "category": "technology",
+    "questions": [
+      "Which app do you use most often?",
+      "What do you use it for?",
+      "How long have you had it?",
+      "What do you like about it?",
+      "What would you improve?"
+    ],
+    "sampleAnswers": [
+      "I use a language app most often.",
+      "I use it to learn new words for fifteen minutes a day.",
+      "I have had it for about a year.",
+      "I like that it is simple and gives me short lessons.",
+      "I would add more speaking practice."
+    ],
+    "usefulPhrases": [
+      "My favourite app is...",
+      "I use it to...",
+      "It helps me...",
+      "I have had it for...",
+      "What I like most is...",
+      "It would be better if...",
+      "I use it every day."
+    ],
+    "dialogue": [
+      {
+        "speaker": "Chris",
+        "line": "What's your favourite app?"
+      },
+      {
+        "speaker": "You",
+        "line": "A language app called Wordy. I use it every morning."
+      },
+      {
+        "speaker": "Chris",
+        "line": "What do you like about it?"
+      },
+      {
+        "speaker": "You",
+        "line": "The lessons are short, so I can study on the bus."
+      },
+      {
+        "speaker": "Chris",
+        "line": "Is there anything you don't like?"
+      },
+      {
+        "speaker": "You",
+        "line": "The speaking exercises are too easy. I'd like more of them."
+      }
+    ],
+    "task": "Запиши 90–120 секунд речи. Опиши любимое приложение: для чего используешь, как давно, что нравится, чего не хватает и кому бы ты его порекомендовал. Используй 3 фразы.",
+    "minSeconds": 90
+  },
+  {
+    "slug": "shopping-online",
+    "title": "Shopping Online",
+    "titleRu": "Покупки онлайн",
+    "description": "Онлайн-шопинг: сравнение, доставка, возврат и удобство.",
+    "level": "A2",
+    "category": "internet",
+    "questions": [
+      "How often do you shop online?",
+      "What do you usually buy?",
+      "What do you check before you buy something?",
+      "Have you ever returned something?",
+      "What are the advantages of shopping online?"
+    ],
+    "sampleAnswers": [
+      "I shop online a few times a month.",
+      "I usually buy books, clothes, and small gifts.",
+      "I check the price, the reviews, and the delivery time.",
+      "Yes, I returned a jacket because it was too small.",
+      "It is convenient and often cheaper, but you cannot try things on."
+    ],
+    "usefulPhrases": [
+      "I usually order...",
+      "I compare prices before I buy.",
+      "How long does delivery take?",
+      "Can I return it?",
+      "It was smaller than I expected.",
+      "I'd like a refund.",
+      "Online shopping saves time."
+    ],
+    "dialogue": [
+      {
+        "speaker": "Support",
+        "line": "Hello. How can I help you?"
+      },
+      {
+        "speaker": "You",
+        "line": "I ordered a jacket last week, but it's too small."
+      },
+      {
+        "speaker": "Support",
+        "line": "I'm sorry about that. Would you like a different size?"
+      },
+      {
+        "speaker": "You",
+        "line": "Yes, please. Do you have a medium?"
+      },
+      {
+        "speaker": "Support",
+        "line": "We do. I'll send it today and email you a return label."
+      },
+      {
+        "speaker": "You",
+        "line": "Thank you. How long will delivery take?"
+      },
+      {
+        "speaker": "Support",
+        "line": "About three working days."
+      }
+    ],
+    "task": "Запиши 90–120 секунд речи. Расскажи об опыте онлайн-покупок: что заказывал, что проверял перед оплатой, была ли проблема с доставкой или возвратом и в чём плюсы такого шопинга. Используй 3 фразы.",
+    "minSeconds": 90
+  },
+  {
+    "slug": "learning-english",
+    "title": "Learning English",
+    "titleRu": "Как я учу английский",
+    "description": "Опыт изучения языка: методы, трудности и цель на год.",
+    "level": "A2",
+    "category": "study",
+    "questions": [
+      "How long have you been learning English?",
+      "What do you find most difficult?",
+      "How do you practise speaking?",
+      "What helps you remember new words?",
+      "What do you want to achieve this year?"
+    ],
+    "sampleAnswers": [
+      "I have been learning English for three years.",
+      "I find listening to fast speech the most difficult.",
+      "I practise speaking with a friend online.",
+      "I write new words in a notebook and use them in sentences.",
+      "I want to speak more confidently this year."
+    ],
+    "usefulPhrases": [
+      "I have been learning English for...",
+      "I find ... difficult.",
+      "I practise by...",
+      "New words are easier when...",
+      "My goal is to...",
+      "Could you say that again, please?",
+      "I'm getting better at..."
+    ],
+    "dialogue": [
+      {
+        "speaker": "Mia",
+        "line": "How long have you been learning English?"
+      },
+      {
+        "speaker": "You",
+        "line": "For about three years, but I still get nervous when I speak."
+      },
+      {
+        "speaker": "Mia",
+        "line": "What helps you most?"
+      },
+      {
+        "speaker": "You",
+        "line": "Listening to podcasts and talking to a friend online."
+      },
+      {
+        "speaker": "Mia",
+        "line": "Your speaking is already good!"
+      },
+      {
+        "speaker": "You",
+        "line": "Thank you. My goal is to speak more confidently this year."
+      }
+    ],
+    "task": "Запиши 90–120 секунд речи. Расскажи, как учишь английский: сколько времени, что даётся труднее всего, как практикуешь речь, как запоминаешь слова и какая у тебя цель. Используй 3 фразы.",
+    "minSeconds": 90
+  },
+  {
+    "slug": "my-dream-job",
+    "title": "My Dream Job",
+    "titleRu": "Работа мечты",
+    "description": "Работа мечты: причины выбора, навыки и подготовка.",
+    "level": "A2",
+    "category": "work",
+    "questions": [
+      "What is your dream job?",
+      "Why would you like to do it?",
+      "What skills do you need for it?",
+      "What are you doing to prepare?",
+      "Would you like to work alone or in a team?"
+    ],
+    "sampleAnswers": [
+      "My dream job is to be a graphic designer.",
+      "I would like to create things that help people.",
+      "I need to improve my drawing and computer skills.",
+      "I'm taking an online course and building a portfolio.",
+      "I would like to work in a small team."
+    ],
+    "usefulPhrases": [
+      "My dream job is...",
+      "I would like to...",
+      "It would allow me to...",
+      "I need to improve...",
+      "I'm preparing by...",
+      "I enjoy working with...",
+      "One day I hope to..."
+    ],
+    "dialogue": [
+      {
+        "speaker": "Rob",
+        "line": "What would you like to do in the future?"
+      },
+      {
+        "speaker": "You",
+        "line": "I'd love to be a graphic designer."
+      },
+      {
+        "speaker": "Rob",
+        "line": "What attracts you to that job?"
+      },
+      {
+        "speaker": "You",
+        "line": "I like solving visual problems and working on creative projects."
+      },
+      {
+        "speaker": "Rob",
+        "line": "What do you need to learn?"
+      },
+      {
+        "speaker": "You",
+        "line": "I need to improve my design software skills. I'm taking a course now."
+      }
+    ],
+    "task": "Запиши 90–120 секунд речи. Опиши работу мечты: чем хочешь заниматься, почему, какие навыки нужны, как готовишься и хочешь ли работать в команде. Используй 3 фразы.",
+    "minSeconds": 90
+  },
+  {
+    "slug": "moving-to-a-new-city",
+    "title": "Moving to a New City",
+    "titleRu": "Переезд в новый город",
+    "description": "Переезд: трудности адаптации, новые знакомства и советы.",
+    "level": "A2",
+    "category": "city",
+    "questions": [
+      "Have you ever moved to a new city?",
+      "What was the hardest part?",
+      "What did you do to meet people?",
+      "What do you like about your new place?",
+      "What advice would you give to someone who is moving?"
+    ],
+    "sampleAnswers": [
+      "Yes, I moved to a bigger city two years ago.",
+      "The hardest part was finding a flat and learning the transport system.",
+      "I joined a sports club and met people there.",
+      "I like the variety of cafés and the opportunities for work.",
+      "I would tell them to explore slowly and ask for help."
+    ],
+    "usefulPhrases": [
+      "I moved to...",
+      "The hardest part was...",
+      "I soon got used to...",
+      "I joined ... to meet people.",
+      "What I like most is...",
+      "If I were you, I would...",
+      "It takes time to feel at home."
+    ],
+    "dialogue": [
+      {
+        "speaker": "Ella",
+        "line": "How are you enjoying your new city?"
+      },
+      {
+        "speaker": "You",
+        "line": "I like it, but it took me a while to feel at home."
+      },
+      {
+        "speaker": "Ella",
+        "line": "What was the hardest part?"
+      },
+      {
+        "speaker": "You",
+        "line": "Finding a flat and learning the bus routes."
+      },
+      {
+        "speaker": "Ella",
+        "line": "How did you meet people?"
+      },
+      {
+        "speaker": "You",
+        "line": "I joined a running club. Everyone was very friendly."
+      },
+      {
+        "speaker": "Ella",
+        "line": "That's a great idea. I might try something similar."
+      }
+    ],
+    "task": "Запиши 90–120 секунд речи. Расскажи о переезде в новый город: что было самым трудным, как знакомился с людьми, что нравится на новом месте и какой совет ты дал бы новичку. Используй 3 фразы.",
+    "minSeconds": 90
+  },
+  {
+    "slug": "making-new-friends",
+    "title": "Making New Friends",
+    "titleRu": "Как завести новых друзей",
+    "description": "Новые знакомства: где искать друзей, о чём говорить и как быть смелее.",
+    "level": "A2",
+    "category": "friends",
+    "questions": [
+      "Is it easy for you to make new friends?",
+      "Where do you usually meet new people?",
+      "What do you talk about when you meet someone new?",
+      "What makes a good friend?",
+      "What would you do if you felt shy at a party?"
+    ],
+    "sampleAnswers": [
+      "It is not always easy, but I try to be open.",
+      "I usually meet people at work, at classes, or through friends.",
+      "I ask about their interests and listen carefully.",
+      "A good friend is honest, kind, and reliable.",
+      "I would start a conversation with one person and ask simple questions."
+    ],
+    "usefulPhrases": [
+      "It's nice to meet you.",
+      "What do you do in your free time?",
+      "How do you know...?",
+      "We have a lot in common.",
+      "Would you like to join us?",
+      "Let's keep in touch.",
+      "I'm a bit shy at first."
+    ],
+    "dialogue": [
+      {
+        "speaker": "Tina",
+        "line": "You're new here, right? I'm Tina."
+      },
+      {
+        "speaker": "You",
+        "line": "Yes, I started on Monday. I'm Sam. Nice to meet you."
+      },
+      {
+        "speaker": "Tina",
+        "line": "What do you do in your free time?"
+      },
+      {
+        "speaker": "You",
+        "line": "I play board games and go hiking. How about you?"
+      },
+      {
+        "speaker": "Tina",
+        "line": "I love hiking! A few of us go every Sunday. Would you like to join us?"
+      },
+      {
+        "speaker": "You",
+        "line": "That sounds great. I'd love to."
+      }
+    ],
+    "task": "Запиши 90–120 секунд речи. Расскажи, легко ли тебе заводить друзей, где ты знакомишься с людьми, о чём говоришь при знакомстве, каким должен быть хороший друг и что бы ты сделал, если стесняешься на вечеринке. Используй 3 фразы.",
+    "minSeconds": 90
+  },
+  {
+    "slug": "a-holiday-i-remember",
+    "title": "A Holiday I Remember",
+    "titleRu": "Отпуск, который я запомнил",
+    "description": "Незабываемый отпуск: место, события и яркие впечатления.",
+    "level": "A2",
+    "category": "travel",
+    "questions": [
+      "Where did you go on your most memorable holiday?",
+      "Who did you go with?",
+      "What did you do there?",
+      "What made it special?",
+      "Would you like to go back?"
+    ],
+    "sampleAnswers": [
+      "I went to the mountains in Georgia.",
+      "I travelled with two close friends.",
+      "We walked, tried local food, and took lots of photos.",
+      "The views were amazing, and we laughed every day.",
+      "Yes, I would go back tomorrow if I could."
+    ],
+    "usefulPhrases": [
+      "One holiday I'll never forget is...",
+      "We stayed in...",
+      "The best thing was...",
+      "We spent our days...",
+      "It was much ... than I expected.",
+      "I would love to go back.",
+      "It looked even better in real life."
+    ],
+    "dialogue": [
+      {
+        "speaker": "Kate",
+        "line": "Tell me about your best holiday."
+      },
+      {
+        "speaker": "You",
+        "line": "I went to the mountains in Georgia with two friends."
+      },
+      {
+        "speaker": "Kate",
+        "line": "What did you do there?"
+      },
+      {
+        "speaker": "You",
+        "line": "We walked every day and tried the local food."
+      },
+      {
+        "speaker": "Kate",
+        "line": "What made it so special?"
+      },
+      {
+        "speaker": "You",
+        "line": "The views were amazing, and we had so much fun together."
+      }
+    ],
+    "task": "Запиши 90–120 секунд речи. Расскажи о запомнившемся отпуске: куда и с кем ездил, что делал, что сделало поездку особенной и хотел бы ты вернуться. Используй 3 фразы и прошедшее время.",
+    "minSeconds": 90
+  },
+  {
+    "slug": "new-year-plans",
+    "title": "New Year Plans",
+    "titleRu": "Планы на Новый год",
+    "description": "Празднование Нового года, цели и изменения на следующий год.",
+    "level": "A2",
+    "category": "plans",
+    "questions": [
+      "What are your plans for New Year?",
+      "Who will you celebrate with?",
+      "What would you like to change next year?",
+      "Have you made any resolutions?",
+      "How do you usually celebrate?"
+    ],
+    "sampleAnswers": [
+      "I'm going to celebrate at home with my family.",
+      "We'll cook a big dinner and watch the fireworks.",
+      "I'd like to spend less time on my phone.",
+      "Yes, I've decided to exercise twice a week.",
+      "We usually invite friends and stay up late."
+    ],
+    "usefulPhrases": [
+      "This New Year I'm going to...",
+      "I'm planning to...",
+      "I'd like to...",
+      "I've decided to...",
+      "We usually celebrate by...",
+      "I hope next year will be...",
+      "Fingers crossed!"
+    ],
+    "dialogue": [
+      {
+        "speaker": "Ben",
+        "line": "What are you doing for New Year?"
+      },
+      {
+        "speaker": "You",
+        "line": "I'm going to my parents' house. We'll have dinner together."
+      },
+      {
+        "speaker": "Ben",
+        "line": "Have you made any resolutions?"
+      },
+      {
+        "speaker": "You",
+        "line": "Yes, I want to read more and spend less time on my phone."
+      },
+      {
+        "speaker": "Ben",
+        "line": "Those are good goals. I'm going to start running."
+      },
+      {
+        "speaker": "You",
+        "line": "Good luck! Let's check our progress in spring."
+      }
+    ],
+    "task": "Запиши 90–120 секунд речи. Расскажи о планах на Новый год: с кем и как будешь праздновать, что хочешь изменить в следующем году, какие решения принял и чего ждёшь. Используй 3 фразы.",
+    "minSeconds": 90
+  },
+  {
+    "slug": "my-childhood",
+    "title": "My Childhood",
+    "titleRu": "Моё детство",
+    "description": "Детство: место, игры, близкие люди и яркие воспоминания.",
+    "level": "A2",
+    "category": "personal",
+    "questions": [
+      "Where did you grow up?",
+      "What did you like doing as a child?",
+      "Who were you close to?",
+      "What is your happiest childhood memory?",
+      "How have you changed since then?"
+    ],
+    "sampleAnswers": [
+      "I grew up in a small village near the forest.",
+      "I loved climbing trees and playing outside.",
+      "I was very close to my grandmother.",
+      "My happiest memory is building a snowman with my brother.",
+      "I am quieter now, but I still love nature."
+    ],
+    "usefulPhrases": [
+      "I grew up in...",
+      "When I was a child, I used to...",
+      "I was close to...",
+      "My happiest memory is...",
+      "I have changed a lot since then.",
+      "I still remember...",
+      "Those were happy days."
+    ],
+    "dialogue": [
+      {
+        "speaker": "Lily",
+        "line": "Where did you grow up?"
+      },
+      {
+        "speaker": "You",
+        "line": "In a small village near the forest."
+      },
+      {
+        "speaker": "Lily",
+        "line": "What did you like doing as a child?"
+      },
+      {
+        "speaker": "You",
+        "line": "I used to climb trees and play outside with my friends."
+      },
+      {
+        "speaker": "Lily",
+        "line": "What's your happiest memory?"
+      },
+      {
+        "speaker": "You",
+        "line": "Building a snowman with my brother. We made it as tall as our dad!"
+      }
+    ],
+    "task": "Запиши 90–120 секунд речи. Расскажи о детстве: где вырос, что любил делать, с кем был близок, какое воспоминание самое счастливое и как ты изменился. Используй 3 фразы и конструкцию used to.",
+    "minSeconds": 90
+  },
+  {
+    "slug": "a-difficult-choice",
+    "title": "A Difficult Choice",
+    "titleRu": "Трудное решение",
+    "description": "Сложный выбор: варианты, причины решения и чувства после него.",
+    "level": "A2",
+    "category": "personal",
+    "questions": [
+      "What difficult choice did you have to make?",
+      "What were the options?",
+      "What did you decide?",
+      "Why did you choose that option?",
+      "How did you feel afterwards?"
+    ],
+    "sampleAnswers": [
+      "I had to choose between two universities.",
+      "One was close to home, and the other was in another city.",
+      "I decided to study in the other city.",
+      "I wanted to become more independent and study my favourite subject.",
+      "At first I was nervous, but now I'm happy with my choice."
+    ],
+    "usefulPhrases": [
+      "I had to choose between...",
+      "One option was..., and the other was...",
+      "In the end, I decided to...",
+      "I chose it because...",
+      "I was worried about...",
+      "Looking back, I think...",
+      "It was the right decision for me."
+    ],
+    "dialogue": [
+      {
+        "speaker": "Dina",
+        "line": "You look thoughtful. Is everything okay?"
+      },
+      {
+        "speaker": "You",
+        "line": "Yes, I'm just thinking about a choice I made last year."
+      },
+      {
+        "speaker": "Dina",
+        "line": "What did you have to choose?"
+      },
+      {
+        "speaker": "You",
+        "line": "Between a job in my hometown and a course in another city."
+      },
+      {
+        "speaker": "Dina",
+        "line": "Which did you pick?"
+      },
+      {
+        "speaker": "You",
+        "line": "The course. It was scary, but I wanted to grow."
+      },
+      {
+        "speaker": "Dina",
+        "line": "That sounds brave. Are you happy now?"
+      },
+      {
+        "speaker": "You",
+        "line": "Yes, looking back, it was the right decision."
+      }
+    ],
+    "task": "Запиши 90–120 секунд речи. Опиши трудный выбор: какие были варианты, что ты решил, почему, что чувствовал после и считаешь ли решение правильным. Используй 3 фразы.",
+    "minSeconds": 90
+  },
+  {
+    "slug": "problems-with-public-transport",
+    "title": "Problems with Public Transport",
+    "titleRu": "Проблемы с общественным транспортом",
+    "description": "Опоздания, давка и идеи, как улучшить городской транспорт.",
+    "level": "A2",
+    "category": "transport",
+    "questions": [
+      "How often do you use public transport?",
+      "What problems do you usually have?",
+      "When was the last time transport was late?",
+      "How do you deal with delays?",
+      "What would improve public transport in your city?"
+    ],
+    "sampleAnswers": [
+      "I use the metro and the bus every day.",
+      "The buses are often late and very crowded.",
+      "Last Monday my bus didn't come for twenty minutes.",
+      "I listen to a podcast and try not to get angry.",
+      "More frequent buses and lower ticket prices would help."
+    ],
+    "usefulPhrases": [
+      "I usually travel by...",
+      "The bus was late again.",
+      "It was so crowded that...",
+      "I had to wait for...",
+      "It made me late for...",
+      "What would really help is...",
+      "I wish there were more..."
+    ],
+    "dialogue": [
+      {
+        "speaker": "Tom",
+        "line": "You're late. Was the bus delayed again?"
+      },
+      {
+        "speaker": "You",
+        "line": "Yes, I waited twenty minutes and then it was too full to get on."
+      },
+      {
+        "speaker": "Tom",
+        "line": "That's so annoying. Did you take the metro instead?"
+      },
+      {
+        "speaker": "You",
+        "line": "I did, but I had to walk ten minutes to the station."
+      },
+      {
+        "speaker": "Tom",
+        "line": "They should add more buses on this route."
+      },
+      {
+        "speaker": "You",
+        "line": "Exactly. I hope the service improves soon."
+      }
+    ],
+    "task": "Запиши 90–120 секунд речи. Расскажи о проблемах с общественным транспортом: как часто им пользуешься, что обычно идёт не так, вспомни конкретный случай, как справляешься и что улучшил бы. Используй 3 фразы.",
+    "minSeconds": 90
+  },
+  {
+    "slug": "street-food",
+    "title": "Street Food",
+    "titleRu": "Уличная еда",
+    "description": "Популярная уличная еда, любимые блюда и советы туристам.",
+    "level": "A2",
+    "category": "food",
+    "questions": [
+      "What street food is popular in your city?",
+      "Do you often buy street food?",
+      "What is your favourite street food?",
+      "Is street food healthy?",
+      "What should visitors try?"
+    ],
+    "sampleAnswers": [
+      "In my city, people love grilled meat and fresh bread.",
+      "I buy street food about once a week.",
+      "My favourite is a warm flatbread with cheese.",
+      "It is not very healthy, but it is fine sometimes.",
+      "Visitors should try the local pies."
+    ],
+    "usefulPhrases": [
+      "I'd like one of those, please.",
+      "What's in it?",
+      "Is it spicy?",
+      "How much does it cost?",
+      "It's delicious.",
+      "It's a local speciality.",
+      "I try not to eat it too often."
+    ],
+    "dialogue": [
+      {
+        "speaker": "Vendor",
+        "line": "Hot pies! Fresh from the oven!"
+      },
+      {
+        "speaker": "You",
+        "line": "They smell amazing. What's inside this one?"
+      },
+      {
+        "speaker": "Vendor",
+        "line": "Meat, onions, and a little pepper."
+      },
+      {
+        "speaker": "You",
+        "line": "Is it spicy?"
+      },
+      {
+        "speaker": "Vendor",
+        "line": "Just a little. Would you like one?"
+      },
+      {
+        "speaker": "You",
+        "line": "Yes, please. And a bottle of water."
+      },
+      {
+        "speaker": "Vendor",
+        "line": "That's five pounds."
+      }
+    ],
+    "task": "Запиши 90–120 секунд речи. Расскажи об уличной еде: что популярно в твоём городе, как часто покупаешь, назови любимое блюдо, скажи, насколько это полезно, и что стоит попробовать туристу. Используй 3 фразы.",
+    "minSeconds": 90
+  },
+  {
+    "slug": "a-sports-match",
+    "title": "A Sports Match",
+    "titleRu": "Спортивный матч",
+    "description": "Просмотр матча: атмосфера, счёт и эмоции в конце игры.",
+    "level": "A2",
+    "category": "sport",
+    "questions": [
+      "What sports match did you watch recently?",
+      "Who did you watch it with?",
+      "Where did you watch it?",
+      "What happened during the match?",
+      "How did you feel at the end?"
+    ],
+    "sampleAnswers": [
+      "I watched a football match last Saturday.",
+      "I watched it with my brother at home.",
+      "It was on TV, and we ordered pizza.",
+      "Our team scored in the last five minutes.",
+      "I was so excited that I shouted."
+    ],
+    "usefulPhrases": [
+      "I watched...",
+      "The match was between... and...",
+      "Our team scored...",
+      "It was a close game.",
+      "I couldn't believe it when...",
+      "The atmosphere was amazing.",
+      "What a match!"
+    ],
+    "dialogue": [
+      {
+        "speaker": "Alex",
+        "line": "Did you watch the match last night?"
+      },
+      {
+        "speaker": "You",
+        "line": "Yes! It was between our team and the champions."
+      },
+      {
+        "speaker": "Alex",
+        "line": "What was the score?"
+      },
+      {
+        "speaker": "You",
+        "line": "Two-one. We scored in the last five minutes!"
+      },
+      {
+        "speaker": "Alex",
+        "line": "That must have been exciting."
+      },
+      {
+        "speaker": "You",
+        "line": "I couldn't believe it. I shouted so loudly!"
+      }
+    ],
+    "task": "Запиши 90–120 секунд речи. Расскажи о спортивном матче, который смотрел: какой вид спорта, с кем и где смотрел, что происходило, какой был счёт и что ты почувствовал в конце. Используй 3 фразы.",
+    "minSeconds": 90
+  },
+  {
+    "slug": "free-time-in-the-city",
+    "title": "Free Time in the City",
+    "titleRu": "Свободное время в городе",
+    "description": "Городские места, занятия с друзьями и доступный досуг.",
+    "level": "A2",
+    "category": "hobbies",
+    "questions": [
+      "What do you like doing in your city?",
+      "Where do you usually go with friends?",
+      "Is there enough to do for young people?",
+      "What free activities do you know?",
+      "What would you add to your city?"
+    ],
+    "sampleAnswers": [
+      "I like walking in the park and visiting small cafés.",
+      "We usually go to the cinema or the shopping centre.",
+      "There are some good places, but they are often expensive.",
+      "I know a few free exhibitions and walking routes.",
+      "I would add more evening events for young people."
+    ],
+    "usefulPhrases": [
+      "In my city, I like...",
+      "We usually go to...",
+      "It's a great place to...",
+      "There is always something to do.",
+      "It's free / quite cheap.",
+      "I wish there were...",
+      "Have you ever been to...?"
+    ],
+    "dialogue": [
+      {
+        "speaker": "Marta",
+        "line": "What do you like doing in the city?"
+      },
+      {
+        "speaker": "You",
+        "line": "I love walking by the river and trying new cafés."
+      },
+      {
+        "speaker": "Marta",
+        "line": "Is there much to do for young people?"
+      },
+      {
+        "speaker": "You",
+        "line": "There are some good places, but most of them are expensive."
+      },
+      {
+        "speaker": "Marta",
+        "line": "What free activities do you know?"
+      },
+      {
+        "speaker": "You",
+        "line": "The city museum is free on Sundays, and there are walking tours."
+      },
+      {
+        "speaker": "Marta",
+        "line": "I didn't know that. Let's go next Sunday!"
+      }
+    ],
+    "task": "Запиши 90–120 секунд речи. Расскажи, чем можно заняться в твоём городе в свободное время: любимые места, куда ходишь с друзьями, бесплатные занятия и чего не хватает. Используй 3 фразы.",
+    "minSeconds": 90
+  },
+  {
+    "slug": "describing-a-person",
+    "title": "Describing a Person",
+    "titleRu": "Описание человека",
+    "description": "Внешность, характер, общие интересы и значение человека.",
+    "level": "A2",
+    "category": "people",
+    "questions": [
+      "Who would you like to describe?",
+      "What does this person look like?",
+      "What is this person like?",
+      "What do you have in common?",
+      "Why is this person important to you?"
+    ],
+    "sampleAnswers": [
+      "I'd like to describe my cousin, Daniel.",
+      "He is tall and has short dark hair and glasses.",
+      "He is calm, generous, and a little shy.",
+      "We both love music and cycling.",
+      "He supported me when I moved to a new city."
+    ],
+    "usefulPhrases": [
+      "I'd like to describe...",
+      "He / She is ... and has...",
+      "He / She is quite..., but...",
+      "We have ... in common.",
+      "What I like about him / her is...",
+      "He / She always makes me...",
+      "We get on well because..."
+    ],
+    "dialogue": [
+      {
+        "speaker": "Nina",
+        "line": "Who are you describing?"
+      },
+      {
+        "speaker": "You",
+        "line": "My cousin Daniel. He's tall with dark hair and glasses."
+      },
+      {
+        "speaker": "Nina",
+        "line": "What's he like?"
+      },
+      {
+        "speaker": "You",
+        "line": "He's calm and generous, but a bit shy."
+      },
+      {
+        "speaker": "Nina",
+        "line": "What do you have in common?"
+      },
+      {
+        "speaker": "You",
+        "line": "We both love music and cycling."
+      },
+      {
+        "speaker": "Nina",
+        "line": "He sounds like a good person."
+      },
+      {
+        "speaker": "You",
+        "line": "He is. He helped me a lot when I moved here."
+      }
+    ],
+    "task": "Запиши 90–120 секунд речи. Опиши человека: внешность, характер, общие интересы и почему он важен для тебя. Используй 3 фразы и прилагательные характера.",
+    "minSeconds": 90
+  },
+  {
+    "slug": "my-favourite-season",
+    "title": "My Favourite Season",
+    "titleRu": "Моё любимое время года",
+    "description": "Любимый сезон: погода, занятия и то, что в нём не нравится.",
+    "level": "A2",
+    "category": "weather",
+    "questions": [
+      "What is your favourite season?",
+      "What is the weather like then?",
+      "What do you usually do?",
+      "What do you like about this season?",
+      "Is there anything you don't like about it?"
+    ],
+    "sampleAnswers": [
+      "My favourite season is autumn.",
+      "It is cool and often sunny, with colourful leaves.",
+      "I go for long walks and drink hot tea.",
+      "I love the calm atmosphere and the beautiful parks.",
+      "The only problem is that it gets dark early."
+    ],
+    "usefulPhrases": [
+      "My favourite season is...",
+      "In ... the weather is...",
+      "I usually...",
+      "What I love most is...",
+      "The only thing I don't like is...",
+      "It's perfect for...",
+      "Everything looks..."
+    ],
+    "dialogue": [
+      {
+        "speaker": "Olga",
+        "line": "What's your favourite season?"
+      },
+      {
+        "speaker": "You",
+        "line": "Autumn. I love the cool weather and colourful leaves."
+      },
+      {
+        "speaker": "Olga",
+        "line": "What do you usually do in autumn?"
+      },
+      {
+        "speaker": "You",
+        "line": "I go for long walks and drink tea in small cafés."
+      },
+      {
+        "speaker": "Olga",
+        "line": "Isn't it too rainy?"
+      },
+      {
+        "speaker": "You",
+        "line": "Sometimes, but I love the calm atmosphere. The only problem is that it gets dark early."
+      }
+    ],
+    "task": "Запиши 90–120 секунд речи. Расскажи о любимом времени года: какая погода, что обычно делаешь, за что любишь этот сезон и что в нём не нравится. Используй 3 фразы.",
+    "minSeconds": 90
+  },
+  {
+    "slug": "a-book-that-changed-me",
+    "title": "A Book That Changed Me",
+    "titleRu": "Книга, которая изменила меня",
+    "description": "Книга, её идеи и влияние на взгляды и привычки.",
+    "level": "A2",
+    "category": "books",
+    "questions": [
+      "What book had a strong effect on you?",
+      "What was it about?",
+      "When did you read it?",
+      "How did it change your thinking?",
+      "Would you recommend it?"
+    ],
+    "sampleAnswers": [
+      "A book called The Little Prince had a strong effect on me.",
+      "It is a simple story about friendship and what really matters.",
+      "I read it when I was fifteen.",
+      "It taught me to pay attention to people, not things.",
+      "Yes, I would recommend it to everyone."
+    ],
+    "usefulPhrases": [
+      "The book that changed me is...",
+      "It is about...",
+      "I read it when...",
+      "It made me think about...",
+      "What stayed with me is...",
+      "It taught me to...",
+      "I would recommend it to..."
+    ],
+    "dialogue": [
+      {
+        "speaker": "Sam",
+        "line": "What book had a strong effect on you?"
+      },
+      {
+        "speaker": "You",
+        "line": "The Little Prince. I read it when I was fifteen."
+      },
+      {
+        "speaker": "Sam",
+        "line": "What is it about?"
+      },
+      {
+        "speaker": "You",
+        "line": "It's a simple story about friendship and what really matters."
+      },
+      {
+        "speaker": "Sam",
+        "line": "How did it change you?"
+      },
+      {
+        "speaker": "You",
+        "line": "It taught me to pay attention to people, not things."
+      },
+      {
+        "speaker": "Sam",
+        "line": "I should read it again."
+      }
+    ],
+    "task": "Запиши 90–120 секунд речи. Расскажи о книге, которая на тебя повлияла: о чём она, когда ты её прочитал, какие мысли она вызвала, чему научила и кому бы ты её рекомендовал. Используй 3 фразы.",
+    "minSeconds": 90
+  },
+  {
+    "slug": "social-media",
+    "title": "Social Media",
+    "titleRu": "Социальные сети",
+    "description": "Социальные сети: польза, потраченное время и личные границы.",
+    "level": "A2",
+    "category": "technology",
+    "questions": [
+      "Which social media do you use?",
+      "How much time do you spend on it?",
+      "What do you use it for?",
+      "What are the good and bad sides?",
+      "How could you use it more wisely?"
+    ],
+    "sampleAnswers": [
+      "I use two apps, mainly to stay in touch with friends.",
+      "I spend about an hour a day, usually in the evening.",
+      "I share photos, follow news, and message my family.",
+      "It helps me keep in touch, but it can waste time.",
+      "I could turn off notifications and set a time limit."
+    ],
+    "usefulPhrases": [
+      "I use ... mainly for...",
+      "I spend ... on social media.",
+      "It helps me...",
+      "The best thing about it is...",
+      "The problem is that...",
+      "I try to limit my time online.",
+      "I turned off notifications."
+    ],
+    "dialogue": [
+      {
+        "speaker": "Kate",
+        "line": "How much time do you spend on social media?"
+      },
+      {
+        "speaker": "You",
+        "line": "About an hour a day, mostly in the evening."
+      },
+      {
+        "speaker": "Kate",
+        "line": "What do you use it for?"
+      },
+      {
+        "speaker": "You",
+        "line": "Staying in touch with friends and following a few photographers."
+      },
+      {
+        "speaker": "Kate",
+        "line": "Do you think it's a problem?"
+      },
+      {
+        "speaker": "You",
+        "line": "Sometimes. I turn off notifications when I need to focus."
+      }
+    ],
+    "task": "Запиши 90–120 секунд речи. Расскажи о социальных сетях: какие используешь, сколько времени проводишь, для чего, в чём плюсы и минусы и как ограничиваешь время онлайн. Используй 3 фразы.",
+    "minSeconds": 90
+  },
+  {
+    "slug": "renting-a-flat",
+    "title": "Renting a Flat",
+    "titleRu": "Аренда квартиры",
+    "description": "Поиск жилья: критерии, вопросы арендодателю и договор.",
+    "level": "A2",
+    "category": "home",
+    "questions": [
+      "What kind of flat would you like to rent?",
+      "What is important to you when you choose a flat?",
+      "What questions would you ask the landlord?",
+      "What do you need to check in the contract?",
+      "What problems can happen when you rent?"
+    ],
+    "sampleAnswers": [
+      "I'd like a small flat near the centre with good transport.",
+      "The price, the neighbours, and the natural light are important to me.",
+      "I would ask about the bills and the deposit.",
+      "I need to check the length of the contract and the notice period.",
+      "Sometimes the flat is not the same as in the photos."
+    ],
+    "usefulPhrases": [
+      "I'm looking for a flat...",
+      "How much is the rent?",
+      "Are the bills included?",
+      "How much is the deposit?",
+      "Is the flat furnished?",
+      "Could I see the contract, please?",
+      "The photos looked better than the flat."
+    ],
+    "dialogue": [
+      {
+        "speaker": "Landlord",
+        "line": "Hello. You called about the flat?"
+      },
+      {
+        "speaker": "You",
+        "line": "Yes, I'm looking for a one-bedroom flat near the centre."
+      },
+      {
+        "speaker": "Landlord",
+        "line": "It's available from June. The rent is eight hundred a month."
+      },
+      {
+        "speaker": "You",
+        "line": "Are the bills included?"
+      },
+      {
+        "speaker": "Landlord",
+        "line": "Water is included, but electricity is extra."
+      },
+      {
+        "speaker": "You",
+        "line": "Could I see the contract before I decide?"
+      },
+      {
+        "speaker": "Landlord",
+        "line": "Of course. I'll email it to you today."
+      }
+    ],
+    "task": "Запиши 90–120 секунд речи. Представь, что ищешь квартиру: какая нужна, что важно, какие вопросы задашь арендодателю, что проверишь в договоре и какие проблемы возможны. Используй 3 фразы.",
+    "minSeconds": 90
+  },
+  {
+    "slug": "a-problem-in-a-shop",
+    "title": "A Problem in a Shop",
+    "titleRu": "Проблема в магазине",
+    "description": "Возврат товара: брак, чек и вежливое решение вопроса.",
+    "level": "A2",
+    "category": "shopping",
+    "questions": [
+      "What problem did you have in a shop?",
+      "What did you buy?",
+      "When did you notice the problem?",
+      "What did the shop assistant say?",
+      "Was the problem solved?"
+    ],
+    "sampleAnswers": [
+      "I bought a pair of shoes that broke after two days.",
+      "I noticed the problem when I wore them to work.",
+      "The assistant apologized and asked for the receipt.",
+      "She offered me a refund or a new pair.",
+      "Yes, I chose a new pair, and they were fine."
+    ],
+    "usefulPhrases": [
+      "I'd like to return this, please.",
+      "There is a problem with...",
+      "It broke after...",
+      "Here is my receipt.",
+      "Could I have a refund?",
+      "Could I exchange it for...?",
+      "I'm sorry for the inconvenience."
+    ],
+    "dialogue": [
+      {
+        "speaker": "Assistant",
+        "line": "Hello. How can I help you?"
+      },
+      {
+        "speaker": "You",
+        "line": "I'd like to return these shoes, please. They broke after two days."
+      },
+      {
+        "speaker": "Assistant",
+        "line": "I'm sorry about that. Do you have the receipt?"
+      },
+      {
+        "speaker": "You",
+        "line": "Yes, here it is. Could I have a refund?"
+      },
+      {
+        "speaker": "Assistant",
+        "line": "Of course. Would you like the money back on your card?"
+      },
+      {
+        "speaker": "You",
+        "line": "Yes, please. Thank you for your help."
+      }
+    ],
+    "task": "Запиши 90–120 секунд речи. Расскажи о проблеме в магазине: что купил, когда заметил брак, что сказал продавец, как решили вопрос и остался ли ты доволен. Используй 3 фразы и вежливые просьбы.",
+    "minSeconds": 90
+  }
+]

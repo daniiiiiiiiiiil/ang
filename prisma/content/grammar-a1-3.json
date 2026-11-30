@@ -1,0 +1,1427 @@
+[
+  {
+    "slug": "prepositions-time",
+    "title": "Prepositions of Time",
+    "titleRu": "Предлоги времени",
+    "level": "A1",
+    "order": 17,
+    "summary": "In, on, at и нулевой предлог: как правильно говорить о времени, датах, днях недели и часах.",
+    "theoryMd": "## Цель\nНаучиться говорить, когда что-то происходит: во сколько, в какой день, в каком месяце. Предлоги времени — частая тема на экзаменах и в реальной жизни, а ошибки в них сразу заметны.\n\n## At — точка во времени\n**at** ставим перед точным временем и короткими отрезками, которые воспринимаются как точка:\n- *at 7 o’clock, at 8:30, at noon, at midnight*;\n- *at night* (ночью), *at the weekend* (в британском варианте), *at Christmas, at Easter*;\n- в выражениях *at the moment, at the same time*.\n\n## On — день и дата\n**on** используем с днями недели и датами:\n- *on Monday, on Fridays, on my birthday*;\n- *on 5 May, on 1 September*;\n- *on Friday morning, on Sunday evening* — если указан конкретный день, берём on, даже когда речь о части дня;\n- *on New Year’s Day, on Christmas Day* (конкретный день).\n\n## In — большой отрезок\n**in** ставим с месяцами, годами, временами года и частями дня:\n- *in January, in 2024, in summer, in the morning, in the afternoon, in the evening*;\n- *in the 1990s* (в девяностые);\n- *in two hours* — «через два часа» (о будущем): *I will be back in ten minutes.*\n\n## Без предлога\nПредлог не нужен перед **next, last, this, every, all, tomorrow, yesterday, today**:\n- *next week, last year, this morning, every day, all day, tomorrow evening, yesterday afternoon.*\nНельзя сказать *in next week* или *on last Monday*.\n\n## Сравнение с русским\nРусские предлоги «в», «на», «через», «по» не совпадают с английскими напрямую. «В понедельник» — on Monday, «в январе» — in January, «в 7 часов» — at 7 o’clock. Особенно трудно с «в»: в английском оно распадается на in, on и at в зависимости от размера отрезка времени.\n\n## Алгоритм\n1. Точное время на часах или «ночь», «полночь»? — at.\n2. День недели, дата, конкретный день? — on.\n3. Месяц, год, сезон, часть дня? — in.\n4. Есть next, last, this, every, tomorrow, yesterday? — предлог не нужен.\n5. Проверьте устойчивое выражение: at night, at the weekend, in the morning.\n\n## Типичные ошибки\n- *in Monday* вместо *on Monday*.\n- *at 2024* вместо *in 2024*.\n- *on the morning* вместо *in the morning*.\n- *in next week* — next уже заменяет предлог.\n- *on 7 o’clock* вместо *at 7 o’clock*.",
+    "tables": [
+      {
+        "title": "At, on, in",
+        "headers": [
+          "Предлог",
+          "С чем",
+          "Пример"
+        ],
+        "rows": [
+          [
+            "at",
+            "точное время",
+            "The lesson starts at nine o’clock."
+          ],
+          [
+            "at",
+            "ночь, полдень, полночь",
+            "I read at night."
+          ],
+          [
+            "at",
+            "выходные, праздники",
+            "We meet at the weekend."
+          ],
+          [
+            "on",
+            "дни недели",
+            "We have English on Mondays."
+          ],
+          [
+            "on",
+            "даты",
+            "My birthday is on 12 June."
+          ],
+          [
+            "in",
+            "месяцы, годы, сезоны",
+            "She was born in 1998."
+          ],
+          [
+            "in",
+            "части дня",
+            "I get up early in the morning."
+          ]
+        ]
+      },
+      {
+        "title": "Без предлога",
+        "headers": [
+          "Выражение",
+          "Перевод",
+          "Пример"
+        ],
+        "rows": [
+          [
+            "next week",
+            "на следующей неделе",
+            "See you next week."
+          ],
+          [
+            "last year",
+            "в прошлом году",
+            "We moved here last year."
+          ],
+          [
+            "this morning",
+            "сегодня утром",
+            "I saw him this morning."
+          ],
+          [
+            "every day",
+            "каждый день",
+            "I run every day."
+          ],
+          [
+            "tomorrow evening",
+            "завтра вечером",
+            "We will talk tomorrow evening."
+          ]
+        ]
+      },
+      {
+        "title": "Особые случаи",
+        "headers": [
+          "Выражение",
+          "Перевод",
+          "Заметка"
+        ],
+        "rows": [
+          [
+            "at night",
+            "ночью",
+            "устойчивое сочетание"
+          ],
+          [
+            "in the morning",
+            "утром",
+            "часть дня — in"
+          ],
+          [
+            "on Friday morning",
+            "в пятницу утром",
+            "конкретный день — on"
+          ],
+          [
+            "in two hours",
+            "через два часа",
+            "о будущем"
+          ],
+          [
+            "at the weekend",
+            "на выходных",
+            "британский вариант"
+          ]
+        ]
+      }
+    ],
+    "commonMistakes": [
+      {
+        "wrong": "I have English in Monday.",
+        "correct": "I have English on Monday.",
+        "ru": "С днями недели используем on."
+      },
+      {
+        "wrong": "She was born at 1998.",
+        "correct": "She was born in 1998.",
+        "ru": "С годами нужен in."
+      },
+      {
+        "wrong": "I get up early on the morning.",
+        "correct": "I get up early in the morning.",
+        "ru": "Части дня идут с in: in the morning."
+      },
+      {
+        "wrong": "We will meet in next week.",
+        "correct": "We will meet next week.",
+        "ru": "Перед next предлог не ставится."
+      },
+      {
+        "wrong": "The film starts on 7 o’clock.",
+        "correct": "The film starts at 7 o’clock.",
+        "ru": "Точное время требует at."
+      }
+    ],
+    "examples": [
+      {
+        "en": "The lesson starts at nine o’clock.",
+        "ru": "Урок начинается в девять часов.",
+        "note": "Точное время — at."
+      },
+      {
+        "en": "My birthday is on 12 June.",
+        "ru": "Мой день рождения 12 июня.",
+        "note": "Дата — on."
+      },
+      {
+        "en": "We go to the sea in summer.",
+        "ru": "Летом мы ездим на море.",
+        "note": "Сезон — in."
+      },
+      {
+        "en": "I get up early in the morning.",
+        "ru": "Я встаю рано утром.",
+        "note": "Часть дня — in the morning."
+      },
+      {
+        "en": "She was born in 1998.",
+        "ru": "Она родилась в 1998 году.",
+        "note": "Год — in."
+      },
+      {
+        "en": "We meet on Fridays.",
+        "ru": "Мы встречаемся по пятницам.",
+        "note": "Регулярный день недели — on."
+      },
+      {
+        "en": "See you next week.",
+        "ru": "Увидимся на следующей неделе.",
+        "note": "Next week без предлога."
+      },
+      {
+        "en": "I will be back in ten minutes.",
+        "ru": "Я вернусь через десять минут.",
+        "note": "In + период означает «через»."
+      }
+    ]
+  },
+  {
+    "slug": "can-cant",
+    "title": "Can / Can't",
+    "titleRu": "Модальный глагол can",
+    "level": "A1",
+    "order": 18,
+    "summary": "Умение, возможность, разрешение и просьбы: формы can и can’t, вопросы и короткие ответы.",
+    "theoryMd": "## Цель\nНаучиться говорить, что вы умеете и не умеете делать, что возможно и что разрешено. **Can** — первый модальный глагол, и он устроен проще обычных: не меняется по лицам и не требует вспомогательных слов.\n\n## Форма\n**can + глагол в начальной форме (V1)** для всех лиц: *I can swim. He can swim. They can swim.* Окончание -s не появляется: *He can swim*, а не *He cans swim*. Частица to тоже не нужна: *I can swim*, а не *I can to swim*.\nОтрицание: **cannot** (официально) или **can’t** (обычно): *I can’t come today.*\nВопрос: **Can + подлежащее + V1?** — *Can you swim?* Короткие ответы: *Yes, I can. / No, I can’t.*\n\n## Значения\n1. **Умение**: *She can play the piano. I can’t drive.*\n2. **Возможность**: *We can meet at six. You can buy tickets online.*\n3. **Разрешение**: *Can I open the window? You can use my phone.*\n4. **Запрет**: *You can’t park here.*\n5. **Просьба**: *Can you help me, please?* — вежливее с please, ещё вежливее — *Could you help me?*\n\n## Порядок слов\nУтверждение: **подлежащее + can + V1 + остальное**. Отрицание: **can’t** перед глаголом. Вопрос: can в начале, подлежащее после него. Специальный вопрос: *Where can I buy a ticket? What can you do?*\n\n## Can и could\nДля вежливой просьбы часто используют **could**: *Could you open the window, please?* Это звучит мягче, чем can. Could также говорит о прошлом умении: *When I was five, I could swim.*\nПроизношение: в утверждении can обычно безударный и звучит коротко, а can’t — ударный и отчётливый, поэтому в разговоре отрицание слышно лучше. Если вас не поняли, повторите: *I can’t come — can’t.*\n\n## Сравнение с русским\nРусское «умею» — отдельный глагол, который меняется: «я умею, он умеет». Английский can не меняется вообще. Русское «Я не могу» переводится *I can’t*, а не *I don’t can* — вспомогательный do с can не используется.\n\n## Алгоритм\n1. Речь об умении, возможности, разрешении или просьбе? Тогда can.\n2. Поставьте can после подлежащего, глагол — в начальной форме.\n3. Отрицание — can’t, без do.\n4. Вопрос — can в начале, без do.\n5. В коротком ответе повторите только can или can’t.\n\n## Типичные ошибки\n- *He cans swim* — у can нет -s.\n- *I can to swim* — to не нужен.\n- *I can swimming* — после can только V1.\n- *Do you can swim?* — can сам образует вопрос.\n- *I don’t can come* — отрицание только can’t.",
+    "tables": [
+      {
+        "title": "Формы can",
+        "headers": [
+          "Тип",
+          "Форма",
+          "Пример"
+        ],
+        "rows": [
+          [
+            "Утверждение",
+            "can + V1",
+            "I can swim."
+          ],
+          [
+            "Утверждение he/she/it",
+            "can + V1",
+            "She can swim."
+          ],
+          [
+            "Отрицание",
+            "can’t / cannot + V1",
+            "He can’t swim."
+          ],
+          [
+            "Вопрос",
+            "Can + подлежащее + V1?",
+            "Can you swim?"
+          ],
+          [
+            "Короткий ответ",
+            "Yes, I can. / No, I can’t.",
+            "Yes, I can."
+          ]
+        ]
+      },
+      {
+        "title": "Значения can",
+        "headers": [
+          "Значение",
+          "Пример",
+          "Перевод"
+        ],
+        "rows": [
+          [
+            "умение",
+            "I can play the guitar.",
+            "Я умею играть на гитаре."
+          ],
+          [
+            "возможность",
+            "We can meet at six.",
+            "Мы можем встретиться в шесть."
+          ],
+          [
+            "разрешение",
+            "You can use my pen.",
+            "Можешь взять мою ручку."
+          ],
+          [
+            "запрет",
+            "You can’t smoke here.",
+            "Здесь нельзя курить."
+          ],
+          [
+            "просьба",
+            "Can you help me?",
+            "Можешь мне помочь?"
+          ]
+        ]
+      },
+      {
+        "title": "После can",
+        "headers": [
+          "Правильно",
+          "Неправильно",
+          "Почему"
+        ],
+        "rows": [
+          [
+            "I can swim.",
+            "I can to swim.",
+            "to не ставится"
+          ],
+          [
+            "She can dance.",
+            "She cans dance.",
+            "нет окончания -s"
+          ],
+          [
+            "We can go now.",
+            "We can going now.",
+            "только начальная форма"
+          ],
+          [
+            "Can you come?",
+            "Do you can come?",
+            "can сам образует вопрос"
+          ]
+        ]
+      }
+    ],
+    "commonMistakes": [
+      {
+        "wrong": "He cans swim very well.",
+        "correct": "He can swim very well.",
+        "ru": "Can не меняется по лицам, окончание -s не добавляется."
+      },
+      {
+        "wrong": "I can to play tennis.",
+        "correct": "I can play tennis.",
+        "ru": "После модального can частица to не нужна."
+      },
+      {
+        "wrong": "She can swimming.",
+        "correct": "She can swim.",
+        "ru": "После can глагол стоит в начальной форме."
+      },
+      {
+        "wrong": "Do you can help me?",
+        "correct": "Can you help me?",
+        "ru": "Can образует вопрос перестановкой, без do."
+      },
+      {
+        "wrong": "I don’t can come tomorrow.",
+        "correct": "I can’t come tomorrow.",
+        "ru": "Отрицание строится через can’t, а не через don’t."
+      }
+    ],
+    "examples": [
+      {
+        "en": "I can swim.",
+        "ru": "Я умею плавать.",
+        "note": "Базовое умение."
+      },
+      {
+        "en": "She can play the piano very well.",
+        "ru": "Она очень хорошо играет на пианино.",
+        "note": "Can не получает -s в третьем лице."
+      },
+      {
+        "en": "Can you help me, please?",
+        "ru": "Можешь мне помочь, пожалуйста?",
+        "note": "Вежливая просьба."
+      },
+      {
+        "en": "I can’t come tomorrow.",
+        "ru": "Я не могу прийти завтра.",
+        "note": "Отрицание can’t."
+      },
+      {
+        "en": "You can’t smoke here.",
+        "ru": "Здесь нельзя курить.",
+        "note": "Запрет."
+      },
+      {
+        "en": "Can I open the window? — Yes, you can.",
+        "ru": "Можно открыть окно? — Да, можно.",
+        "note": "Разрешение и короткий ответ."
+      },
+      {
+        "en": "He can speak three languages.",
+        "ru": "Он говорит на трёх языках.",
+        "note": "Can + начальная форма speak."
+      }
+    ]
+  },
+  {
+    "slug": "imperatives",
+    "title": "Imperatives",
+    "titleRu": "Повелительное наклонение",
+    "level": "A1",
+    "order": 19,
+    "summary": "Команды, просьбы, инструкции и советы: повелительное наклонение, отрицание с don’t и let’s.",
+    "theoryMd": "## Цель\nНаучиться давать инструкции, просить, советовать и предупреждать. Повелительное наклонение — самая простая форма глагола, потому что в ней нет подлежащего и нет окончаний.\n\n## Форма\n**V1 без подлежащего**: *Open the door. Sit down. Come here.* Обращаемся к одному человеку или к нескольким — форма не меняется. Слово please делает просьбу вежливой и может стоять в начале или в конце: *Please sit down. Sit down, please.*\n\n## Отрицание\n**Don’t + V1**: *Don’t open the window. Don’t be late.* Слово not без do в повелительном наклонении не используется: *Not open* — ошибка.\nДля запретов на табличках используют существительное или форму с no: *No smoking. No parking.*\n\n## Let’s\n**Let’s + V1** — «давай(те)»: *Let’s go to the cinema. Let’s start.* Отрицание: *Let’s not wait.* Это приглашение к совместному действию, а не команда.\n\n## Когда используем\n1. **Инструкции и рецепты**: *Take two eggs and add some milk.*\n2. **Указания дороги**: *Go straight and turn left at the bank.*\n3. **Просьбы**: *Please close the door.*\n4. **Советы**: *Take an umbrella. Don’t worry.*\n5. **Предупреждения**: *Be careful! Don’t touch the stove.*\n6. **Предложения и угощения**: *Have some tea. Sit down, please.*\n\n## Вежливость\nПовелительное наклонение само по себе нейтрально, но приказной тон может звучать резко. Смягчают его:\n- **please**: *Come in, please.*;\n- **вводные фразы**: *Could you...? Would you...? Can you...?* — *Could you open the window?*;\n- **let’s** для совместного действия.\n\n## Сравнение с русским\nВ русском повелительное наклонение имеет окончания: «скажи», «скажите», «давай пойдём». В английском форма одна для всех: *Open the door* — и одному человеку, и группе. Вежливость в русском часто передаётся частицей «-ка» или «пожалуйста», в английском — please и вводными конструкциями.\n\n## Алгоритм\n1. Нужно побудить к действию? — начинайте с глагола.\n2. Отрицание? — поставьте don’t перед глаголом.\n3. Хотите быть вежливым? — добавьте please или could you.\n4. Совместное действие? — используйте let’s.\n5. Уберите подлежащее you: в повелительном наклонении его нет.\n\n## Типичные ошибки\n- *You go home!* в значении команды — нужен *Go home!*\n- *Don’t to run* — после don’t частица to не нужна.\n- *Not open the door* — отрицание через don’t.\n- *Let’s to go* — после let’s только V1.\n- *Please you sit down* — подлежащее не ставится.",
+    "tables": [
+      {
+        "title": "Утверждение и отрицание",
+        "headers": [
+          "Тип",
+          "Форма",
+          "Пример"
+        ],
+        "rows": [
+          [
+            "Утверждение",
+            "V1",
+            "Open the door."
+          ],
+          [
+            "Вежливая просьба",
+            "V1 + please",
+            "Sit down, please."
+          ],
+          [
+            "Отрицание",
+            "Don’t + V1",
+            "Don’t open the door."
+          ],
+          [
+            "Запрет на табличке",
+            "No + V-ing / No + существительное",
+            "No smoking."
+          ]
+        ]
+      },
+      {
+        "title": "Смягчение приказа",
+        "headers": [
+          "Способ",
+          "Пример",
+          "Перевод"
+        ],
+        "rows": [
+          [
+            "please",
+            "Come in, please.",
+            "Входите, пожалуйста."
+          ],
+          [
+            "Could you...?",
+            "Could you help me?",
+            "Не могли бы вы помочь?"
+          ],
+          [
+            "Would you...?",
+            "Would you sit down?",
+            "Не присядете?"
+          ],
+          [
+            "let’s",
+            "Let’s start.",
+            "Давайте начнём."
+          ]
+        ]
+      },
+      {
+        "title": "Типичные ситуации",
+        "headers": [
+          "Ситуация",
+          "Фраза",
+          "Перевод"
+        ],
+        "rows": [
+          [
+            "дорога",
+            "Turn left at the bank.",
+            "Поверните налево у банка."
+          ],
+          [
+            "рецепт",
+            "Add some salt.",
+            "Добавьте немного соли."
+          ],
+          [
+            "совет",
+            "Take an umbrella.",
+            "Возьмите зонт."
+          ],
+          [
+            "предупреждение",
+            "Be careful!",
+            "Будьте осторожны!"
+          ],
+          [
+            "угощение",
+            "Have some tea.",
+            "Выпейте чаю."
+          ]
+        ]
+      }
+    ],
+    "commonMistakes": [
+      {
+        "wrong": "Don’t to run in the corridor.",
+        "correct": "Don’t run in the corridor.",
+        "ru": "После don’t глагол ставится без to."
+      },
+      {
+        "wrong": "Not open the window.",
+        "correct": "Don’t open the window.",
+        "ru": "Отрицательное повелительное наклонение строится через don’t."
+      },
+      {
+        "wrong": "Let’s to go to the park.",
+        "correct": "Let’s go to the park.",
+        "ru": "После let’s используется начальная форма без to."
+      },
+      {
+        "wrong": "Please you sit down.",
+        "correct": "Please sit down.",
+        "ru": "В повелительном наклонении подлежащее не употребляется."
+      },
+      {
+        "wrong": "You go home now!",
+        "correct": "Go home now!",
+        "ru": "Команда строится без подлежащего you."
+      }
+    ],
+    "examples": [
+      {
+        "en": "Open the door, please.",
+        "ru": "Откройте дверь, пожалуйста.",
+        "note": "Просьба с please в конце."
+      },
+      {
+        "en": "Don’t touch the stove.",
+        "ru": "Не трогай плиту.",
+        "note": "Отрицание через don’t."
+      },
+      {
+        "en": "Turn left at the bank.",
+        "ru": "Поверните налево у банка.",
+        "note": "Типичная инструкция дороги."
+      },
+      {
+        "en": "Let’s go to the cinema tonight.",
+        "ru": "Давай сходим в кино сегодня вечером.",
+        "note": "Let’s — совместное предложение."
+      },
+      {
+        "en": "Have a nice day!",
+        "ru": "Хорошего дня!",
+        "note": "Устойчивое пожелание в повелительной форме."
+      },
+      {
+        "en": "Don’t be late, please.",
+        "ru": "Не опаздывай, пожалуйста.",
+        "note": "С be тоже используется don’t."
+      },
+      {
+        "en": "Please sit down and open your books.",
+        "ru": "Пожалуйста, садитесь и откройте книги.",
+        "note": "Две команды подряд с одним please."
+      }
+    ]
+  },
+  {
+    "slug": "countable-uncountable",
+    "title": "Countable and Uncountable Nouns",
+    "titleRu": "Исчисляемые и неисчисляемые существительные",
+    "level": "A1",
+    "order": 20,
+    "summary": "Какие существительные можно считать, а какие нет, и как говорить о количестве неисчисляемых: a piece of, a glass of.",
+    "theoryMd": "## Цель\nПонять разницу между исчисляемыми и неисчисляемыми существительными и научиться правильно говорить об их количестве. От этого зависит выбор артикля, формы глагола и слов much/many, some/any.\n\n## Исчисляемые\nИсчисляемые существительные можно посчитать: *one book, two books*. У них есть форма единственного и множественного числа, они сочетаются с a/an и с числами: *a chair, three chairs*. С ними используем **many** и **a few**: *many friends, a few apples*.\n\n## Неисчисляемые\nНеисчисляемые существительные обозначают вещества, массы и абстрактные понятия. У них нет формы множественного числа и нет артикля a/an: *water, milk, bread, rice, money, time, music, information, advice, news, furniture, homework, luggage, hair*.\nПравильно: *some water, much time, a lot of information*. Неправильно: *a water, two breads, many informations*.\n\n## Как посчитать неисчисляемое\nИспользуют единицы измерения и ёмкости: **a glass of water, a cup of tea, a bottle of milk, a piece of advice, a piece of information, a slice of bread, a bar of chocolate, a kilo of rice, a litre of milk**. Множественное число ставится на единицу: *two glasses of water, three pieces of advice*.\n\n## Согласование с глаголом\nНеисчисляемое всегда требует глагол в единственном числе: *The news is good. Money is important. This information is useful.* Слово news выглядит как множественное, но это неисчисляемое существительное.\n\n## Слова с двумя значениями\nНекоторые слова могут быть и исчисляемыми, и неисчисляемыми в зависимости от смысла: *chicken* (курица-птица / мясо), *paper* (газета, документ / бумага), *glass* (стакан / стекло), *hair* (волосок / волосы), *time* (раз / время). Сравните: *I need a paper* (газету) и *I need some paper* (бумаги).\n\n## Сравнение с русским\nВ русском тоже есть несчитаемые вещества, но интуиция часто подводит: «совет», «информация», «деньги» мыслятся как считаемые. В английском advice, information, money — неисчисляемые, и множественного числа у них нет. Русское «деньги» стоит во множественном числе, а английское money — в единственном: *Money is not everything.*\n\n## Алгоритм\n1. Можно ли сказать one, two, three? Если да — исчисляемое.\n2. Есть ли у слова форма множественного числа? Если нет — неисчисляемое.\n3. Неисчисляемое: some, much, a little, без a/an.\n4. Нужно посчитать — добавьте единицу измерения: a piece of, a glass of.\n5. Проверьте глагол: неисчисляемое — единственное число.\n\n## Типичные ошибки\n- *informations, advices, furnitures* — у этих слов нет множественного числа.\n- *a water* вместо *some water / a glass of water*.\n- *many money* вместо *much money*.\n- *The news are good* — news требует is.\n- *two breads* вместо *two loaves of bread*.",
+    "tables": [
+      {
+        "title": "Сравнение",
+        "headers": [
+          "Признак",
+          "Исчисляемые",
+          "Неисчисляемые"
+        ],
+        "rows": [
+          [
+            "Число",
+            "единственное и множественное",
+            "только единственное"
+          ],
+          [
+            "Артикль a/an",
+            "возможен",
+            "невозможен"
+          ],
+          [
+            "Сколько",
+            "many, a few",
+            "much, a little"
+          ],
+          [
+            "Пример",
+            "a book, two books",
+            "water, some water"
+          ],
+          [
+            "Глагол",
+            "согласуется с числом",
+            "всегда единственное"
+          ]
+        ]
+      },
+      {
+        "title": "Единицы измерения",
+        "headers": [
+          "Выражение",
+          "Перевод",
+          "Пример"
+        ],
+        "rows": [
+          [
+            "a glass of",
+            "стакан",
+            "a glass of water"
+          ],
+          [
+            "a cup of",
+            "чашка",
+            "a cup of tea"
+          ],
+          [
+            "a bottle of",
+            "бутылка",
+            "a bottle of milk"
+          ],
+          [
+            "a piece of",
+            "кусок, часть",
+            "a piece of cheese"
+          ],
+          [
+            "a slice of",
+            "ломтик",
+            "a slice of bread"
+          ],
+          [
+            "a piece of advice",
+            "один совет",
+            "a piece of advice"
+          ]
+        ]
+      },
+      {
+        "title": "Частые неисчисляемые",
+        "headers": [
+          "Слово",
+          "Перевод",
+          "Пример"
+        ],
+        "rows": [
+          [
+            "information",
+            "информация",
+            "This information is useful."
+          ],
+          [
+            "advice",
+            "совет",
+            "He gave me good advice."
+          ],
+          [
+            "news",
+            "новости",
+            "The news is interesting."
+          ],
+          [
+            "money",
+            "деньги",
+            "Money is important."
+          ],
+          [
+            "homework",
+            "домашняя работа",
+            "I have a lot of homework."
+          ],
+          [
+            "furniture",
+            "мебель",
+            "The furniture is new."
+          ]
+        ]
+      }
+    ],
+    "commonMistakes": [
+      {
+        "wrong": "Can you give me some informations?",
+        "correct": "Can you give me some information?",
+        "ru": "Information неисчисляемое, формы informations не существует."
+      },
+      {
+        "wrong": "I need a water.",
+        "correct": "I need some water. / I need a glass of water.",
+        "ru": "С неисчисляемыми не ставится a, нужна единица измерения."
+      },
+      {
+        "wrong": "I don’t have many money.",
+        "correct": "I don’t have much money.",
+        "ru": "Money неисчисляемое, поэтому much."
+      },
+      {
+        "wrong": "The news are very good.",
+        "correct": "The news is very good.",
+        "ru": "News — неисчисляемое, требует глагол в единственном числе."
+      },
+      {
+        "wrong": "I bought two breads.",
+        "correct": "I bought two loaves of bread.",
+        "ru": "Считаем не хлеб, а буханки: two loaves of bread."
+      }
+    ],
+    "examples": [
+      {
+        "en": "Can you give me some information?",
+        "ru": "Можешь дать мне немного информации?",
+        "note": "Information — неисчисляемое."
+      },
+      {
+        "en": "There are two apples on the table.",
+        "ru": "На столе два яблока.",
+        "note": "Apples исчисляемое, есть множественное число."
+      },
+      {
+        "en": "We have a lot of homework today.",
+        "ru": "У нас сегодня много домашней работы.",
+        "note": "Homework неисчисляемое."
+      },
+      {
+        "en": "Can I have a glass of water, please?",
+        "ru": "Можно стакан воды, пожалуйста?",
+        "note": "Единица измерения для неисчисляемого."
+      },
+      {
+        "en": "The news is very good today.",
+        "ru": "Сегодня очень хорошие новости.",
+        "note": "News + глагол в единственном числе."
+      },
+      {
+        "en": "She has long hair.",
+        "ru": "У неё длинные волосы.",
+        "note": "Hair в значении «волосы» — неисчисляемое."
+      },
+      {
+        "en": "I don’t have much time this week.",
+        "ru": "У меня мало времени на этой неделе.",
+        "note": "Time в значении «время» — неисчисляемое."
+      }
+    ]
+  },
+  {
+    "slug": "some-any",
+    "title": "Some / Any",
+    "titleRu": "Some и any",
+    "level": "A1",
+    "order": 21,
+    "summary": "Some в утверждениях, any в вопросах и отрицаниях, а также some в просьбах и предложениях и производные слова.",
+    "theoryMd": "## Цель\nНаучиться говорить о неопределённом количестве: «немного», «несколько», «какие-нибудь». Слова **some** и **any** ставятся перед существительным вместо артикля и работают с множественным числом и с неисчисляемыми.\n\n## Основное правило\n**some** — в утвердительных предложениях: *I have some apples. There is some milk in the fridge.*\n**any** — в отрицательных и вопросительных: *I don’t have any apples. Is there any milk?*\nОба слова могут относиться и к исчисляемым во множественном числе, и к неисчисляемым. В единственном числе они не употребляются: *some book* — ошибка.\n\n## Some в вопросах и просьбах\nВ вопросах some тоже встречается, когда мы **предлагаем** или **просим** и ожидаем положительный ответ:\n- *Would you like some tea?* — предложение;\n- *Can I have some water, please?* — просьба;\n- *Could you give me some advice?* — просьба.\nСравните: *Do you have any questions?* (нейтральный вопрос) и *Would you like some coffee?* (угощение).\n\n## Any в утверждениях\nВ утвердительном предложении **any** значит «любой, какой угодно»: *You can take any book. Any student can join.* В этом значении ударение падает на any.\n\n## Производные слова\n- **somebody / someone** — кто-то: *Somebody is at the door.*\n- **something** — что-то: *I want something sweet.*\n- **somewhere** — где-то: *We can go somewhere quiet.*\n- **anybody / anyone, anything, anywhere** — в вопросах и отрицаниях: *Is anybody home? I don’t know anything. I can’t find it anywhere.*\n\n## Согласование\nС somebody, something, anybody, anything глагол стоит в единственном числе: *Somebody is calling. Nothing is easy.* Отрицание с ними строится через not: *I don’t know anything*, а не *I know nothing?* — второй вариант тоже возможен, но с отрицательным словом и утвердительным глаголом.\n\n## Сравнение с русским\nРусское «немного» и «какие-нибудь» не различают утверждение и вопрос так строго. В английском выбор some/any зависит от типа предложения, а не от количества. Кроме того, в русском двойное отрицание нормально («Я ничего не знаю»), а в английском нужно либо *I don’t know anything*, либо *I know nothing*.\n\n## Алгоритм\n1. Это утвердительное предложение? — some.\n2. Это вопрос или отрицание? — any.\n3. Это просьба или предложение? — some.\n4. Нужно слово «кто-то, что-то, где-то»? — somebody, something, somewhere; в вопросах и отрицаниях — anybody, anything, anywhere.\n5. Проверьте, что существительное стоит во множественном числе или неисчисляемое.\n\n## Типичные ошибки\n- *I have any money* вместо *I have some money*.\n- *I don’t have some money* вместо *I don’t have any money*.\n- *Do you have some questions?* — нейтральный вопрос строится с any.\n- *Some book is on the table* — some не ставится с единственным числом.\n- *Somebody are calling* — нужно is.",
+    "tables": [
+      {
+        "title": "Some и any",
+        "headers": [
+          "Слово",
+          "Тип предложения",
+          "Пример"
+        ],
+        "rows": [
+          [
+            "some",
+            "утверждение",
+            "I have some friends here."
+          ],
+          [
+            "any",
+            "отрицание",
+            "I don’t have any friends here."
+          ],
+          [
+            "any",
+            "вопрос",
+            "Do you have any friends here?"
+          ],
+          [
+            "some",
+            "просьба",
+            "Can I have some water?"
+          ],
+          [
+            "some",
+            "предложение",
+            "Would you like some tea?"
+          ],
+          [
+            "any",
+            "утверждение в значении «любой»",
+            "Take any book you like."
+          ]
+        ]
+      },
+      {
+        "title": "Производные слова",
+        "headers": [
+          "Some-",
+          "Any-",
+          "Перевод"
+        ],
+        "rows": [
+          [
+            "somebody / someone",
+            "anybody / anyone",
+            "кто-то / кто-нибудь"
+          ],
+          [
+            "something",
+            "anything",
+            "что-то / что-нибудь"
+          ],
+          [
+            "somewhere",
+            "anywhere",
+            "где-то / где-нибудь"
+          ]
+        ]
+      },
+      {
+        "title": "Готовые фразы",
+        "headers": [
+          "Фраза",
+          "Перевод",
+          "Заметка"
+        ],
+        "rows": [
+          [
+            "Would you like some tea?",
+            "Хочешь чаю?",
+            "предложение"
+          ],
+          [
+            "Can I have some water?",
+            "Можно воды?",
+            "просьба"
+          ],
+          [
+            "Do you have any questions?",
+            "Есть вопросы?",
+            "нейтральный вопрос"
+          ],
+          [
+            "I don’t have any time.",
+            "У меня нет времени.",
+            "отрицание"
+          ]
+        ]
+      }
+    ],
+    "commonMistakes": [
+      {
+        "wrong": "I have any money.",
+        "correct": "I have some money.",
+        "ru": "В утверждении используем some."
+      },
+      {
+        "wrong": "I don’t have some money.",
+        "correct": "I don’t have any money.",
+        "ru": "В отрицании используем any."
+      },
+      {
+        "wrong": "Do you have some questions?",
+        "correct": "Do you have any questions?",
+        "ru": "В нейтральном вопросе нужен any."
+      },
+      {
+        "wrong": "Some book is on the table.",
+        "correct": "There is a book on the table.",
+        "ru": "Some не употребляется с исчисляемым в единственном числе."
+      },
+      {
+        "wrong": "Somebody are calling you.",
+        "correct": "Somebody is calling you.",
+        "ru": "Somebody требует глагол в единственном числе."
+      }
+    ],
+    "examples": [
+      {
+        "en": "I have some apples in the fridge.",
+        "ru": "У меня в холодильнике есть несколько яблок.",
+        "note": "Утверждение — some."
+      },
+      {
+        "en": "There isn’t any milk in the fridge.",
+        "ru": "В холодильнике нет молока.",
+        "note": "Отрицание — any."
+      },
+      {
+        "en": "Do you have any questions?",
+        "ru": "У вас есть вопросы?",
+        "note": "Нейтральный вопрос — any."
+      },
+      {
+        "en": "Would you like some coffee?",
+        "ru": "Хочешь кофе?",
+        "note": "Предложение — some."
+      },
+      {
+        "en": "Somebody is knocking at the door.",
+        "ru": "Кто-то стучит в дверь.",
+        "note": "Somebody + глагол в единственном числе."
+      },
+      {
+        "en": "I don’t understand anything.",
+        "ru": "Я ничего не понимаю.",
+        "note": "Отрицание с anything."
+      },
+      {
+        "en": "You can sit anywhere you like.",
+        "ru": "Можешь сесть где угодно.",
+        "note": "Anywhere в утверждении значит «где угодно»."
+      }
+    ]
+  },
+  {
+    "slug": "much-many",
+    "title": "Much / Many",
+    "titleRu": "Much, many, a lot of",
+    "level": "A1",
+    "order": 22,
+    "summary": "Much с неисчисляемыми, many с исчисляемыми, a lot of в утверждениях и вопросы how much / how many.",
+    "theoryMd": "## Цель\nНаучиться говорить о большом количестве и задавать вопросы о количестве. Выбор слова зависит от того, исчисляемое существительное или нет, и от типа предложения.\n\n## Many и much\n**many** — с исчисляемыми во множественном числе: *many books, many friends, many people*.\n**much** — с неисчисляемыми: *much water, much time, much money, much information*.\nОба слова звучат формально и чаще используются в вопросах и отрицаниях: *How many books do you have? I don’t have much time.*\n\n## A lot of\nВ утвердительных предложениях естественнее **a lot of** (или **lots of**) — оно работает и с исчисляемыми, и с неисчисляемыми:\n- *I have a lot of friends.*\n- *She drinks a lot of water.*\n- *We have a lot of homework.*\nA lot of не зависит от типа существительного — это его главное удобство.\n\n## Вопросы о количестве\n**How many + исчисляемое множественное**: *How many students are there?*\n**How much + неисчисляемое**: *How much sugar do you need?*\n**How much is it?** — отдельный вопрос о цене, здесь how much не связан с неисчисляемостью.\n\n## Мало и немного\n**a few** — немного, с исчисляемыми: *a few friends*.\n**a little** — немного, с неисчисляемыми: *a little water*.\n**few / little** без артикля значат «мало, почти нет»: *few friends* (почти нет друзей), *little time* (почти нет времени).\n\n## Too much / too many\n**too much** + неисчисляемое: *too much sugar*; **too many** + исчисляемое: *too many people*. Это значит «слишком много».\n\n## Порядок слов\nMuch, many, a lot of стоят перед существительным. В вопросах how much/many начинают предложение: *How many books do you read a month?* В отрицаниях not ставится перед глаголом: *I don’t have much time.*\n\n## Сравнение с русским\nРусское «много» одно для всех случаев: «много книг», «много времени». В английском нужно сначала определить тип существительного, а потом выбрать many или much. В утверждениях при этом чаще звучит a lot of, а much и many остаются для вопросов и отрицаний.\n\n## Алгоритм\n1. Существительное исчисляемое и во множественном числе? — many.\n2. Неисчисляемое? — much.\n3. Утвердительное предложение? — лучше a lot of.\n4. Вопрос «сколько»? — how many или how much по типу существительного.\n5. Нужно «немного»? — a few для исчисляемых, a little для неисчисляемых.\n\n## Типичные ошибки\n- *much books* вместо *many books*.\n- *many money* вместо *much money*.\n- *I have much friends* вместо *I have a lot of friends*.\n- *How much books?* вместо *How many books?*\n- *a few water* вместо *a little water*.",
+    "tables": [
+      {
+        "title": "Much, many, a lot of",
+        "headers": [
+          "Слово",
+          "С чем",
+          "Пример"
+        ],
+        "rows": [
+          [
+            "many",
+            "исчисляемые, множественное число",
+            "many books"
+          ],
+          [
+            "much",
+            "неисчисляемые",
+            "much water"
+          ],
+          [
+            "a lot of",
+            "и с теми, и с другими",
+            "a lot of books / a lot of water"
+          ],
+          [
+            "too many",
+            "исчисляемые",
+            "too many people"
+          ],
+          [
+            "too much",
+            "неисчисляемые",
+            "too much sugar"
+          ]
+        ]
+      },
+      {
+        "title": "Вопросы о количестве",
+        "headers": [
+          "Вопрос",
+          "С чем",
+          "Пример"
+        ],
+        "rows": [
+          [
+            "How many...?",
+            "исчисляемые",
+            "How many students are there?"
+          ],
+          [
+            "How much...?",
+            "неисчисляемые",
+            "How much milk do we need?"
+          ],
+          [
+            "How much is it?",
+            "цена",
+            "How much is this bag?"
+          ]
+        ]
+      },
+      {
+        "title": "Немного и мало",
+        "headers": [
+          "Форма",
+          "С чем",
+          "Значение"
+        ],
+        "rows": [
+          [
+            "a few",
+            "исчисляемые",
+            "немного, несколько"
+          ],
+          [
+            "a little",
+            "неисчисляемые",
+            "немного"
+          ],
+          [
+            "few",
+            "исчисляемые",
+            "мало, почти нет"
+          ],
+          [
+            "little",
+            "неисчисляемые",
+            "мало, почти нет"
+          ]
+        ]
+      }
+    ],
+    "commonMistakes": [
+      {
+        "wrong": "I have much books.",
+        "correct": "I have many books.",
+        "ru": "Books исчисляемое, поэтому many."
+      },
+      {
+        "wrong": "She doesn’t have many money.",
+        "correct": "She doesn’t have much money.",
+        "ru": "Money неисчисляемое, поэтому much."
+      },
+      {
+        "wrong": "I have much friends in Moscow.",
+        "correct": "I have a lot of friends in Moscow.",
+        "ru": "В утверждении естественнее a lot of."
+      },
+      {
+        "wrong": "How much books do you read?",
+        "correct": "How many books do you read?",
+        "ru": "Books исчисляемое, нужен how many."
+      },
+      {
+        "wrong": "I need a few water.",
+        "correct": "I need a little water.",
+        "ru": "Water неисчисляемое, поэтому a little."
+      }
+    ],
+    "examples": [
+      {
+        "en": "I have a lot of friends in Moscow.",
+        "ru": "У меня много друзей в Москве.",
+        "note": "Утверждение — a lot of."
+      },
+      {
+        "en": "She doesn’t have much time.",
+        "ru": "У неё мало времени.",
+        "note": "Отрицание с неисчисляемым — much."
+      },
+      {
+        "en": "How many students are there in the class?",
+        "ru": "Сколько учеников в классе?",
+        "note": "How many с исчисляемыми."
+      },
+      {
+        "en": "How much milk do we need?",
+        "ru": "Сколько молока нам нужно?",
+        "note": "How much с неисчисляемым."
+      },
+      {
+        "en": "We have too many things to do.",
+        "ru": "У нас слишком много дел.",
+        "note": "Too many с исчисляемыми."
+      },
+      {
+        "en": "There is a little sugar in the cup.",
+        "ru": "В чашке немного сахара.",
+        "note": "A little с неисчисляемым."
+      },
+      {
+        "en": "I have a few questions.",
+        "ru": "У меня есть несколько вопросов.",
+        "note": "A few с исчисляемыми."
+      }
+    ]
+  },
+  {
+    "slug": "adverbs-frequency",
+    "title": "Adverbs of Frequency",
+    "titleRu": "Наречия частотности",
+    "level": "A1",
+    "order": 23,
+    "summary": "Always, usually, often, sometimes, never: где стоит наречие в предложении и как оно сочетается с Present Simple.",
+    "theoryMd": "## Цель\nНаучиться говорить, как часто вы что-то делаете, и правильно ставить наречие в предложении. Место наречия частотности в английском строгое, и ошибки здесь слышны сразу.\n\n## Шкала частотности\n- **always** — всегда (100%);\n- **usually** — обычно (около 90%);\n- **often** — часто (около 70%);\n- **sometimes** — иногда (около 50%);\n- **occasionally** — время от времени (около 30%);\n- **rarely / seldom** — редко (около 10%);\n- **never** — никогда (0%).\n\n## Место в предложении\nГлавное правило: наречие стоит **перед смысловым глаголом**, но **после глагола be**.\n- *I always drink coffee in the morning.*\n- *She is always late.*\n- *They never eat meat.*\nЕсли в предложении есть вспомогательный глагол, наречие ставится **между вспомогательным и смысловым**: *I don’t often watch TV. He doesn’t usually eat meat.*\nВ Present Continuous наречие стоит после be: *They are always talking in class.*\n\n## Начало и конец предложения\nДля эмфазы наречие можно поставить в начало: *Sometimes I go to the gym. Usually we eat at home.* В конец предложения ставят не наречия, а выражения частотности: **every day, once a week, twice a month, three times a year**. *I go to the gym twice a week.*\n\n## Отрицание и вопросы\nС **never** глагол остаётся утвердительным: *I never drink coffee*, а не *I don’t never drink coffee*. В английском двойное отрицание недопустимо.\nВ вопросах наречие чаще стоит после подлежащего: *Do you often read books?*\n\n## Сравнение с русским\nВ русском «часто» и «обычно» могут занимать почти любое место: «Я часто хожу в кино», «Часто я хожу в кино». В английском позиция зависит от типа глагола: до смыслового, после be. Русское «никогда не» переводится одним **never** без дополнительного not.\n\n## Алгоритм\n1. Определите, насколько часто происходит действие, и выберите наречие.\n2. Есть глагол be? Поставьте наречие после него: *He is always busy.*\n3. Есть вспомогательный глагол? Поставьте наречие между ним и смысловым: *I don’t often watch TV.*\n4. Только смысловой глагол? Поставьте наречие перед ним: *I often walk here.*\n5. Выражение с every day / once a week ставьте в конец.\n\n## Типичные ошибки\n- *I go always to the gym* вместо *I always go to the gym*.\n- *She always is late* вместо *She is always late*.\n- *I don’t never smoke* — двойное отрицание.\n- *Always I am tired* — допустимо только как эмфаза, в нейтральной речи *I am always tired*.\n- *Do you go often to the cinema?* вместо *Do you often go to the cinema?*",
+    "tables": [
+      {
+        "title": "Шкала частотности",
+        "headers": [
+          "Наречие",
+          "Перевод",
+          "Примерная частота"
+        ],
+        "rows": [
+          [
+            "always",
+            "всегда",
+            "100%"
+          ],
+          [
+            "usually",
+            "обычно",
+            "90%"
+          ],
+          [
+            "often",
+            "часто",
+            "70%"
+          ],
+          [
+            "sometimes",
+            "иногда",
+            "50%"
+          ],
+          [
+            "rarely / seldom",
+            "редко",
+            "10%"
+          ],
+          [
+            "never",
+            "никогда",
+            "0%"
+          ]
+        ]
+      },
+      {
+        "title": "Место в предложении",
+        "headers": [
+          "Ситуация",
+          "Позиция",
+          "Пример"
+        ],
+        "rows": [
+          [
+            "смысловой глагол",
+            "перед глаголом",
+            "I always drink tea."
+          ],
+          [
+            "глагол be",
+            "после be",
+            "She is always late."
+          ],
+          [
+            "вспомогательный глагол",
+            "между ними",
+            "I don’t often watch TV."
+          ],
+          [
+            "выражение частотности",
+            "в конце",
+            "I swim twice a week."
+          ]
+        ]
+      },
+      {
+        "title": "Выражения частотности",
+        "headers": [
+          "Выражение",
+          "Перевод",
+          "Пример"
+        ],
+        "rows": [
+          [
+            "every day",
+            "каждый день",
+            "I read every day."
+          ],
+          [
+            "once a week",
+            "раз в неделю",
+            "We meet once a week."
+          ],
+          [
+            "twice a month",
+            "два раза в месяц",
+            "She visits her parents twice a month."
+          ],
+          [
+            "three times a year",
+            "три раза в год",
+            "We travel three times a year."
+          ]
+        ]
+      }
+    ],
+    "commonMistakes": [
+      {
+        "wrong": "I go always to the gym.",
+        "correct": "I always go to the gym.",
+        "ru": "Наречие ставится перед смысловым глаголом."
+      },
+      {
+        "wrong": "She always is late.",
+        "correct": "She is always late.",
+        "ru": "После глагола be наречие ставится сразу за ним."
+      },
+      {
+        "wrong": "I don’t never smoke.",
+        "correct": "I never smoke.",
+        "ru": "Never уже содержит отрицание, двойное отрицание недопустимо."
+      },
+      {
+        "wrong": "I every day go to the gym.",
+        "correct": "I go to the gym every day.",
+        "ru": "Выражение частотности ставится в конец предложения."
+      },
+      {
+        "wrong": "Do you go often to the cinema?",
+        "correct": "Do you often go to the cinema?",
+        "ru": "В вопросе наречие ставится перед смысловым глаголом."
+      }
+    ],
+    "examples": [
+      {
+        "en": "I always drink coffee in the morning.",
+        "ru": "Я всегда пью кофе утром.",
+        "note": "Наречие перед смысловым глаголом."
+      },
+      {
+        "en": "She is usually at home in the evening.",
+        "ru": "Обычно она дома вечером.",
+        "note": "После be — usually."
+      },
+      {
+        "en": "We sometimes go to the cinema.",
+        "ru": "Иногда мы ходим в кино.",
+        "note": "Sometimes перед смысловым глаголом."
+      },
+      {
+        "en": "He never eats meat.",
+        "ru": "Он никогда не ест мясо.",
+        "note": "Never без дополнительного not."
+      },
+      {
+        "en": "They don’t often watch TV.",
+        "ru": "Они нечасто смотрят телевизор.",
+        "note": "Наречие между don’t и глаголом."
+      },
+      {
+        "en": "Do you often read books?",
+        "ru": "Ты часто читаешь книги?",
+        "note": "В вопросе наречие после подлежащего."
+      },
+      {
+        "en": "I go to the gym twice a week.",
+        "ru": "Я хожу в спортзал два раза в неделю.",
+        "note": "Выражение частотности в конце."
+      }
+    ]
+  },
+  {
+    "slug": "object-pronouns",
+    "title": "Object Pronouns",
+    "titleRu": "Личные местоимения в объектном падеже",
+    "level": "A1",
+    "order": 24,
+    "summary": "Me, you, him, her, it, us, them: местоимения после глагола и предлога, порядок слов и частые ошибки.",
+    "theoryMd": "## Цель\nНаучиться заменять дополнение местоимением: «меня, тебя, его, её, нас, их». Без объектных местоимений невозможно говорить о действиях, направленных на кого-то: *Help me. I saw him. Give it to her.*\n\n## Формы\n**me** — меня, мне; **you** — тебя, тебе; **him** — его, ему; **her** — её, ей; **it** — его, её (для предметов); **us** — нас, нам; **them** — их, им.\nФормы you и it одинаковы в именительном и объектном падеже, остальные различаются: I — me, he — him, she — her, we — us, they — them.\n\n## Где стоят\n1. **После глагола** (прямое дополнение): *I love you. She called him. We invited them.*\n2. **После предлога**: *with me, for you, to him, about her, without us, next to them.*\n3. **В косвенном дополнении**: *Give me the book. Send him an email.* Здесь местоимение стоит сразу после глагола, а предмет — после него.\n\n## Порядок с двумя дополнениями\nКонструкция **глагол + человек + предмет**: *Give me the pen. Show us the photos.*\nЕсли предмет выражен местоимением it или them, порядок меняется: *Give it to me. Show them to us.* Местоимение it не может стоять сразу после глагола в такой конструкции: *Give me it* звучит неестественно.\n\n## После предлогов\nВ английском после предлога всегда объектная форма: *This present is for you. Come with us. I am thinking about her.* Ошибка *with she* — одна из самых частых.\n\n## Сравнение с русским\nВ русском падежи меняют слово: «я — меня — мне». В английском форма меняется только у местоимений, а существительные падежей не имеют: *I see Anna* и *I see her*. Русское «Его зовут Иван» переводится *His name is Ivan* — здесь his, а не him, потому что это принадлежность.\n\n## Алгоритм\n1. Заменяемое слово — подлежащее? Тогда I, he, she, we, they.\n2. Это дополнение после глагола? Тогда me, him, her, us, them.\n3. Слово стоит после предлога? Всегда объектная форма.\n4. Два дополнения: человек + предмет, а с it/them — предлог to.\n5. Проверьте, не нужна ли притяжательная форма (his, her), а не объектная.\n\n## Типичные ошибки\n- *I like he* вместо *I like him*.\n- *Come with she* вместо *Come with her*.\n- *Give it to I* вместо *Give it to me*.\n- *Me and my friend went out* — в подлежащем нужна форма I: *My friend and I went out*.\n- *Give me it* — лучше *Give it to me*.",
+    "tables": [
+      {
+        "title": "Именительный и объектный падеж",
+        "headers": [
+          "Именительный",
+          "Объектный",
+          "Пример"
+        ],
+        "rows": [
+          [
+            "I",
+            "me",
+            "She called me."
+          ],
+          [
+            "you",
+            "you",
+            "I saw you."
+          ],
+          [
+            "he",
+            "him",
+            "We invited him."
+          ],
+          [
+            "she",
+            "her",
+            "I know her."
+          ],
+          [
+            "it",
+            "it",
+            "Give it to me."
+          ],
+          [
+            "we",
+            "us",
+            "Come with us."
+          ],
+          [
+            "they",
+            "them",
+            "I don’t understand them."
+          ]
+        ]
+      },
+      {
+        "title": "Где употребляется",
+        "headers": [
+          "Позиция",
+          "Пример",
+          "Перевод"
+        ],
+        "rows": [
+          [
+            "после глагола",
+            "Help me, please.",
+            "Помогите мне, пожалуйста."
+          ],
+          [
+            "после предлога",
+            "This is for you.",
+            "Это для тебя."
+          ],
+          [
+            "косвенное дополнение",
+            "Send him an email.",
+            "Отправь ему письмо."
+          ],
+          [
+            "с it / them + to",
+            "Give it to her.",
+            "Отдай это ей."
+          ],
+          [
+            "в коротком ответе",
+            "Who is it? — It’s me.",
+            "Кто это? — Это я."
+          ]
+        ]
+      },
+      {
+        "title": "Похожие формы",
+        "headers": [
+          "Форма",
+          "Что значит",
+          "Пример"
+        ],
+        "rows": [
+          [
+            "her (объект)",
+            "её, ей",
+            "I saw her."
+          ],
+          [
+            "her (притяжательное)",
+            "её (чей-то)",
+            "Her bag is new."
+          ],
+          [
+            "his (объект)",
+            "его, ему",
+            "I called him."
+          ],
+          [
+            "his (притяжательное)",
+            "его (чей-то)",
+            "His car is red."
+          ]
+        ]
+      }
+    ],
+    "commonMistakes": [
+      {
+        "wrong": "I like he very much.",
+        "correct": "I like him very much.",
+        "ru": "После глагола нужна объектная форма him."
+      },
+      {
+        "wrong": "Come with she, please.",
+        "correct": "Come with her, please.",
+        "ru": "После предлога используется объектная форма."
+      },
+      {
+        "wrong": "Give it to I.",
+        "correct": "Give it to me.",
+        "ru": "После предлога to нужна форма me."
+      },
+      {
+        "wrong": "Me and my friend went to the park.",
+        "correct": "My friend and I went to the park.",
+        "ru": "В роли подлежащего используется I, а себя ставят последним."
+      },
+      {
+        "wrong": "Give me it, please.",
+        "correct": "Give it to me, please.",
+        "ru": "С местоимением it используется конструкция с to."
+      }
+    ],
+    "examples": [
+      {
+        "en": "Can you help me, please?",
+        "ru": "Можешь мне помочь, пожалуйста?",
+        "note": "Me — объектная форма после глагола."
+      },
+      {
+        "en": "I saw him yesterday.",
+        "ru": "Я видел его вчера.",
+        "note": "Him заменяет мужчину-дополнение."
+      },
+      {
+        "en": "She loves her cat and feeds it every day.",
+        "ru": "Она любит свою кошку и кормит её каждый день.",
+        "note": "It заменяет животное."
+      },
+      {
+        "en": "We invited them to dinner.",
+        "ru": "Мы пригласили их на ужин.",
+        "note": "Them — объектная форма от they."
+      },
+      {
+        "en": "This present is for you.",
+        "ru": "Этот подарок для тебя.",
+        "note": "После предлога for — you."
+      },
+      {
+        "en": "Come with us, we are going to the park.",
+        "ru": "Пойдём с нами, мы идём в парк.",
+        "note": "После предлога with — us."
+      },
+      {
+        "en": "I don’t understand them.",
+        "ru": "Я их не понимаю.",
+        "note": "Отрицание с объектным them."
+      }
+    ]
+  }
+]

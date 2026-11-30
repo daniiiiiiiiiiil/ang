@@ -1,0 +1,43 @@
+# syntax=docker/dockerfile:1
+
+services:
+  db:
+    image: postgres:16-alpine
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: english_platform
+      POSTGRES_USER: english
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-english_local_password}
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U english -d english_platform"]
+      interval: 5s
+      timeout: 5s
+      retries: 12
+
+  app:
+    build: .
+    restart: unless-stopped
+    depends_on:
+      db:
+        condition: service_healthy
+    ports:
+      - "3000:3000"
+    environment:
+      NODE_ENV: production
+      PORT: 3000
+      DATABASE_URL: postgresql://english:${POSTGRES_PASSWORD:-english_local_password}@db:5432/english_platform?schema=public
+      SESSION_SECRET: ${SESSION_SECRET:-change-this-session-secret-before-production-48-chars}
+      ADMIN_EMAIL: ${ADMIN_EMAIL:-admin@english.local}
+      ADMIN_PASSWORD: ${ADMIN_PASSWORD:-Admin12345!}
+      APP_URL: ${APP_URL:-http://localhost:3000}
+      TRUST_PROXY: "false"
+      UPLOAD_DIR: storage/recordings
+      MAX_RECORDING_MB: "15"
+    volumes:
+      - recordings:/app/storage/recordings
+
+volumes:
+  postgres_data:
+  recordings:

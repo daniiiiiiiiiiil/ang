@@ -1,0 +1,1904 @@
+[
+  {
+    "word": "bargain",
+    "translation": "сделка",
+    "pos": "noun",
+    "level": "A2"
+  },
+  {
+    "word": "coupon",
+    "translation": "купон",
+    "pos": "noun",
+    "level": "B1"
+  },
+  {
+    "word": "receipt",
+    "translation": "квитанция",
+    "pos": "noun",
+    "level": "A2"
+  },
+  {
+    "word": "purchase",
+    "translation": "покупка, покупать",
+    "pos": "adjective",
+    "level": "B1"
+  },
+  {
+    "word": "cash",
+    "translation": "деньги",
+    "pos": "adjective",
+    "level": "A2"
+  },
+  {
+    "word": "voucher",
+    "translation": "ваучер; талон",
+    "pos": "noun",
+    "level": "B1"
+  },
+  {
+    "word": "pay",
+    "translation": "платить, зарплата",
+    "pos": "adjective",
+    "level": "A1"
+  },
+  {
+    "word": "buy",
+    "translation": "покупать, купить",
+    "pos": "noun",
+    "level": "A1"
+  },
+  {
+    "word": "sell",
+    "translation": "продавать, торговать",
+    "pos": "verb",
+    "level": "A1"
+  },
+  {
+    "word": "instalment",
+    "translation": "платёж в рассрочку",
+    "pos": "noun",
+    "level": "B1"
+  },
+  {
+    "word": "save",
+    "translation": "спасать, хранить, экономить",
+    "pos": "verb",
+    "level": "A1"
+  },
+  {
+    "word": "worth",
+    "translation": "стоящий, заслуживающий",
+    "pos": "noun",
+    "level": "B1"
+  },
+  {
+    "word": "order",
+    "translation": "порядок, приказ, заказ, заказывать, приказывать",
+    "pos": "noun",
+    "level": "A1"
+  },
+  {
+    "word": "delivery",
+    "translation": "доставка",
+    "pos": "noun",
+    "level": "B1"
+  },
+  {
+    "word": "return",
+    "translation": "вернуть(ся), возвращение",
+    "pos": "adjective",
+    "level": "A2"
+  },
+  {
+    "word": "refund",
+    "translation": "возврат денег; возмещение",
+    "pos": "verb",
+    "level": "B1"
+  },
+  {
+    "word": "shop window",
+    "translation": "витрина",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "try on",
+    "translation": "примерять",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "fitting room",
+    "translation": "примерочная",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "measure",
+    "translation": "мера",
+    "pos": "verb",
+    "level": "B1"
+  },
+  {
+    "word": "pattern",
+    "translation": "модель",
+    "pos": "noun",
+    "level": "B1"
+  },
+  {
+    "word": "label",
+    "translation": "этикетка, приклеивать ярлык",
+    "pos": "verb",
+    "level": "B1"
+  },
+  {
+    "word": "quality",
+    "translation": "качество",
+    "pos": "noun",
+    "level": "A2"
+  },
+  {
+    "word": "goods",
+    "translation": "товары",
+    "pos": "adjective",
+    "level": "B1"
+  },
+  {
+    "word": "item",
+    "translation": "вещь, предмет",
+    "pos": "adjective",
+    "level": "A1"
+  },
+  {
+    "word": "list",
+    "translation": "список",
+    "pos": "noun",
+    "level": "A1"
+  },
+  {
+    "word": "shopping list",
+    "translation": "список покупок",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "queue",
+    "translation": "очередь",
+    "pos": "noun",
+    "level": "B1"
+  },
+  {
+    "word": "checkout",
+    "translation": "касса",
+    "pos": "noun",
+    "level": "B1"
+  },
+  {
+    "word": "open",
+    "translation": "открывать",
+    "pos": "adjective",
+    "level": "A1"
+  },
+  {
+    "word": "closed",
+    "translation": "закрыл, закрытый (от close)",
+    "pos": "noun",
+    "level": "A1"
+  },
+  {
+    "word": "in stock",
+    "translation": "в наличии",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "out of stock",
+    "translation": "нет в наличии",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "clothes",
+    "translation": "одежда",
+    "pos": "noun",
+    "level": "A1"
+  },
+  {
+    "word": "clothing",
+    "translation": "одежда, обмундирование",
+    "pos": "noun",
+    "level": "B1"
+  },
+  {
+    "word": "shirt",
+    "translation": "рубашка, блузка",
+    "pos": "noun",
+    "level": "A1"
+  },
+  {
+    "word": "t-shirt",
+    "translation": "футболка",
+    "pos": "word",
+    "level": "A2"
+  },
+  {
+    "word": "blouse",
+    "translation": "блуза",
+    "pos": "noun",
+    "level": "B1"
+  },
+  {
+    "word": "sweater",
+    "translation": "эксплуататор",
+    "pos": "noun",
+    "level": "A2"
+  },
+  {
+    "word": "jumper",
+    "translation": "джемпер",
+    "pos": "noun",
+    "level": "B1"
+  },
+  {
+    "word": "hoodie",
+    "translation": "толстовка с капюшоном",
+    "pos": "noun",
+    "level": "B1"
+  },
+  {
+    "word": "denim",
+    "translation": "джинсовая ткань; деним",
+    "pos": "noun",
+    "level": "B1"
+  },
+  {
+    "word": "cardigan",
+    "translation": "кардиган",
+    "pos": "noun",
+    "level": "B1"
+  },
+  {
+    "word": "vest",
+    "translation": "жилет (амер.), майка",
+    "pos": "noun",
+    "level": "B1"
+  },
+  {
+    "word": "blazer",
+    "translation": "пиджак; блейзер",
+    "pos": "noun",
+    "level": "B1"
+  },
+  {
+    "word": "dress",
+    "translation": "платье, одеваться",
+    "pos": "noun",
+    "level": "A1"
+  },
+  {
+    "word": "skirt",
+    "translation": "юбка",
+    "pos": "noun",
+    "level": "A1"
+  },
+  {
+    "word": "trousers",
+    "translation": "брюки",
+    "pos": "noun",
+    "level": "A1"
+  },
+  {
+    "word": "jeans",
+    "translation": "джинсы",
+    "pos": "noun",
+    "level": "A1"
+  },
+  {
+    "word": "shorts",
+    "translation": "трусики",
+    "pos": "noun",
+    "level": "A2"
+  },
+  {
+    "word": "leggings",
+    "translation": "леггинсы",
+    "pos": "noun",
+    "level": "A1"
+  },
+  {
+    "word": "socks",
+    "translation": "носки (от sock)",
+    "pos": "noun",
+    "level": "A2"
+  },
+  {
+    "word": "shoes",
+    "translation": "обувь, туфли (от shoe)",
+    "pos": "noun",
+    "level": "A1"
+  },
+  {
+    "word": "trainers",
+    "translation": "кроссовки",
+    "pos": "noun",
+    "level": "B1"
+  },
+  {
+    "word": "boots",
+    "translation": "ботинки, сапоги (от boot)",
+    "pos": "noun",
+    "level": "B1"
+  },
+  {
+    "word": "sandals",
+    "translation": "сандалии",
+    "pos": "noun",
+    "level": "B1"
+  },
+  {
+    "word": "slippers",
+    "translation": "тапочки",
+    "pos": "noun",
+    "level": "B1"
+  },
+  {
+    "word": "flip-flops",
+    "translation": "шлёпанцы",
+    "pos": "word",
+    "level": "A2"
+  },
+  {
+    "word": "hat",
+    "translation": "шляпа",
+    "pos": "noun",
+    "level": "A1"
+  },
+  {
+    "word": "cap",
+    "translation": "шапка",
+    "pos": "noun",
+    "level": "A1"
+  },
+  {
+    "word": "scarf",
+    "translation": "шарф",
+    "pos": "noun",
+    "level": "A2"
+  },
+  {
+    "word": "gloves",
+    "translation": "перчатки (от glove)",
+    "pos": "noun",
+    "level": "A2"
+  },
+  {
+    "word": "belt",
+    "translation": "пояс, ремень",
+    "pos": "noun",
+    "level": "A2"
+  },
+  {
+    "word": "tie",
+    "translation": "связь, связывать, галстук",
+    "pos": "noun",
+    "level": "A2"
+  },
+  {
+    "word": "watch",
+    "translation": "часы, cмотреть, наблюдать",
+    "pos": "verb",
+    "level": "A1"
+  },
+  {
+    "word": "ring",
+    "translation": "кольцо, звон, звонок, звенеть, звонить",
+    "pos": "verb",
+    "level": "A1"
+  },
+  {
+    "word": "earrings",
+    "translation": "серьги",
+    "pos": "noun",
+    "level": "A2"
+  },
+  {
+    "word": "necklace",
+    "translation": "ожерелье",
+    "pos": "noun",
+    "level": "B1"
+  },
+  {
+    "word": "bracelet",
+    "translation": "браслет",
+    "pos": "noun",
+    "level": "B1"
+  },
+  {
+    "word": "handbag",
+    "translation": "дамская сумочка",
+    "pos": "noun",
+    "level": "A2"
+  },
+  {
+    "word": "backpack",
+    "translation": "рюкзак",
+    "pos": "noun",
+    "level": "B1"
+  },
+  {
+    "word": "wallet",
+    "translation": "бумажник",
+    "pos": "noun",
+    "level": "A2"
+  },
+  {
+    "word": "sunglasses",
+    "translation": "солнцезащитные очки",
+    "pos": "noun",
+    "level": "A2"
+  },
+  {
+    "word": "pyjamas",
+    "translation": "пижама",
+    "pos": "noun",
+    "level": "B1"
+  },
+  {
+    "word": "swimsuit",
+    "translation": "купальник",
+    "pos": "noun",
+    "level": "A2"
+  },
+  {
+    "word": "uniform",
+    "translation": "форма, форменная одежда",
+    "pos": "noun",
+    "level": "A2"
+  },
+  {
+    "word": "pocket",
+    "translation": "карман",
+    "pos": "noun",
+    "level": "A1"
+  },
+  {
+    "word": "collar",
+    "translation": "воротник",
+    "pos": "adjective",
+    "level": "B1"
+  },
+  {
+    "word": "zip",
+    "translation": "молния; застёжка-молния",
+    "pos": "noun",
+    "level": "B1"
+  },
+  {
+    "word": "waistcoat",
+    "translation": "жилет",
+    "pos": "noun",
+    "level": "B1"
+  },
+  {
+    "word": "wear",
+    "translation": "одежда, носить, быть одетым",
+    "pos": "verb",
+    "level": "A1"
+  },
+  {
+    "word": "dress up",
+    "translation": "наряжаться; одеваться нарядно",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "undress",
+    "translation": "раздеваться",
+    "pos": "noun",
+    "level": "B1"
+  },
+  {
+    "word": "work",
+    "translation": "работать, делать, работа, труд",
+    "pos": "verb",
+    "level": "A1"
+  },
+  {
+    "word": "job",
+    "translation": "работа",
+    "pos": "noun",
+    "level": "A1"
+  },
+  {
+    "word": "career",
+    "translation": "профессия, карьера",
+    "pos": "adjective",
+    "level": "B1"
+  },
+  {
+    "word": "profession",
+    "translation": "профессия",
+    "pos": "noun",
+    "level": "B1"
+  },
+  {
+    "word": "office",
+    "translation": "офис, контора",
+    "pos": "noun",
+    "level": "A1"
+  },
+  {
+    "word": "company",
+    "translation": "компания, общество (company)",
+    "pos": "noun",
+    "level": "A2"
+  },
+  {
+    "word": "boss",
+    "translation": "начальник",
+    "pos": "noun",
+    "level": "A2"
+  },
+  {
+    "word": "manager",
+    "translation": "управляющий",
+    "pos": "noun",
+    "level": "A2"
+  },
+  {
+    "word": "employee",
+    "translation": "служащий, работник",
+    "pos": "adjective",
+    "level": "B1"
+  },
+  {
+    "word": "employer",
+    "translation": "наниматель",
+    "pos": "noun",
+    "level": "B1"
+  },
+  {
+    "word": "worker",
+    "translation": "рабочий",
+    "pos": "noun",
+    "level": "A1"
+  },
+  {
+    "word": "staff",
+    "translation": "штат, персонал, штаб",
+    "pos": "noun",
+    "level": "A2"
+  },
+  {
+    "word": "team",
+    "translation": "команда",
+    "pos": "noun",
+    "level": "A1"
+  },
+  {
+    "word": "supervisor",
+    "translation": "руководитель; начальник",
+    "pos": "noun",
+    "level": "B1"
+  },
+  {
+    "word": "internship",
+    "translation": "стажировка",
+    "pos": "noun",
+    "level": "B1"
+  },
+  {
+    "word": "freelancer",
+    "translation": "фрилансер",
+    "pos": "noun",
+    "level": "B1"
+  },
+  {
+    "word": "payslip",
+    "translation": "расчётный лист",
+    "pos": "word",
+    "level": "A2"
+  },
+  {
+    "word": "wage",
+    "translation": "заработная плата",
+    "pos": "noun",
+    "level": "B1"
+  },
+  {
+    "word": "bonus",
+    "translation": "премия",
+    "pos": "noun",
+    "level": "A2"
+  },
+  {
+    "word": "notice period",
+    "translation": "срок предупреждения об увольнении",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "workload",
+    "translation": "рабочая нагрузка",
+    "pos": "noun",
+    "level": "B1"
+  },
+  {
+    "word": "apply",
+    "translation": "обращаться, применять",
+    "pos": "verb",
+    "level": "A2"
+  },
+  {
+    "word": "reference",
+    "translation": "рекомендация, ссылка, справка",
+    "pos": "noun",
+    "level": "B1"
+  },
+  {
+    "word": "CV",
+    "translation": "резюме",
+    "pos": "adjective",
+    "level": "B1"
+  },
+  {
+    "word": "experience",
+    "translation": "опыт",
+    "pos": "noun",
+    "level": "A2"
+  },
+  {
+    "word": "skill",
+    "translation": "мастерство",
+    "pos": "noun",
+    "level": "A1"
+  },
+  {
+    "word": "training",
+    "translation": "тренировка, обучение",
+    "pos": "noun",
+    "level": "A2"
+  },
+  {
+    "word": "meeting",
+    "translation": "встреча",
+    "pos": "noun",
+    "level": "A1"
+  },
+  {
+    "word": "project",
+    "translation": "проект",
+    "pos": "noun",
+    "level": "B1"
+  },
+  {
+    "word": "task",
+    "translation": "задача",
+    "pos": "noun",
+    "level": "A2"
+  },
+  {
+    "word": "deadline",
+    "translation": "крайний срок; дедлайн",
+    "pos": "noun",
+    "level": "B1"
+  },
+  {
+    "word": "report",
+    "translation": "доклад, сообщать, рассказывать",
+    "pos": "noun",
+    "level": "A2"
+  },
+  {
+    "word": "inbox",
+    "translation": "входящие",
+    "pos": "word",
+    "level": "A2"
+  },
+  {
+    "word": "work from home",
+    "translation": "работать из дома",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "shift",
+    "translation": "смена, перемещать",
+    "pos": "verb",
+    "level": "B1"
+  },
+  {
+    "word": "overtime",
+    "translation": "сверхурочные",
+    "pos": "adverb",
+    "level": "B1"
+  },
+  {
+    "word": "part-time",
+    "translation": "неполный рабочий день",
+    "pos": "word",
+    "level": "A2"
+  },
+  {
+    "word": "full-time",
+    "translation": "полный рабочий день",
+    "pos": "word",
+    "level": "A2"
+  },
+  {
+    "word": "unemployed",
+    "translation": "безработный",
+    "pos": "adjective",
+    "level": "B1"
+  },
+  {
+    "word": "retire",
+    "translation": "уходить, удаляться, оставлять должность",
+    "pos": "verb",
+    "level": "A2"
+  },
+  {
+    "word": "promotion",
+    "translation": "поощрение",
+    "pos": "noun",
+    "level": "B1"
+  },
+  {
+    "word": "resign",
+    "translation": "уходить в отставку",
+    "pos": "verb",
+    "level": "B1"
+  },
+  {
+    "word": "quit",
+    "translation": "прекращать",
+    "pos": "verb",
+    "level": "A2"
+  },
+  {
+    "word": "hire",
+    "translation": "взять напрокат",
+    "pos": "verb",
+    "level": "B1"
+  },
+  {
+    "word": "dismiss",
+    "translation": "увольнять",
+    "pos": "verb",
+    "level": "B1"
+  },
+  {
+    "word": "start a business",
+    "translation": "открыть бизнес",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "workplace",
+    "translation": "рабочее место",
+    "pos": "noun",
+    "level": "B1"
+  },
+  {
+    "word": "working hours",
+    "translation": "рабочие часы",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "day off",
+    "translation": "выходной",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "business trip",
+    "translation": "командировка",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "education",
+    "translation": "образование",
+    "pos": "noun",
+    "level": "A2"
+  },
+  {
+    "word": "school",
+    "translation": "школа, обучать",
+    "pos": "noun",
+    "level": "A1"
+  },
+  {
+    "word": "university",
+    "translation": "университет",
+    "pos": "noun",
+    "level": "A2"
+  },
+  {
+    "word": "college",
+    "translation": "колледж",
+    "pos": "noun",
+    "level": "A1"
+  },
+  {
+    "word": "student",
+    "translation": "студент",
+    "pos": "noun",
+    "level": "A1"
+  },
+  {
+    "word": "pupil",
+    "translation": "ученик",
+    "pos": "noun",
+    "level": "B1"
+  },
+  {
+    "word": "teacher",
+    "translation": "учитель",
+    "pos": "noun",
+    "level": "A1"
+  },
+  {
+    "word": "professor",
+    "translation": "профессор",
+    "pos": "noun",
+    "level": "B1"
+  },
+  {
+    "word": "lesson",
+    "translation": "урок",
+    "pos": "noun",
+    "level": "A1"
+  },
+  {
+    "word": "class",
+    "translation": "класс (не grade)",
+    "pos": "adjective",
+    "level": "A1"
+  },
+  {
+    "word": "classroom",
+    "translation": "класс",
+    "pos": "noun",
+    "level": "A1"
+  },
+  {
+    "word": "subject",
+    "translation": "предмет, содержание, подчинять",
+    "pos": "adjective",
+    "level": "A1"
+  },
+  {
+    "word": "course",
+    "translation": "курс, блюдо",
+    "pos": "noun",
+    "level": "A1"
+  },
+  {
+    "word": "homework",
+    "translation": "домашнее задание",
+    "pos": "noun",
+    "level": "A1"
+  },
+  {
+    "word": "exam",
+    "translation": "экзамен",
+    "pos": "noun",
+    "level": "A2"
+  },
+  {
+    "word": "test",
+    "translation": "анализ, проверка, испытывать",
+    "pos": "noun",
+    "level": "A1"
+  },
+  {
+    "word": "grade",
+    "translation": "сортировать, степень",
+    "pos": "noun",
+    "level": "A1"
+  },
+  {
+    "word": "mark",
+    "translation": "норма, состояние, оценка, отметка",
+    "pos": "verb",
+    "level": "A2"
+  },
+  {
+    "word": "degree",
+    "translation": "степень, звание",
+    "pos": "adjective",
+    "level": "A2"
+  },
+  {
+    "word": "diploma",
+    "translation": "диплом, свидетельство",
+    "pos": "noun",
+    "level": "B1"
+  },
+  {
+    "word": "certificate",
+    "translation": "справка, аттестат",
+    "pos": "noun",
+    "level": "B1"
+  },
+  {
+    "word": "library",
+    "translation": "библиотека",
+    "pos": "noun",
+    "level": "A1"
+  },
+  {
+    "word": "book",
+    "translation": "книга, покупать (билет)",
+    "pos": "noun",
+    "level": "A1"
+  },
+  {
+    "word": "notebook",
+    "translation": "тетрадь",
+    "pos": "noun",
+    "level": "A1"
+  },
+  {
+    "word": "pen",
+    "translation": "ручка",
+    "pos": "noun",
+    "level": "A1"
+  },
+  {
+    "word": "pencil",
+    "translation": "карандаш",
+    "pos": "noun",
+    "level": "A1"
+  },
+  {
+    "word": "dictionary",
+    "translation": "словарь",
+    "pos": "adjective",
+    "level": "A1"
+  },
+  {
+    "word": "grammar",
+    "translation": "грамматика",
+    "pos": "noun",
+    "level": "A1"
+  },
+  {
+    "word": "vocabulary",
+    "translation": "словарный запас",
+    "pos": "noun",
+    "level": "A2"
+  },
+  {
+    "word": "worksheet",
+    "translation": "рабочий лист",
+    "pos": "noun",
+    "level": "B1"
+  },
+  {
+    "word": "essay",
+    "translation": "очерк",
+    "pos": "noun",
+    "level": "A2"
+  },
+  {
+    "word": "quiz",
+    "translation": "опрос, проверять знания",
+    "pos": "noun",
+    "level": "A2"
+  },
+  {
+    "word": "learn",
+    "translation": "узнать, учиться",
+    "pos": "verb",
+    "level": "A1"
+  },
+  {
+    "word": "study",
+    "translation": "учиться, изучать, заниматься, исследование, кабинет",
+    "pos": "verb",
+    "level": "A1"
+  },
+  {
+    "word": "teach",
+    "translation": "обучать, преподавать",
+    "pos": "verb",
+    "level": "A1"
+  },
+  {
+    "word": "read",
+    "translation": "читать",
+    "pos": "noun",
+    "level": "A1"
+  },
+  {
+    "word": "write",
+    "translation": "писать, записывать",
+    "pos": "verb",
+    "level": "A1"
+  },
+  {
+    "word": "listen",
+    "translation": "слушать",
+    "pos": "verb",
+    "level": "A1"
+  },
+  {
+    "word": "pronounce",
+    "translation": "произносить",
+    "pos": "noun",
+    "level": "A2"
+  },
+  {
+    "word": "repeat",
+    "translation": "твердить, говорить наизусть",
+    "pos": "verb",
+    "level": "A1"
+  },
+  {
+    "word": "describe",
+    "translation": "описывать",
+    "pos": "verb",
+    "level": "A1"
+  },
+  {
+    "word": "memorize",
+    "translation": "запоминать; заучивать",
+    "pos": "noun",
+    "level": "B1"
+  },
+  {
+    "word": "remember",
+    "translation": "помнить",
+    "pos": "verb",
+    "level": "A1"
+  },
+  {
+    "word": "forget",
+    "translation": "забыть",
+    "pos": "verb",
+    "level": "A1"
+  },
+  {
+    "word": "pass",
+    "translation": "передавать, проходить, пропуск, перевал",
+    "pos": "noun",
+    "level": "A2"
+  },
+  {
+    "word": "fail",
+    "translation": "недоставать, не хватать; обмануть ожидания",
+    "pos": "verb",
+    "level": "A2"
+  },
+  {
+    "word": "revise",
+    "translation": "повторять; пересматривать",
+    "pos": "verb",
+    "level": "B1"
+  },
+  {
+    "word": "knowledge",
+    "translation": "знание",
+    "pos": "noun",
+    "level": "A2"
+  },
+  {
+    "word": "semester",
+    "translation": "семестр",
+    "pos": "noun",
+    "level": "A2"
+  },
+  {
+    "word": "term",
+    "translation": "семестр, срок",
+    "pos": "noun",
+    "level": "B1"
+  },
+  {
+    "word": "technology",
+    "translation": "технология",
+    "pos": "adjective",
+    "level": "A1"
+  },
+  {
+    "word": "device",
+    "translation": "прибор, схема, проект, прием, устройство",
+    "pos": "noun",
+    "level": "B1"
+  },
+  {
+    "word": "gadget",
+    "translation": "гаджет; устройство",
+    "pos": "noun",
+    "level": "B1"
+  },
+  {
+    "word": "machine",
+    "translation": "машина",
+    "pos": "noun",
+    "level": "A1"
+  },
+  {
+    "word": "robot",
+    "translation": "робот (TR!)",
+    "pos": "noun",
+    "level": "B1"
+  },
+  {
+    "word": "computer",
+    "translation": "компьютер",
+    "pos": "noun",
+    "level": "A1"
+  },
+  {
+    "word": "laptop",
+    "translation": "ноутбук",
+    "pos": "adjective",
+    "level": "B1"
+  },
+  {
+    "word": "smartphone",
+    "translation": "смартфон",
+    "pos": "word",
+    "level": "A2"
+  },
+  {
+    "word": "drone",
+    "translation": "дрон; беспилотник",
+    "pos": "noun",
+    "level": "B1"
+  },
+  {
+    "word": "display",
+    "translation": "показ, выставка",
+    "pos": "noun",
+    "level": "A2"
+  },
+  {
+    "word": "keyboard",
+    "translation": "клавиатура",
+    "pos": "noun",
+    "level": "B1"
+  },
+  {
+    "word": "mouse",
+    "translation": "мышь",
+    "pos": "noun",
+    "level": "A1"
+  },
+  {
+    "word": "smartwatch",
+    "translation": "смарт-часы",
+    "pos": "word",
+    "level": "A2"
+  },
+  {
+    "word": "camera",
+    "translation": "фотоаппарат",
+    "pos": "noun",
+    "level": "A1"
+  },
+  {
+    "word": "speaker",
+    "translation": "оратор",
+    "pos": "noun",
+    "level": "A2"
+  },
+  {
+    "word": "headphones",
+    "translation": "наушники",
+    "pos": "noun",
+    "level": "A2"
+  },
+  {
+    "word": "charger",
+    "translation": "зарядное устройство",
+    "pos": "noun",
+    "level": "B1"
+  },
+  {
+    "word": "power bank",
+    "translation": "повербанк; портативный аккумулятор",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "adapter",
+    "translation": "адаптер; переходник",
+    "pos": "noun",
+    "level": "B1"
+  },
+  {
+    "word": "software",
+    "translation": "программное обеспечение (TR!)",
+    "pos": "noun",
+    "level": "A2"
+  },
+  {
+    "word": "hardware",
+    "translation": "аппаратное обеспечение; оборудование",
+    "pos": "noun",
+    "level": "B1"
+  },
+  {
+    "word": "app",
+    "translation": "приложение (TR!)",
+    "pos": "noun",
+    "level": "B1"
+  },
+  {
+    "word": "notification",
+    "translation": "уведомление",
+    "pos": "noun",
+    "level": "A1"
+  },
+  {
+    "word": "system",
+    "translation": "система",
+    "pos": "noun",
+    "level": "A2"
+  },
+  {
+    "word": "storage",
+    "translation": "хранение",
+    "pos": "adjective",
+    "level": "B1"
+  },
+  {
+    "word": "file",
+    "translation": "картотека",
+    "pos": "noun",
+    "level": "A1"
+  },
+  {
+    "word": "attachment",
+    "translation": "привязанность, прикрепление",
+    "pos": "noun",
+    "level": "B1"
+  },
+  {
+    "word": "download",
+    "translation": "скачивать; загрузка",
+    "pos": "verb",
+    "level": "A2"
+  },
+  {
+    "word": "back up",
+    "translation": "делать резервную копию",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "compatible",
+    "translation": "совместимый",
+    "pos": "adjective",
+    "level": "B1"
+  },
+  {
+    "word": "update",
+    "translation": "модернизация (TR!)",
+    "pos": "verb",
+    "level": "B1"
+  },
+  {
+    "word": "sync",
+    "translation": "синхронизировать",
+    "pos": "noun",
+    "level": "B1"
+  },
+  {
+    "word": "delete",
+    "translation": "удалить (TR!)",
+    "pos": "adjective",
+    "level": "B1"
+  },
+  {
+    "word": "touchscreen",
+    "translation": "сенсорный экран",
+    "pos": "word",
+    "level": "A2"
+  },
+  {
+    "word": "type",
+    "translation": "тип, род",
+    "pos": "noun",
+    "level": "A1"
+  },
+  {
+    "word": "scan",
+    "translation": "просмотр (TR!)",
+    "pos": "noun",
+    "level": "B1"
+  },
+  {
+    "word": "high-tech",
+    "translation": "высокотехнологичный",
+    "pos": "word",
+    "level": "A2"
+  },
+  {
+    "word": "connect",
+    "translation": "соединять",
+    "pos": "verb",
+    "level": "B1"
+  },
+  {
+    "word": "charge",
+    "translation": "плата, стоимость, взимать плату",
+    "pos": "verb",
+    "level": "B1"
+  },
+  {
+    "word": "switch on",
+    "translation": "включать",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "switch off",
+    "translation": "выключать",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "digital",
+    "translation": "цифровой",
+    "pos": "noun",
+    "level": "B1"
+  },
+  {
+    "word": "smart",
+    "translation": "изящный (не grace)",
+    "pos": "adjective",
+    "level": "A1"
+  },
+  {
+    "word": "automatic",
+    "translation": "автоматический",
+    "pos": "adjective",
+    "level": "A2"
+  },
+  {
+    "word": "wireless",
+    "translation": "беспроволочный, радио",
+    "pos": "noun",
+    "level": "B1"
+  },
+  {
+    "word": "portable",
+    "translation": "переносной",
+    "pos": "adjective",
+    "level": "B1"
+  },
+  {
+    "word": "invention",
+    "translation": "выдумка, изобретательность",
+    "pos": "noun",
+    "level": "A2"
+  },
+  {
+    "word": "artificial intelligence",
+    "translation": "искусственный интеллект",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "virtual reality",
+    "translation": "виртуальная реальность",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "screen time",
+    "translation": "время у экрана",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "internet",
+    "translation": "интернет",
+    "pos": "noun",
+    "level": "A1"
+  },
+  {
+    "word": "website",
+    "translation": "веб-сайт",
+    "pos": "word",
+    "level": "A2"
+  },
+  {
+    "word": "web page",
+    "translation": "веб-страница",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "browser",
+    "translation": "браузер",
+    "pos": "noun",
+    "level": "B1"
+  },
+  {
+    "word": "search engine",
+    "translation": "поисковая система",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "link",
+    "translation": "соединять, соединить (link)",
+    "pos": "verb",
+    "level": "B1"
+  },
+  {
+    "word": "click",
+    "translation": "щелкать",
+    "pos": "verb",
+    "level": "A2"
+  },
+  {
+    "word": "download",
+    "translation": "скачивать; загрузка",
+    "pos": "verb",
+    "level": "A2"
+  },
+  {
+    "word": "upload",
+    "translation": "загружать; выгружать",
+    "pos": "noun",
+    "level": "B1"
+  },
+  {
+    "word": "online",
+    "translation": "онлайн; в сети",
+    "pos": "pronoun",
+    "level": "A2"
+  },
+  {
+    "word": "offline",
+    "translation": "офлайн; без подключения к сети",
+    "pos": "preposition",
+    "level": "B1"
+  },
+  {
+    "word": "connection",
+    "translation": "соединение",
+    "pos": "noun",
+    "level": "B1"
+  },
+  {
+    "word": "network",
+    "translation": "сеть",
+    "pos": "noun",
+    "level": "B1"
+  },
+  {
+    "word": "wifi",
+    "translation": "Wi-Fi; беспроводной интернет",
+    "pos": "word",
+    "level": "A2"
+  },
+  {
+    "word": "password",
+    "translation": "пароль (TR!)",
+    "pos": "noun",
+    "level": "B1"
+  },
+  {
+    "word": "username",
+    "translation": "имя пользователя",
+    "pos": "word",
+    "level": "A2"
+  },
+  {
+    "word": "profile",
+    "translation": "профиль",
+    "pos": "adjective",
+    "level": "B1"
+  },
+  {
+    "word": "login",
+    "translation": "логин (TR!)",
+    "pos": "noun",
+    "level": "B1"
+  },
+  {
+    "word": "logout",
+    "translation": "выход из системы",
+    "pos": "noun",
+    "level": "B1"
+  },
+  {
+    "word": "sign up",
+    "translation": "регистрироваться",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "sign in",
+    "translation": "входить в систему",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "email",
+    "translation": "электронная почта; письмо",
+    "pos": "noun",
+    "level": "A1"
+  },
+  {
+    "word": "message",
+    "translation": "сообщение, поручение",
+    "pos": "noun",
+    "level": "A1"
+  },
+  {
+    "word": "direct message",
+    "translation": "личное сообщение",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "post",
+    "translation": "почта, после",
+    "pos": "noun",
+    "level": "A1"
+  },
+  {
+    "word": "comment",
+    "translation": "комментарий, комментировать",
+    "pos": "noun",
+    "level": "B1"
+  },
+  {
+    "word": "share",
+    "translation": "разделять, доля, часть",
+    "pos": "verb",
+    "level": "A1"
+  },
+  {
+    "word": "like",
+    "translation": "любить, нравиться, похожий, подобный",
+    "pos": "verb",
+    "level": "A1"
+  },
+  {
+    "word": "follow",
+    "translation": "следовать",
+    "pos": "adjective",
+    "level": "A2"
+  },
+  {
+    "word": "subscribe",
+    "translation": "подписываться",
+    "pos": "verb",
+    "level": "B1"
+  },
+  {
+    "word": "block",
+    "translation": "блок, квартал",
+    "pos": "noun",
+    "level": "A1"
+  },
+  {
+    "word": "report",
+    "translation": "доклад, сообщать, рассказывать",
+    "pos": "noun",
+    "level": "A2"
+  },
+  {
+    "word": "spam",
+    "translation": "спам",
+    "pos": "noun",
+    "level": "B1"
+  },
+  {
+    "word": "virus",
+    "translation": "вирус",
+    "pos": "noun",
+    "level": "B1"
+  },
+  {
+    "word": "security",
+    "translation": "безопасность",
+    "pos": "noun",
+    "level": "B1"
+  },
+  {
+    "word": "privacy",
+    "translation": "уединенность",
+    "pos": "noun",
+    "level": "B1"
+  },
+  {
+    "word": "data",
+    "translation": "данные, факты",
+    "pos": "noun",
+    "level": "B1"
+  },
+  {
+    "word": "database",
+    "translation": "база данных (TR!)",
+    "pos": "noun",
+    "level": "B1"
+  },
+  {
+    "word": "server",
+    "translation": "прислуга (TR!)",
+    "pos": "noun",
+    "level": "B1"
+  },
+  {
+    "word": "domain",
+    "translation": "область (TR!)",
+    "pos": "noun",
+    "level": "B1"
+  },
+  {
+    "word": "forum",
+    "translation": "форум",
+    "pos": "noun",
+    "level": "B1"
+  },
+  {
+    "word": "vlog",
+    "translation": "влог; видеоблог",
+    "pos": "word",
+    "level": "A2"
+  },
+  {
+    "word": "podcast",
+    "translation": "подкаст",
+    "pos": "word",
+    "level": "A2"
+  },
+  {
+    "word": "social media",
+    "translation": "социальные сети",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "stream",
+    "translation": "ручей, поток",
+    "pos": "noun",
+    "level": "B1"
+  },
+  {
+    "word": "video call",
+    "translation": "видеозвонок",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "search",
+    "translation": "искать, обыскивать, поиск, обыск",
+    "pos": "noun",
+    "level": "A2"
+  },
+  {
+    "word": "browse",
+    "translation": "просматривать; листать",
+    "pos": "noun",
+    "level": "B1"
+  },
+  {
+    "word": "website address",
+    "translation": "адрес веб-сайта",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "hashtag",
+    "translation": "хештег",
+    "pos": "word",
+    "level": "A2"
+  },
+  {
+    "word": "computer",
+    "translation": "компьютер",
+    "pos": "noun",
+    "level": "A1"
+  },
+  {
+    "word": "desktop",
+    "translation": "рабочий стол; настольный компьютер",
+    "pos": "adjective",
+    "level": "B1"
+  },
+  {
+    "word": "touchpad",
+    "translation": "тачпад",
+    "pos": "word",
+    "level": "A2"
+  },
+  {
+    "word": "monitor",
+    "translation": "монитор",
+    "pos": "noun",
+    "level": "B1"
+  },
+  {
+    "word": "screen",
+    "translation": "экран, перегородка, прикрывать",
+    "pos": "noun",
+    "level": "A2"
+  },
+  {
+    "word": "keyboard",
+    "translation": "клавиатура",
+    "pos": "noun",
+    "level": "B1"
+  },
+  {
+    "word": "mouse",
+    "translation": "мышь",
+    "pos": "noun",
+    "level": "A1"
+  },
+  {
+    "word": "mouse pad",
+    "translation": "коврик для мыши",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "webcam",
+    "translation": "веб-камера",
+    "pos": "word",
+    "level": "A2"
+  },
+  {
+    "word": "power supply",
+    "translation": "блок питания",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "cable",
+    "translation": "кабельный",
+    "pos": "noun",
+    "level": "B1"
+  },
+  {
+    "word": "headphone jack",
+    "translation": "разъём для наушников",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "USB",
+    "translation": "USB; USB-разъём",
+    "pos": "noun",
+    "level": "B1"
+  },
+  {
+    "word": "hard drive",
+    "translation": "жёсткий диск",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "motherboard",
+    "translation": "материнская плата",
+    "pos": "noun",
+    "level": "B1"
+  },
+  {
+    "word": "processor",
+    "translation": "процессор",
+    "pos": "noun",
+    "level": "B1"
+  },
+  {
+    "word": "graphics card",
+    "translation": "видеокарта",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "software",
+    "translation": "программное обеспечение (TR!)",
+    "pos": "noun",
+    "level": "A2"
+  },
+  {
+    "word": "program",
+    "translation": "программа",
+    "pos": "noun",
+    "level": "A1"
+  },
+  {
+    "word": "spreadsheet",
+    "translation": "электронная таблица",
+    "pos": "noun",
+    "level": "B1"
+  },
+  {
+    "word": "operating system",
+    "translation": "операционная система",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "file",
+    "translation": "картотека",
+    "pos": "noun",
+    "level": "A1"
+  },
+  {
+    "word": "folder",
+    "translation": "папка (для дел), брошюра (амер.)",
+    "pos": "verb",
+    "level": "A2"
+  },
+  {
+    "word": "document",
+    "translation": "документ",
+    "pos": "noun",
+    "level": "B1"
+  },
+  {
+    "word": "tab",
+    "translation": "петелька",
+    "pos": "noun",
+    "level": "B1"
+  },
+  {
+    "word": "wallpaper",
+    "translation": "обои",
+    "pos": "noun",
+    "level": "B1"
+  },
+  {
+    "word": "menu",
+    "translation": "меню",
+    "pos": "noun",
+    "level": "A2"
+  },
+  {
+    "word": "toolbar",
+    "translation": "панель инструментов",
+    "pos": "word",
+    "level": "A2"
+  },
+  {
+    "word": "cursor",
+    "translation": "курсор (TR!)",
+    "pos": "noun",
+    "level": "B1"
+  },
+  {
+    "word": "shortcut",
+    "translation": "ярлык; сочетание клавиш",
+    "pos": "noun",
+    "level": "B1"
+  },
+  {
+    "word": "copy",
+    "translation": "копия, копировать",
+    "pos": "noun",
+    "level": "A1"
+  },
+  {
+    "word": "paste",
+    "translation": "тесто, клейстер, паста; клеить, склеивать",
+    "pos": "noun",
+    "level": "B1"
+  },
+  {
+    "word": "cut",
+    "translation": "разрез, фасон (стрижки волос)",
+    "pos": "verb",
+    "level": "A1"
+  },
+  {
+    "word": "undo",
+    "translation": "развязывать, расстегивать",
+    "pos": "verb",
+    "level": "B1"
+  }
+]

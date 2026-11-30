@@ -1,0 +1,901 @@
+[
+  {
+    "slug": "modal-deduction",
+    "title": "Modal Verbs of Deduction",
+    "titleRu": "Модальные глаголы предположения",
+    "level": "B1",
+    "order": 8,
+    "summary": "Как выразить уверенность и догадку: must, may, might, could и can't для настоящего, must have и might have для прошлого.",
+    "theoryMd": "## Идея: насколько мы уверены\n\nМодальные глаголы предположения отвечают не на вопрос «правда ли это», а на вопрос «насколько я уверен». Шкала простая: must — почти уверен, may, might и could — возможно, can't — уверен, что нет.\n\n## Настоящее время\n\nMust выражает логический вывод: The lights are on, so she must be at home. — Свет горит, значит, она, должно быть, дома. Might и may дают меньшую уверенность: She might be at home, but I am not sure. Could в этом значении тоже возможно: He could be stuck in traffic. Can't означает, что мы уверены в обратном: She can't be at home, because her car is not here.\n\nВажно: must в значении предположения не означает долженствование. Сравните: You must wear a seatbelt (обязанность) и You must be tired after such a long trip (вывод).\n\n## Прошлое время\n\nДля вывода о прошлом используется модальный глагол + have + V3: must have done, might have done, could have done, can't have done. She must have forgotten about the meeting. — Она, должно быть, забыла о встрече. He can't have finished the report so quickly. — Не может быть, чтобы он так быстро закончил отчёт.\n\nФорма might have done звучит мягче и осторожнее, чем must have done. Could have done может также означать упущенную возможность: You could have told me earlier.\n\n## Отрицание: не mustn't, а can't\n\nКлючевая ловушка: для уверенного отрицания в настоящем и прошлом используется can't (cannot), а не mustn't. Mustn't выражает запрет: You mustn't smoke here. Предположение «не может быть» передаётся через can't: It can't be true. В прошлом — can't have + V3.\n\n## Should для ожидания\n\nShould выражает ожидание или логичную вероятность: The parcel should arrive tomorrow. — Посылка должна прийти завтра (так должно быть по плану). Should have done выражает сожаление или упрёк: You should have called me.\n\n## Степени уверенности\n\nПочти уверен, что да — must. Возможно — may, might, could. Почти уверен, что нет — can't. Именно эти четыре варианта стоит держать в активном запасе.\n\nПолезно помнить, что must в утверждении о прошлом почти всегда вывод, а не обязанность: She must have left early — это догадка, а не приказ. Для обязанности в прошлом используется had to: She had to leave early. Именно это различие чаще всего проверяют в тестах уровня B1.\n\n## Алгоритм\n\n1. Это предположение или обязанность? Если обязанность, нужен must без вывода.\n2. Насколько вы уверены? Почти наверняка — must, может быть — might, точно нет — can't.\n3. Речь о настоящем или прошлом? Для прошлого добавьте have + V3.\n4. Проверьте отрицание: can't для вывода, mustn't для запрета.\n\n## Типичные ошибки\n\nУченики говорят mustn't be вместо can't be, ставят must to и might to, забывают have в прошедшем выводе и путают must с have to. Помните: после модальных глаголов нет to, кроме ought to и have to.",
+    "tables": [
+      {
+        "title": "Шкала уверенности",
+        "headers": [
+          "Модальный глагол",
+          "Уверенность",
+          "Пример"
+        ],
+        "rows": [
+          [
+            "must",
+            "Почти уверен, что да",
+            "He must be exhausted after the flight."
+          ],
+          [
+            "may / might / could",
+            "Возможно",
+            "She might be working late."
+          ],
+          [
+            "can't",
+            "Почти уверен, что нет",
+            "This can't be the right address."
+          ]
+        ]
+      },
+      {
+        "title": "Прошлое и настоящее",
+        "headers": [
+          "Значение",
+          "Настоящее",
+          "Прошлое"
+        ],
+        "rows": [
+          [
+            "Уверенный вывод",
+            "must be / must do",
+            "must have been / must have done"
+          ],
+          [
+            "Возможность",
+            "may be / might do",
+            "may have done / might have done"
+          ],
+          [
+            "Уверенное отрицание",
+            "can't be / can't do",
+            "can't have done"
+          ],
+          [
+            "Ожидание",
+            "should be / should do",
+            "should have done"
+          ]
+        ]
+      }
+    ],
+    "commonMistakes": [
+      {
+        "wrong": "She mustn't be at home, the lights are off.",
+        "correct": "She can't be at home, the lights are off.",
+        "ru": "Уверенное отрицание передаётся через can't; mustn't означает запрет."
+      },
+      {
+        "wrong": "He must to be tired.",
+        "correct": "He must be tired.",
+        "ru": "После модальных глаголов to не употребляется."
+      },
+      {
+        "wrong": "They might forgot about the meeting.",
+        "correct": "They might have forgotten about the meeting.",
+        "ru": "Для вывода о прошлом нужна конструкция might + have + V3."
+      },
+      {
+        "wrong": "You mustn't have seen him yesterday.",
+        "correct": "You can't have seen him yesterday.",
+        "ru": "Предположение о прошлом с отрицанием строится с can't have + V3."
+      },
+      {
+        "wrong": "It can be true, I am sure.",
+        "correct": "It must be true, I am sure.",
+        "ru": "При высокой уверенности в утверждении нужен must, а не can."
+      }
+    ],
+    "examples": [
+      {
+        "en": "The keys are not in the bag, so I must have left them at the office.",
+        "ru": "Ключей в сумке нет, значит, я, должно быть, оставил их в офисе.",
+        "note": "Логический вывод о прошлом: must have + V3."
+      },
+      {
+        "en": "She might be late because the metro is not running today.",
+        "ru": "Возможно, она опоздает, потому что сегодня не ходит метро.",
+        "note": "might выражает неуверенное предположение о настоящем."
+      },
+      {
+        "en": "That can't be his car — his is much older.",
+        "ru": "Не может быть, чтобы это была его машина — его гораздо старше.",
+        "note": "can't — уверенное отрицание."
+      },
+      {
+        "en": "You must be very proud of your daughter.",
+        "ru": "Ты, должно быть, очень гордишься своей дочерью.",
+        "note": "must be с прилагательным: вывод о состоянии."
+      },
+      {
+        "en": "They could have taken the earlier train, but they decided to walk.",
+        "ru": "Они могли бы поехать более ранним поездом, но решили пройтись.",
+        "note": "could have done — упущенная возможность."
+      },
+      {
+        "en": "The package should arrive by Friday according to the tracking.",
+        "ru": "Судя по отслеживанию, посылка должна прийти к пятнице.",
+        "note": "should выражает ожидание, а не обязанность."
+      }
+    ]
+  },
+  {
+    "slug": "used-to",
+    "title": "Used To",
+    "titleRu": "Прошлые привычки с used to",
+    "level": "B1",
+    "order": 9,
+    "summary": "Конструкция для привычек и состояний в прошлом, которых больше нет, и её отличие от be used to и get used to.",
+    "theoryMd": "## Форма\n\nUsed to + инфинитив описывает регулярное действие или состояние в прошлом, которое сейчас не продолжается: I used to play tennis every weekend. — Раньше я играл в теннис каждые выходные (сейчас не играю).\n\nВ отрицании и вопросе используется did: I did not use to play tennis. Did you use to play tennis? Обратите внимание: после did пишется use to без d.\n\n## Что именно передаёт used to\n\nПервое: прошлая привычка. She used to bite her nails. Второе: прошлое состояние, которого больше нет: There used to be a bakery on this corner. — Раньше на этом углу была пекарня. Третье: контраст с настоящим, который часто подразумевается: He used to be quite shy, but now he gives public talks.\n\nВажно: used to не употребляется для единичных событий. Нельзя сказать I used to visit Rome in 2019, если поездка была одна. Для однократного события нужен Past Simple: I visited Rome in 2019.\n\n## Отрицание и вопрос\n\nСтандартный вариант — с did: I didn't use to like coffee. Did she use to live here? В формальном британском английском возможен вариант без did: I used not to like coffee. В современной речи он звучит книжно.\n\n## Три похожие конструкции\n\nПервая: used to + инфинитив — прошлая привычка. Вторая: be used to + существительное или -ing — быть привычным к чему-то сейчас: I am used to getting up early. Третья: get used to + существительное или -ing — привыкать: I am getting used to the new schedule.\n\nРазница принципиальна: used to с инфинитивом смотрит в прошлое, be used to и get used to — в настоящее и будущее и требуют -ing или существительного.\n\n## Сравнение с would\n\nWould тоже может описывать прошлые привычки, но только действия, а не состояния: We would spend summers at the lake. С состояниями would не используется: нельзя We would have a small house by the lake, нужно We used to have a small house by the lake.\n\n## Маркеры\n\nnow, but now, these days, any more, when I was a child, in those days. Они часто стоят во второй части предложения и подчёркивают контраст: I used to hate vegetables, but now I eat them every day.\n\n## Алгоритм\n\n1. Это привычка или состояние в прошлом, которого больше нет? Тогда used to.\n2. Это было однократное событие? Тогда Past Simple.\n3. Это привычка в настоящем? Тогда usually + Present Simple.\n4. Это «привык к»? Тогда be used to + -ing.\n5. Это «привыкаю»? Тогда get used to + -ing.\n\n## Типичные ошибки\n\nУченики говорят I am used to play tennis, смешивая две конструкции, пишут use to в утверждении и used to для одного события. Ещё одна ошибка — ставить used to с состояниями в связке с would.",
+    "tables": [
+      {
+        "title": "Формы used to",
+        "headers": [
+          "Тип предложения",
+          "Формула",
+          "Пример"
+        ],
+        "rows": [
+          [
+            "Утверждение",
+            "used to + инфинитив",
+            "We used to live in a village."
+          ],
+          [
+            "Отрицание",
+            "did not use to + инфинитив",
+            "I did not use to drink coffee."
+          ],
+          [
+            "Вопрос",
+            "Did + подлежащее + use to + инфинитив?",
+            "Did you use to play the piano?"
+          ]
+        ]
+      },
+      {
+        "title": "Три конструкции: не перепутайте",
+        "headers": [
+          "Конструкция",
+          "Смысл",
+          "Пример"
+        ],
+        "rows": [
+          [
+            "used to + V",
+            "Прошлая привычка, которой нет",
+            "I used to run every morning."
+          ],
+          [
+            "be used to + V-ing",
+            "Быть привычным сейчас",
+            "I am used to running in the cold."
+          ],
+          [
+            "get used to + V-ing",
+            "Привыкать",
+            "I am getting used to the new job."
+          ]
+        ]
+      }
+    ],
+    "commonMistakes": [
+      {
+        "wrong": "I am used to play tennis every weekend.",
+        "correct": "I used to play tennis every weekend.",
+        "ru": "Прошлая привычка — это used to + инфинитив, без am."
+      },
+      {
+        "wrong": "I use to live in Moscow.",
+        "correct": "I used to live in Moscow.",
+        "ru": "В утвердительном предложении пишется used to с d."
+      },
+      {
+        "wrong": "I used to visit Rome in 2019.",
+        "correct": "I visited Rome in 2019.",
+        "ru": "used to не употребляется для однократного события — нужен Past Simple."
+      },
+      {
+        "wrong": "We would have a small house by the lake.",
+        "correct": "We used to have a small house by the lake.",
+        "ru": "would не описывает прошлые состояния, только повторяющиеся действия."
+      },
+      {
+        "wrong": "She is used to work long hours.",
+        "correct": "She is used to working long hours.",
+        "ru": "После be used to нужна форма -ing, а не инфинитив."
+      }
+    ],
+    "examples": [
+      {
+        "en": "I used to ride my bike to school every day when I was a child.",
+        "ru": "В детстве я каждый день ездил в школу на велосипеде.",
+        "note": "Регулярная привычка в прошлом, которой больше нет."
+      },
+      {
+        "en": "There used to be a cinema here before they built the shopping centre.",
+        "ru": "Раньше здесь был кинотеатр, пока не построили торговый центр.",
+        "note": "used to с состоянием: there used to be."
+      },
+      {
+        "en": "My grandfather did not use to talk about the war.",
+        "ru": "Мой дедушка раньше не говорил о войне.",
+        "note": "Отрицание через did not use to."
+      },
+      {
+        "en": "Did you use to have long hair at university?",
+        "ru": "У тебя в университете были длинные волосы?",
+        "note": "Вопрос с did, после которого идёт use to."
+      },
+      {
+        "en": "She used to be afraid of flying, but now she travels by plane every month.",
+        "ru": "Раньше она боялась летать, а теперь летает самолётом каждый месяц.",
+        "note": "Контраст прошлого и настоящего подчёркнут через but now."
+      },
+      {
+        "en": "I am not used to working night shifts yet, so I feel tired.",
+        "ru": "Я ещё не привык работать в ночные смены, поэтому чувствую усталость.",
+        "note": "be used to + -ing: привычка в настоящем, не путать с used to."
+      }
+    ]
+  },
+  {
+    "slug": "would",
+    "title": "Would",
+    "titleRu": "Would для прошлых привычек и вежливости",
+    "level": "B1",
+    "order": 10,
+    "summary": "Would как маркер прошлых привычек, вежливых просьб, предпочтений и гипотетических ситуаций — с точными границами употребления.",
+    "theoryMd": "## Один глагол, четыре работы\n\nWould — самый многоликий модальный глагол уровня B1. Он описывает прошлые привычки, делает речь вежливой, выражает предпочтения и участвует в нереальных ситуациях. Общее у всех значений одно: после would идёт инфинитив без to: would go, would like, would rather.\n\n## Past habits: прошлые привычки\n\nWould + инфинитив описывает повторяющиеся действия в прошлом, обычно в рассказах и воспоминаниях: Every summer we would drive to the coast and spend the whole day on the beach. — Каждое лето мы ездили на побережье и проводили там весь день.\n\nОграничение важно: would не используется с состояниями. Нельзя We would have a small flat, нужно We used to have a small flat. Кроме того, would не подходит для однократных событий: для одного случая нужен Past Simple.\n\nЕсть стилистическая разница: used to просто констатирует прошлую привычку, would рисует картинку и звучит более литературно.\n\n## Вежливые просьбы\n\nWould you open the window? звучит мягче, чем Open the window. Would you mind + -ing — очень вежливая просьба: Would you mind closing the door? Ответ на неё: Not at all или Of course not. Согласие через Of course, с осторожностью: Yes, sure.\n\n## Would like\n\nWould like = хотеть, но вежливее, чем want: I would like a coffee, please. Вопрос Would you like a coffee? — предложение угощения. После would like возможен инфинитив: I would like to book a table. Нельзя I would like a coffee в значении «люблю кофе» — это именно желание сейчас.\n\n## Would rather\n\nWould rather + инфинитив без to выражает предпочтение: I would rather stay at home tonight. Сравнение двух вариантов: I would rather stay at home than go out. Отрицание — would rather not: I would rather not discuss it.\n\n## Гипотетические ситуации\n\nWould — обязательная часть второго и третьего условных: If I had time, I would call you. If I had known, I would have told you. Здесь would показывает нереальность.\n\nВ отличие от will, который описывает реальное будущее, would всегда добавляет оттенок неуверенности, вежливости или нереальности. Поэтому фраза I would come звучит мягче и осторожнее, чем I will come: как будто говорящий оставляет пространство для обстоятельств.\n\n## Would в косвенной речи\n\nWill превращается в would при переводе в прошлое: He said he would come. Это ещё одна причина не забывать про would.\n\n## Алгоритм\n\n1. Это повторяющееся действие в прошлом? Would, если нет состояний.\n2. Это вежливая просьба или желание? Тогда Would you + инфинитив или I would like + существительное.\n3. Это предпочтение из двух вариантов? Would rather + инфинитив.\n4. Это нереальное условие? Would в главной части.\n5. Проверьте: после would — инфинитив без to.\n\n## Типичные ошибки\n\nУченики говорят I would to go, используют would с состояниями в прошлом (would have), путают would like с like и забывают инфинитив без to после would rather.",
+    "tables": [
+      {
+        "title": "Четыре функции would",
+        "headers": [
+          "Функция",
+          "Формула",
+          "Пример"
+        ],
+        "rows": [
+          [
+            "Прошлая привычка",
+            "would + инфинитив",
+            "We would meet at the same café every Friday."
+          ],
+          [
+            "Вежливая просьба",
+            "Would you + инфинитив?",
+            "Would you pass me the salt?"
+          ],
+          [
+            "Желание",
+            "would like + существительное / to + V",
+            "I would like to see the manager."
+          ],
+          [
+            "Предпочтение",
+            "would rather + инфинитив",
+            "I would rather walk than wait for the bus."
+          ]
+        ]
+      },
+      {
+        "title": "Would и used to",
+        "headers": [
+          "Что описываем",
+          "Would",
+          "Used to"
+        ],
+        "rows": [
+          [
+            "Повторяющееся действие в прошлом",
+            "Да",
+            "Да"
+          ],
+          [
+            "Прошлое состояние",
+            "Нет",
+            "Да"
+          ],
+          [
+            "Однократное событие в прошлом",
+            "Нет",
+            "Нет"
+          ],
+          [
+            "Вежливая просьба",
+            "Да",
+            "Нет"
+          ]
+        ]
+      }
+    ],
+    "commonMistakes": [
+      {
+        "wrong": "I would to visit my grandmother every summer.",
+        "correct": "I would visit my grandmother every summer.",
+        "ru": "После would инфинитив употребляется без to."
+      },
+      {
+        "wrong": "When we were children, we would have a dog.",
+        "correct": "When we were children, we used to have a dog.",
+        "ru": "would не описывает прошлые состояния, для них нужно used to."
+      },
+      {
+        "wrong": "Would you mind to close the window?",
+        "correct": "Would you mind closing the window?",
+        "ru": "После would you mind нужна форма -ing."
+      },
+      {
+        "wrong": "I would like a pizza every Friday.",
+        "correct": "I like pizza.",
+        "ru": "would like выражает желание сейчас, а не привычку или вкус вообще."
+      },
+      {
+        "wrong": "I would rather to stay at home.",
+        "correct": "I would rather stay at home.",
+        "ru": "После would rather инфинитив без to."
+      }
+    ],
+    "examples": [
+      {
+        "en": "When I was a student, I would study in the library until midnight.",
+        "ru": "Когда я был студентом, я часто занимался в библиотеке до полуночи.",
+        "note": "Повторяющееся действие в прошлом в рассказе."
+      },
+      {
+        "en": "Would you mind speaking a little more slowly, please?",
+        "ru": "Не могли бы вы говорить немного медленнее?",
+        "note": "Вежливая просьба: would you mind + -ing."
+      },
+      {
+        "en": "I would like to change my appointment to Thursday.",
+        "ru": "Я хотел бы перенести свою запись на четверг.",
+        "note": "would like + to + инфинитив в вежливом официальном контексте."
+      },
+      {
+        "en": "I would rather take the train than drive in this weather.",
+        "ru": "В такую погоду я предпочёл бы поехать на поезде, а не за рулём.",
+        "note": "would rather A than B — сравнение двух вариантов."
+      },
+      {
+        "en": "If I spoke French, I would apply for that job in Paris.",
+        "ru": "Если бы я говорил по-французски, я бы подал заявку на ту работу в Париже.",
+        "note": "would в главной части второго условного."
+      },
+      {
+        "en": "He said he would send the invoice by the end of the week.",
+        "ru": "Он сказал, что отправит счёт до конца недели.",
+        "note": "will → would в косвенной речи."
+      }
+    ]
+  },
+  {
+    "slug": "future-continuous",
+    "title": "Future Continuous",
+    "titleRu": "Будущее длительное",
+    "level": "B1",
+    "order": 11,
+    "summary": "Действие в процессе в конкретный момент будущего: will be + V-ing, а также вежливые вопросы и планы, которые уже в разгаре.",
+    "theoryMd": "## Форма\n\nFuture Continuous строится по схеме **will be + глагол с -ing**: I will be working, she will be travelling, they will be waiting. Отрицание — will not (won't) be + V-ing: I won't be working tomorrow. Вопрос — Will you be working tomorrow?\n\nФорма неизменна для всех лиц: will be cooking, will be studying, will be flying.\n\n## Смысл: процесс в точке будущего\n\nМы показываем, что действие будет в разгаре в определённый момент будущего: This time tomorrow I will be sitting on a plane. — Завтра в это время я буду сидеть в самолёте. At 8 pm we will be having dinner, so call after nine. — В восемь мы будем ужинать, позвони после девяти.\n\nЧасто такой момент задаётся словами this time tomorrow, at 5 pm tomorrow, when you arrive, in an hour.\n\n## Два будущих процесса одновременно\n\nЕсли два действия идут параллельно в будущем, оба ставятся в Future Continuous: While I will be preparing dinner, you will be cleaning the flat. Звучит тяжеловато, но грамматически верно; в живой речи первый глагол часто заменяют на Present Continuous.\n\n## Future Continuous и Present Continuous\n\nОба времени говорят о будущем, но фокус разный. Present Continuous — договорённость или запланированное событие: I am meeting Anna at six. Future Continuous — процесс в моменте: At six I will be meeting Anna, so I cannot talk. Если важно только событие, Present Continuous звучит естественнее.\n\n## Вежливые вопросы\n\nWill you be using the car tonight? — вопрос мягче, чем Are you going to use the car?, потому что спрашивает о процессе, а не требует решения. Такой вариант часто используется в офисах и общежитиях.\n\n## Will be doing и will have done\n\nFuture Continuous смотрит на процесс: By Friday I will be working on the new project. Future Perfect смотрит на завершение: By Friday I will have finished the project. Первое — что будет происходить, второе — что будет закончено к моменту.\n\n## Другие способы говорить о будущем\n\nБудущее в английском не сводится к will. Present Simple — расписание: The train leaves at seven. Present Continuous — договорённость: I am seeing the doctor tomorrow. Be going to — намерение или прогноз с доказательством: Look at those clouds, it is going to rain. Future Continuous добавляет именно длительность в конкретный момент.\n\n## Алгоритм\n\n1. Есть ли конкретный момент будущего? Если нет, Future Continuous вряд ли нужен.\n2. Важен процесс в этом моменте? Тогда will be + V-ing.\n3. Важно завершение к моменту? Тогда will have + V3.\n4. Это просто договорённость? Тогда Present Continuous.\n\n## Типичные ошибки\n\nУченики пишут will be work вместо will be working, ставят will being и путают Future Continuous с Future Perfect. Ещё одна ловушка — использовать это время там, где достаточно Present Continuous.",
+    "tables": [
+      {
+        "title": "Образование Future Continuous",
+        "headers": [
+          "Тип предложения",
+          "Формула",
+          "Пример"
+        ],
+        "rows": [
+          [
+            "Утверждение",
+            "will be + V-ing",
+            "I will be working at nine."
+          ],
+          [
+            "Отрицание",
+            "will not be + V-ing",
+            "She won't be sleeping at midnight."
+          ],
+          [
+            "Вопрос",
+            "Will + подлежащее + be + V-ing?",
+            "Will you be using the printer?"
+          ],
+          [
+            "Короткий ответ",
+            "Yes, I will. / No, I won't.",
+            "Yes, I will."
+          ]
+        ]
+      },
+      {
+        "title": "Три будущих в сравнении",
+        "headers": [
+          "Время",
+          "Фокус",
+          "Пример"
+        ],
+        "rows": [
+          [
+            "Future Continuous",
+            "Процесс в момент будущего",
+            "At 9 I will be driving to work."
+          ],
+          [
+            "Future Perfect",
+            "Завершение к моменту",
+            "By 9 I will have driven to work."
+          ],
+          [
+            "Present Continuous",
+            "Договорённость",
+            "I am driving to work tomorrow."
+          ]
+        ]
+      }
+    ],
+    "commonMistakes": [
+      {
+        "wrong": "At five I will working.",
+        "correct": "At five I will be working.",
+        "ru": "В конструкции обязательно есть be: will be + V-ing."
+      },
+      {
+        "wrong": "She will being cooking at seven.",
+        "correct": "She will be cooking at seven.",
+        "ru": "После will используется be, а не being."
+      },
+      {
+        "wrong": "By next month I will be finishing the course.",
+        "correct": "By next month I will have finished the course.",
+        "ru": "Если важен результат к моменту, нужен Future Perfect, а не Continuous."
+      },
+      {
+        "wrong": "I will be meet you at the station.",
+        "correct": "I will be meeting you at the station.",
+        "ru": "После be нужна форма -ing."
+      },
+      {
+        "wrong": "Tomorrow at this time I will sit in a train.",
+        "correct": "Tomorrow at this time I will be sitting in a train.",
+        "ru": "Процесс в конкретный момент будущего требует Continuous."
+      }
+    ],
+    "examples": [
+      {
+        "en": "This time next week I will be lying on a beach in Spain.",
+        "ru": "В это же время на следующей неделе я буду лежать на пляже в Испании.",
+        "note": "Классическая конструкция с this time next week."
+      },
+      {
+        "en": "At eight o'clock tomorrow we will be having breakfast, so call later.",
+        "ru": "Завтра в восемь мы будем завтракать, поэтому позвони позже.",
+        "note": "Конкретный момент будущего задан временем at eight."
+      },
+      {
+        "en": "Will you be using the projector during the next lesson?",
+        "ru": "Ты будешь использовать проектор на следующем уроке?",
+        "note": "Вежливый вопрос о планах без давления."
+      },
+      {
+        "en": "When you arrive at the airport, I will be waiting near the exit.",
+        "ru": "Когда ты прилетишь, я буду ждать около выхода.",
+        "note": "Придаточное времени в Present Simple, процесс в Future Continuous."
+      },
+      {
+        "en": "Do not call at ten, because the baby will be sleeping.",
+        "ru": "Не звони в десять, потому что малыш будет спать.",
+        "note": "Объяснение причины через процесс в будущем."
+      },
+      {
+        "en": "By the end of June I will have passed all my exams, and in July I will be celebrating with friends.",
+        "ru": "К концу июня я сдам все экзамены, а в июле буду праздновать с друзьями.",
+        "note": "Сравнение Future Perfect и Future Continuous в одном предложении."
+      }
+    ]
+  },
+  {
+    "slug": "gerunds-infinitives-advanced",
+    "title": "Gerunds and Infinitives Advanced",
+    "titleRu": "Продвинутое употребление герундия и инфинитива",
+    "level": "B1",
+    "order": 12,
+    "summary": "Глаголы с герундием, с инфинитивом и с изменением смысла: remember, forget, stop, try, need; конструкции после предлогов и прилагательных.",
+    "theoryMd": "## Два пути после глагола\n\nПосле многих глаголов возможна только одна форма: enjoy + -ing, decide + to + инфинитив. После некоторых допустимы обе, и тогда меняется смысл. На уровне B1 важно выучить три группы и почувствовать логику.\n\n## Только герундий\n\nEnjoy, mind, suggest, avoid, finish, keep, practise, consider, recommend, look forward to, be worth. Примеры: I enjoy reading. Would you mind waiting? She suggested going to the cinema. После look forward to и be used to идёт именно -ing, потому что to здесь предлог, а не частица инфинитива: I look forward to meeting you.\n\n## Только инфинитив\n\nDecide, hope, plan, promise, refuse, agree, offer, manage, afford, seem, pretend, learn. Примеры: They decided to move. He promised to call. She managed to finish on time.\n\n## Глагол + объект + инфинитив\n\nWant, expect, ask, tell, remind, allow, persuade, encourage требуют объект перед инфинитивом: I want you to come. She reminded me to lock the door. После allow и permit возможны оба шаблона: allow somebody to do и allow doing.\n\n## Глаголы с изменением смысла\n\nRemember to do — не забыть сделать (в будущем): Remember to buy milk. Remember doing — помнить, как делал: I remember meeting her at a conference.\n\nForget to do — забыть сделать: I forgot to call. Forget doing — забыть о том, что делал (обычно с отрицанием или в вопросе): I will never forget seeing the ocean.\n\nStop to do — остановиться, чтобы сделать: We stopped to have lunch. Stop doing — прекратить действие: He stopped smoking last year.\n\nTry to do — пытаться, прикладывать усилие: I tried to open the window, but it was stuck. Try doing — попробовать способ: Try adding more salt.\n\nNeed to do — нужно сделать: I need to study. Need doing — нуждается в обработке (пассивный смысл): The car needs washing.\n\n## После предлогов и прилагательных\n\nПосле любого предлога используется герундий: interested in learning, good at drawing, instead of going, without saying. После прилагательных обычно инфинитив: happy to help, difficult to understand, easy to forget.\n\n## Инфинитив цели\n\nИнфинитив часто выражает цель: I went out to buy bread. Отрицательная цель — in order not to: She left early in order not to miss the train.\n\n## Алгоритм\n\n1. Найдите глагол, прилагательное или предлог перед формой.\n2. Вспомните, к какой группе он относится.\n3. Если обе формы возможны, подумайте о смысле: процесс или результат, прошлое или будущее.\n4. Проверьте предлог: после него всегда -ing.\n5. Не ставьте to перед герундием и -ing после частицы to.\n\n## Типичные ошибки\n\nУченики говорят I enjoy to read, look forward to see, remember buying в значении «не забудь купить» и забывают, что после предлога нужна форма -ing.",
+    "tables": [
+      {
+        "title": "Три группы глаголов",
+        "headers": [
+          "Только -ing",
+          "Только to + V",
+          "Оба варианта с разным смыслом"
+        ],
+        "rows": [
+          [
+            "enjoy, mind, suggest, avoid, finish, keep",
+            "decide, hope, plan, promise, refuse, agree",
+            "remember, forget, stop, try, need"
+          ],
+          [
+            "I enjoy cooking.",
+            "We decided to leave.",
+            "I stopped smoking."
+          ],
+          [
+            "She avoided answering.",
+            "He promised to help.",
+            "I stopped to smoke."
+          ]
+        ]
+      },
+      {
+        "title": "Смысловые пары",
+        "headers": [
+          "Конструкция",
+          "Значение",
+          "Пример"
+        ],
+        "rows": [
+          [
+            "remember to do",
+            "Не забыть сделать в будущем",
+            "Remember to lock the door."
+          ],
+          [
+            "remember doing",
+            "Помнить, как делал в прошлом",
+            "I remember locking the door."
+          ],
+          [
+            "stop to do",
+            "Остановиться, чтобы сделать",
+            "We stopped to buy coffee."
+          ],
+          [
+            "stop doing",
+            "Прекратить действие",
+            "He stopped buying coffee."
+          ],
+          [
+            "try to do",
+            "Пытаться с усилием",
+            "She tried to lift the box."
+          ],
+          [
+            "try doing",
+            "Попробовать способ",
+            "Try lifting it with both hands."
+          ]
+        ]
+      }
+    ],
+    "commonMistakes": [
+      {
+        "wrong": "I enjoy to read before bed.",
+        "correct": "I enjoy reading before bed.",
+        "ru": "После enjoy употребляется только герундий."
+      },
+      {
+        "wrong": "I look forward to see you.",
+        "correct": "I look forward to seeing you.",
+        "ru": "В look forward to слово to — предлог, поэтому нужна форма -ing."
+      },
+      {
+        "wrong": "Remember buying milk on your way home.",
+        "correct": "Remember to buy milk on your way home.",
+        "ru": "remember to do — не забыть сделать в будущем; remember doing — помнить прошлое."
+      },
+      {
+        "wrong": "He stopped to smoke two years ago.",
+        "correct": "He stopped smoking two years ago.",
+        "ru": "stop doing — прекратить привычку; stop to do — остановиться с целью."
+      },
+      {
+        "wrong": "She is interested in to learn Spanish.",
+        "correct": "She is interested in learning Spanish.",
+        "ru": "После предлога in используется герундий, а не инфинитив."
+      }
+    ],
+    "examples": [
+      {
+        "en": "I enjoy walking in the park after work, especially in autumn.",
+        "ru": "Мне нравится гулять в парке после работы, особенно осенью.",
+        "note": "enjoy + -ing: устойчивое сочетание."
+      },
+      {
+        "en": "We decided to postpone the meeting until Monday.",
+        "ru": "Мы решили перенести встречу на понедельник.",
+        "note": "decide + to + инфинитив."
+      },
+      {
+        "en": "I clearly remember meeting her at my first conference.",
+        "ru": "Я хорошо помню, как познакомился с ней на своей первой конференции.",
+        "note": "remember doing — воспоминание о прошлом."
+      },
+      {
+        "en": "Remember to send the report before you leave.",
+        "ru": "Не забудь отправить отчёт перед уходом.",
+        "note": "remember to do — задача на будущее."
+      },
+      {
+        "en": "He stopped drinking coffee after dinner because of his sleep.",
+        "ru": "Он перестал пить кофе после ужина из-за сна.",
+        "note": "stop doing — прекращение привычки."
+      },
+      {
+        "en": "The printer needs fixing again, so we called a technician.",
+        "ru": "Принтер снова нужно починить, поэтому мы вызвали мастера.",
+        "note": "need doing — пассивное значение «нуждается в починке»."
+      },
+      {
+        "en": "Instead of complaining, she suggested writing a formal letter.",
+        "ru": "Вместо жалоб она предложила написать официальное письмо.",
+        "note": "После предлога instead of и после suggest — герундий."
+      }
+    ]
+  },
+  {
+    "slug": "complex-comparisons",
+    "title": "Complex Comparisons",
+    "titleRu": "Сложные сравнения",
+    "level": "B1",
+    "order": 13,
+    "summary": "Сравнения сверх базовых: равенство через as + прилагательное + as, двойное сравнение the + сравнительная степень, twice as many, the same as и усилители.",
+    "theoryMd": "## Куда движется сравнение на B1\n\nНа A2 мы освоили big — bigger — the biggest. Уровень B1 требует конструкций, которые звучат естественно в реальной речи: насколько сильно различаются предметы, во сколько раз, чем больше одно, тем лучше другое. Разберём пять конструкций, которых не хватает в повседневной речи.\n\n## Равенство и неравенство: as + прилагательное + as\n\nРавенство: This flat is as expensive as that one. Неравенство: The new phone is not as fast as I expected. Перед прилагательным можно поставить nearly, almost, just, twice, three times: She is nearly as tall as her brother. This bag is twice as heavy as mine.\n\nОбратите внимание на порядок: сначала as, затем прилагательное, затем второе as. Нельзя as expensive like. Второе as нельзя проглатывать — именно оно показывает, с чем сравнивают.\n\n## Сравнительная степень и усилители\n\nMuch, far, a lot, a bit, slightly, even ставятся перед сравнительной степенью: This film is much more interesting than the last one. The second exam was slightly easier. Даже с короткими прилагательными: a bit colder, far better. Усилитель стоит перед словом more или перед формой с -er, но не перед самим прилагательным: нельзя much interesting.\n\n## Чем раньше, тем лучше: удвоенное сравнение\n\nКонструкция строится из двух частей, каждая начинается с the и сравнительной степени: The more you practise, the better you speak. The earlier we leave, the less traffic we will meet. Обе части начинаются одинаково, и это главный признак конструкции. Она очень полезна в эссе и рассуждениях.\n\n## the same as, different from, similar to\n\nThe same as: My result is the same as hers. Different from: Her approach is different from mine. В британском английском допускается different to, в американском чаще different from. Similar to: This pattern is similar to the one we studied. Все три сочетания требуют после себя существительное или местоимение, а не придаточное.\n\n## Сравнение с числительными\n\nMore than, less than, fewer than. С исчисляемыми — fewer: fewer mistakes, fewer people. С неисчисляемыми — less: less time, less money. Twice as many, three times as much: We have twice as many students this year. Сумма или количество — more than: more than twenty people.\n\n## Сравнение наречий\n\nНаречия с -ly образуют сравнительную степень через more: more carefully, more slowly. I wish you drove more carefully. Односложные наречия: faster, harder, earlier. После than местоимение ставится в нужной форме: She likes him more than me (больше, чем меня) и She likes him more than I do (больше, чем я).\n\n## Алгоритм\n\n1. Сравниваем равенство? Тогда as + прилагательное + as.\n2. Различие? Сравнительная степень + than.\n3. Во сколько раз? twice или three times + as + прилагательное + as.\n4. Нужно «чем раньше, тем лучше»? the + сравнительная в обеих частях.\n5. Исчисляемое или нет? fewer или less.\n\n## Типичные ошибки\n\nУченики пишут more better, используют like вместо второго as, ставят превосходную степень во второй части удвоенного сравнения и путают fewer с less. Ещё одна ошибка — забыть второе as в конструкции равенства.",
+    "tables": [
+      {
+        "title": "Конструкции сравнения",
+        "headers": [
+          "Конструкция",
+          "Смысл",
+          "Пример"
+        ],
+        "rows": [
+          [
+            "as + прилагательное + as",
+            "Равенство",
+            "This road is as wide as that one."
+          ],
+          [
+            "not as + прилагательное + as",
+            "Неравенство",
+            "The hotel was not as clean as the photos showed."
+          ],
+          [
+            "сравнительная степень + than",
+            "Различие",
+            "Winter here is milder than in my hometown."
+          ],
+          [
+            "the + сравнительная, the + сравнительная",
+            "Чем раньше, тем лучше",
+            "The more you read, the faster you learn."
+          ],
+          [
+            "twice as + прилагательное + as",
+            "Во сколько раз",
+            "This room is twice as big as mine."
+          ],
+          [
+            "the same as",
+            "Идентичность",
+            "My answer is the same as yours."
+          ]
+        ]
+      },
+      {
+        "title": "fewer или less",
+        "headers": [
+          "Слово",
+          "С чем",
+          "Пример"
+        ],
+        "rows": [
+          [
+            "fewer",
+            "Исчисляемые",
+            "fewer mistakes, fewer cars"
+          ],
+          [
+            "less",
+            "Неисчисляемые",
+            "less time, less noise"
+          ],
+          [
+            "more",
+            "И те и другие",
+            "more books, more water"
+          ]
+        ]
+      }
+    ],
+    "commonMistakes": [
+      {
+        "wrong": "This book is more better than the film.",
+        "correct": "This book is better than the film.",
+        "ru": "Нельзя соединять more и сравнительную форму: двойное сравнение недопустимо."
+      },
+      {
+        "wrong": "She is as tall like her mother.",
+        "correct": "She is as tall as her mother.",
+        "ru": "В конструкции равенства используется as, а не like."
+      },
+      {
+        "wrong": "The more you practise, the most confident you become.",
+        "correct": "The more you practise, the more confident you become.",
+        "ru": "В обеих частях нужна сравнительная степень, а не превосходная."
+      },
+      {
+        "wrong": "We have less students this year.",
+        "correct": "We have fewer students this year.",
+        "ru": "students — исчисляемое существительное, поэтому нужно fewer."
+      },
+      {
+        "wrong": "My car is more fast than yours.",
+        "correct": "My car is faster than yours.",
+        "ru": "Односложные прилагательные образуют сравнение с -er, без more."
+      }
+    ],
+    "examples": [
+      {
+        "en": "The new office is twice as large as the old one.",
+        "ru": "Новый офис вдвое больше старого.",
+        "note": "twice as + прилагательное + as."
+      },
+      {
+        "en": "The exam was not as difficult as we had feared.",
+        "ru": "Экзамен оказался не таким сложным, как мы боялись.",
+        "note": "Отрицательная конструкция равенства."
+      },
+      {
+        "en": "The earlier you book the tickets, the cheaper they are.",
+        "ru": "Чем раньше вы забронируете билеты, тем дешевле они будут.",
+        "note": "Удвоенное сравнение: the + сравнительная в обеих частях."
+      },
+      {
+        "en": "Her second novel is far more interesting than her first.",
+        "ru": "Её второй роман гораздо интереснее первого.",
+        "note": "far усиливает сравнительную степень."
+      },
+      {
+        "en": "This year the company hired fewer people but spent less money on training.",
+        "ru": "В этом году компания наняла меньше людей, но потратила меньше денег на обучение.",
+        "note": "fewer с исчисляемым, less с неисчисляемым."
+      },
+      {
+        "en": "My solution is different from yours, but it may be just as effective.",
+        "ru": "Моё решение отличается от твоего, но может быть таким же эффективным.",
+        "note": "different from и just as + прилагательное + as в одном предложении."
+      }
+    ]
+  },
+  {
+    "slug": "articles-determiners",
+    "title": "Articles and Determiners",
+    "titleRu": "Артикли и детерминативы",
+    "level": "B1",
+    "order": 14,
+    "summary": "Осознанный выбор артикля на уровне B1: исчисляемость, уникальность, обобщение, устойчивые сочетания и детерминативы.",
+    "theoryMd": "## Логика вместо заучивания\n\nАртикли кажутся хаосом, но в их основе лежит один вопрос: известно ли собеседнику, о каком именно предмете речь. Если неизвестно — a/an. Если известно — the. Если речь о категории в целом — артикль не нужен.\n\n## a / an: один из многих\n\nНеопределённый артикль используется с исчисляемым существительным в единственном числе, когда предмет впервые упоминается или принадлежит к классу: I saw a dog in the yard. She is a doctor. Выбор a или an зависит от звука: a university (звук «ю»), an hour (немое h), a European country.\n\n## the: тот самый\n\nThe нужен, когда предмет уже упоминался, единственный в контексте, определён уточнением или уникален: I saw a dog. The dog was huge. Close the door, please. The book that you lent me is fascinating. The sun rises in the east.\n\nУникальные объекты — the sun, the moon, the sky, the internet, the government. Превосходная степень тоже требует the: the best day, the most interesting film.\n\n## Нулевой артикль\n\nБез артикля употребляются множественное число и неисчисляемые существительные в обобщающем значении: Dogs are loyal. Water is essential. Также без артикля идут имена, большинство городов и стран, языки, дни недели, месяцы, виды спорта, приёмы пищи и транспорт в конструкции by: by car, by train.\n\n## Группы с the\n\nThe ставится с названиями рек, морей, океанов, горных цепей, групп островов, пустынь: the Thames, the Alps, the Pacific. С названиями стран во множественном числе и с объединениями: the Netherlands, the USA, the UK.\n\n## Детерминативы\n\nSome и any: some в утверждениях, any в вопросах и отрицаниях. Much и many, a lot of, a few и a little, each и every, both, all, either и neither. Детерминатив и артикль не соседствуют: нельзя the my book, нужно my book.\n\n## Артикль в устойчивых выражениях\n\nAt home, at work, at school, in bed, on time, in time — без артикля. At the weekend, in the morning, in the end — с the. In the end значит «в итоге», at the end — «в конце чего-то».\n\n## Абстрактные и неисчисляемые\n\nAdvice, information, news, furniture, luggage, money, research не имеют множественного числа и не сочетаются с a/an. Нельзя an advice, нужно a piece of advice.\n\n## Алгоритм\n\n1. Существительное исчисляемое? Если нет, a/an невозможен.\n2. Единственное число и предмет один из многих? a/an.\n3. Собеседник понимает, о каком именно предмете речь? the.\n4. Речь о категории в целом? Нулевой артикль.\n5. Есть ли уже детерминатив (my, this, some)? Тогда артикль не нужен.\n\n## Типичные ошибки\n\nУченики ставят the перед обобщениями (the dogs are loyal), забывают the с превосходной степенью и путают a с an. Ещё одна частая ошибка — артикль перед неисчисляемыми: an information.",
+    "tables": [
+      {
+        "title": "Три артикля",
+        "headers": [
+          "Артикль",
+          "Когда",
+          "Пример"
+        ],
+        "rows": [
+          [
+            "a / an",
+            "Один из многих, первое упоминание",
+            "She bought a car."
+          ],
+          [
+            "the",
+            "Конкретный, уже известный, уникальный",
+            "The car is parked outside."
+          ],
+          [
+            "нулевой",
+            "Обобщение, имена, большинство стран",
+            "Cars are expensive in this country."
+          ]
+        ]
+      },
+      {
+        "title": "Когда the обязателен",
+        "headers": [
+          "Случай",
+          "Пример"
+        ],
+        "rows": [
+          [
+            "Превосходная степень",
+            "the best solution"
+          ],
+          [
+            "Уникальные объекты",
+            "the sun, the internet"
+          ],
+          [
+            "Реки, моря, горные цепи",
+            "the Nile, the Alps"
+          ],
+          [
+            "Страны во множественном числе",
+            "the Netherlands, the USA"
+          ],
+          [
+            "Уточнение после существительного",
+            "the man who called you"
+          ]
+        ]
+      }
+    ],
+    "commonMistakes": [
+      {
+        "wrong": "The dogs are loyal animals.",
+        "correct": "Dogs are loyal animals.",
+        "ru": "В обобщающем значении с множественным числом артикль не нужен."
+      },
+      {
+        "wrong": "She gave me an useful advice.",
+        "correct": "She gave me some useful advice.",
+        "ru": "advice неисчисляемое: артикль a/an невозможен."
+      },
+      {
+        "wrong": "He is best student in our group.",
+        "correct": "He is the best student in our group.",
+        "ru": "Превосходная степень требует определённого артикля."
+      },
+      {
+        "wrong": "I have the my keys.",
+        "correct": "I have my keys.",
+        "ru": "Артикль и притяжательный детерминатив не употребляются вместе."
+      },
+      {
+        "wrong": "We went to the school by the bus.",
+        "correct": "We went to school by bus.",
+        "ru": "Устойчивые выражения school и by bus идут без артикля."
+      }
+    ],
+    "examples": [
+      {
+        "en": "I bought a laptop yesterday, and the laptop turned out to be faulty.",
+        "ru": "Вчера я купил ноутбук, и этот ноутбук оказался бракованным.",
+        "note": "Первое упоминание — a, повторное — the."
+      },
+      {
+        "en": "Honesty is the best policy.",
+        "ru": "Честность — лучшая политика.",
+        "note": "Абстрактное существительное без артикля и превосходная степень с the."
+      },
+      {
+        "en": "The Pacific is the largest ocean on Earth.",
+        "ru": "Тихий океан — самый большой океан на Земле.",
+        "note": "Названия океанов и превосходная степень требуют the."
+      },
+      {
+        "en": "She goes to work by metro and never takes a taxi.",
+        "ru": "Она ездит на работу на метро и никогда не берёт такси.",
+        "note": "go to work и by metro — без артикля; a taxi — исчисляемое единственное."
+      },
+      {
+        "en": "I need some information about the course before I apply.",
+        "ru": "Мне нужна информация о курсе, прежде чем подать заявку.",
+        "note": "information неисчисляемое, поэтому some вместо a."
+      },
+      {
+        "en": "In the end we chose the cheaper option, and it was the right decision.",
+        "ru": "В итоге мы выбрали более дешёвый вариант, и это было правильное решение.",
+        "note": "in the end — «в итоге»; превосходная степень с the."
+      }
+    ]
+  }
+]

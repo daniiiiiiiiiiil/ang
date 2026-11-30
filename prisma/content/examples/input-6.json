@@ -1,0 +1,1892 @@
+[
+  {
+    "word": "contract",
+    "translation": "договор, контракт",
+    "pos": "noun",
+    "level": "B1"
+  },
+  {
+    "word": "deal",
+    "translation": "значительное количество",
+    "pos": "noun",
+    "level": "A2"
+  },
+  {
+    "word": "negotiation",
+    "translation": "переговоры",
+    "pos": "noun",
+    "level": "B1"
+  },
+  {
+    "word": "agreement",
+    "translation": "согласие, соглашение",
+    "pos": "noun",
+    "level": "B1"
+  },
+  {
+    "word": "partnership",
+    "translation": "партнёрство",
+    "pos": "noun",
+    "level": "B1"
+  },
+  {
+    "word": "conference",
+    "translation": "конференция, съезд",
+    "pos": "noun",
+    "level": "B1"
+  },
+  {
+    "word": "presentation",
+    "translation": "презентация; представление",
+    "pos": "noun",
+    "level": "B1"
+  },
+  {
+    "word": "strategy",
+    "translation": "стратегия",
+    "pos": "noun",
+    "level": "A2"
+  },
+  {
+    "word": "plan",
+    "translation": "план, планировать",
+    "pos": "noun",
+    "level": "A1"
+  },
+  {
+    "word": "target",
+    "translation": "задание",
+    "pos": "verb",
+    "level": "A2"
+  },
+  {
+    "word": "growth",
+    "translation": "рост",
+    "pos": "noun",
+    "level": "B1"
+  },
+  {
+    "word": "sales",
+    "translation": "продажи; сбыт",
+    "pos": "adjective",
+    "level": "A1"
+  },
+  {
+    "word": "marketing",
+    "translation": "маркетинг",
+    "pos": "verb",
+    "level": "B1"
+  },
+  {
+    "word": "brand",
+    "translation": "головня, клеймо, фабричная марка, сорт, клеймить",
+    "pos": "noun",
+    "level": "A2"
+  },
+  {
+    "word": "e-commerce",
+    "translation": "электронная коммерция; интернет-торговля",
+    "pos": "word",
+    "level": "A2"
+  },
+  {
+    "word": "look after",
+    "translation": "заботиться о; присматривать за",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "look for",
+    "translation": "искать",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "look up",
+    "translation": "искать (информацию); смотреть слово в словаре",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "look forward to",
+    "translation": "с нетерпением ждать",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "get up",
+    "translation": "вставать; подниматься",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "get on",
+    "translation": "садиться (в транспорт); ладить с кем-то",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "get off",
+    "translation": "выходить (из транспорта); слезать",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "get along",
+    "translation": "ладить; хорошо общаться",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "get over",
+    "translation": "преодолеть; оправиться от",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "get back",
+    "translation": "вернуться; получить обратно",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "turn on",
+    "translation": "включать",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "turn off",
+    "translation": "выключать",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "turn up",
+    "translation": "появляться, приходить (неожиданно); прибавлять (звук)",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "turn down",
+    "translation": "убавлять (звук); отказывать",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "turn into",
+    "translation": "превращаться в",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "put on",
+    "translation": "надевать",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "put off",
+    "translation": "откладывать (на потом)",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "put away",
+    "translation": "убирать (на место)",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "put up with",
+    "translation": "мириться с; терпеть",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "take off",
+    "translation": "снимать (одежду); взлетать",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "take up",
+    "translation": "заняться (чем-то); начать увлекаться",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "take after",
+    "translation": "быть похожим на (родственника)",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "take care of",
+    "translation": "заботиться о; заниматься (чем-то)",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "give up",
+    "translation": "бросать (привычку); сдаваться",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "give back",
+    "translation": "возвращать",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "give away",
+    "translation": "отдавать; раздаривать",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "come back",
+    "translation": "возвращаться",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "come in",
+    "translation": "входить",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "come over",
+    "translation": "заходить; приходить в гости",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "come across",
+    "translation": "случайно встретить; наткнуться на",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "go on",
+    "translation": "продолжать; происходить",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "go out",
+    "translation": "выходить из дома; гулять, развлекаться",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "go back",
+    "translation": "возвращаться",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "go up",
+    "translation": "подниматься; расти (о цене)",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "go down",
+    "translation": "спускаться; снижаться",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "find out",
+    "translation": "узнавать; выяснять",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "figure out",
+    "translation": "понять; разобраться",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "point out",
+    "translation": "указывать на; обращать внимание на",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "work out",
+    "translation": "решать (задачу); тренироваться",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "check out",
+    "translation": "проверить; выехать из отеля",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "check in",
+    "translation": "регистрироваться (в отеле, аэропорту)",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "fill in",
+    "translation": "заполнять (бланк)",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "fill out",
+    "translation": "заполнять (анкету)",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "set up",
+    "translation": "устанавливать; организовывать",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "set off",
+    "translation": "отправляться (в путь)",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "break down",
+    "translation": "ломаться (о машине); срываться (о планах)",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "break up",
+    "translation": "расставаться; разбиваться",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "bring up",
+    "translation": "воспитывать; поднимать (тему)",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "carry on",
+    "translation": "продолжать",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "run out of",
+    "translation": "заканчиваться; исчерпать (запасы)",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "make a decision",
+    "translation": "принять решение",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "make a mistake",
+    "translation": "сделать ошибку",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "make a phone call",
+    "translation": "позвонить; сделать звонок",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "make an effort",
+    "translation": "приложить усилие; постараться",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "make progress",
+    "translation": "делать успехи",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "make friends",
+    "translation": "заводить друзей",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "make money",
+    "translation": "зарабатывать деньги",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "make sure",
+    "translation": "убедиться; удостовериться",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "make breakfast",
+    "translation": "готовить завтрак",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "take a break",
+    "translation": "сделать перерыв",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "take a shower",
+    "translation": "принять душ",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "take a photo",
+    "translation": "сделать фотографию",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "take a risk",
+    "translation": "рисковать; пойти на риск",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "take notes",
+    "translation": "записывать; вести заметки",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "take part",
+    "translation": "участвовать; принимать участие",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "take turns",
+    "translation": "делать по очереди",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "take place",
+    "translation": "происходить; состояться",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "take time",
+    "translation": "занимать время; требовать времени",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "do homework",
+    "translation": "делать домашнее задание",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "do the shopping",
+    "translation": "ходить за покупками",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "do the dishes",
+    "translation": "мыть посуду",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "do exercise",
+    "translation": "делать зарядку; заниматься физическими упражнениями",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "do business",
+    "translation": "вести бизнес; заниматься делами",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "do a favour",
+    "translation": "оказать услугу; сделать одолжение",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "have breakfast",
+    "translation": "завтракать",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "have a look",
+    "translation": "взглянуть; посмотреть",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "have fun",
+    "translation": "веселиться; хорошо проводить время",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "have a rest",
+    "translation": "отдохнуть",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "have a shower",
+    "translation": "принять душ",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "have a conversation",
+    "translation": "поговорить; вести разговор",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "get ready",
+    "translation": "готовиться; собираться",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "get married",
+    "translation": "жениться; выйти замуж",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "get lost",
+    "translation": "заблудиться",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "get better",
+    "translation": "становиться лучше; поправляться",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "get permission",
+    "translation": "получить разрешение",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "keep a promise",
+    "translation": "сдержать обещание",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "keep in touch",
+    "translation": "поддерживать связь",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "keep calm",
+    "translation": "сохранять спокойствие; не волноваться",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "pay attention",
+    "translation": "обращать внимание",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "pay a visit",
+    "translation": "нанести визит; навестить",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "pay the bill",
+    "translation": "оплатить счёт",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "catch a bus",
+    "translation": "успеть на автобус; сесть на автобус",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "catch a cold",
+    "translation": "простудиться",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "break the rules",
+    "translation": "нарушать правила",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "save time",
+    "translation": "экономить время",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "spend money",
+    "translation": "тратить деньги",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "miss a chance",
+    "translation": "упустить возможность",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "give advice",
+    "translation": "давать совет",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "ask a question",
+    "translation": "задать вопрос",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "tell the truth",
+    "translation": "говорить правду",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "how are you",
+    "translation": "как дела",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "nice to meet you",
+    "translation": "приятно познакомиться",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "good morning",
+    "translation": "доброе утро",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "good afternoon",
+    "translation": "добрый день",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "good evening",
+    "translation": "добрый вечер",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "good night",
+    "translation": "спокойной ночи",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "thank you",
+    "translation": "спасибо",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "you're welcome",
+    "translation": "не за что; пожалуйста (в ответ на спасибо)",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "excuse me",
+    "translation": "извините; простите",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "I'm sorry",
+    "translation": "извините; мне жаль",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "no problem",
+    "translation": "без проблем; нет проблем",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "see you later",
+    "translation": "увидимся позже; до скорого",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "see you soon",
+    "translation": "до скорой встречи; скоро увидимся",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "take care",
+    "translation": "береги себя; будь осторожен",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "have a nice day",
+    "translation": "хорошего дня",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "how much is it",
+    "translation": "сколько это стоит",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "what's up",
+    "translation": "как дела; что нового",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "long time no see",
+    "translation": "давно не виделись",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "by the way",
+    "translation": "кстати",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "of course",
+    "translation": "конечно",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "I don't know",
+    "translation": "я не знаю",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "I think so",
+    "translation": "я так думаю; наверное, да",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "I agree",
+    "translation": "я согласен",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "I disagree",
+    "translation": "я не согласен",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "never mind",
+    "translation": "ничего страшного; неважно",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "it doesn't matter",
+    "translation": "это не важно; ничего страшного",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "that's great",
+    "translation": "это здорово; отлично",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "sounds good",
+    "translation": "звучит хорошо; звучит неплохо",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "good luck",
+    "translation": "удачи",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "well done",
+    "translation": "молодец; отлично сделано",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "congratulations",
+    "translation": "поздравления (от congratulation)",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "happy birthday",
+    "translation": "с днём рождения",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "have a good trip",
+    "translation": "счастливого пути; хорошей поездки",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "welcome back",
+    "translation": "с возвращением",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "cheers",
+    "translation": "да здравствует (приветственное восклицание)",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "bless you",
+    "translation": "будь здоров (когда чихают)",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "please",
+    "translation": "пожалуйста (только в просьбе)",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "thank you very much",
+    "translation": "большое спасибо",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "here you are",
+    "translation": "вот, пожалуйста; держите",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "can I help you",
+    "translation": "могу я вам помочь; чем могу помочь",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "how old are you",
+    "translation": "сколько вам лет",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "where are you from",
+    "translation": "откуда вы",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "what do you do",
+    "translation": "кем вы работаете; чем вы занимаетесь",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "I'd like",
+    "translation": "я бы хотел",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "let's go",
+    "translation": "пойдём; пошли",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "hurry up",
+    "translation": "поторопись; быстрее",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "calm down",
+    "translation": "успокойся",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "look out",
+    "translation": "осторожно; берегись",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "help yourself",
+    "translation": "угощайтесь; берите сами",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "enjoy your meal",
+    "translation": "приятного аппетита",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "could you help me",
+    "translation": "вы не могли бы мне помочь",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "can you repeat that",
+    "translation": "повторите, пожалуйста",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "I don't understand",
+    "translation": "я не понимаю",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "how do you say",
+    "translation": "как сказать (по-английски)",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "what does it mean",
+    "translation": "что это значит",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "how do you spell",
+    "translation": "как это пишется (по буквам)",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "speak more slowly",
+    "translation": "говорите медленнее",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "I'm not sure",
+    "translation": "я не уверен",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "in my opinion",
+    "translation": "по моему мнению; на мой взгляд",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "it depends",
+    "translation": "зависит от обстоятельств; как когда",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "that's a good idea",
+    "translation": "это хорошая идея",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "I'm afraid so",
+    "translation": "боюсь, что так",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "I hope so",
+    "translation": "надеюсь, что так",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "as far as I know",
+    "translation": "насколько я знаю",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "let me see",
+    "translation": "дай подумать; дайте посмотреть",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "for example",
+    "translation": "например",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "in fact",
+    "translation": "на самом деле; фактически",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "to be honest",
+    "translation": "честно говоря",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "I'd rather",
+    "translation": "я предпочёл бы; лучше уж",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "it's up to you",
+    "translation": "решать тебе; как хочешь",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "what about you",
+    "translation": "а как насчёт тебя; а ты",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "the thing is",
+    "translation": "дело в том, что",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "on the one hand",
+    "translation": "с одной стороны",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "as a result",
+    "translation": "в результате",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "in other words",
+    "translation": "иными словами; другими словами",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "what do you mean",
+    "translation": "что ты имеешь в виду",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "could you say that again",
+    "translation": "повторите, пожалуйста",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "I have no idea",
+    "translation": "понятия не имею",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "that sounds interesting",
+    "translation": "звучит интересно",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "it's worth it",
+    "translation": "это того стоит",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "there is no time",
+    "translation": "нет времени",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "I'm looking for",
+    "translation": "я ищу",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "how far is it",
+    "translation": "как далеко это находится",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "how long does it take",
+    "translation": "сколько времени это занимает",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "where is the toilet",
+    "translation": "где туалет",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "can I pay by card",
+    "translation": "можно оплатить картой",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "is this seat free",
+    "translation": "это место свободно",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "could I have the bill",
+    "translation": "принесите счёт, пожалуйста",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "I'd like to book",
+    "translation": "я хотел бы забронировать",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "do you have a room",
+    "translation": "у вас есть свободный номер",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "what time does it open",
+    "translation": "во сколько это открывается",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "it doesn't work",
+    "translation": "это не работает",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "I need help",
+    "translation": "мне нужна помощь",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "call a doctor",
+    "translation": "вызовите врача",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "I feel sick",
+    "translation": "мне плохо; меня тошнит",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "I lost my bag",
+    "translation": "я потерял сумку",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "keep the change",
+    "translation": "оставьте сдачу; сдачи не надо",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "have a safe journey",
+    "translation": "счастливого пути; доброй дороги",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "thanks for your help",
+    "translation": "спасибо за помощь",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "please wait a moment",
+    "translation": "подождите минутку, пожалуйста",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "and",
+    "translation": "и",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "but",
+    "translation": "но",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "or",
+    "translation": "или",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "so",
+    "translation": "так, таким образом, итак",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "because",
+    "translation": "потому что",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "although",
+    "translation": "хотя",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "though",
+    "translation": "хотя, несмотря на",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "however",
+    "translation": "однако",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "therefore",
+    "translation": "поэтому, следовательно",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "thus",
+    "translation": "так, таким образом",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "moreover",
+    "translation": "кроме того",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "furthermore",
+    "translation": "кроме того",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "besides",
+    "translation": "кроме, кроме того",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "also",
+    "translation": "тоже, также",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "in addition",
+    "translation": "кроме того; вдобавок",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "as well as",
+    "translation": "а также; так же как",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "not only",
+    "translation": "не только",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "but also",
+    "translation": "но и",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "first",
+    "translation": "первый",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "firstly",
+    "translation": "во-первых",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "second",
+    "translation": "второй, помощник, секунда",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "secondly",
+    "translation": "во-вторых",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "finally",
+    "translation": "в конце концов",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "then",
+    "translation": "тогда, потом, затем",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "next",
+    "translation": "следующий, соседний, затем, потом",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "after that",
+    "translation": "после этого; затем",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "before",
+    "translation": "перед, до того как",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "while",
+    "translation": "пока, в то время как, тогда как",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "when",
+    "translation": "когда",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "as soon as",
+    "translation": "как только",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "until",
+    "translation": "до",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "since",
+    "translation": "с тех пор как",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "as",
+    "translation": "как, так, в то время как",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "if",
+    "translation": "если",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "unless",
+    "translation": "если не, пока не",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "otherwise",
+    "translation": "иначе",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "in case",
+    "translation": "в случае; на случай, если",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "so that",
+    "translation": "чтобы; так что",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "in order to",
+    "translation": "чтобы; для того чтобы",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "despite",
+    "translation": "несмотря на",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "in spite of",
+    "translation": "несмотря на",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "whereas",
+    "translation": "тогда как, принимая во внимание",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "on the other hand",
+    "translation": "с другой стороны",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "in contrast",
+    "translation": "в противоположность; в отличие от",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "similarly",
+    "translation": "также",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "such as",
+    "translation": "такие как; например",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "instead",
+    "translation": "вместо, взамен",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "anyway",
+    "translation": "во что бы то ни стало",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "actually",
+    "translation": "фактически, в настоящее время",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "in conclusion",
+    "translation": "в заключение; в итоге",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "borrow / lend",
+    "translation": "брать в долг / давать в долг",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "make / do",
+    "translation": "создавать, изготавливать / выполнять, заниматься",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "say / tell",
+    "translation": "сказать (что-то) / рассказать (кому-то)",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "speak / talk",
+    "translation": "говорить (на языке) / разговаривать, беседовать",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "bring / take",
+    "translation": "приносить, привозить / брать, уносить",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "come / go",
+    "translation": "приходить, прибывать сюда / идти, ехать туда",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "hear / listen",
+    "translation": "слышать / слушать",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "see / look",
+    "translation": "видеть / смотреть, глядеть",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "watch / see",
+    "translation": "наблюдать, смотреть (телевизор) / видеть",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "learn / teach",
+    "translation": "учиться, узнавать / учить, преподавать",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "meet / know",
+    "translation": "знакомиться, встречаться / знать",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "lose / loose",
+    "translation": "терять, проигрывать / свободный, незакреплённый",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "affect / effect",
+    "translation": "влиять (глагол) / влияние, эффект (существительное)",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "advice / advise",
+    "translation": "совет (существительное) / советовать (глагол)",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "practice / practise",
+    "translation": "практика (существительное) / практиковаться (глагол)",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "rise / raise",
+    "translation": "подниматься, расти / поднимать, повышать",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "lay / lie",
+    "translation": "класть, положить / лежать",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "sit / set",
+    "translation": "сидеть / ставить, устанавливать",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "few / little",
+    "translation": "мало (с исчисляемыми) / мало (с неисчисляемыми)",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "much / many",
+    "translation": "много (с неисчисляемыми) / много (с исчисляемыми)",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "some / any",
+    "translation": "немного, несколько (в утверждениях) / сколько-нибудь (в вопросах и отрицаниях)",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "other / another",
+    "translation": "другой, другие / ещё один, другой",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "every / each",
+    "translation": "каждый (все вместе) / каждый (по отдельности)",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "all / whole",
+    "translation": "весь, все / целый",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "fun / funny",
+    "translation": "веселье, забава / смешной, забавный",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "interesting / interested",
+    "translation": "интересный / заинтересованный",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "boring / bored",
+    "translation": "скучный / скучающий",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "exciting / excited",
+    "translation": "захватывающий / взволнованный, в восторге",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "tired / tiring",
+    "translation": "уставший / утомительный",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "alive / living",
+    "translation": "живой (о состоянии) / живой, живущий",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "alone / lonely",
+    "translation": "один, в одиночестве / одинокий",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "beside / besides",
+    "translation": "рядом с / кроме, помимо",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "between / among",
+    "translation": "между (двумя) / среди (многих)",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "during / while",
+    "translation": "во время, в течение / в то время как",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "for / since",
+    "translation": "в течение (какой-то период) / с (какого-то момента)",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "still / yet",
+    "translation": "всё ещё / ещё (в вопросах и отрицаниях)",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "already / just",
+    "translation": "уже / только что",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "so / such",
+    "translation": "такой (с прилагательным) / такой (с существительным)",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "too / enough",
+    "translation": "слишком / достаточно",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "very / too",
+    "translation": "очень / слишком",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "high / tall",
+    "translation": "высокий (о предметах) / высокий (о людях)",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "big / large",
+    "translation": "большой, крупный / большой (по размеру)",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "small / little",
+    "translation": "маленький (по размеру) / маленький, малыш",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "house / home",
+    "translation": "дом (здание) / дом (родной, семья)",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "job / work",
+    "translation": "работа (должность) / работа, труд (деятельность)",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "trip / journey",
+    "translation": "поездка (короткая) / путешествие, путь",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "on time / in time",
+    "translation": "вовремя, по расписанию / вовремя, успеть",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "price / cost",
+    "translation": "цена / стоимость, расходы",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "check / control",
+    "translation": "проверять / контролировать, управлять",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "remember / remind",
+    "translation": "помнить / напоминать",
+    "pos": "phrase",
+    "level": "A2"
+  }
+]

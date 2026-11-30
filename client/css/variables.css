@@ -1,0 +1,93 @@
+:root {
+  color-scheme: light;
+  --font-sans: "Segoe UI", -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif;
+  --font-serif: Georgia, "Times New Roman", serif;
+
+  --bg: #f7f5ef;
+  --bg-soft: #efece3;
+  --surface: #ffffff;
+  --surface-2: #f2efe7;
+  --surface-3: #eae6db;
+  --ink: #1c2a25;
+  --ink-soft: #3c4b44;
+  --muted: #6c7a73;
+  --faint: #9aa59f;
+  --border: #e3dfd3;
+  --border-strong: #cfc9ba;
+
+  --primary: #1e7a5b;
+  --primary-strong: #145c44;
+  --primary-soft: #e0f2e9;
+  --primary-contrast: #ffffff;
+  --accent: #ed8659;
+  --accent-soft: #fde8dd;
+  --blue: #4674c8;
+  --blue-soft: #e6edfb;
+  --danger: #c64b4b;
+  --danger-soft: #fbe6e6;
+  --warning: #d59624;
+  --warning-soft: #fbf0d7;
+  --success: #2f8b62;
+  --success-soft: #e4f4ec;
+
+  --shadow-sm: 0 1px 2px rgba(28, 42, 37, 0.05);
+  --shadow-md: 0 10px 30px rgba(28, 42, 37, 0.08);
+  --shadow-lg: 0 24px 60px rgba(28, 42, 37, 0.14);
+
+  --radius-sm: 10px;
+  --radius: 16px;
+  --radius-lg: 24px;
+  --radius-full: 999px;
+
+  --sidebar-width: 268px;
+  --topbar-height: 72px;
+  --content-max: 1240px;
+
+  --ease: cubic-bezier(0.22, 1, 0.36, 1);
+  --transition: 180ms var(--ease);
+}
+
+[data-theme="dark"] {
+  color-scheme: dark;
+  --bg: #111714;
+  --bg-soft: #0d1310;
+  --surface: #18211d;
+  --surface-2: #1f2b26;
+  --surface-3: #27352f;
+  --ink: #ecf3ef;
+  --ink-soft: #cdd9d3;
+  --muted: #9cabA3;
+  --faint: #74847c;
+  --border: #2b3a33;
+  --border-strong: #3a4c43;
+
+  --primary: #5bc59a;
+  --primary-strong: #8ce0bc;
+  --primary-soft: #1c3a2e;
+  --primary-contrast: #0b1a14;
+  --accent: #f2a17b;
+  --accent-soft: #3a261d;
+  --blue: #85a8ed;
+  --blue-soft: #1d2b45;
+  --danger: #ea7b7b;
+  --danger-soft: #3b2020;
+  --warning: #e5b35a;
+  --warning-soft: #3a2f19;
+  --success: #6ed0a3;
+  --success-soft: #1c3529;
+
+  --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.35);
+  --shadow-md: 0 14px 34px rgba(0, 0, 0, 0.35);
+  --shadow-lg: 0 30px 70px rgba(0, 0, 0, 0.45);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    scroll-behavior: auto !important;
+    transition-duration: 0.001ms !important;
+  }
+}

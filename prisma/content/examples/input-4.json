@@ -1,0 +1,1904 @@
+[
+  {
+    "word": "interest",
+    "translation": "интересовать, заинтересовывать",
+    "pos": "noun",
+    "level": "A2"
+  },
+  {
+    "word": "free time",
+    "translation": "свободное время",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "activity",
+    "translation": "деятельность, активность",
+    "pos": "noun",
+    "level": "A1"
+  },
+  {
+    "word": "collect",
+    "translation": "коллекционировать",
+    "pos": "verb",
+    "level": "A1"
+  },
+  {
+    "word": "collection",
+    "translation": "коллекция",
+    "pos": "noun",
+    "level": "A1"
+  },
+  {
+    "word": "stamp",
+    "translation": "марка, печать, штемпелевать",
+    "pos": "noun",
+    "level": "A2"
+  },
+  {
+    "word": "scrapbook",
+    "translation": "альбом для вырезок; скрапбук",
+    "pos": "noun",
+    "level": "B1"
+  },
+  {
+    "word": "postcard",
+    "translation": "почтовая открытка",
+    "pos": "noun",
+    "level": "B1"
+  },
+  {
+    "word": "model",
+    "translation": "модель",
+    "pos": "noun",
+    "level": "A2"
+  },
+  {
+    "word": "puzzle",
+    "translation": "приводить в затруднение, загадка",
+    "pos": "noun",
+    "level": "B1"
+  },
+  {
+    "word": "board game",
+    "translation": "настольная игра",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "card game",
+    "translation": "карточная игра",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "chess",
+    "translation": "шахматы",
+    "pos": "noun",
+    "level": "A2"
+  },
+  {
+    "word": "drawing",
+    "translation": "протаскивание, вытягивание, рисование, чертеж",
+    "pos": "adjective",
+    "level": "A2"
+  },
+  {
+    "word": "painting",
+    "translation": "живопись",
+    "pos": "adjective",
+    "level": "A1"
+  },
+  {
+    "word": "sketch",
+    "translation": "эскиз",
+    "pos": "verb",
+    "level": "B1"
+  },
+  {
+    "word": "photography",
+    "translation": "фотография",
+    "pos": "noun",
+    "level": "A2"
+  },
+  {
+    "word": "photo",
+    "translation": "фотография",
+    "pos": "noun",
+    "level": "A1"
+  },
+  {
+    "word": "gardening",
+    "translation": "садоводство",
+    "pos": "noun",
+    "level": "B1"
+  },
+  {
+    "word": "cooking",
+    "translation": "готовка; кулинария",
+    "pos": "adjective",
+    "level": "A2"
+  },
+  {
+    "word": "baking",
+    "translation": "выпечка",
+    "pos": "verb",
+    "level": "A2"
+  },
+  {
+    "word": "knitting",
+    "translation": "вязание",
+    "pos": "noun",
+    "level": "B1"
+  },
+  {
+    "word": "sewing",
+    "translation": "шитьё",
+    "pos": "noun",
+    "level": "A2"
+  },
+  {
+    "word": "woodwork",
+    "translation": "столярное дело; работа по дереву",
+    "pos": "noun",
+    "level": "B1"
+  },
+  {
+    "word": "fishing",
+    "translation": "рыбная ловля",
+    "pos": "noun",
+    "level": "A1"
+  },
+  {
+    "word": "camping",
+    "translation": "поход с палатками; кемпинг",
+    "pos": "noun",
+    "level": "A2"
+  },
+  {
+    "word": "hiking",
+    "translation": "пеший поход",
+    "pos": "noun",
+    "level": "A2"
+  },
+  {
+    "word": "climbing",
+    "translation": "скалолазание; восхождение",
+    "pos": "verb",
+    "level": "A2"
+  },
+  {
+    "word": "singing",
+    "translation": "пение (TR!)",
+    "pos": "noun",
+    "level": "A2"
+  },
+  {
+    "word": "dancing",
+    "translation": "танцы",
+    "pos": "noun",
+    "level": "A1"
+  },
+  {
+    "word": "playing guitar",
+    "translation": "игра на гитаре",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "piano",
+    "translation": "пианино",
+    "pos": "noun",
+    "level": "A1"
+  },
+  {
+    "word": "reading",
+    "translation": "чтение",
+    "pos": "noun",
+    "level": "A1"
+  },
+  {
+    "word": "writing",
+    "translation": "письменность (",
+    "pos": "verb",
+    "level": "A2"
+  },
+  {
+    "word": "poetry",
+    "translation": "поэзия, стихи",
+    "pos": "noun",
+    "level": "B1"
+  },
+  {
+    "word": "blogging",
+    "translation": "ведение блога",
+    "pos": "word",
+    "level": "A2"
+  },
+  {
+    "word": "gaming",
+    "translation": "компьютерные игры; гейминг",
+    "pos": "noun",
+    "level": "A1"
+  },
+  {
+    "word": "video game",
+    "translation": "видеоигра",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "origami",
+    "translation": "оригами",
+    "pos": "noun",
+    "level": "B1"
+  },
+  {
+    "word": "pottery",
+    "translation": "гончарное дело; керамика",
+    "pos": "noun",
+    "level": "B1"
+  },
+  {
+    "word": "birdwatching",
+    "translation": "наблюдение за птицами",
+    "pos": "word",
+    "level": "A2"
+  },
+  {
+    "word": "travelling",
+    "translation": "путешествие, путешествующий",
+    "pos": "noun",
+    "level": "B1"
+  },
+  {
+    "word": "DIY",
+    "translation": "сделай сам; поделки и ремонт своими руками",
+    "pos": "noun",
+    "level": "B1"
+  },
+  {
+    "word": "craft",
+    "translation": "искусство, судно",
+    "pos": "noun",
+    "level": "B1"
+  },
+  {
+    "word": "handmade",
+    "translation": "ручной работы",
+    "pos": "noun",
+    "level": "B1"
+  },
+  {
+    "word": "relax",
+    "translation": "ослаблять",
+    "pos": "verb",
+    "level": "A2"
+  },
+  {
+    "word": "enjoy",
+    "translation": "любить, получать удовольствие",
+    "pos": "verb",
+    "level": "A1"
+  },
+  {
+    "word": "spare time",
+    "translation": "свободное время",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "pastime",
+    "translation": "занятие; времяпрепровождение",
+    "pos": "noun",
+    "level": "B1"
+  },
+  {
+    "word": "entertainment",
+    "translation": "развлечение",
+    "pos": "noun",
+    "level": "A2"
+  },
+  {
+    "word": "film",
+    "translation": "фотопленка, фильм",
+    "pos": "noun",
+    "level": "A2"
+  },
+  {
+    "word": "movie",
+    "translation": "кино, фильм",
+    "pos": "noun",
+    "level": "A1"
+  },
+  {
+    "word": "cinema",
+    "translation": "кино",
+    "pos": "noun",
+    "level": "A1"
+  },
+  {
+    "word": "theatre",
+    "translation": "театр",
+    "pos": "noun",
+    "level": "A1"
+  },
+  {
+    "word": "play",
+    "translation": "играть, игра (play)",
+    "pos": "noun",
+    "level": "A1"
+  },
+  {
+    "word": "actor",
+    "translation": "актер",
+    "pos": "noun",
+    "level": "A1"
+  },
+  {
+    "word": "actress",
+    "translation": "актриса",
+    "pos": "noun",
+    "level": "B1"
+  },
+  {
+    "word": "script",
+    "translation": "сценарий",
+    "pos": "noun",
+    "level": "A2"
+  },
+  {
+    "word": "scene",
+    "translation": "действие, картина, сцена",
+    "pos": "noun",
+    "level": "A2"
+  },
+  {
+    "word": "cast",
+    "translation": "бросать, ронять, менять",
+    "pos": "adjective",
+    "level": "B1"
+  },
+  {
+    "word": "plot",
+    "translation": "заговор",
+    "pos": "noun",
+    "level": "B1"
+  },
+  {
+    "word": "sequel",
+    "translation": "продолжение, результат",
+    "pos": "noun",
+    "level": "B1"
+  },
+  {
+    "word": "series",
+    "translation": "серия",
+    "pos": "noun",
+    "level": "B1"
+  },
+  {
+    "word": "episode",
+    "translation": "эпизод",
+    "pos": "noun",
+    "level": "A2"
+  },
+  {
+    "word": "show",
+    "translation": "показывать, демонстрировать, выставка, зрелище",
+    "pos": "verb",
+    "level": "A1"
+  },
+  {
+    "word": "TV",
+    "translation": "телевизор, телевидение",
+    "pos": "noun",
+    "level": "A1"
+  },
+  {
+    "word": "television",
+    "translation": "телевидение",
+    "pos": "noun",
+    "level": "A1"
+  },
+  {
+    "word": "subtitle",
+    "translation": "субтитр; подзаголовок",
+    "pos": "adjective",
+    "level": "B1"
+  },
+  {
+    "word": "program",
+    "translation": "программа",
+    "pos": "noun",
+    "level": "A1"
+  },
+  {
+    "word": "concert",
+    "translation": "концерт",
+    "pos": "noun",
+    "level": "A1"
+  },
+  {
+    "word": "band",
+    "translation": "лента, оркестр, ансамбль (музыкальный)",
+    "pos": "verb",
+    "level": "A1"
+  },
+  {
+    "word": "singer",
+    "translation": "певец; певица",
+    "pos": "noun",
+    "level": "A1"
+  },
+  {
+    "word": "song",
+    "translation": "песня",
+    "pos": "noun",
+    "level": "A1"
+  },
+  {
+    "word": "music",
+    "translation": "музыка",
+    "pos": "noun",
+    "level": "A1"
+  },
+  {
+    "word": "album",
+    "translation": "альбом",
+    "pos": "noun",
+    "level": "A1"
+  },
+  {
+    "word": "festival",
+    "translation": "праздник, фестиваль",
+    "pos": "noun",
+    "level": "A1"
+  },
+  {
+    "word": "karaoke",
+    "translation": "караоке",
+    "pos": "noun",
+    "level": "B1"
+  },
+  {
+    "word": "dance",
+    "translation": "танцевать",
+    "pos": "noun",
+    "level": "A1"
+  },
+  {
+    "word": "venue",
+    "translation": "место проведения (мероприятия)",
+    "pos": "adjective",
+    "level": "B1"
+  },
+  {
+    "word": "game",
+    "translation": "игра",
+    "pos": "noun",
+    "level": "A1"
+  },
+  {
+    "word": "popcorn",
+    "translation": "попкорн",
+    "pos": "noun",
+    "level": "B1"
+  },
+  {
+    "word": "seat",
+    "translation": "место, сиденье, сажать, усаживать",
+    "pos": "noun",
+    "level": "A1"
+  },
+  {
+    "word": "audience",
+    "translation": "публика",
+    "pos": "noun",
+    "level": "A2"
+  },
+  {
+    "word": "stage",
+    "translation": "сцена, эстрада, ставить",
+    "pos": "adjective",
+    "level": "A1"
+  },
+  {
+    "word": "ticket office",
+    "translation": "билетная касса",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "comedy",
+    "translation": "комедия",
+    "pos": "noun",
+    "level": "B1"
+  },
+  {
+    "word": "drama",
+    "translation": "драма",
+    "pos": "noun",
+    "level": "A1"
+  },
+  {
+    "word": "horror",
+    "translation": "ужас",
+    "pos": "noun",
+    "level": "A2"
+  },
+  {
+    "word": "thriller",
+    "translation": "триллер",
+    "pos": "noun",
+    "level": "B1"
+  },
+  {
+    "word": "cartoon",
+    "translation": "мультфильм",
+    "pos": "noun",
+    "level": "A1"
+  },
+  {
+    "word": "animation",
+    "translation": "анимация; мультфильм",
+    "pos": "noun",
+    "level": "B1"
+  },
+  {
+    "word": "celebrity",
+    "translation": "известность, знаменитость",
+    "pos": "noun",
+    "level": "B1"
+  },
+  {
+    "word": "award",
+    "translation": "награда; премия",
+    "pos": "noun",
+    "level": "A2"
+  },
+  {
+    "word": "fun",
+    "translation": "шутка, веселье",
+    "pos": "adjective",
+    "level": "A1"
+  },
+  {
+    "word": "boring",
+    "translation": "скучный",
+    "pos": "noun",
+    "level": "A1"
+  },
+  {
+    "word": "exciting",
+    "translation": "волнующий, великолепный",
+    "pos": "adjective",
+    "level": "A1"
+  },
+  {
+    "word": "enjoyable",
+    "translation": "приятный; доставляющий удовольствие",
+    "pos": "adjective",
+    "level": "B1"
+  },
+  {
+    "word": "recommend",
+    "translation": "рекомендовать",
+    "pos": "verb",
+    "level": "B1"
+  },
+  {
+    "word": "performance",
+    "translation": "спектакль",
+    "pos": "noun",
+    "level": "A2"
+  },
+  {
+    "word": "emotion",
+    "translation": "возбуждение",
+    "pos": "noun",
+    "level": "B1"
+  },
+  {
+    "word": "feeling",
+    "translation": "чувство, чувствующий (от feel)",
+    "pos": "noun",
+    "level": "A1"
+  },
+  {
+    "word": "happy",
+    "translation": "счастливый",
+    "pos": "adjective",
+    "level": "A1"
+  },
+  {
+    "word": "happiness",
+    "translation": "счастье",
+    "pos": "noun",
+    "level": "A2"
+  },
+  {
+    "word": "sad",
+    "translation": "печальный",
+    "pos": "adjective",
+    "level": "A1"
+  },
+  {
+    "word": "sadness",
+    "translation": "печаль",
+    "pos": "noun",
+    "level": "B1"
+  },
+  {
+    "word": "angry",
+    "translation": "сердитый",
+    "pos": "noun",
+    "level": "A1"
+  },
+  {
+    "word": "anger",
+    "translation": "гнев, злость",
+    "pos": "noun",
+    "level": "B1"
+  },
+  {
+    "word": "afraid",
+    "translation": "испуганный",
+    "pos": "adjective",
+    "level": "A1"
+  },
+  {
+    "word": "fear",
+    "translation": "страх, опасение, бояться, опасаться",
+    "pos": "noun",
+    "level": "A2"
+  },
+  {
+    "word": "scared",
+    "translation": "напуганный (!NEW!)",
+    "pos": "verb",
+    "level": "B1"
+  },
+  {
+    "word": "worried",
+    "translation": "обеспокоенный; встревоженный",
+    "pos": "adjective",
+    "level": "A2"
+  },
+  {
+    "word": "worry",
+    "translation": "беспокоиться",
+    "pos": "noun",
+    "level": "A1"
+  },
+  {
+    "word": "nervous",
+    "translation": "нервный",
+    "pos": "adjective",
+    "level": "A2"
+  },
+  {
+    "word": "anxious",
+    "translation": "беспокойный",
+    "pos": "adjective",
+    "level": "A2"
+  },
+  {
+    "word": "relieved",
+    "translation": "избавленный (!NEW!)",
+    "pos": "adjective",
+    "level": "B1"
+  },
+  {
+    "word": "relaxed",
+    "translation": "расслабленный; спокойный",
+    "pos": "adjective",
+    "level": "A2"
+  },
+  {
+    "word": "surprised",
+    "translation": "удивлённый",
+    "pos": "verb",
+    "level": "A2"
+  },
+  {
+    "word": "surprise",
+    "translation": "удивление, удивлять",
+    "pos": "noun",
+    "level": "A1"
+  },
+  {
+    "word": "excited",
+    "translation": "взволнованный, возбуждённый",
+    "pos": "verb",
+    "level": "A1"
+  },
+  {
+    "word": "excitement",
+    "translation": "возбуждение",
+    "pos": "noun",
+    "level": "B1"
+  },
+  {
+    "word": "bored",
+    "translation": "скучающий; заскучавший",
+    "pos": "adjective",
+    "level": "A2"
+  },
+  {
+    "word": "boredom",
+    "translation": "скука",
+    "pos": "noun",
+    "level": "B1"
+  },
+  {
+    "word": "exhausted",
+    "translation": "изнуренный",
+    "pos": "verb",
+    "level": "B1"
+  },
+  {
+    "word": "confused",
+    "translation": "запутанный, смущённый ((!NEW!))",
+    "pos": "verb",
+    "level": "A2"
+  },
+  {
+    "word": "proud",
+    "translation": "гордый",
+    "pos": "adjective",
+    "level": "B1"
+  },
+  {
+    "word": "pride",
+    "translation": "гордость",
+    "pos": "noun",
+    "level": "A2"
+  },
+  {
+    "word": "ashamed",
+    "translation": "пристыженный (!NEW!)",
+    "pos": "adjective",
+    "level": "B1"
+  },
+  {
+    "word": "embarrassed",
+    "translation": "смущённый; испытывающий неловкость",
+    "pos": "verb",
+    "level": "B1"
+  },
+  {
+    "word": "jealous",
+    "translation": "ревнивый",
+    "pos": "adjective",
+    "level": "B1"
+  },
+  {
+    "word": "lonely",
+    "translation": "одинокий",
+    "pos": "adjective",
+    "level": "A1"
+  },
+  {
+    "word": "disappointed",
+    "translation": "разочарованный (от disappoint)",
+    "pos": "verb",
+    "level": "A2"
+  },
+  {
+    "word": "frustration",
+    "translation": "расстройство",
+    "pos": "noun",
+    "level": "B1"
+  },
+  {
+    "word": "upset",
+    "translation": "беспорядок, расстройство, расстроенный",
+    "pos": "adjective",
+    "level": "A2"
+  },
+  {
+    "word": "annoyed",
+    "translation": "раздражённый; недовольный",
+    "pos": "adjective",
+    "level": "B1"
+  },
+  {
+    "word": "grateful",
+    "translation": "благодарный",
+    "pos": "adjective",
+    "level": "A2"
+  },
+  {
+    "word": "hope",
+    "translation": "надеяться",
+    "pos": "noun",
+    "level": "A1"
+  },
+  {
+    "word": "hopeful",
+    "translation": "надеющийся, подающий надежды, многообещающий",
+    "pos": "adjective",
+    "level": "B1"
+  },
+  {
+    "word": "hopeless",
+    "translation": "безнадежный",
+    "pos": "adjective",
+    "level": "B1"
+  },
+  {
+    "word": "affection",
+    "translation": "привязанность, любовь",
+    "pos": "noun",
+    "level": "B1"
+  },
+  {
+    "word": "hate",
+    "translation": "ненавидеть",
+    "pos": "verb",
+    "level": "A2"
+  },
+  {
+    "word": "dislike",
+    "translation": "нелюбовь, неприязнь; не любить",
+    "pos": "noun",
+    "level": "A2"
+  },
+  {
+    "word": "cry",
+    "translation": "кричать, восклицать",
+    "pos": "noun",
+    "level": "A1"
+  },
+  {
+    "word": "laugh",
+    "translation": "смех, смеяться",
+    "pos": "verb",
+    "level": "A1"
+  },
+  {
+    "word": "smile",
+    "translation": "улыбаться, улыбка",
+    "pos": "noun",
+    "level": "A1"
+  },
+  {
+    "word": "tears",
+    "translation": "слёзы (!NEW!)",
+    "pos": "noun",
+    "level": "B1"
+  },
+  {
+    "word": "mood",
+    "translation": "настроение",
+    "pos": "noun",
+    "level": "A2"
+  },
+  {
+    "word": "stress",
+    "translation": "стресс; напряжение",
+    "pos": "noun",
+    "level": "B1"
+  },
+  {
+    "word": "feel",
+    "translation": "чувствовать",
+    "pos": "verb",
+    "level": "A1"
+  },
+  {
+    "word": "express",
+    "translation": "экспресс, выражать",
+    "pos": "noun",
+    "level": "A2"
+  },
+  {
+    "word": "personality",
+    "translation": "личность; характер",
+    "pos": "noun",
+    "level": "A2"
+  },
+  {
+    "word": "character",
+    "translation": "характер",
+    "pos": "noun",
+    "level": "A1"
+  },
+  {
+    "word": "trait",
+    "translation": "черта характера",
+    "pos": "noun",
+    "level": "B1"
+  },
+  {
+    "word": "friendly",
+    "translation": "дружеский, дружелюбный",
+    "pos": "adjective",
+    "level": "B1"
+  },
+  {
+    "word": "kind",
+    "translation": "добрый, вид, род",
+    "pos": "noun",
+    "level": "A1"
+  },
+  {
+    "word": "generous",
+    "translation": "великодушный",
+    "pos": "adjective",
+    "level": "B1"
+  },
+  {
+    "word": "honest",
+    "translation": "честный",
+    "pos": "adjective",
+    "level": "B1"
+  },
+  {
+    "word": "loyal",
+    "translation": "верный, лояльный",
+    "pos": "adjective",
+    "level": "B1"
+  },
+  {
+    "word": "reliable",
+    "translation": "надежный",
+    "pos": "adjective",
+    "level": "B1"
+  },
+  {
+    "word": "responsible",
+    "translation": "ответственный",
+    "pos": "adjective",
+    "level": "B1"
+  },
+  {
+    "word": "hardworking",
+    "translation": "трудолюбивый",
+    "pos": "verb",
+    "level": "B1"
+  },
+  {
+    "word": "lazy",
+    "translation": "ленивый",
+    "pos": "adjective",
+    "level": "A1"
+  },
+  {
+    "word": "clever",
+    "translation": "умный",
+    "pos": "adjective",
+    "level": "A1"
+  },
+  {
+    "word": "bright",
+    "translation": "ясный",
+    "pos": "adjective",
+    "level": "A1"
+  },
+  {
+    "word": "funny",
+    "translation": "смешной, забавный",
+    "pos": "noun",
+    "level": "A1"
+  },
+  {
+    "word": "serious",
+    "translation": "серьезный",
+    "pos": "adjective",
+    "level": "B1"
+  },
+  {
+    "word": "quiet",
+    "translation": "тихий, спокойный",
+    "pos": "adjective",
+    "level": "A1"
+  },
+  {
+    "word": "talkative",
+    "translation": "разговорчивый; болтливый",
+    "pos": "adjective",
+    "level": "B1"
+  },
+  {
+    "word": "shy",
+    "translation": "застенчивый, робкий",
+    "pos": "adjective",
+    "level": "A1"
+  },
+  {
+    "word": "confident",
+    "translation": "уверенный",
+    "pos": "adjective",
+    "level": "A2"
+  },
+  {
+    "word": "polite",
+    "translation": "любезный, вежливый",
+    "pos": "adjective",
+    "level": "A2"
+  },
+  {
+    "word": "impolite",
+    "translation": "невежливый, неучтивый",
+    "pos": "noun",
+    "level": "B1"
+  },
+  {
+    "word": "tolerant",
+    "translation": "терпимый (не bearable)",
+    "pos": "noun",
+    "level": "B1"
+  },
+  {
+    "word": "impatient",
+    "translation": "нетерпеливый",
+    "pos": "noun",
+    "level": "A2"
+  },
+  {
+    "word": "calm",
+    "translation": "успокаивать",
+    "pos": "noun",
+    "level": "B1"
+  },
+  {
+    "word": "moody",
+    "translation": "с переменчивым настроением; угрюмый",
+    "pos": "adjective",
+    "level": "B1"
+  },
+  {
+    "word": "optimistic",
+    "translation": "оптимистичный",
+    "pos": "adjective",
+    "level": "B1"
+  },
+  {
+    "word": "pessimistic",
+    "translation": "пессимистичный",
+    "pos": "adjective",
+    "level": "B1"
+  },
+  {
+    "word": "creative",
+    "translation": "творческий; креативный",
+    "pos": "adjective",
+    "level": "A2"
+  },
+  {
+    "word": "ambitious",
+    "translation": "честолюбивый",
+    "pos": "adjective",
+    "level": "B1"
+  },
+  {
+    "word": "brave",
+    "translation": "храбрый, смелый",
+    "pos": "adjective",
+    "level": "A2"
+  },
+  {
+    "word": "careful",
+    "translation": "осторожный",
+    "pos": "adjective",
+    "level": "A1"
+  },
+  {
+    "word": "careless",
+    "translation": "беззаботный",
+    "pos": "adjective",
+    "level": "B1"
+  },
+  {
+    "word": "sensitive",
+    "translation": "чувствительный",
+    "pos": "adjective",
+    "level": "B1"
+  },
+  {
+    "word": "stubborn",
+    "translation": "упрямый",
+    "pos": "adjective",
+    "level": "B1"
+  },
+  {
+    "word": "selfish",
+    "translation": "эгоистичный",
+    "pos": "adjective",
+    "level": "B1"
+  },
+  {
+    "word": "modest",
+    "translation": "скромный",
+    "pos": "adjective",
+    "level": "B1"
+  },
+  {
+    "word": "curious",
+    "translation": "любознательный",
+    "pos": "adjective",
+    "level": "B1"
+  },
+  {
+    "word": "sociable",
+    "translation": "общительный",
+    "pos": "noun",
+    "level": "B1"
+  },
+  {
+    "word": "independent",
+    "translation": "независимый",
+    "pos": "noun",
+    "level": "B1"
+  },
+  {
+    "word": "outgoing",
+    "translation": "общительный; открытый",
+    "pos": "adjective",
+    "level": "B1"
+  },
+  {
+    "word": "easy-going",
+    "translation": "покладистый; лёгкий в общении",
+    "pos": "word",
+    "level": "A2"
+  },
+  {
+    "word": "strict",
+    "translation": "точный",
+    "pos": "adjective",
+    "level": "A1"
+  },
+  {
+    "word": "flexible",
+    "translation": "гибкий",
+    "pos": "noun",
+    "level": "B1"
+  },
+  {
+    "word": "helpful",
+    "translation": "полезный",
+    "pos": "adjective",
+    "level": "A2"
+  },
+  {
+    "word": "thoughtful",
+    "translation": "задумчивый, погруженный в размышления",
+    "pos": "adjective",
+    "level": "B1"
+  },
+  {
+    "word": "cheerful",
+    "translation": "жизнерадостный, веселый",
+    "pos": "adjective",
+    "level": "B1"
+  },
+  {
+    "word": "reserved",
+    "translation": "заказал, заказанный (от reserve)",
+    "pos": "verb",
+    "level": "B1"
+  },
+  {
+    "word": "aggressive",
+    "translation": "агрессивный",
+    "pos": "adjective",
+    "level": "B1"
+  },
+  {
+    "word": "sense of humour",
+    "translation": "чувство юмора",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "city",
+    "translation": "город",
+    "pos": "noun",
+    "level": "A1"
+  },
+  {
+    "word": "town",
+    "translation": "город (не city)",
+    "pos": "noun",
+    "level": "A1"
+  },
+  {
+    "word": "village",
+    "translation": "деревня",
+    "pos": "noun",
+    "level": "A2"
+  },
+  {
+    "word": "street",
+    "translation": "улица",
+    "pos": "noun",
+    "level": "A1"
+  },
+  {
+    "word": "avenue",
+    "translation": "проспект",
+    "pos": "noun",
+    "level": "B1"
+  },
+  {
+    "word": "square",
+    "translation": "площадь, квадратный",
+    "pos": "adjective",
+    "level": "A2"
+  },
+  {
+    "word": "park",
+    "translation": "парк, (при)парковать(ся)",
+    "pos": "noun",
+    "level": "A1"
+  },
+  {
+    "word": "garden",
+    "translation": "сад",
+    "pos": "verb",
+    "level": "A1"
+  },
+  {
+    "word": "building",
+    "translation": "здание",
+    "pos": "verb",
+    "level": "A1"
+  },
+  {
+    "word": "skyscraper",
+    "translation": "небоскрёб",
+    "pos": "noun",
+    "level": "B1"
+  },
+  {
+    "word": "block of flats",
+    "translation": "многоквартирный дом",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "cottage",
+    "translation": "коттедж",
+    "pos": "noun",
+    "level": "B1"
+  },
+  {
+    "word": "bakery",
+    "translation": "пекарня",
+    "pos": "noun",
+    "level": "B1"
+  },
+  {
+    "word": "restaurant",
+    "translation": "ресторан",
+    "pos": "noun",
+    "level": "A1"
+  },
+  {
+    "word": "cafe",
+    "translation": "кафе",
+    "pos": "noun",
+    "level": "A1"
+  },
+  {
+    "word": "town hall",
+    "translation": "мэрия; ратуша",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "post office",
+    "translation": "почта; почтовое отделение",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "police station",
+    "translation": "полицейский участок",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "fire station",
+    "translation": "пожарная часть",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "hospital",
+    "translation": "больница",
+    "pos": "noun",
+    "level": "A1"
+  },
+  {
+    "word": "school",
+    "translation": "школа, обучать",
+    "pos": "noun",
+    "level": "A1"
+  },
+  {
+    "word": "university",
+    "translation": "университет",
+    "pos": "noun",
+    "level": "A2"
+  },
+  {
+    "word": "concert hall",
+    "translation": "концертный зал",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "museum",
+    "translation": "музей",
+    "pos": "noun",
+    "level": "A2"
+  },
+  {
+    "word": "art gallery",
+    "translation": "художественная галерея",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "cinema",
+    "translation": "кино",
+    "pos": "noun",
+    "level": "A1"
+  },
+  {
+    "word": "stadium",
+    "translation": "стадион",
+    "pos": "noun",
+    "level": "A2"
+  },
+  {
+    "word": "bus station",
+    "translation": "автовокзал",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "laundry",
+    "translation": "прачечная, стирка",
+    "pos": "noun",
+    "level": "B1"
+  },
+  {
+    "word": "pharmacy",
+    "translation": "аптека",
+    "pos": "noun",
+    "level": "B1"
+  },
+  {
+    "word": "church",
+    "translation": "церковь",
+    "pos": "noun",
+    "level": "A1"
+  },
+  {
+    "word": "bridge",
+    "translation": "мост",
+    "pos": "noun",
+    "level": "A1"
+  },
+  {
+    "word": "monument",
+    "translation": "памятник (не memorial)",
+    "pos": "noun",
+    "level": "B1"
+  },
+  {
+    "word": "fountain",
+    "translation": "источник, фонтан",
+    "pos": "noun",
+    "level": "B1"
+  },
+  {
+    "word": "high street",
+    "translation": "главная улица (с магазинами)",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "crossroads",
+    "translation": "перекрёсток",
+    "pos": "noun",
+    "level": "B1"
+  },
+  {
+    "word": "pavement",
+    "translation": "тротуар (не sidewalk)",
+    "pos": "noun",
+    "level": "B1"
+  },
+  {
+    "word": "bus stop",
+    "translation": "автобусная остановка",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "underground station",
+    "translation": "станция метро",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "car park",
+    "translation": "автостоянка; парковка",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "district",
+    "translation": "район",
+    "pos": "noun",
+    "level": "B1"
+  },
+  {
+    "word": "centre",
+    "translation": "центр",
+    "pos": "noun",
+    "level": "A2"
+  },
+  {
+    "word": "suburb",
+    "translation": "пригород, окраина",
+    "pos": "noun",
+    "level": "B1"
+  },
+  {
+    "word": "neighbourhood",
+    "translation": "соседство",
+    "pos": "noun",
+    "level": "B1"
+  },
+  {
+    "word": "outskirts",
+    "translation": "окраина (города), опушка (леса)",
+    "pos": "noun",
+    "level": "B1"
+  },
+  {
+    "word": "citizen",
+    "translation": "гражданин",
+    "pos": "noun",
+    "level": "A2"
+  },
+  {
+    "word": "public transport",
+    "translation": "общественный транспорт",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "noisy",
+    "translation": "шумный",
+    "pos": "adjective",
+    "level": "A2"
+  },
+  {
+    "word": "crowded",
+    "translation": "многолюдный",
+    "pos": "verb",
+    "level": "A2"
+  },
+  {
+    "word": "lively",
+    "translation": "живой, оживленный",
+    "pos": "adjective",
+    "level": "A2"
+  },
+  {
+    "word": "money",
+    "translation": "деньги",
+    "pos": "adjective",
+    "level": "A1"
+  },
+  {
+    "word": "cash",
+    "translation": "деньги",
+    "pos": "adjective",
+    "level": "A2"
+  },
+  {
+    "word": "coin",
+    "translation": "монета",
+    "pos": "adjective",
+    "level": "A2"
+  },
+  {
+    "word": "note",
+    "translation": "запись, записка, банкнота, записывать",
+    "pos": "verb",
+    "level": "A1"
+  },
+  {
+    "word": "banknote",
+    "translation": "банкнота; купюра",
+    "pos": "noun",
+    "level": "B1"
+  },
+  {
+    "word": "card",
+    "translation": "карточка",
+    "pos": "noun",
+    "level": "A1"
+  },
+  {
+    "word": "credit card",
+    "translation": "кредитная карта",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "bank",
+    "translation": "банк",
+    "pos": "noun",
+    "level": "A1"
+  },
+  {
+    "word": "statement",
+    "translation": "утверждение, заявление",
+    "pos": "noun",
+    "level": "A2"
+  },
+  {
+    "word": "balance",
+    "translation": "равновесие",
+    "pos": "noun",
+    "level": "B1"
+  },
+  {
+    "word": "salary",
+    "translation": "оклад",
+    "pos": "noun",
+    "level": "B1"
+  },
+  {
+    "word": "earnings",
+    "translation": "заработок; доходы",
+    "pos": "noun",
+    "level": "B1"
+  },
+  {
+    "word": "savings",
+    "translation": "сбережения; накопления",
+    "pos": "noun",
+    "level": "B1"
+  },
+  {
+    "word": "debt",
+    "translation": "долг",
+    "pos": "adjective",
+    "level": "B1"
+  },
+  {
+    "word": "loan",
+    "translation": "заём, ссуда",
+    "pos": "noun",
+    "level": "B1"
+  },
+  {
+    "word": "mortgage",
+    "translation": "заклад, залог",
+    "pos": "noun",
+    "level": "B1"
+  },
+  {
+    "word": "tax",
+    "translation": "налог",
+    "pos": "adjective",
+    "level": "B1"
+  },
+  {
+    "word": "amount",
+    "translation": "количество, сумма, составлять (сумму)",
+    "pos": "noun",
+    "level": "B1"
+  },
+  {
+    "word": "expense",
+    "translation": "расход",
+    "pos": "adjective",
+    "level": "B1"
+  },
+  {
+    "word": "value",
+    "translation": "ценность, цена, дорожить, ценить",
+    "pos": "noun",
+    "level": "A2"
+  },
+  {
+    "word": "allowance",
+    "translation": "дозволение, допущение (allowance)",
+    "pos": "noun",
+    "level": "B1"
+  },
+  {
+    "word": "cheque",
+    "translation": "банковский чек",
+    "pos": "noun",
+    "level": "A2"
+  },
+  {
+    "word": "withdraw",
+    "translation": "брать назад, забирать",
+    "pos": "verb",
+    "level": "B1"
+  },
+  {
+    "word": "spend",
+    "translation": "тратить",
+    "pos": "verb",
+    "level": "A1"
+  },
+  {
+    "word": "earn",
+    "translation": "зарабатывать",
+    "pos": "verb",
+    "level": "A2"
+  },
+  {
+    "word": "borrow",
+    "translation": "брать в долг",
+    "pos": "verb",
+    "level": "A1"
+  },
+  {
+    "word": "lend",
+    "translation": "дать в долг",
+    "pos": "verb",
+    "level": "A2"
+  },
+  {
+    "word": "owe",
+    "translation": "быть должным",
+    "pos": "verb",
+    "level": "B1"
+  },
+  {
+    "word": "afford",
+    "translation": "позволить себе",
+    "pos": "verb",
+    "level": "B1"
+  },
+  {
+    "word": "fee",
+    "translation": "гонорар, платить гонорар",
+    "pos": "noun",
+    "level": "A2"
+  },
+  {
+    "word": "valuable",
+    "translation": "ценный, дорогой",
+    "pos": "noun",
+    "level": "B1"
+  },
+  {
+    "word": "costly",
+    "translation": "дорогостоящий; дорогой",
+    "pos": "adjective",
+    "level": "B1"
+  },
+  {
+    "word": "rich",
+    "translation": "богатый",
+    "pos": "adjective",
+    "level": "A1"
+  },
+  {
+    "word": "poor",
+    "translation": "бедный",
+    "pos": "noun",
+    "level": "A1"
+  },
+  {
+    "word": "turnover",
+    "translation": "оборот; выручка",
+    "pos": "noun",
+    "level": "B1"
+  },
+  {
+    "word": "bankrupt",
+    "translation": "банкрот; обанкротившийся",
+    "pos": "verb",
+    "level": "B1"
+  },
+  {
+    "word": "asset",
+    "translation": "имущество",
+    "pos": "noun",
+    "level": "B1"
+  },
+  {
+    "word": "insurance",
+    "translation": "страхование, страховка",
+    "pos": "adjective",
+    "level": "B1"
+  },
+  {
+    "word": "pension",
+    "translation": "пенсия",
+    "pos": "noun",
+    "level": "B1"
+  },
+  {
+    "word": "bill",
+    "translation": "счет, законопроект",
+    "pos": "noun",
+    "level": "A2"
+  },
+  {
+    "word": "invoice",
+    "translation": "счёт; счёт-фактура",
+    "pos": "noun",
+    "level": "B1"
+  },
+  {
+    "word": "change",
+    "translation": "мелкие деньги, сдача, менять, пересаживаться",
+    "pos": "verb",
+    "level": "A1"
+  },
+  {
+    "word": "currency",
+    "translation": "валюта",
+    "pos": "noun",
+    "level": "B1"
+  },
+  {
+    "word": "rate",
+    "translation": "тариф, расценка, степень, оценивать",
+    "pos": "noun",
+    "level": "A2"
+  },
+  {
+    "word": "transfer",
+    "translation": "передача, переносить",
+    "pos": "verb",
+    "level": "B1"
+  },
+  {
+    "word": "payment",
+    "translation": "плата",
+    "pos": "noun",
+    "level": "B1"
+  },
+  {
+    "word": "pocket money",
+    "translation": "карманные деньги",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "cash machine",
+    "translation": "банкомат",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "online banking",
+    "translation": "онлайн-банкинг; интернет-банк",
+    "pos": "phrase",
+    "level": "A2"
+  },
+  {
+    "word": "financial",
+    "translation": "финансовый",
+    "pos": "adjective",
+    "level": "B1"
+  },
+  {
+    "word": "communication",
+    "translation": "сообщение, связь, общение",
+    "pos": "noun",
+    "level": "A2"
+  },
+  {
+    "word": "conversation",
+    "translation": "разговор, беседа",
+    "pos": "noun",
+    "level": "A1"
+  },
+  {
+    "word": "talk",
+    "translation": "говорить, беседовать",
+    "pos": "verb",
+    "level": "A1"
+  },
+  {
+    "word": "speak",
+    "translation": "говорить, убеждать",
+    "pos": "noun",
+    "level": "A1"
+  },
+  {
+    "word": "say",
+    "translation": "сказать, говорить",
+    "pos": "verb",
+    "level": "A1"
+  },
+  {
+    "word": "tell",
+    "translation": "говорить, рассказывать",
+    "pos": "noun",
+    "level": "A1"
+  },
+  {
+    "word": "ask",
+    "translation": "просить, спрашивать",
+    "pos": "noun",
+    "level": "A1"
+  },
+  {
+    "word": "answer",
+    "translation": "ответ, отвечать",
+    "pos": "noun",
+    "level": "A1"
+  },
+  {
+    "word": "reply",
+    "translation": "отвечать, ответ",
+    "pos": "noun",
+    "level": "A2"
+  },
+  {
+    "word": "nod",
+    "translation": "кивать головой, кивок",
+    "pos": "noun",
+    "level": "B1"
+  },
+  {
+    "word": "hear",
+    "translation": "слышать",
+    "pos": "verb",
+    "level": "A1"
+  },
+  {
+    "word": "understand",
+    "translation": "понимать, подразумевать",
+    "pos": "verb",
+    "level": "A2"
+  },
+  {
+    "word": "explain",
+    "translation": "объяснять",
+    "pos": "verb",
+    "level": "A2"
+  },
+  {
+    "word": "clarify",
+    "translation": "уточнять; разъяснять",
+    "pos": "verb",
+    "level": "B1"
+  },
+  {
+    "word": "translate",
+    "translation": "переводить, объяснять",
+    "pos": "verb",
+    "level": "B1"
+  },
+  {
+    "word": "language",
+    "translation": "язык",
+    "pos": "adjective",
+    "level": "A1"
+  },
+  {
+    "word": "word",
+    "translation": "слово, обещание",
+    "pos": "adjective",
+    "level": "A1"
+  },
+  {
+    "word": "sentence",
+    "translation": "предложение",
+    "pos": "noun",
+    "level": "A1"
+  }
+]
